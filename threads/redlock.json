@@ -1,0 +1,388 @@
+{
+ "banned": [
+  "redlock",
+  "anabolic",
+  "steroids"
+ ],
+ "audience": "Lifters and people starting the gym, aged 18 to 34, mostly in the US. REDLOCK is a training app first (calories, macros, plans, logging, progress, gym friends); the clothes are one part of it. The lines they repeat to each other are blunt gym truths and the small moments every regular has lived.",
+ "criteria": [
+  "A truth or a moment nearly every lifter has lived by their second month. Not equipment detail: belts, collars, chalk, plates clinking, water bottles.",
+  "Something a lifter would say out loud to a gym friend between sets. Never poetic about pain, mirrors, dust or silence.",
+  "It leaves the reader prouder of an ordinary session, or caught doing the thing it describes.",
+  "No numbers: no weights, reps, minutes or calories.",
+  "The second half turns the first around; a tip with a reason attached is still a tip."
+ ],
+ "musts": [
+  "true (must): any training or food claim is correct and common knowledge; nobody is shamed"
+ ],
+ "ideas": {
+  "angles": {
+   "blunt truths with a turn": {
+    "what": "A short truth lifters repeat to each other, with a turn in the second half that makes it land (a bad session still counts, the perfect one that never happened doesn't).",
+    "marks": [
+     7,
+     9
+    ],
+    "liked": [
+     "Nobody at the gym is judging the beginner. They're all too busy judging themselves in the mirror.",
+     "The strongest person's warm-up is somebody's PR, and both of them started with the empty bar.",
+     "A bad session still counts. The perfect one that never happened doesn't.",
+     "Lifting doesn't fix a bad day. It just makes it weigh less.",
+     "Nobody remembers the sessions that felt great. The ones that count are the ones done anyway.",
+     "A PR on a bad day feels better than a PR on a good one.",
+     "Rest days feel like cheating for the first year and like wisdom after that.",
+     "The gym gives back exactly what gets put in, which is more than most jobs do.",
+     "Strong is a habit that looks like talent from the outside.",
+     "A PR on a terrible day feels like a victory over everything else.",
+     "The strongest person in the room is just someone who survived the boring years.",
+     "Strength isn't built during the PR. It's built in the sets that felt like they didn't matter.",
+     "Soreness is proof the muscles remembered you showed up.",
+     "The weight doesn't actually get lighter. The fear of it just gets smaller.",
+     "The sets that feel like a waste of time are the ones that make the PR possible.",
+     "Skipping a warm‑up feels like saving time, until the first rep reminds you why it exists."
+    ]
+   },
+   "gym moments everyone has had": {
+    "what": "A small, exact moment every regular has lived, said plainly, the funny part in the detail.",
+    "marks": [
+     2,
+     9
+    ],
+    "liked": [
+     "walking the dumbbells back to the rack after a heavy set is the real final boss of push day",
+     "a towel on a bench and nobody in sight for ten minutes: is the gym still respecting the towel",
+     "straightening dumbbells already reracked, like the gym is about to be inspected",
+     "rereading the workout between sets like the next exercise might have changed during the rest",
+     "a whole rest period spent choosing the perfect song, then the set done in silence because play never got pressed",
+     "Every lifter has one song that has been carrying their PRs for five years.",
+     "Every lifter has one exercise they quietly skip and hope nobody notices.",
+     "adjusting the bench height for three minutes only to realize it was correct the first time",
+     "hunting for the matching dumbbell only to find it in the squat rack"
+    ]
+   }
+  },
+  "taste": [
+   "Kept: blunt truths with a turn and exact gym moments. The turn lands in the last words.",
+   "Rejected as basic: lists of hard truths, plain advice, food data and myths as Threads lines, gym crush and gym villain jokes, rest timer jokes.",
+   "One plain sentence, maybe two. No lesson, no coach voice."
+  ],
+  "rejected": [
+   {
+    "text": "a towel on a bench and nobody in sight for ten minutes. are we still respecting the towel",
+    "why": "good idea, but a stranger can't tell it's the gym",
+    "reason": "good idea, but a stranger can't tell it's the gym"
+   },
+   {
+    "text": "i've gone back to straighten dumbbells i'd already reracked",
+    "why": "says I and me: a diary, not a statement",
+    "reason": "says I and me: a diary, not a statement"
+   },
+   {
+    "text": "A stuck lift makes the log look copy-pasted: the same weight and reps for four sessions while the rest timer quietly gets longer.",
+    "why": "12-17 owner: too long and explained, not funny",
+    "reason": "too long and explained, not funny"
+   },
+   {
+    "text": "On a first bulk, the last cold bites of chicken and rice get counted down like reps because dinner still has a protein target to hit.",
+    "why": "12-17 owner: too long and explained, not funny",
+    "reason": "too long and explained, not funny"
+   },
+   {
+    "text": "Lifters defend the workout streak like a daily login: a fifteen-minute hotel-gym session at 11pm counts, because keeping the number alive is the whole point.",
+    "why": "12-17 owner: too long and explained, not funny; game metaphors again",
+    "reason": "too long and explained, not funny; game metaphors again"
+   },
+   {
+    "text": "Curling in the squat rack should come with a small fine and an announcement over the gym speakers.",
+    "why": "12-17 owner: generic gym joke; not good enough",
+    "reason": "generic gym joke; not good enough"
+   },
+   {
+    "text": "Every gym has one man who has been warming up on the bench press since 2019.",
+    "why": "12-17 owner: generic gym joke; not good enough",
+    "reason": "generic gym joke; not good enough"
+   },
+   {
+    "text": "The most respected person in any gym is the 70-year-old who deadlifts quietly, reracks everything and leaves.",
+    "why": "12-17 owner: generic gym joke; not good enough",
+    "reason": "generic gym joke; not good enough"
+   },
+   {
+    "text": "Headphones in with nothing playing is a valid way to be left alone at the gym.",
+    "why": "12-17 owner: generic gym joke; not good enough",
+    "reason": "generic gym joke; not good enough"
+   },
+   {
+    "text": "Gym manners, ranked:\nrerack the weights\nwipe the bench\nnever film strangers\nno form advice unless asked\nthe squat rack is not for curls",
+    "why": "12-17 owner: generic gym joke; not good enough",
+    "reason": "generic gym joke; not good enough"
+   },
+   {
+    "text": "The 6am crew and the 6pm crew are two different countries that share one squat rack.",
+    "why": "12-17 owner: generic gym joke; not good enough",
+    "reason": "generic gym joke; not good enough"
+   },
+   {
+    "text": "The programme that works is the one done for a year, not the new one started every Monday.",
+    "why": "12-17 owner: generic gym joke; not good enough",
+    "reason": "generic gym joke; not good enough"
+   },
+   {
+    "text": "Dropping the dumbbells from shoulder height is how some lifters tell the whole gym the set is finished.",
+    "why": "12-17 owner: generic gym joke; not good enough",
+    "reason": "generic gym joke; not good enough"
+   },
+   {
+    "text": "Leg day on Monday, an office on the third floor, and a broken lift: the real workout starts Tuesday.",
+    "why": "12-17 owner: generic gym joke; not good enough",
+    "reason": "generic gym joke; not good enough"
+   },
+   {
+    "text": "About 100 calories, each:\n1 medium banana\n2 cups of strawberries\n1 tablespoon of peanut butter\n14 almonds\n3 cups of air-popped popcorn",
+    "why": "12-17 owner: not picked: food data, myths and true stories don't land as Threads lines",
+    "reason": "food data, myths and true stories don't land as Threads lines"
+   },
+   {
+    "text": "Ways to hit 30 g of protein:\n5 eggs\n100 g of cooked chicken breast\n300 g of Greek yogurt\n1 scoop of whey and a glass of milk",
+    "why": "12-18 owner: too basic: nobody scrolling wants a lesson",
+    "reason": "too basic: nobody scrolling wants a lesson"
+   },
+   {
+    "text": "Lactic acid is not why legs hurt two days after leg day. That's muscle repairing itself, called DOMS.",
+    "why": "12-17 owner: not picked: food data, myths and true stories don't land as Threads lines",
+    "reason": "food data, myths and true stories don't land as Threads lines"
+   },
+   {
+    "text": "Fauja Singh finished a marathon at 100 years old. Skipping today because of a late night is a choice.",
+    "why": "12-18 owner: too niche and culture-locked: nothing about India for a Western audience",
+    "reason": "too niche and culture-locked: nothing about India for a Western audience"
+   },
+   {
+    "text": "A Big Mac is about 590 calories. So are 12 cups of strawberries.",
+    "why": "12-18 owner: who cares",
+    "reason": "who cares"
+   },
+   {
+    "text": "Every gym's dumbbell rack is in perfect order from 2 to 40 kg for exactly one hour after opening.",
+    "why": "12-18 owner: who cares",
+    "reason": "who cares"
+   },
+   {
+    "text": "Jack LaLanne swam a mile and a half handcuffed, towing 70 boats, on his 70th birthday.",
+    "why": "12-17 owner: not picked: food data, myths and true stories don't land as Threads lines",
+    "reason": "food data, myths and true stories don't land as Threads lines"
+   },
+   {
+    "text": "Things nobody tells new lifters:\nthe first three months are the easy gains\nsore doesn't mean it worked\nsleep is half the programme\nnobody is watching",
+    "why": "12-18 owner: basic"
+   },
+   {
+    "text": "The bar doesn't care about the bad day at work. 100 kg weighs 100 kg either way.",
+    "why": "12-18 owner: picked at first, then dropped"
+   },
+   {
+    "text": "Motivation gets people to the gym in January. Habit is who's still there in March.",
+    "why": "12-18 owner: too basic",
+    "reason": "too basic"
+   },
+   {
+    "text": "Some people go to the gym for abs. Most go because it's the one hour nobody can text them.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "One day the weight that used to crush becomes the warm-up. Nobody claps, and that's the best part.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Progress pictures look identical for three months, then a stranger asks what changed.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "the straps live at the bottom of the gym bag under the second pair of socks, and they only turn up once the grip is gone.",
+    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
+    "reason": "too written, too long, no sharp turn"
+   },
+   {
+    "text": "Two 1.25 kg plates look like nothing until they turn last week's missed rep into this week's completed one.",
+    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
+    "reason": "too written, too long, no sharp turn"
+   },
+   {
+    "text": "Straps look like cheating until grip fails before the back does.",
+    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
+    "reason": "too written, too long, no sharp turn"
+   },
+   {
+    "text": "Nobody wants a spot until the bar is already moving down. By then the spotter's hands are on it, and the set is theirs.",
+    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
+    "reason": "too written, too long, no sharp turn"
+   },
+   {
+    "text": "The gym friend who quits doesn't say goodbye, and the 6pm plan they built together goes with them.",
+    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
+    "reason": "too written, too long, no sharp turn"
+   },
+   {
+    "text": "checking the bar math twice, then knowing from the first rep that both 2.5 kg plates are still on the floor",
+    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
+    "reason": "too written, too long, no sharp turn"
+   },
+   {
+    "text": "losing count at rep six on bench, doing four extra, then logging eight with total confidence",
+    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
+    "reason": "too written, too long, no sharp turn"
+   },
+   {
+    "text": "the cable pin is stuck at 50, and 50 was never the plan, but neither was switching machines.",
+    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
+    "reason": "too written, too long, no sharp turn"
+   },
+   {
+    "text": "the bar sits a millimeter crooked on the first walkout, so the squat gets unracked and walked again, and it sits the same.",
+    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
+    "reason": "too written, too long, no sharp turn"
+   },
+   {
+    "text": "The phone leans on a water bottle to film the set, the bottle rolls at 45 seconds, and the video ends showing half the floor.",
+    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
+    "reason": "too written, too long, no sharp turn"
+   },
+   {
+    "text": "Filming a squat feels vain until the video shows the hips rising before the bar does.",
+    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
+    "reason": "too written, too long, no sharp turn"
+   },
+   {
+    "text": "Stopping a set with one rep left feels like doing less until set three moves like set one.",
+    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
+    "reason": "too written, too long, no sharp turn"
+   },
+   {
+    "text": "putting a black water bottle by the bench, then returning after one set to four identical suspects",
+    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
+    "reason": "too written, too long, no sharp turn"
+   },
+   {
+    "text": "the same gym hour every day for a year, and the whole conversation is one nod that has never been late.",
+    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
+    "reason": "too written, too long, no sharp turn"
+   },
+   {
+    "text": "Face ID won't unlock on a sweaty face after five sets, so the set gets logged from the car.",
+    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
+    "reason": "too written, too long, no sharp turn"
+   },
+   {
+    "text": "The treadmill's speed button is too far away, so the last 30 seconds come from holding the handrails.",
+    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
+    "reason": "too written, too long, no sharp turn"
+   },
+   {
+    "text": "Filming the top set looks like vanity. It's the only coach who sees every rep.",
+    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
+    "reason": "too written, too long, no sharp turn"
+   },
+   {
+    "text": "Every mirror check between sets is for form. The form is the pump.",
+    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
+    "reason": "too written, too long, no sharp turn"
+   },
+   {
+    "text": "The scale hasn't moved in a month. The barbell disagrees every week.",
+    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
+    "reason": "too written, too long, no sharp turn"
+   },
+   {
+    "text": "The regulars might never learn a name, but they notice when the usual Tuesday bench stays empty.",
+    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
+    "reason": "too written, too long, no sharp turn"
+   },
+   {
+    "text": "stacking the final 5 kg plate, then realizing the next lifter will have to fight it like a boss",
+    "why": "12-19: the owner rejected TR2"
+   },
+   {
+    "text": "taking off a compression shirt after a chest day is its own workout",
+    "why": "12-19: the owner rejected TR4"
+   },
+   {
+    "text": "walk in, see the same empty squat rack, and feel the day is already yours",
+    "why": "12-19: the owner rejected TR6"
+   },
+   {
+    "text": "pre-workout hitting while still in traffic is just aggressive sitting",
+    "why": "12-19: the owner rejected TR10"
+   },
+   {
+    "text": "Warm‑up sets feel like wasted time, until they become the warm‑up for the PR you just hit.",
+    "why": "12-19: the owner rejected TR1: not good"
+   },
+   {
+    "text": "After a PR, the mirror holds an exhausted you, the only version that ever lagged behind.",
+    "why": "12-19: the owner rejected TR2: not good"
+   },
+   {
+    "text": "letting the gym water fountain run for ten seconds hoping it magically gets colder",
+    "why": "12-19: the owner rejected TR3: not relevant",
+    "reason": "not relevant to this account"
+   },
+   {
+    "text": "Walking away from a PR in silence is the loudest way to celebrate.",
+    "why": "12-19: the owner rejected TR4: not good"
+   },
+   {
+    "text": "Perfect form never feels perfect; the set that feels broken is the one that builds.",
+    "why": "12-19: the owner rejected TR5: not good"
+   },
+   {
+    "text": "The metallic clink of stripping the bar after a brutal session is just today's exhaustion buying next week's speed.",
+    "why": "12-19: the owner rejected TR6: not good"
+   },
+   {
+    "text": "Fighting the collars before a deadlift wastes seconds when they were snug all along.",
+    "why": "12-19: the owner rejected TR7: not good"
+   },
+   {
+    "text": "If the bottle stays still, the rest was perfect; if it wobbles, you’re impatient.",
+    "why": "12-19: the owner rejected TR8: not good"
+   },
+   {
+    "text": "unlatching the deadlift belt mid-set thinking it was choking the pull, only to realize suffocation was doing all the work",
+    "why": "12-19: the owner rejected TR10: not good"
+   },
+   {
+    "text": "The panic when a plate hits the floor mid‑set and everyone glances, then you keep going.",
+    "why": "12-19: the owner rejected TR11: not good"
+   },
+   {
+    "text": "Dust settles on plates like confetti, yet the only celebration is the hand that never slipped.",
+    "why": "12-19: the owner rejected TR12: not good"
+   }
+  ],
+  "overused": [
+   "never skip leg day",
+   "do you even lift",
+   "no pain no gain",
+   "beast mode",
+   "side quest",
+   "boss fight",
+   "level up",
+   "rank up",
+   "main character"
+  ],
+  "concepts_turned_down": [
+   "gym crush jokes",
+   "gym villain jokes",
+   "rest timer jokes",
+   "food data and myths",
+   "motivation-poster lines",
+   "lists of hard truths",
+   "silent pr afterglow",
+   "belt-loop reveal",
+   "chalk-dust confetti",
+   "locker-mirror time-travel",
+   "plate-clink forecast",
+   "water-bottle rest-marker"
+  ]
+ }
+}

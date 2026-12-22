@@ -1,0 +1,485 @@
+{
+ "banned": [
+  "iquest",
+  "wayfindr",
+  "genius",
+  "only 1%",
+  "98%"
+ ],
+ "audience": "Curious adults aged 20 to 45, often the quick one at school or a former gifted kid: they overthink, love arguing about what being smart really means, and quietly wonder where they'd land on a real IQ test.",
+ "criteria": [
+  "The reader sees their own mind in it: the overthinker, the former gifted kid, the one who always notices.",
+  "It settles or starts an argument about what being smart means, or makes the reader check something about their own mind.",
+  "Said straight. Never a gadget metaphor for the brain (subscriptions, energy ratings, operating systems) and never an anecdote about a stranger at a party.",
+  "A mind-bender is a true thing about everyone's own life that they have never noticed."
+ ],
+ "musts": [
+  "true (must): any fact about the brain or intelligence is on the record"
+ ],
+ "ideas": {
+  "angles": {
+   "how clever people act": {
+    "what": "A fond roast of clever people and former gifted kids: what they do with email, at parties, in group projects, on the phone.",
+    "marks": [
+     3,
+     4
+    ],
+    "liked": [
+     "Former gifted kids can explain black holes at a party and still need three days to answer one email.",
+     "Overthinkers rehearse a two-minute phone call eleven times and still open with 'hi, sorry, quick question'.",
+     "The most annoying habit of clever people: explaining the joke right after it already landed.",
+     "Every group project had one person quietly redoing everyone's part at 1am, and it was always the gifted kid.",
+     "Overthinkers end every message with 'no worries if not' and then worry anyway.",
+     "Former gifted kids feel guilty resting, like a version of them is still doing extra credit somewhere.",
+     "Former gifted kids don't have a work ethic, they just have a panic threshold."
+    ]
+   },
+   "takes on intelligence": {
+    "what": "A sharp claim about what being smart really is, one people want to argue with.",
+    "marks": [
+     10,
+     10
+    ],
+    "liked": [
+     "Being smart is mostly being comfortable saying 'wait, that doesn't make sense'.",
+     "The kid who asked 'will this be on the test' was the only one in the room thinking strategically.",
+     "The people most certain they'd ace an IQ test are the ones who skip the instructions.",
+     "Every recall rewrites the memory a little, so your most-told story is the least reliable one you own.",
+     "The sleep-deprived brain is the only tool that gets worse and stays certain it's fine.",
+     "Smart people aren't right more often at first. They just stop being wrong faster.",
+     "Chess masters don't out-calculate you, they recognize the board the way you recognize a face.",
+     "Accurately predicting how people will behave usually just gets called cynicism.",
+     "Overthinking isn't having too many thoughts. It's running the same problem on a loop with no new information.",
+     "Asking 'what if' repeatedly is more diagnostic than any standardized intelligence metric.",
+     "Smart people aren't those who avoid errors; they're the ones who catalog each one.",
+     "Overthinking is just the brain trying to solve a feeling with logic.",
+     "Overcomplicating an easy task is usually just a restless mind inventing friction so it has something to push against."
+    ]
+   },
+   "what-if worlds": {
+    "what": "One change to how intelligence works in the world, pushed to its funny or uncomfortable result.",
+    "marks": [
+     3,
+     6
+    ],
+    "liked": [
+     "If IQ scores were printed on driving licences, dating apps would have a filter for it by Friday.",
+     "A pill that added 30 IQ points but erased every memory before age ten would still sell out in an hour.",
+     "If intelligence could be traded like money, common sense would be the first thing sold, and nobody would notice it was gone.",
+     "If sleep recorded the argument exactly as it happened, some people would choose insomnia.",
+     "If CVs had an IQ field, the highest scores would belong to people who left it blank.",
+     "If brain attention were a currency, people would hoard focus like gold and spend it on scrolling."
+    ]
+   },
+   "mind-benders": {
+    "what": "A short true line that makes something obvious suddenly strange.",
+    "marks": [
+     4,
+     4
+    ],
+    "liked": [
+     "Nobody has ever seen their own face, only reflections and photos of it.",
+     "Every word in a dictionary is defined using other words from the same dictionary.",
+     "Everyone passes the date of their own death once a year without knowing which day it is.",
+     "The brain is the only organ that ever named itself.",
+     "The brain feels pain everywhere except itself, and some of its surgeries happen with the patient mid-sentence.",
+     "Falling asleep can never be witnessed, because the only witness is the thing switching off.",
+     "When you daydream, the brain’s default mode network fires, sparking ideas before you even try.",
+     "The brain processes information with a lag, meaning you have never actually experienced the present moment."
+    ]
+   },
+   "puzzles that look easy": {
+    "what": "A hook line, then one puzzle that looks simple and that most people get wrong: a hidden rule in a sequence, a clock, a fold, a list in disguise. It must have one clean answer.",
+    "marks": [
+     0,
+     2
+    ],
+    "liked": [
+     "This order isn't random, and almost nobody sees why.\nPuzzle: 8, 5, 4, 9, 1, 7, 6, 3, 2, 0. What rule puts the digits in this order?",
+     "Most people answer 24 and are wrong.\nPuzzle: How many times in one day do the hour and minute hands of a clock exactly overlap?",
+     "Nearly everyone says 10 seconds.\nPuzzle: A clock takes 5 seconds to strike 6. How long does it take to strike 12?",
+     "Looks random. It is a list every kid learns at school.\nPuzzle: 1, 4, 9, 61, 52, 63, 94. What comes next?",
+     "Sounds false. Do the doubling.\nPuzzle: A sheet of paper 0.1 mm thick, folded in half 42 times, would be thick enough to reach the Moon. True or false?",
+     "Say each line out loud and it clicks.\nPuzzle: 1, 11, 21, 1211, 111221. What comes next?",
+     "Count the right thing and it clicks.\nPuzzle: 3, 3, 5, 4, 4, 3, 5, 5, 4. What comes next?",
+     "These letters are in the sky.\nPuzzle: M, V, E, M, J, S, U. What comes next?",
+     "Look down and it clicks.\nPuzzle: Q, W, E, R, T. What comes next?",
+     "These letters come after the rain.\nPuzzle: R, O, Y, G, B, I. What comes next?",
+     "Every one of these numbers is on a wall somewhere.\nPuzzle: 31, 28, 31, 30, 31, 30. What comes next?"
+    ]
+   },
+   "perspective paradox": {
+    "what": "A single, mind‑bending statement that takes a familiar fact and shows it from a hidden angle, making the obvious feel strange right at the end.",
+    "marks": [
+     1,
+     1
+    ],
+    "liked": [
+     "Pain never actually happens in the cut finger; your brain manufactures the sensation in the dark and projects it outward."
+    ]
+   }
+  },
+  "taste": [
+   "One sentence, two at most; the turn lands at the end.",
+   "Puzzles are one angle among several, never the whole feed."
+  ],
+  "rejected": [
+   {
+    "text": "100 people, 100 assigned seats, and the first passenger makes a random choice",
+    "why": "the owner did not like any IQuest post so far; a well-known puzzle",
+    "reason": "a well-known puzzle"
+   },
+   {
+    "text": "Only one consistent answer exists here.\nPuzzle: A says B is lying. B says C is lying. C says A and B are both lying. Who is telling the truth?",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "The day of the week changes the answer, and it shouldn't feel like it does.\nPuzzle: A family has two children. At least one is a girl born on a Tuesday. What is the chance both are girls?",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "One weighing is enough. Most people want ten.\nPuzzle: Ten bags of coins. One bag is all fakes at 1.1 g, real coins weigh 1 g. With one reading of a digital scale, which bag is fake?",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Easy to picture, hard to count.\nPuzzle: A painted 4x4x4 cube is cut into 64 small cubes. How many small cubes have paint on exactly two faces?",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Easy to continue once seen. Almost nobody sees it.\nPuzzle: 2, 4, 6, 30, 32, 34, 36, 40, 42, 44, 46, 50. What comes next?",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "There is exactly one, and it is not a small number.\nPuzzle: Which number, written in English, has all its letters in alphabetical order?",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "2026 had three of them, and that is the most any year can have.\nPuzzle: What is the most Friday the 13ths one calendar year can have?",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Most people say 48 and are wrong.\nPuzzle: How many times in one day are the hour and minute hands of a clock at exactly a right angle?",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "One of these is bigger, and most people pick the wrong one.\nPuzzle: Which is bigger: 2 to the power 100, or 3 to the power 60?",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Count carefully. Almost everyone misses one.\nPuzzle: Writing every number from 1 to 100, how many times is the digit 1 written?",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Most people say Sunday.\nPuzzle: A year that isn't a leap year starts on a Monday. What day is its last day?",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Looks random. One small step and it clicks.\nPuzzle: 1, 2, 4, 8, 16, 23, 28, 38, 49. What comes next?",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "There is a picture hiding in these numbers.\nPuzzle: 6, 2, 5, 5, 4, 5, 6, 3, 7. What comes next?",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "The obvious answer is one short.\nPuzzle: A straight fence 30 metres long has a post every 3 metres, including both ends. How many posts?",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Kids get this in seconds. Adults stare.\nPuzzle: A row of parking spaces is numbered 16, 06, 68, 88, ?, 98. What number is under the parked car?",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Sounds impossible. It is almost certainly true right now.\nPuzzle: Shuffle a deck of cards properly. Has that exact order ever existed before, in all of history?",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "One day of the week wins, and it is the unlucky one.\nPuzzle: Over the long run, which day of the week does the 13th of the month land on most often?",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "The till does the maths, most shoppers don't.\nPuzzle: A coat is 50% off, then another 50% off at the till. How much of the original price is left to pay?",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "The timeline everyone has wrong.\nPuzzle: Did Cleopatra live closer in time to the building of the Great Pyramid, or to the Moon landing?",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "A million seconds is about 11 days.\nPuzzle: So how long is a billion seconds?",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "One of these is much older, and it isn't the one that sounds ancient.\nPuzzle: Which came first: the University of Oxford, or the Aztec capital Tenochtitlan?",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Sounds backwards. It isn't.\nPuzzle: Which have been on Earth longer: sharks or trees?",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Being the quick one at school is great right up until adulthood turns out to be mostly forms.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "IQ is scored so 100 is always the average, so half of everyone is always below it, including some very confident people.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "An IQ of 130 is the top 2 percent: about one person on a full school bus.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "The obvious answer is way off.\nPuzzle: A clock loses exactly 1 minute every hour. How long until it shows the right time again?",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Sounds like a lot of money. It is also a lot of distance.\nPuzzle: A trillion one-dollar bills stacked flat: how far up would the pile reach?",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Each step uses the step number twice.\nPuzzle: 1, 4, 27, 256. What comes next?",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "In 1990 a magazine columnist solved a game-show puzzle correctly in print. About 10,000 readers wrote in to say she was wrong, nearly 1,000 of them with PhDs.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Enrico Fermi worked out the power of the first atomic bomb by dropping scraps of paper as the blast passed and measuring how far they flew.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "In 1943 the British dressed a dead man as an officer, chained fake invasion plans to him and floated him to Spain. The Germans moved their troops.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "The chess machine that beat Napoleon and Benjamin Franklin was a man folded up inside the cabinet, and nobody proved it for decades.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Worked out with almost nothing:\nthe size of the Earth: a stick and a shadow\nthe source of a cholera outbreak: a street map\nthe power of an atomic bomb: scraps of paper\nwhere to armour a bomber: the planes that came home",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "IQ scores rose about three points a decade for most of the last century. On today's scoring, the average person in 1920 would land near 70.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Turn the phone upside down.\nPuzzle: A car park's spaces read 16, 06, 68, 88, __, 98. What number is the car parked on?",
+    "why": "12-18 owner: not liked (puzzle)"
+   },
+   {
+    "text": "The obvious answer is wrong.\nPuzzle: Dots on a circle, every pair joined by a straight line. 2 dots make 2 regions, 3 make 4, 4 make 8, 5 make 16. How many do 6 dots make?",
+    "why": "12-18 owner: not liked (puzzle)"
+   },
+   {
+    "text": "Nearly everyone guesses a hair's width.\nPuzzle: A rope fits snugly around the Earth's equator. It is made 1 metre longer and lifted evenly all the way round. How high off the ground does it sit?",
+    "why": "12-18 owner: not liked (puzzle)"
+   },
+   {
+    "text": "Hum it and it clicks.\nPuzzle: C, D, E, F, G, A. What comes next?",
+    "why": "12-18 owner: not liked (puzzle)"
+   },
+   {
+    "text": "Nothing to calculate here.\nPuzzle: 1, 4, 1, 5, 9, 2, 6. What comes next?",
+    "why": "12-18 owner: not liked (a list in disguise)"
+   },
+   {
+    "text": "Chemistry class, in disguise.\nPuzzle: H, He, Li, Be, B, C. What comes next?",
+    "why": "12-18 owner: not liked (a list in disguise)"
+   },
+   {
+    "text": "Look in any wallet.\nPuzzle: 1, 2, 5, 10, 20, 50. What comes next?",
+    "why": "12-18 owner: not liked (a list in disguise)"
+   },
+   {
+    "text": "This one starts fights.\nPuzzle: How many people need to be in a room for an even chance that two share a birthday?",
+    "why": "12-18 owner: not liked (feels wrong, is true)"
+   },
+   {
+    "text": "It isn't close.\nPuzzle: Which is bigger: the number of ways to order a shuffled deck of 52 cards, or the number of atoms on Earth?",
+    "why": "12-18 owner: not liked (feels wrong, is true)"
+   },
+   {
+    "text": "Superstitions aside, the calendar agrees.\nPuzzle: The 13th of a month lands on one weekday more often than any other. Which?",
+    "why": "12-18 owner: not liked (clocks and calendars)"
+   },
+   {
+    "text": "The hands are not together.\nPuzzle: A clock shows 3:15. What is the angle between the hands?",
+    "why": "12-18 owner: not liked (clocks and calendars)"
+   },
+   {
+    "text": "Most people say a half.\nPuzzle: Three cards: one red on both sides, one white on both sides, one red and white. One is drawn and placed down; its top is red. What are the odds the other side is red?",
+    "why": "12-18 owner: not liked (probability traps)"
+   },
+   {
+    "text": "Only one answer holds together.\nPuzzle: A says B is lying. B says C is lying. C says A and B are both lying. Who is telling the truth?",
+    "why": "12-18 owner: not liked (who is lying)"
+   },
+   {
+    "text": "Fewer than it feels.\nPuzzle: 9 coins, one slightly heavier. What is the fewest weighings on a balance that always finds it?",
+    "why": "12-18 owner: not liked (fewest moves)"
+   },
+   {
+    "text": "Most people turn the wrong one.\nPuzzle: Four cards show A, K, 4 and 7. Rule: a vowel on one side means an even number on the other. Which cards must be turned to test it?",
+    "why": "12-18 owner: not liked (card checks)"
+   },
+   {
+    "text": "Picture it, then count.\nPuzzle: A painted cube is cut into 27 equal small cubes. How many small cubes have exactly two painted faces?",
+    "why": "12-18 owner: not liked (shapes in words)"
+   },
+   {
+    "text": "The brain drops a new name four seconds after hearing it and keeps one embarrassing moment from 2011 in perfect detail.",
+    "why": "12-18 owner: not liked (brain quirks)"
+   },
+   {
+    "text": "Walking through a doorway really does make the brain forget why it came in: it files the last room away.",
+    "why": "12-18 owner: not liked (brain quirks)"
+   },
+   {
+    "text": "The brain reads 'teh' as 'the' without blinking, which is why a typo can survive three proofreads.",
+    "why": "12-18 owner: not liked (brain quirks)"
+   },
+   {
+    "text": "Kinds of smart no IQ test measures:\npicking the fastest checkout queue at a glance\nreading a room in two seconds\nknowing which friend to call for which problem\nparallel parking first try\ntelling a story so the punchline lands",
+    "why": "12-18 owner: not liked (kinds of smart)"
+   },
+   {
+    "text": "The smartest person in any office has worked out which meetings nobody notices them missing.",
+    "why": "12-18 owner: not liked (everyday genius)"
+   },
+   {
+    "text": "Every class had one kid who finished the test first, checked nothing, and still got the top mark.",
+    "why": "12-18 owner: not liked (everyday genius)"
+   },
+   {
+    "text": "Clever people open Wikipedia to check a film's runtime and resurface forty minutes later with strong opinions on the Suez Crisis and no runtime.",
+    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
+    "reason": "too written, too long, no sharp turn"
+   },
+   {
+    "text": "A clever person can end a dinner argument gracefully, then send the winning link at 2:14am to people who had forgotten there were sides.",
+    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
+    "reason": "too written, too long, no sharp turn"
+   },
+   {
+    "text": "Former gifted kids read the flat-pack instructions twice, reject step four on principle, then use the leftover screw as proof the bookcase is wrong.",
+    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
+    "reason": "too written, too long, no sharp turn"
+   },
+   {
+    "text": "If everyone's IQ showed on their forehead, hat shops would be sold out by Saturday.",
+    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
+    "reason": "too written, too long, no sharp turn"
+   },
+   {
+    "text": "Former gifted kids pack four books for a weekend away and no socks, then accept a spare pair from the friend they called disorganised.",
+    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
+    "reason": "too written, too long, no sharp turn"
+   },
+   {
+    "text": "At weddings, the cleverest guest gives a four-minute toast with a graph in it, then says they kept it short.",
+    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
+    "reason": "too written, too long, no sharp turn"
+   },
+   {
+    "text": "For most of human history, the smartest person alive was whoever remembered where the water was in August.",
+    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
+    "reason": "too written, too long, no sharp turn"
+   },
+   {
+    "text": "If IQ rose with your heart rate, the smartest person alive would be somebody's uncle halfway through a wedding argument.",
+    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
+    "reason": "too written, too long, no sharp turn"
+   },
+   {
+    "text": "If you could trade a memory for a sudden flash of insight, everyone would sell their mother's face and forget what they traded it for.",
+    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
+    "reason": "too written, too long, no sharp turn"
+   },
+   {
+    "text": "At game night, the clever person calls the game pure luck, then spends 40 seconds on one move and blames the dice for ignoring the maths.",
+    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
+    "reason": "too written, too long, no sharp turn"
+   },
+   {
+    "text": "Correcting someone's grammar mid-argument is a confession with perfect spelling.",
+    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
+    "reason": "too written, too long, no sharp turn"
+   },
+   {
+    "text": "If IQ were drawn like lottery numbers, half the country would swear the ticket blew out of the car window.",
+    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
+    "reason": "too written, too long, no sharp turn"
+   },
+   {
+    "text": "Colors follow a hidden rule.\nViolet\nIndigo\nBlue\nGreen\nYellow\nOrange\nRed",
+    "why": "12-19: the owner rejected TQ5"
+   },
+   {
+    "text": "Overthinkers draft a perfect RSVP email, hit send, then spend an hour editing the subject line.",
+    "why": "12-19: the owner rejected TQ6"
+   },
+   {
+    "text": "If IQ became a credit score, banks would lend money to toddlers and refuse the CEO.",
+    "why": "12-19: the owner rejected TQ9"
+   },
+   {
+    "text": "Emojis seem random, but they're ordered by increasing Unicode code point.",
+    "why": "12-19: the owner rejected TQ10"
+   },
+   {
+    "text": "If curiosity required a monthly subscription, the brain would default to the free plan and forever replay the same old questions.",
+    "why": "12-19: the owner rejected TQ3: not good"
+   },
+   {
+    "text": "Real intelligence isn't having a comeback ready. It's leaving an intentional silence until the other person hears what they just said.",
+    "why": "12-19: the owner rejected TQ4: not good"
+   },
+   {
+    "text": "If human intelligence had an energy efficiency rating, overthinkers would be recalled for drawing peak wattage while completely idle.",
+    "why": "12-19: the owner rejected TQ6: not relevant",
+    "reason": "not relevant to this account"
+   },
+   {
+    "text": "When you over‑analyze a casual text:\nyou count each comma as a hidden agenda\nyou draft a three‑page response outline\nyou delete the draft because tone feels off\nyou never send a reply and the conversation dies",
+    "why": "12-19: the owner rejected TQ8: not relevant",
+    "reason": "not relevant to this account"
+   },
+   {
+    "text": "At every campfire, one person explains thermal dynamics to someone who just wants to set their marshmallow on fire.",
+    "why": "12-19: the owner rejected TQ10: not relevant",
+    "reason": "not relevant to this account"
+   },
+   {
+    "text": "If cognitive dissonance felt like physical pain, changing your mind would require an anesthetic.",
+    "why": "12-19: the owner rejected TQ11: not relevant",
+    "reason": "not relevant to this account"
+   },
+   {
+    "text": "The sequence 8, 5, 4, 9, 1, 7, 6, 3, 2 defeats every mathematical test because the digits are ordered alphabetically.",
+    "why": "12-19: the owner rejected TQ12: not good"
+   }
+  ],
+  "overused": [
+   "bat and ball",
+   "monty hall",
+   "only geniuses",
+   "99% fail"
+  ],
+  "concepts_turned_down": [
+   "brain quirks",
+   "kinds of smart",
+   "everyday genius",
+   "office genius lines",
+   "lines about being average",
+   "IQ facts",
+   "the misplaced mentor",
+   "intelligence re-framed",
+   "metric swap",
+   "hidden rule puzzle",
+   "clever consequence list"
+  ]
+ }
+}

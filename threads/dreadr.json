@@ -1,0 +1,717 @@
+{
+ "banned": [
+  "dreadr",
+  "blood",
+  "gore",
+  "suicide"
+ ],
+ "audience": "People aged 18 to 34, mostly in the US and UK, who love dark things: horror films, dark anime and manga (Junji Ito, Berserk, Devilman), and the goth and witchy look (a mostly black wardrobe, tarot, moths, candles, a black cat). Dreadr makes free dark anime serials (EVERYONE GETS ONE MURDER, THE SMILE, GOD IS IN THE BASEMENT, THE MUSEUM OF HUMAN SUFFERING) about obsession, religious fanaticism, body horror, betrayal and moral corruption, where the audience isn't sure whom to root for, and sells dark, witchy clothes and objects. Write what these people talk about: films and stories that disturbed them, monsters they secretly side with, dark premises that make them think 'what would I do', the witchy and goth life. 30% hating it and 70% obsessed beats everyone mildly interested.",
+ "criteria": [
+  "It starts from the dark things these people love: a horror or anime premise, a monster worth siding with, a film that disturbed them, cults and con artists, tarot, candles, an all-black wardrobe. Bleak wisdom about people, beauty, money or God with no dark premise belongs to any account, not this one.",
+  "Someone who has never heard of Dreadr gets it in one read: the dark thing is named or everyone knows it.",
+  "The reader asks themselves what they would do, or whose side they are on.",
+  "Past the obvious: if the second half is the first thing anyone would think of, it fails.",
+  "Plain words for a concrete, unsettling thing; never a riddle or a poem."
+ ],
+ "musts": [
+  "restraint (must): dread and dark humour, not gore; nothing cruel, nothing about real crimes"
+ ],
+ "ideas": {
+  "angles": {
+   "what-if worlds": {
+    "what": "One change to how the world works, said as a plain fact ('If...', 'A world where...'), and the second half lands on the darkest or funniest practical result for ordinary people.",
+    "marks": [
+     0,
+     5
+    ],
+    "liked": [
+     "A country where every citizen gets one legal murder would have the politest drivers on earth.",
+     "A world where your soulmate is tied to you by a red thread would have a very busy black market for scissors.",
+     "If people could legally sell years of their life, the rich would never die and the poor would never retire.",
+     "If everyone could see how long everyone else had left, first dates would get a lot shorter.",
+     "If smiling spread like a virus, customer service would be the first job to go.",
+     "A world where every lie left a mark on the skin would turn turtlenecks into the most expensive thing anyone owns.",
+     "If the dead could leave reviews of their own funeral, nobody would volunteer for the eulogy.",
+     "If ghosts were real, landlords would charge extra for the haunted room and call it character.",
+     "If everyone got one undo for their whole life, nobody would ever use it, just in case something worse came along.",
+     "A world where reflections could leave would have a lot of empty mirrors in very expensive houses.",
+     "If the dead could send one text after dying, every last message would just be the password.",
+     "If someone could be paid to carry other people's nightmares, the night shift would be the best-paid job on earth.",
+     "If memories could be sold, the poor would end up forgetting their own children first.",
+     "If everyone could hear what the people around them were thinking for one minute a year, most friendships would end at 12:01.",
+     "If dreams could be recorded, the police would want them first.",
+     "If the last person someone thought of before dying got a notification, phones would buzz at 3am and nobody would ever say why.",
+     "If everyone could pause time for one hour a year, nobody would ever find out what the neighbours did with theirs."
+    ]
+   },
+   "how cults and con artists really work": {
+    "what": "A quiet, true-sounding mechanism of how cults, con artists and manipulators get people, said flat, like a warning from someone who has seen it.",
+    "marks": [
+     0,
+     3
+    ],
+    "liked": [
+     "Every cult starts with someone who is very, very kind.",
+     "Somewhere out there, someone knows another person's daily routine better than they do, and has never once spoken to them.",
+     "Cults don't recruit lonely people. They recruit people in the week after something terrible happens to them.",
+     "The first thing every cult takes is sleep. The money comes later.",
+     "No cult has ever called itself a cult. Every single one calls itself a family.",
+     "Every con starts the same way: the con artist does a small favour first, and waits.",
+     "Almost everyone can spot a cult from the outside. Almost nobody inside one ever has.",
+     "The scariest people in a cult aren't the believers. They're the ones who stopped believing years ago and stayed anyway.",
+     "Every cult has one rule that sounds kind and one rule nobody is allowed to write down."
+    ]
+   },
+   "daylight dread": {
+    "what": "Horror in full daylight and ordinary places: the picnic, the empty supermarket at 3pm, the neighbour waving at 4am. What fans really want from horror, said flat.",
+    "marks": [
+     0,
+     3
+    ],
+    "liked": [
+     "horror films where the phone works, the car starts and nobody does anything daft: competent people having an absolutely awful time",
+     "daylight horror is ruder than the dark: at night you can at least blame the lighting",
+     "a film can ruin a perfectly nice picnic: full sun, someone slicing watermelon, and suddenly the trees feel wrong",
+     "A completely empty supermarket at 3pm on a Tuesday is scarier than any haunted house ever built.",
+     "A neighbour waving from their window at 4am is a full horror film with no budget."
+    ]
+   },
+   "family films that are secretly horror": {
+    "what": "A family film everyone grew up with, retold in one plain sentence as the horror film it really is.",
+    "marks": [
+     0,
+     4
+    ],
+    "liked": [
+     "Toy Story is a horror film about a house full of toys that go dead still the moment a human walks in.",
+     "Charlie and the Chocolate Factory is a horror film where children vanish one by one and the staff sing about it.",
+     "The Wizard of Oz is about a girl who kills a woman the minute she arrives, then gets sent to kill the sister.",
+     "Mufasa in the stampede was most kids' first horror film, and nobody warned the parents.",
+     "Peter Pan is a grown man who flies into children's bedrooms at night and takes them somewhere they never grow up."
+    ]
+   },
+   "lists nobody agrees on": {
+    "what": "An opening line and a short list horror fans will argue about or add to: films watched once and never again, what people would really sell their soul for.",
+    "marks": [
+     0,
+     3
+    ],
+    "liked": [
+     "Films people watch once and never again, a list nobody agrees on:\nMartyrs (2008)\nCome and See (1985)\nThreads (1984)\nRequiem for a Dream (2000)\nThe Road (2009)",
+     "What people would honestly sell their soul for:\ntheir ex seeing them doing well\none more year with the dog\na parking space right outside\nknowing who really loved them"
+    ]
+   },
+   "organic treason": {
+    "what": "Delivers a clinical, matter-of-fact observation about a biological reflex or bodily process where human flesh prioritizes its own base programming over the mind living inside it.",
+    "marks": [
+     1,
+     1
+    ],
+    "liked": [
+     "The pupils dilate the same way for the person you love and the thing that is about to kill you."
+    ]
+   }
+  },
+  "taste": [
+   "Push the idea one step further than expected: the poor forget their children first, friendships end at 12:01, the police want the dreams first.",
+   "Dread by implication, never gore. One or two plain sentences."
+  ],
+  "rejected": [
+   {
+    "text": "recommend me a horror film where the sea is the problem. not sharks.",
+    "why": "an ask for recommendations, not a statement",
+    "reason": "an ask for recommendations, not a statement"
+   },
+   {
+    "text": "checking behind the shower curtain every single time as if i have a plan if someone is actually standing there",
+    "why": "a diary line in the first person",
+    "reason": "a diary line in the first person"
+   },
+   {
+    "text": "i pause horror films the second they get too quiet and read the whole plot summary",
+    "why": "a diary line in the first person",
+    "reason": "a diary line in the first person"
+   },
+   {
+    "text": "At 2am, one more horror episode is never just its listed runtime: the 22 minutes on screen come with five unpaid minutes of lying still afterwards and reclassifying the bedroom.",
+    "why": "12-17 owner: too long and explained, not funny",
+    "reason": "too long and explained, not funny"
+   },
+   {
+    "text": "People who watch horror alone know which light switch in the house is too far from the bed, and turn it on before the film starts instead of during it.",
+    "why": "12-17 owner: too long and explained, not funny",
+    "reason": "too long and explained, not funny"
+   },
+   {
+    "text": "Horror fans will watch a man get folded into a suitcase, eat a sandwich through it, then need a lie-down because the dog limped.",
+    "why": "12-17 owner: just horror-film jokes: Dreadr is dark anime serials and a goth and witchy shop, not only horror",
+    "reason": "just horror-film jokes: Dreadr is dark anime serials and a goth and witchy shop, not only horror"
+   },
+   {
+    "text": "Childhood horror, rated PG:\nthe Wheelers in Return to Oz\nthe Grand High Witch taking her face off\nLarge Marge\nArtax in the Swamp of Sadness",
+    "why": "12-17 owner: just horror-film jokes: Dreadr is dark anime serials and a goth and witchy shop, not only horror",
+    "reason": "just horror-film jokes: Dreadr is dark anime serials and a goth and witchy shop, not only horror"
+   },
+   {
+    "text": "Every haunted house film has one person who says 'we should leave' at minute twelve and is right for the next ninety.",
+    "why": "12-17 owner: just horror-film jokes: Dreadr is dark anime serials and a goth and witchy shop, not only horror",
+    "reason": "just horror-film jokes: Dreadr is dark anime serials and a goth and witchy shop, not only horror"
+   },
+   {
+    "text": "Kinds of horror fan:\nwatches through their fingers\nchecks how much of the film is left\nreads the ending on Wikipedia first\nlaughs at the worst scene, cries at the dog",
+    "why": "12-17 owner: just horror-film jokes: Dreadr is dark anime serials and a goth and witchy shop, not only horror",
+    "reason": "just horror-film jokes: Dreadr is dark anime serials and a goth and witchy shop, not only horror"
+   },
+   {
+    "text": "Paranormal Activity is a film about a couple who would rather film a demon every night than book one hotel.",
+    "why": "12-17 owner: just horror-film jokes: Dreadr is dark anime serials and a goth and witchy shop, not only horror",
+    "reason": "just horror-film jokes: Dreadr is dark anime serials and a goth and witchy shop, not only horror"
+   },
+   {
+    "text": "Midsommar proved horror doesn't need the dark, just a lovely day out and a group activity nobody is allowed to leave.",
+    "why": "12-17 owner: just horror-film jokes: Dreadr is dark anime serials and a goth and witchy shop, not only horror",
+    "reason": "just horror-film jokes: Dreadr is dark anime serials and a goth and witchy shop, not only horror"
+   },
+   {
+    "text": "Every haunted house comes with cheap rent and an estate agent who talks very fast near the basement door.",
+    "why": "12-17 owner: just horror-film jokes: Dreadr is dark anime serials and a goth and witchy shop, not only horror",
+    "reason": "just horror-film jokes: Dreadr is dark anime serials and a goth and witchy shop, not only horror"
+   },
+   {
+    "text": "Everyone gets one legal murder. Most people never use it. The ones to worry about are saving it.",
+    "why": "12-18 owner: a stranger scrolling with zero context can't follow it",
+    "reason": "a stranger scrolling with zero context can't follow it"
+   },
+   {
+    "text": "A family that hasn't been sick, poor or unlucky in a hundred years isn't blessed. Something in that house is paying for it.",
+    "why": "12-17 owner: not picked"
+   },
+   {
+    "text": "How fast people would sell their soul:\nfor a cure: instantly\nfor money: after one bad month\nfor love: on the second date\nfor revenge: they'd pay extra",
+    "why": "12-17 owner: interesting, needs work"
+   },
+   {
+    "text": "Junji Ito made a whole generation scared of spirals, holes in a cliff face and balloons with faces.",
+    "why": "12-17 owner: not picked"
+   },
+   {
+    "text": "The original Little Mermaid is a story about trading your voice to a sea witch for legs that feel like walking on knives.",
+    "why": "12-17 owner: not picked"
+   },
+   {
+    "text": "Every witch owns:\na black cat, or a plan to get one\na tarot deck never shuffled properly\na moth print\ncandles too pretty to light",
+    "why": "12-17 owner: not picked"
+   },
+   {
+    "text": "Films that ruined one normal thing forever:\nJaws: the sea\nPsycho: showers\nThe Ring: videotapes\nHereditary: a tongue click\nIt Follows: anyone walking slowly",
+    "why": "12-17 owner: interesting, needs work"
+   },
+   {
+    "text": "Hellraiser's Cenobites are the only monsters in horror who only turn up because someone went looking for them.",
+    "why": "12-17 owner: not picked"
+   },
+   {
+    "text": "A museum that kept real people behind glass at the worst moment of their lives would have a queue round the block.",
+    "why": "12-17 owner: not picked"
+   },
+   {
+    "text": "The Substance is a body horror film and a skincare advert at the same time.",
+    "why": "12-17 owner: not picked"
+   },
+   {
+    "text": "Films that ruined one normal thing forever:\nGet Out: a spoon on a teacup\nHereditary: a tongue click\nIt Follows: someone walking slowly\nSmile: a stranger smiling\nMidsommar: a sunny day",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Anime that should come with a warning:\nDevilman Crybaby\nBerserk: the Eclipse\nPerfect Blue\nHigurashi\nGrave of the Fireflies",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "If memories could be bought and sold, first kisses would go for thousands and Mondays would be free.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "In a world where prayers were answered out loud, every church would need soundproofing.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Coraline is a children's film about a second mother who wants to sew buttons onto a little girl's eyes.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Hansel and Gretel is about two kids left in the woods by their own father, who then find a house made of food run by a cannibal.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Pinocchio is a children's film where boys who skip school turn into donkeys and get shipped off in crates.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "If everyone got one wish when they died, hospitals would be the most dangerous buildings in the world.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "If browser history were read aloud at funerals, people would start clearing it from the hospital bed.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "If the devil had to sign contracts in front of witnesses, lawyers would finally have a use.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "In a world where people only aged when they lied, politicians would look ancient and toddlers would stay toddlers forever.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "If the monster under the bed had to pay rent, children would finally have some leverage.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "If people could swap bodies for a day, nobody with a good one would ever get it back.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "What people would trade a year of their life for:\none more phone call with mum\nnever hearing an alarm again\ntheir ex's new partner being ugly\na flat stomach, no gym",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "If the dead could haunt only one person, most would skip the ex and go straight for the boss.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "A world where people could hear what the person behind them is thinking would end queues in a week.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "If every house kept the ghost of whoever died in it, estate agents would list them as 'comes with company'.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "If ghosts could only show up in photos, nobody would ever delete the blurry ones again.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "If death came with a 24-hour warning, airports would be packed and every ex would get a phone call.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "If curses were legal, every office would have a form for them, and HR would sit on it for six weeks.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Goths have spent decades dressed for a funeral and are still the calmest people at one.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Horror fans sleep fine after a film about a demon in the walls, then lie awake over one email from the bank.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Every goth has been asked 'who died?' by someone dressed head to toe in beige.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Victorians posed for photos with their dead relatives, and people still call goths too much.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "The witch in every film lives alone in a cottage with cats, herbs and no neighbours, which is just the dream with bad PR.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "A horror fan's comfort film has at least four deaths in it and they know every line.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "An unknown number calling twice in a row is the scariest thing most people will face this year.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Horror fans will watch a man get sawn in half, then cover their eyes the second the dog is in danger.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Every horror film would be over in ten minutes if the house had good wifi and one sensible aunt.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "A big house for sale at half price for six years is the whole first act, and someone always buys it.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "A hotel corridor at 3am where every door is shut except one, open about an inch.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "A swimming pool at night with every light on and nobody in it.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "An office on a Sunday afternoon with one computer still on and the chair turned to face the door.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "The car behind taking every single turn for twenty minutes, then pulling into the same street.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "A motorway services at 4am: one person at every table, and nobody eating.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "A lift stopping at a floor nobody pressed, the doors opening, and nobody there.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Hearing a name called in a crowd, turning round, and nobody is looking.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "The Grand High Witch peeling her face off in The Witches did more damage to 90s kids than every slasher film combined.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Artax sinking in the Swamp of Sadness is still the cruellest thing ever put in a children's film.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Return to Oz was sold as a family film and opens with Dorothy being strapped down for electroshock therapy.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "The Child Catcher from Chitty Chitty Bang Bang scared more children than anything with a chainsaw.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Children's films that were horror films in disguise, a list nobody agrees on:\nReturn to Oz (1985)\nThe Witches (1990)\nWatership Down (1978)\nThe NeverEnding Story (1984)\nThe Dark Crystal (1982)",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Monday is Michael Myers. Never runs, never stops, always somehow right behind.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "January is The Sixth Sense: everyone walking around, not realising they died back in December.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "A 'we need to talk' text is the Ring tape: seven days of dread squeezed into seven seconds.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "A phone on 3% is the last one alive in a slasher: survived everything, running on nothing, refuses to die.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "A toddler at 6am is the Shining twins: standing at the end of the bed, saying nothing, waiting.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "A dentist's chair is the opening of Saw: bright lights, a stranger in a mask, and a choice nobody wants.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "In a world where everyone gets one legal murder, the most dangerous person in any room is the quiet one who hasn't used theirs.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "If everyone got one legal murder, the first thing anyone checks before a first date is whether theirs is still unused.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "If smiles were contagious and deadly, babies would be the most dangerous thing on earth.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "If a god in the basement kept a family from ever getting sick, most families would never ask what it eats.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "A museum where every exhibit is a real person, still alive, would sell out every single night.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "If pain could be sent to someone else, it would become a job, and it would pay minimum wage.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Sounds that end a sleepover:\na knock from inside the wardrobe\na name whispered from downstairs\nthe landline ringing in a house with no landline\na giggle on the baby monitor\nfootsteps on the roof",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "If everyone's search history floated above their head, nobody would make eye contact ever again.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Bambi taught a whole generation that the scariest thing in the woods is the gunshot nobody sees.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Mary Poppins is a stranger who arrives on the wind, takes total control of two children, and leaves the moment they love her.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "The Polar Express is a train that stops outside a child's house at midnight, run by a conductor who already knows their name.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Mrs. Doubtfire is a man in a disguise sneaking back into the house his wife locked him out of.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Monsters, Inc. is a company that powers a whole city on children's screams, collected nightly from their bedrooms.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Sleep paralysis is the only horror film where everyone gets a private screening.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "The scariest person at any funeral is the husband who is a little too calm.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Every family has one relative nobody leaves alone with the kids, and nobody has ever said why out loud.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "The most dangerous sentence ever said to a child is 'don't tell your mother'.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Most people have held a door open for someone who later turned up on the news, and been thanked for it.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Every house has had at least one night where someone stood outside it for a while, and nobody inside ever knew.",
+    "why": "12-18 owner: not liked (being watched)"
+   },
+   {
+    "text": "Somewhere a stranger has a photo of another stranger in the background, and that stranger has no idea it exists.",
+    "why": "12-18 owner: not liked (being watched)"
+   },
+   {
+    "text": "An ice cream van playing its song down the street at 3am in January.",
+    "why": "12-18 owner: not liked (one wrong detail)",
+    "reason": "one wrong detail"
+   },
+   {
+    "text": "A car parked across the road with its engine running every night for a week, and nobody ever gets out.",
+    "why": "12-18 owner: not liked (one wrong detail)",
+    "reason": "one wrong detail"
+   },
+   {
+    "text": "A school at midnight with every classroom light on and nobody inside.",
+    "why": "12-18 owner: not liked (one wrong detail)",
+    "reason": "one wrong detail"
+   },
+   {
+    "text": "A hotel corridor at night where every door is shut except one, and that one is the room next door.",
+    "why": "12-18 owner: not liked (one wrong detail)",
+    "reason": "one wrong detail"
+   },
+   {
+    "text": "Night jobs that are secretly the first ten minutes of a horror film:\nmuseum security\nhospital porter on the night shift\nmotel cleaner\nlighthouse keeper\npetrol station at 4am\nmorgue attendant",
+    "why": "12-18 owner: not liked (lists)"
+   },
+   {
+    "text": "Things that should never be answered after midnight:\na knock with no footsteps before it\na call from a number that's been dead for years\na name called from the wrong room\na child's voice in a house with no children",
+    "why": "12-18 owner: not liked (lists)"
+   },
+   {
+    "text": "Medieval Europe put pigs on trial for murder, with lawyers, and some of them were hanged in public.",
+    "why": "12-18 owner: not liked (true and dark)"
+   },
+   {
+    "text": "Victorian families kept a dead relative's hair in jewellery and wore it every day.",
+    "why": "12-18 owner: not liked (true and dark)"
+   },
+   {
+    "text": "E.T. is a government quarantining a child's house because of the dying thing he kept in his wardrobe.",
+    "why": "12-18 owner: not liked (a classic retold)"
+   },
+   {
+    "text": "Most people would push one stranger to save five, right up until the stranger turns round and looks at them.",
+    "why": "12-18 owner: not liked (who to root for)"
+   },
+   {
+    "text": "If everyone could see how often their friends mentioned them, most friend groups would turn out to be one person.",
+    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
+    "reason": "too written, too long, no sharp turn"
+   },
+   {
+    "text": "The cult's prophecy fails on Sunday. By Monday morning, the leader has a new date and everyone else has a private reason it was their fault.",
+    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
+    "reason": "too written, too long, no sharp turn"
+   },
+   {
+    "text": "Cults don't ban your old friends. They just make you miss three dinners, then act wounded when the invitations stop.",
+    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
+    "reason": "too written, too long, no sharp turn"
+   },
+   {
+    "text": "The con artist says most people wouldn't understand. By the second coffee, you're too busy proving you do to ask where the money goes.",
+    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
+    "reason": "too written, too long, no sharp turn"
+   },
+   {
+    "text": "Cults never punish questions. They just stop inviting the person who asked, until the questions stop on their own.",
+    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
+    "reason": "too written, too long, no sharp turn"
+   },
+   {
+    "text": "A cult never has to ban books. By the time it would matter, only one person inside still reads them.",
+    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
+    "reason": "too written, too long, no sharp turn"
+   },
+   {
+    "text": "Every cult leader has a story about the night they almost died. It's the only story every member knows by heart.",
+    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
+    "reason": "too written, too long, no sharp turn"
+   },
+   {
+    "text": "Cults don't forbid questions. They keep one person whose job is asking them, so every doubt arrives with a friendly face.",
+    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
+    "reason": "too written, too long, no sharp turn"
+   },
+   {
+    "text": "Cults rarely stop anyone leaving. They just want to know who you were going to tell, so they can call that person first, before you reach the station.",
+    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
+    "reason": "too written, too long, no sharp turn"
+   },
+   {
+    "text": "If children could choose new parents at 18, some parents would only start being lovely at 17 years and 11 months.",
+    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
+    "reason": "too written, too long, no sharp turn"
+   },
+   {
+    "text": "If luck could be willed to someone else, the last week of a rich man's life would be the best-attended family reunion on earth.",
+    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
+    "reason": "too written, too long, no sharp turn"
+   },
+   {
+    "text": "If you could sell your nightmares, the richest would fund theme parks that never close.",
+    "why": "12-19: the owner rejected TD1"
+   },
+   {
+    "text": "Aladdin is a horror film about a street rat enslaved by a lamp, granting wishes that bind a kingdom to a tyrant.",
+    "why": "12-19: the owner rejected TD2"
+   },
+   {
+    "text": "The first gift a cult gives is a bedtime story you never asked for.",
+    "why": "12-19: the owner rejected TD3"
+   },
+   {
+    "text": "The clocks go back and everyone lives an hour twice. Nobody ever checks who didn't.",
+    "why": "12-19: the owner rejected TD4"
+   },
+   {
+    "text": "Manga people would pay to read again for the first time:\nthe Eclipse\nhow Devilman ends\nAmigara Fault's last page\nthe end of Goodnight Punpun",
+    "why": "12-19: the owner rejected TD5"
+   },
+   {
+    "text": "A world where every lie sprouts a tiny black flower on your neck would make politicians look like gardens.",
+    "why": "12-19: the owner rejected TD6"
+   },
+   {
+    "text": "Frozen is a horror film about an older sister whose fear of love freezes an entire kingdom, trapping everyone in eternal silence.",
+    "why": "12-19: the owner rejected TD7"
+   },
+   {
+    "text": "The first thing a cult steals is your ability to say no, silently.",
+    "why": "12-19: the owner rejected TD8"
+   },
+   {
+    "text": "Nobody ever eats the winning cake at a village fete. The praise just gets louder every year.",
+    "why": "12-19: the owner rejected TD9"
+   },
+   {
+    "text": "Monsters people quietly root for, a list nobody agrees on:\nKing Kong, stolen from his island\nMedusa, cursed for someone else's crime\nFrankenstein's creature, asking for one friend\nGodzilla, made by the bombs\nthe Babadook, grief that moved in and never left",
+    "why": "12-19: the owner rejected TD10"
+   },
+   {
+    "text": "If one night a year you woke up as whoever you hurt most, some people would just stop sleeping.",
+    "why": "12-19: the owner rejected TD11"
+   },
+   {
+    "text": "Home Alone is a horror film about a child left unattended who turns his house into a lethal maze for unsuspecting burglars.",
+    "why": "12-19: the owner rejected TD12"
+   },
+   {
+    "text": "If every lie added a second to your lifespan, the most honest people would die first.",
+    "why": "12-19: the owner rejected TD1: fucking obvious",
+    "reason": "obvious"
+   },
+   {
+    "text": "Ruining a young man's reputation is a kindness if it saves him from the pressure of actually succeeding.",
+    "why": "12-19: the owner rejected TD2: not relevant to dreadr",
+    "reason": "not relevant to this account"
+   },
+   {
+    "text": "Winnie the Pooh is a horror film about stuffed animals living in a forest where there are no adults to stop them.",
+    "why": "12-19: the owner rejected TD3: shit"
+   },
+   {
+    "text": "The cost of being the most beautiful person in the room is the ability to recognize yourself in the mirror.",
+    "why": "12-19: the owner rejected TD4: irrelevant",
+    "reason": "not relevant to this account"
+   },
+   {
+    "text": "An open field in full sun is worse than any dark basement: you can see it coming for twenty minutes.",
+    "why": "12-19: the owner rejected TD5: makes no sense out of context to a random threads user scrolling by",
+    "reason": "makes no sense out of context to a random threads user scrolling by"
+   },
+   {
+    "text": "Miracles are promised, yet God spends eternity cataloguing your smallest failures.",
+    "why": "12-19: the owner rejected TD6: irrelevant",
+    "reason": "not relevant to this account"
+   },
+   {
+    "text": "The first thing a cult records is the exact cadence of your breathing; later they sync their speeches to it.",
+    "why": "12-19: the owner rejected TD7: not relevant",
+    "reason": "not relevant to this account"
+   },
+   {
+    "text": "Minor evils people quietly commit every week, a list nobody agrees on:\nletting a rumour spread because they disliked the person\nwalking slower when someone behind them is in a rush\npretending a text never arrived until the event is over\nwatching someone search for something they threw out",
+    "why": "12-19: the owner rejected TD9: not a good angle",
+    "reason": "not a good angle"
+   },
+   {
+    "text": "‘It’s what they would have wanted’ is the easiest lie on earth, because the only witness is in a box.",
+    "why": "12-19: the owner rejected TD10: not good"
+   },
+   {
+    "text": "If people could trade physical traits, the rich would pay for eyes that have never seen a slum.",
+    "why": "12-19: the owner rejected TD11: not good"
+   },
+   {
+    "text": "She sent a sunrise meme, then tagged you in a midnight discussion about devotion.",
+    "why": "12-19: the owner rejected TD12: not relevant",
+    "reason": "not relevant to this account"
+   }
+  ],
+  "overused": [
+   "final girl",
+   "we need to talk about",
+   "jump scare culture",
+   "the real monster was"
+  ],
+  "concepts_turned_down": [
+   "being watched",
+   "one wrong detail in an ordinary scene",
+   "dark history facts",
+   "who to root for",
+   "horror-fan jokes",
+   "film recommendations",
+   "trolley problems",
+   "sleep paralysis",
+   "childhood scares",
+   "our own series' worlds",
+   "cold theology",
+   "the pre-betrayal tell",
+   "the witch's invoice",
+   "mourning etiquette",
+   "the justified monster"
+  ]
+ }
+}

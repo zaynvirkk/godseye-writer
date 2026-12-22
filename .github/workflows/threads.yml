@@ -1,0 +1,38 @@
+# GodsEye's Threads writer: live Threads batches and idea trials. GodsEye's control plane starts a run when Threads work
+# waits and nobody writes it; a run writes until no Threads job is left, then stops. Model calls only: keys come leased
+# from GodsEye's pool, so the run holds no provider key of its own. Published from GodsEye (scripts/publish-writer.sh).
+name: Threads writer
+on:
+  workflow_dispatch:
+concurrency:
+  group: threads-writer
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  write:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: pip install numpy==2.4.6 sentry-sdk==2.19.2
+      # the owner's lines are embedded once, not every run (godseye_runner/ideas.py CACHE)
+      - uses: actions/cache/restore@v6
+        with:
+          path: ~/.cache/godseye
+          key: embeddings-${{ github.run_id }}
+          restore-keys: embeddings-
+      - run: python3 -m godseye_runner.writer
+        env:
+          GODSEYE_URL: ${{ secrets.GODSEYE_URL }}
+          RUNNER_SECRET: ${{ secrets.RUNNER_SECRET }}
+          RUNNER_ID: github-actions
+          SENTRY_DSN: https://bb9f4b454e5d019e8fe8e826deb58123@o4511443865829376.ingest.us.sentry.io/4512602175242240
+      - uses: actions/cache/save@v6
+        if: always()
+        with:
+          path: ~/.cache/godseye
+          key: embeddings-${{ github.run_id }}

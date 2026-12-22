@@ -1,0 +1,51 @@
+{
+  "banned": ["empyr", "hustle", "grindset", "sigma", "alpha male", "passive income", "millionaire mindset", "side hustle", "financial freedom"],
+  "audience": "Anyone at any level, from a first job to buying a company, who wants to be the sharpest one in the room: the one who reads the negotiation, the deal, the boss and the market three moves ahead, and who loves seeing how the real power players actually think.",
+  "criteria": [
+    "The reader feels a step sharper for reading it, and could use it at work this week or retell it at dinner.",
+    "It shows the move behind the move: what the person who is three moves ahead sees that everyone else misses.",
+    "Cool and certain, like the sharpest person in the room talking. Never a motivational poster, a hustle slogan, or a promise of getting rich.",
+    "True to how business really works: a real company, deal or person named only when what is said about them is on the record."
+  ],
+  "musts": [
+    "true (must): any company, deal, person or figure named is on the record and checkable",
+    "never advice to lie to, cheat or pressure someone"
+  ],
+  "ideas": {
+    "angles": {
+      "the move behind the move": {
+        "what": "A short, true line about what the sharp one does in a negotiation, a meeting, a deal or a pay talk: the move most people never think of.",
+        "marks": [0, 0],
+        "liked": []
+      },
+      "how empires were really built": {
+        "what": "One real, checkable business story cut to a line or two: the overlooked move behind a famous company, deal or fortune.",
+        "marks": [0, 0],
+        "liked": []
+      },
+      "what the room is really saying": {
+        "what": "Reading people at work: what a phrase, a pause, a first offer, a meeting invite or a short email really means.",
+        "marks": [0, 0],
+        "liked": []
+      },
+      "takes on money and power": {
+        "what": "A sharp claim about money, leverage, pricing or power that people want to argue with.",
+        "marks": [0, 0],
+        "liked": []
+      },
+      "two people, one situation": {
+        "what": "The same moment at work handled two ways: what most people do, then what the one three moves ahead does. The second half can't be guessed from the first.",
+        "marks": [0, 0],
+        "liked": []
+      }
+    },
+    "taste": [
+      "One sentence, two at most; the turn lands at the end.",
+      "For anyone at any level; never only for founders, freelancers or shop owners.",
+      "Evokes the sharp operator from fiction without ever naming a character or a show."
+    ],
+    "rejected": [],
+    "overused": ["work smarter not harder", "your network is your net worth", "cash is king", "rich dad", "48 laws", "the rich get richer", "pay yourself first"],
+    "concepts_turned_down": []
+  }
+}

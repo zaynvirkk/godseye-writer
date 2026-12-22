@@ -1,0 +1,630 @@
+{
+ "banned": [
+  "fluenetic",
+  "duolingo",
+  "fluent in"
+ ],
+ "audience": "Adults in the US, UK, Canada and Australia who have decided to speak Spanish: the ones who studied for years and still freeze when it's their turn, people moving abroad, people whose partner's family speaks Spanish, anyone who wants the fastest route. They are done with apps and want to actually talk.",
+ "criteria": [
+  "It makes someone who freezes, or speaks no Spanish at all, want to try saying something today.",
+  "About the feeling and the moment of speaking, in English. It teaches no phrase, word or grammar rule.",
+  "A scene any learner can picture: the phone call, the follow-up question, the joke that lands. Never a tip for a shop, a bill or a repair.",
+  "It takes the side of the person speaking badly over the person studying perfectly."
+ ],
+ "musts": [
+  "spanish (must): any Spanish is exactly right and explained in the line"
+ ],
+ "ideas": {
+  "angles": {
+   "how speaking is really learned": {
+    "what": "A short, confident truth about how people really get to speak a language, a different point every time, with a turn at the end.",
+    "marks": [
+     1,
+     8
+    ],
+    "liked": [
+     "Six hours a day for three months beats one lesson a week for ten years, and it isn't close.",
+     "A month of saying Spanish badly out loud does more than a year of reading it perfectly.",
+     "Native speakers don't mind a thick accent. They mind silence.",
+     "Fluency isn't knowing more words. It's needing less time to find the ones already there.",
+     "Kids aren't better at languages. They're just not embarrassed.",
+     "Nobody ever conjugated their way into a conversation. Grammar sticks by using it, not by studying it.",
+     "Being corrected is the fastest part of learning Spanish. Avoiding it is the slowest.",
+     "Nobody wakes up fluent. One day they just notice they stopped translating in their head.",
+     "Ten minutes of speaking beats an hour of flashcards, and everyone who has done both knows it.",
+     "Forgetting a word and describing it instead is what native speakers do all day too.",
+     "Spanish only sounds fast until the ear learns where one word ends and the next begins.",
+     "A single, messy sentence a day builds more confidence than a perfect paragraph studied in silence."
+    ]
+   },
+   "the moment Spanish gets real": {
+    "what": "The exact moment Spanish stops being a lesson: a phone call, a follow-up question, a taxi, the teacher's mother, the coffee that arrives.",
+    "marks": [
+     1,
+     7
+    ],
+    "liked": [
+     "A 900-day Spanish streak and one phone call to a dentist in Madrid are two very different levels.",
+     "The first Spanish joke that lands without translating it in the head first beats any streak.",
+     "The first real conversation in Spanish always goes badly. The second one is the one that counts.",
+     "Most Spanish learners can order a coffee, and nothing that happens after the coffee arrives.",
+     "The hardest Spanish there is happens on a phone call: no lips to read, no hands, no second chance.",
+     "Every Spanish learner understands their teacher perfectly and their teacher's mother not at all.",
+     "The moment a Spanish-speaking barber asks a follow-up question is the moment the haircut becomes a surprise.",
+     "A taxi in Mexico City is where Spanish gets tested properly: fast, no subtitles, and the driver has opinions.",
+     "The real test of Spanish is not ordering wine. It is explaining a leaking pipe to an impatient landlord."
+    ]
+   },
+   "textbook Spanish vs the Spanish people speak": {
+    "what": "The gap between the Spanish courses teach and what a learner actually meets: the phrasebook line nobody needs, the place that speaks another language, the country that speaks it fastest, and where Spanish is spoken more than anyone thinks.",
+    "marks": [
+     0,
+     6
+    ],
+    "liked": [
+     "Spanish courses teach '¿dónde está la biblioteca?' like the library is the first stop after landing in Madrid.",
+     "Chilean Spanish: same language, double the speed, half the consonants, and every sentence ends in 'po'.",
+     "Learning Spanish for a holiday in Barcelona, then landing and finding half the signs are in Catalan.",
+     "The US has more Spanish speakers than Spain, so 'when will anyone ever use it' is a bold thing to say in Texas."
+    ]
+   },
+   "speed-talk claim": {
+    "what": "A bold comparison between a few minutes of real speaking and a long stretch of studying, said flatly, so learners argue about it. Plainly an opinion: never a score, a study or a measurement.",
+    "marks": [
+     1,
+     1
+    ],
+    "liked": [
+     "Five minutes of role‑play with a native equals three months of textbook study."
+    ]
+   }
+  },
+  "taste": [
+   "Short and confident, a little funny; it makes the reader want to try speaking.",
+   "Each line makes its own point; a line that repeats one already posted is caught in code, so judge only whether the owner would like it."
+  ],
+  "rejected": [
+   {
+    "text": "my spanish speakers, be honest: does saying \"i'm full\" ever...",
+    "why": "the owner did not like any Fluenetic post so far; an ask",
+    "reason": "an ask"
+   },
+   {
+    "text": "A rehearsed Spanish phone call can fall apart before the practised opening ends, because the receptionist's first question is which doctor the appointment is for.",
+    "why": "12-17 owner: too long and explained, not funny",
+    "reason": "too long and explained, not funny"
+   },
+   {
+    "text": "The perfect Spanish comeback arrives three seconds late, while the other person is already asking their next question.",
+    "why": "12-17 owner: not funny, wrong subject",
+    "reason": "not funny, wrong subject"
+   },
+   {
+    "text": "In Spain 'estoy constipado' means a cold, and learners usually find that out at the pharmacy counter, out loud.",
+    "why": "12-17 owner: a learner's in-joke: Fluenetic speaks to people who know no Spanish and makes them want to learn",
+    "reason": "a learner's in-joke: Fluenetic speaks to people who know no Spanish and makes them want to learn"
+   },
+   {
+    "text": "Two years of Mexican Spanish, then a week in Seville, and suddenly everyone is saying vosotros like it's normal.",
+    "why": "12-17 owner: a learner's in-joke: Fluenetic speaks to people who know no Spanish and makes them want to learn",
+    "reason": "a learner's in-joke: Fluenetic speaks to people who know no Spanish and makes them want to learn"
+   },
+   {
+    "text": "The quiet bilingual at the next table, hearing every word of a couple's argument about who pays for the paella.",
+    "why": "12-17 owner: a learner's in-joke: Fluenetic speaks to people who know no Spanish and makes them want to learn",
+    "reason": "a learner's in-joke: Fluenetic speaks to people who know no Spanish and makes them want to learn"
+   },
+   {
+    "text": "Rehearsing 'una mesa para dos' all the way to the restaurant, then the waiter just says 'dime' and the plan is gone.",
+    "why": "12-17 owner: a learner's in-joke: Fluenetic speaks to people who know no Spanish and makes them want to learn",
+    "reason": "a learner's in-joke: Fluenetic speaks to people who know no Spanish and makes them want to learn"
+   },
+   {
+    "text": "Bad Bunny has taught more people Spanish than any textbook, and almost none of it is in the textbook.",
+    "why": "12-17 owner: a learner's in-joke: Fluenetic speaks to people who know no Spanish and makes them want to learn",
+    "reason": "a learner's in-joke: Fluenetic speaks to people who know no Spanish and makes them want to learn"
+   },
+   {
+    "text": "In Spain you 'coger' the bus. In Mexico, please just take it.",
+    "why": "12-17 owner: a learner's in-joke: Fluenetic speaks to people who know no Spanish and makes them want to learn",
+    "reason": "a learner's in-joke: Fluenetic speaks to people who know no Spanish and makes them want to learn"
+   },
+   {
+    "text": "English speakers already know hundreds of Spanish words: most words ending in -tion become -ción. Nation, nación. Station, estación.",
+    "why": "12-18 owner: too basic",
+    "reason": "too basic"
+   },
+   {
+    "text": "Spanish has one word for the long talk at the table after a meal, when nobody wants to get up: sobremesa.",
+    "why": "12-17 owner: not picked: 'Spanish has a word for' and plain facts don't land",
+    "reason": "'Spanish has a word for' and plain facts don't land"
+   },
+   {
+    "text": "Spanish has a word for wearing something for the very first time: estrenar.",
+    "why": "12-17 owner: not picked: 'Spanish has a word for' and plain facts don't land",
+    "reason": "'Spanish has a word for' and plain facts don't land"
+   },
+   {
+    "text": "Madrugada: the hours after midnight and before sunrise. English needs a whole sentence for it.",
+    "why": "12-17 owner: not picked: 'Spanish has a word for' and plain facts don't land",
+    "reason": "'Spanish has a word for' and plain facts don't land"
+   },
+   {
+    "text": "Around 500 million people speak Spanish as a first language, and most of them light up at even a terrible attempt at it.",
+    "why": "12-17 owner: not picked: 'Spanish has a word for' and plain facts don't land",
+    "reason": "'Spanish has a word for' and plain facts don't land"
+   },
+   {
+    "text": "Spanish is spelled the way it sounds: read a word once and it can be said. English cannot say the same about 'colonel'.",
+    "why": "12-17 owner: not picked: 'Spanish has a word for' and plain facts don't land",
+    "reason": "'Spanish has a word for' and plain facts don't land"
+   },
+   {
+    "text": "Te quiero and te amo both mean 'I love you', but saying te amo to a friend makes for a very different afternoon.",
+    "why": "12-17 owner: not picked: 'Spanish has a word for' and plain facts don't land",
+    "reason": "'Spanish has a word for' and plain facts don't land"
+   },
+   {
+    "text": "Spanish has two verbs for 'to be'. Estar aburrido means bored. Ser aburrido means boring.",
+    "why": "12-17 owner: not picked: 'Spanish has a word for' and plain facts don't land",
+    "reason": "'Spanish has a word for' and plain facts don't land"
+   },
+   {
+    "text": "Spanish opens up 20 countries, every Bad Bunny lyric and whatever the waiters were saying about the table.",
+    "why": "12-17 owner: not picked: 'Spanish has a word for' and plain facts don't land",
+    "reason": "'Spanish has a word for' and plain facts don't land"
+   },
+   {
+    "text": "Words English quietly took from Spanish:\nmosquito\ntornado\npatio\ncanyon (cañón)\nplaza",
+    "why": "12-18 owner: picked at first, then dropped"
+   },
+   {
+    "text": "Spanish already in every English speaker's kitchen:\ntomato\nchocolate\navocado\nvanilla\npotato",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Spanish already in every cowboy film:\nrodeo\nlasso\nranch\nbronco\nstampede\ncorral",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Animals English named in Spanish:\nalligator (el lagarto)\ncockroach (cucaracha)\nmosquito\narmadillo\nllama",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Spanish class: 'tengo un lápiz.' Spain: nobody has needed to announce owning a pencil since 1987.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Argentine Spanish: same words, but 'll' sounds like 'sh', tú turns into vos, and every sentence is a small opera.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Caribbean Spanish: the s at the end of a word is optional. The speed is not.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "A whole year on the app, and the first real sentence heard in Spain is too fast to catch a single word.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Four years of high school Spanish, and all that's left is 'el baño' and the song about the days of the week.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "High school Spanish: 'Juan tiene un perro.' Adulthood: still no idea what happened to Juan's dog.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Saying 'sí, sí' to a Spanish-speaking grandmother for ten minutes is how people end up with a second plate of food.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "The four stages of Spanish abroad:\n'hola'\nordering perfectly\nthe waiter replies\n'sorry, English?'",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "The green owl from the language app has been more consistent in some people's lives than any relationship they've had.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Spanish at app speed: one word a second. Spanish at a real dinner table: one sentence, no breaths, everyone laughing.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "In Cuba and Puerto Rico a guagua is a bus. In Chile a guagua is a baby. Learners find out at the bus stop.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "In Madrid 'gracias' sounds like 'grathias', and it isn't a lisp: most of Spain says it that way on purpose.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Colombians say usted to their mum, their kids and their dog, so learners who spent a month on tú arrive very confused.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Learn Spanish from a Mexican app, move to Spain:\ncarro is coche\ncomputadora is ordenador\njugo is zumo\ncelular is móvil",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "In Puerto Rico an r can turn into an l, so the island is sometimes Puelto Lico, and nobody minds.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Mexico City: every third word is 'güey', and no textbook mentions it once.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Spain eats dinner at ten, so 'see you for dinner' in Madrid means it'll be midnight before anyone goes home.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Most English speakers already speak three sentences of Spanish: hasta la vista, mi casa es su casa, and dos cervezas por favor.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "A 500-day streak can order a coffee in Spanish. It cannot survive a Spanish plumber explaining what went wrong.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Learning Spanish for a trip to Peru, then meeting the tour guide's grandmother, who only speaks Quechua.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Spanish speakers name a son Jesús and nobody blinks. An English speaker would need a family meeting.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Bad Bunny is one of the most streamed artists on earth, and most of the people screaming his songs at concerts have no idea what they're saying.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Spanish has a word for staying at the table after the meal just to keep talking: sobremesa. English never needed one.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Spanish speakers say 'te quiero' to friends all the time and save 'te amo' for almost nobody, so the first 'te amo' lands like a ring.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Learning Spanish is the only way to ever find out what the kitchen staff are laughing about.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Watching a telenovela with no subtitles: no idea what's going on, crying anyway.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Half the street names in Los Angeles are Spanish, and most people driving down them say every single one wrong.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "In Miami 'sorry, no Spanish' gets the same sympathetic look as 'sorry, no phone signal'.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Spanish is official in 20 countries, so 'everyone speaks English anyway' has a lot of places to be wrong.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Spanish classes spend weeks drilling 'vosotros', then all of Latin America just never uses it.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "A year of Spanish, then Buenos Aires, where 'tú' is 'vos' and every 'yo' sounds like 'sho'.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "In Mexico 'ahorita' can mean right now, in an hour or never, and only the person saying it knows which.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Spanish learners spend a month trying to roll the r, and every four-year-old in Madrid does it with a mouth full of churro.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "The first dream in Spanish happens with no subtitles and nobody explaining, and it's the best day of the whole course.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "The day a waiter in Madrid hears the accent and stays in Spanish is worth more than any certificate.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Understanding a Spanish song on the radio for the first time, and finding out it was never about what everyone thought.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Counting change in Spanish in the head without noticing is the moment it stops being a subject and becomes a language.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Two people gossiping in Spanish on the bus, and every single word landing, is a superpower nobody mentions.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Thirty years on the Costa del Sol and still ordering by pointing is a choice, not a lifestyle.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Spanish from a textbook makes learners sound like a grandmother writing a formal letter in 1974.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Spanish is the one school subject every adult wishes they had paid attention to, usually halfway down a menu in Mexico.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "The most attractive thing anyone can do on holiday is switch into fluent Spanish and quietly fix the problem at the front desk.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "In bilingual homes the language switches to Spanish the second someone is in real trouble.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Kids who grew up hearing Spanish at home and answering in English understand every word of the gossip about them.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "'Everyone there speaks English' stops being true about ten minutes outside the airport.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Phrasebook Spanish works perfectly right up until the pharmacist asks a follow-up question.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Spanish learners can conjugate 'to be' five different ways and still have no way to explain a declined card.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "A Spanish voicemail is the final exam nobody studies for.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Giving a stranger directions in Spanish, and getting it right, deserves a small parade.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Four years of school Spanish is about the hours a US diplomat gets. The diplomat does it in six months and comes out talking.",
+    "why": "12-18 owner: not liked (direction liked, too repetitive)",
+    "reason": "direction liked, too repetitive"
+   },
+   {
+    "text": "Understanding every word, then freezing the moment it's your turn to speak, is how most people 'know' Spanish.",
+    "why": "12-18 owner: not liked (direction liked, too repetitive)",
+    "reason": "direction liked, too repetitive"
+   },
+   {
+    "text": "A Spanish football commentator says more words during one goal than a whole year of Spanish class.",
+    "why": "12-18 owner: not liked (direction liked, too repetitive)",
+    "reason": "direction liked, too repetitive"
+   },
+   {
+    "text": "Dating someone whose family speaks Spanish turns every Christmas dinner into a six-hour listening exam with no answer key.",
+    "why": "12-18 owner: not liked (direction liked, too repetitive)",
+    "reason": "direction liked, too repetitive"
+   },
+   {
+    "text": "The fastest Spanish learners on earth aren't children. They're diplomats with a deadline.",
+    "why": "12-18 owner: not liked (direction liked, too repetitive)",
+    "reason": "direction liked, too repetitive"
+   },
+   {
+    "text": "Moving to Madrid means the flat, the bank and the doctor all happen in Spanish in week one, ready or not.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Marrying into a Spanish-speaking family means the in-laws have had a nickname for you for two years, and nobody will translate it.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Most people didn't forget their school Spanish. They never said it out loud enough to keep it.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Spanish is won in the listening: nobody can answer a question they didn't catch.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "About a thousand words cover most of everyday Spanish. Most courses spend years everywhere else.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Talking to yourself in Spanish in the car is the most patient practice partner there is.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "The quickest Spanish learners steal whole sentences from native speakers and reuse them everywhere.",
+    "why": "12-18 owner: not liked"
+   },
+   {
+    "text": "Spanish class spends a whole year on 'vosotros', a word most of Latin America never uses.",
+    "why": "12-18 owner: not liked (class vs real life)"
+   },
+   {
+    "text": "Native Spanish lives in the tiny words nobody teaches: pues, o sea, bueno, vale.",
+    "why": "12-18 owner: not liked (class vs real life)"
+   },
+   {
+    "text": "Every course teaches 'tengo hambre'. Real life needs 'no, gracias, ya comí' far more, usually to someone's grandmother.",
+    "why": "12-18 owner: not liked (class vs real life)"
+   },
+   {
+    "text": "Textbook Spanish asks where the library is. Real Spanish asks if everyone has eaten, three times, before anyone sits down.",
+    "why": "12-18 owner: not liked (class vs real life)"
+   },
+   {
+    "text": "Argentines say 'calle' like 'cashe', and every learner spends the first week sure they misheard.",
+    "why": "12-18 owner: not liked (every country's Spanish)"
+   },
+   {
+    "text": "In Puerto Rico an r at the end of a word can turn into an l, so 'amor' comes out 'amol'.",
+    "why": "12-18 owner: not liked (every country's Spanish)"
+   },
+   {
+    "text": "In Spain 'coger' the bus is perfectly normal. In Mexico nobody says that about a bus.",
+    "why": "12-18 owner: not liked (every country's Spanish)"
+   },
+   {
+    "text": "Canarians call a bus a 'guagua', and so do Cuba and Puerto Rico. The rest of Spain has no idea.",
+    "why": "12-18 owner: not liked (every country's Spanish)"
+   },
+   {
+    "text": "In Mexico 'ahorita' means right now, in a bit, or never, and only the tone says which.",
+    "why": "12-18 owner: not liked (every country's Spanish)"
+   },
+   {
+    "text": "Anyone who has dated a Spanish speaker learned the swear words first and the days of the week last.",
+    "why": "12-18 owner: not liked (the partner)"
+   },
+   {
+    "text": "In a Lima café, a native says ¿cómo? (how?) twice to buy thinking time. A learner says it twice and gets a slower repeat. Same words, opposite jobs.",
+    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
+    "reason": "too written, too long, no sharp turn"
+   },
+   {
+    "text": "In a fast Spanish group conversation, the half-second after a laugh is an opening; waiting for a polite gap can take all evening.",
+    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
+    "reason": "too written, too long, no sharp turn"
+   },
+   {
+    "text": "A native who switches to English in the third sentence is being kind, not testing you. Switch back and you find out how much Spanish you actually had.",
+    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
+    "reason": "too written, too long, no sharp turn"
+   },
+   {
+    "text": "In a one-hour language exchange, English can eat 55 minutes while everyone is being polite; Spanish needs the first half, not the leftovers.",
+    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
+    "reason": "too written, too long, no sharp turn"
+   },
+   {
+    "text": "A vet in Buenos Aires asks '¿está esterilizado?' (is he neutered?), and the dog's whole history has to fit in one Spanish sentence.",
+    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
+    "reason": "too written, too long, no sharp turn"
+   },
+   {
+    "text": "The third telling of the same two-minute story in Spanish is where the plot finally gets more attention than the panic.",
+    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
+    "reason": "too written, too long, no sharp turn"
+   },
+   {
+    "text": "Elevator small talk in Spanish ends after 'hace calor' (it's hot). Unfortunately, the elevator doesn't.",
+    "why": "12-19: the owner rejected TF1-TF3"
+   },
+   {
+    "text": "Nodding along at Spanish you didn't catch is a loan. The follow-up question always comes to collect, with interest.",
+    "why": "12-19: the owner rejected TF1-TF3"
+   },
+   {
+    "text": "Spanish turns real the first time you comfort someone in it. Feelings don't wait for the subjunctive.",
+    "why": "12-19: the owner rejected TF1-TF3"
+   },
+   {
+    "text": "Stumbling over a word signals you’re on the brink of using it, and that’s progress.",
+    "why": "12-19: the owner rejected TF1"
+   },
+   {
+    "text": "When the gym trainer shouts '¡Tres series!' the weights become conjugation drills.",
+    "why": "12-19: the owner rejected TF2"
+   },
+   {
+    "text": "Twelve years of Spanish and nobody teaches dos besos (two kisses). The handshake just hangs there.",
+    "why": "12-19: the owner rejected TF3"
+   },
+   {
+    "text": "Adding hand gestures while speaking speeds up vocabulary recall, because your body repeats what your mouth says.",
+    "why": "12-19: the owner rejected TF4"
+   },
+   {
+    "text": "The front desk's '¿Necesita despertador?' makes a hotel night feel like a language checkpoint.",
+    "why": "12-19: the owner rejected TF5"
+   },
+   {
+    "text": "Equatorial Guinea's official language is español (Spanish). The textbook map is missing a whole continent.",
+    "why": "12-19: the owner rejected TF6"
+   },
+   {
+    "text": "A Spanish sentence rehearsed a hundred times dies at the first real reply. Reflexes come from conversations, not rehearsals.",
+    "why": "12-19: the owner rejected TF7"
+   },
+   {
+    "text": "Describing a back pain to a doctor in Spanish turns the exam into a grammar test.",
+    "why": "12-19: the owner rejected TF8"
+   },
+   {
+    "text": "Every Spanish conversation pauses on 'pues', the universal bridge that turns a thought into a sentence without anyone noticing.",
+    "why": "12-19: the owner rejected TF9"
+   },
+   {
+    "text": "Repeating a phrase exactly as a native says it locks it in memory, like a safe with no combination.",
+    "why": "12-19: the owner rejected TF10"
+   },
+   {
+    "text": "The cashier's '¿Quiere bolsa?' turns a grocery run into a Spanish sprint.",
+    "why": "12-19: the owner rejected TF11"
+   },
+   {
+    "text": "Chileans sprinkle 'cachai' after every clause; it’s the verbal check‑in that tells you they’re still on the same page.",
+    "why": "12-19: the owner rejected TF12"
+   },
+   {
+    "text": "Asking for directions in Spanish is easy. The test begins the second they start pointing and don't stop.",
+    "why": "12-19: the owner rejected TF3: not good"
+   },
+   {
+    "text": "Calling out '¿nos cobra?' (will you charge us?) cuts ten minutes of awkward hand-waving for the bill down to three seconds.",
+    "why": "12-19: the owner rejected TF4: not good"
+   },
+   {
+    "text": "Lesson sheets use ‘¿Dónde está el baño?’ yet locals drop the verb: ‘¿Dónde queda el baño?’ (where’s the bathroom?).",
+    "why": "12-19: the owner rejected TF5: don't like"
+   },
+   {
+    "text": "Skip the textbook phrase; just point and ask '¿a cuánto?' for the price.",
+    "why": "12-19: the owner rejected TF6: not good"
+   },
+   {
+    "text": "When a native repeats your mistake back, the correction becomes a shortcut, not a roadblock.",
+    "why": "12-19: the owner rejected TF7: not good"
+   },
+   {
+    "text": "Saying 'estoy caliente' in summer until a native asks '¿no querías decir que tienes calor?' (warm) fixes that grammar rule instantly.",
+    "why": "12-19: the owner rejected TF8: don't like"
+   },
+   {
+    "text": "Five supermarket habits that flip errands into Spanish drills\nAsk ¿cuánto cuesta? before glancing at any price tag\nSay buenas to the cashier before your brain asks permission\nQuery ¿dónde está el arroz? instead of reading aisle signs\nAdd con permiso the moment someone blocks your aisle\nDecline a receipt with no gracias before they offer one",
+    "why": "12-19: the owner rejected TF10: not good"
+   },
+   {
+    "text": "Textbooks teach '¿cómo estás? Muy bien' (how are you? very well) like a robot script. Real Spanish conversations open straight with complaints.",
+    "why": "12-19: the owner rejected TF11: not good"
+   },
+   {
+    "text": "At the local bike repair shop, “¿Qué cadena está fallando?” instantly gets a Spanish conversation rolling.",
+    "why": "12-19: the owner rejected TF12: not good"
+   }
+  ],
+  "overused": [
+   "embarrassed means pregnant",
+   "embarazada",
+   "gringo"
+  ],
+  "fields": {
+   "spanish": "any Spanish in the idea, with its meaning and country, or empty"
+  },
+  "concepts_turned_down": [
+   "the partner's family at dinner",
+   "app and streak jokes",
+   "one-word lessons",
+   "vosotros and textbook phrases",
+   "dialect word facts",
+   "micro-immersion trigger",
+   "textbook vs. street contrast",
+   "conversation reflex checklist",
+   "unexpected spanish hotspot",
+   "real-time feedback moment"
+  ]
+ }
+}

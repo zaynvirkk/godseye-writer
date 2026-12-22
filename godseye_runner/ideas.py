@@ -1,0 +1,564 @@
+"""GodsEye's own Threads posts, from the owner's taste (threads/<project>.json), run like a writers' room.
+
+12-18 and 12-19 the owner rejected everything the model judges kept. Read beside machine-written lines the owner had
+rejected, every free model judge preferred those to the owner's kept lines (27-48% of pairs right, below chance), so no
+model opinion stands in for the owner. Two things do predict the owner: a taste model learnt from their verdicts (71% of
+pairs right over the 25 rounds of marks, each predicted from the rounds before it), and an angle's own record (marks on
+GodsEye's posts in it: angles passing PROVEN got 11 of their next 16 posts liked, the others 2 of 23):
+
+1. Pitch: each writer drafts in each of the owner's angles, the best of twenty subjects, from that angle's kept lines
+   and the owner's reasons for what they turned down.
+2. Check: code cuts what breaks a rule (length past the owner's longest, I/me, asks, links, repeats, banned words).
+3. Taste: every kept and rejected line of the owner is embedded (Cloudflare Workers AI embedding, cached) and a ridge model learns
+   which side a line falls on. A draft is kept when it scores at least what three in four of the owner's kept lines do.
+4. Punch-up: the best writer rewrites the drafts just under the bar, and they are scored again.
+5. Book: make.threads writes and books only in angles that pass PROVEN, in turn. trial.ideas shows the SHOWN best
+   drafts from every angle, kept or not; each mark of the owner's trains the taste model and the angle's record."""
+from __future__ import annotations
+
+import hashlib
+import json
+import re
+import threading
+import time
+from concurrent.futures import ThreadPoolExecutor
+from itertools import zip_longest
+from pathlib import Path
+
+import numpy as np
+
+from . import models as M
+from . import threads as T
+
+TRIAL_IDEAS = "trial.ideas"
+# The best each free pool serves; Requesty's are priced at zero, so nothing is ever billed. 12-19: GPT-OSS left (the owner
+# kept 3 of its 21 posts, and it taught Spanish phrases when told not to) for Qwen 3.8; MiniMax left (silent or refused
+# all day on NVIDIA) for Nemotron Ultra; Gemini 3.8 Flash joined, its daily quota apart from Hydrogen's on every key.
+# 12-22: Kimi left (no answer in 2,000 calls since 12-19); Nemotron Ultra moved to NVIDIA, which answered in 3 s while
+# Requesty takes two calls at once. Tried and not added: Inkling 2 Small (14 minutes for one pitch), GLM 5.3, MiniMax and
+# Step 5 on NVIDIA (silent), and on Workers AI GLM 5.3 and DeepSeek V4.1 (not on the free plan) and GPT-OSS (dropped 12-19).
+WRITERS = ["nim:nvidia/nemotron-3-ultra-550b-a55b", "gemini:gemini-4-hydrogen", "requesty:google/gemma-4-31b-it", "groq:qwen/qwen3.8-27b",
+           "gemini:gemini-3.8-flash"]  # the punch-up goes to the first that answers
+# 12-22: NVIDIA's Nemotron embedder (71% of the owner's pairs ordered right) was down two days and failed every trial;
+# of the hosted ones bge-small on Workers AI orders 67% (Gemini's 68% would share the writers' Google quota, the other
+# five Workers AI models 65-66%). It runs on the pool's Cloudflare accounts, apart from every writer's quota.
+EMBEDDER = "cloudflare:baai/bge-small-en-v1.5"
+EMBED_BATCH = 50
+CACHE = Path.home() / ".cache" / "godseye" / "embeddings.json"
+RIDGE = 1.0
+PER_CALL = 8  # drafts a writer returns for one angle
+PUNCH = 8  # drafts just under the bar that the first writer to answer rewrites
+SHOWN = 12  # drafts a trial shows the owner: half from the owner's angles, half from concepts new this run
+NEW_CONCEPTS = 6  # concepts a trial invents beyond the owner's angles (12-19: "come up with more concepts instead of repeating the same kind")
+CONCEPT_WRITERS = 2  # writers drafting each new concept
+PROVEN = 0.5  # an angle books live posts while (liked + 1) / (shown + 2) of the owner's marks on GodsEye's own posts in it is at least this
+MAX_WORDS = 28  # the posts that travel are one line or a short list
+SAME = 0.835  # a draft this close to a line the owner kept is that line reworded (12-22: on bge-small this marks as many of the owner's 554 lines as Nemotron's 0.83 did, where copies sat at 0.83-0.88)
+TURNS_WAITED = 60  # rounds a piece of work waits while its writers are only busy, at most WAIT_MAX_S apart: about an hour
+WAIT_MAX_S = 60.0
+LENGTHS = 4  # kept lines an angle needs before they set its length
+ENTRY_WORDS = 14  # one entry of a list: "Moon in the 8th: reads the room before anyone speaks"
+QUOTED = re.compile(r"'[^']*'|\"[^\"]*\"|“[^”]*”|‘[^’]*’")  # quoted speech: words said, not the post's voice
+LETTERS = re.compile(r"\b(?:[A-Z],\s*){2,}[A-Z]\b")  # a puzzle's letter run (R, O, Y, G, B, I) is not the word I
+FIRST_PERSON = re.compile(r"\b(i|i'm|im|i've|i'd|i'll|me|my|mine|myself)\b", re.I)
+ASKS = re.compile(r"\brecommend me\b|\bis it just me\b|\bbe honest\b|\banyone else\b|\bwho else\b|\bam i the only\b|\btell me\b|\bthoughts\b", re.I)
+WORN = ["nobody talks about", "unpopular opinion", "hits different", "core memory", "rent free", "it's giving", "we need to talk about", "normalize"]
+STOP = set("a an and the of to in on at is it its it's that this for with as or be are was by from just like when every".split())
+
+# A figure or study cited as proof is one the writer made up (12-19: "measured by identical CEFR test scores").
+CITED = re.compile(r"\b(?:stud(?:y|ies)|research(?:ers)?|scientists|surveys?|statistics|data) (?:show|sa[yi]|find|found|prove|suggest|confirm)\w*|\b(?:test scores|according to|clinically|proven to|measured by)\b"
+                   r"|\d\s?(?:%|percent|per cent) of (?:all |the )?(?:people|adults|men|women|users|learners|lifters|students|couples|brains?)\b", re.I)
+# Words a concept's name may share with another's without being the same concept.
+COMMON = set("people everyone moment real horror spanish gym list fact joke line thing post".split())
+
+GOAL = "a stranger scrolling past stops, feels seen or surprised, and replies, reposts or follows. A line only the account's followers would get fails."
+
+# Why a post travels, whatever its angle (12-19, the owner: "think beyond just angles, there are a lot of criteria"):
+# Berger's STEPPS (the contagious skill) cut down to what one line of text can do. Each kit adds its own `criteria`.
+# They steer the writers only: graded by a model, they ranked the 48 posts of 12-19 worse than the taste model alone.
+TRAVELS = """- Feeling: it makes the reader laugh, wince, feel caught out, feel dread or awe. A line they only nod at fails.
+- Sharing: one kind of person reposts it because it says something about them, or sends it to a friend it describes.
+- Trigger: it starts from something that comes round often in their life, so it comes back to them the next time it happens.
+- Surprise: the second half can't be guessed from the first, and is obviously right once read.
+- Reply: it leaves a side to take or a gap the reader fills with their own version.
+- Retelling: they could say it aloud to someone from memory.
+- Truth: plainly true, or plainly a what-if. Never a figure, study or measurement offered as proof."""
+
+# What the owner's verdicts and the skills (joke-engineering, comedy-writers-room, humanizer) agree on. The owner's own
+# kept lines set the voice: a contrast they kept ("kids aren't better at languages, they're just not embarrassed") stays.
+CRAFT = f"""- One line of at most {MAX_WORDS} words, or an opening line and a list (each entry at most {ENTRY_WORDS} words), all inside {T.MAX} characters.
+- A plain statement, never a question or a request ("recommend me", "is it just me", "anyone else"). Never I, me or my.
+- A stranger scrolling with zero context knows the world from the first words.
+- As short as the owner's kept lines: the fewest words a person would actually type. No scene-setting: no times, cities, weights or names unless the turn needs them.
+- The turn lands in the last words; cut every word before it that isn't needed.
+- Push the idea one step further than the reader expects.
+- Never a lesson, a slogan, something basic, or a line they have seen a hundred times.
+- Typed like a person, not written like a writer: no stacked lists of three, no sayings that sound deep and say nothing, no long dashes, no hashtags, emoji or links. Never name the product, never sell, never mention AI."""
+
+
+def words(s: object) -> set[str]:
+    return {w for w in re.findall(r"[a-z0-9']+", str(s).lower()) if w not in STOP}
+
+
+def close(a: object, b: object) -> bool:
+    x, y = words(a), words(b)
+    return bool(x and y) and len(x & y) / len(x | y) >= 0.5
+
+
+def entries(card: dict) -> list[str]:
+    return [str(e) for e in card.get("list") or []]
+
+
+def text(card: dict) -> str:
+    """The post: the line, then a list one entry a line."""
+    return "\n".join([str(card["observation"]), *entries(card)])
+
+
+def one(post: str) -> str:
+    return post.replace("\n", " / ")
+
+
+def liked(kit: dict) -> list[str]:
+    return [x for a in kit["ideas"]["angles"].values() for x in a["liked"]]
+
+
+def longest(kit: dict, angle: str) -> int:
+    """The most words the owner kept in one line of this angle, never past MAX_WORDS. An angle with fewer than LENGTHS
+    kept lines takes the project's: one line says nothing about length (12-19: a third of the drafts in such angles
+    were cut for passing the twelve words of their only example)."""
+    kept = kit["ideas"]["angles"][angle]["liked"]
+    return min(MAX_WORDS, max((len(x.split("\n")[0].split()) for x in (kept if len(kept) >= LENGTHS else liked(kit))), default=MAX_WORDS))
+
+
+def longest_entry(angle: dict) -> int:
+    """The most words in one list entry the owner kept in this angle (a puzzle runs longer), never under ENTRY_WORDS."""
+    return max([ENTRY_WORDS, *(len(e.split()) for x in angle["liked"] for e in x.split("\n")[1:])])
+
+
+def drafts_in(answer: str, field: str = "observation") -> list[dict]:
+    """Every whole object with a `field` in a model's answer, wherever it sits: notes or a brainstorm before the list, a
+    fence around it, or an answer cut off mid-list (12-19: GPT-OSS and Gemma lost whole batches to one of these)."""
+    answer = re.sub(r"(?s)<think>.*?</think>", "", answer or "")
+    out, at, dec = [], 0, json.JSONDecoder()
+    while (at := answer.find("{", at)) != -1:
+        try:
+            obj, end = dec.raw_decode(answer, at)
+        except json.JSONDecodeError:
+            at += 1
+            continue
+        if isinstance(obj, dict) and isinstance(obj.get(field), str) and obj[field].strip():
+            out.append(obj)
+            at = end
+        else:
+            at += 1
+    if not out:
+        raise ValueError(f"no {field} in the answer")
+    return out
+
+
+def bullets(xs) -> str:
+    return "\n".join(f"- {one(x)}" for x in xs) or "- none yet"
+
+
+def turned_down(ideas: dict, per: int = 3, plain: int = 10) -> str:
+    """What the owner rejected, newest first: grouped under their own reason where they gave one, then the rest."""
+    by: dict[str, list[str]] = {}
+    for r in reversed(ideas["rejected"]):
+        by.setdefault(r.get("reason", ""), []).append(one(r["text"]))
+    rest = by.pop("", [])[:plain]
+    return "\n".join([f"- {why}: {' | '.join(xs[:per])}" for why, xs in by.items()] + ([f"- no reason given: {' | '.join(rest)}"] if rest else []))
+
+
+def write_prompt(kit: dict, angle: str, avoid: list[str], lately: list[str], n: int) -> str:
+    a, ideas = kit["ideas"]["angles"][angle], kit["ideas"]
+    late = f"\nWhat this audience answered to lately:\n{bullets(lately)}\n" if lately else ""
+    return f"""You write Threads posts for {kit['project']}. The words you return are the whole post, posted exactly as written.
+
+Who reads them:
+{kit['audience']}
+
+The goal of every post: {GOAL}
+
+The angle: {angle}. {a['what']}
+
+{examples(kit, a)}
+
+What the owner wants:
+{bullets(ideas['taste'])}
+
+The owner rejected these, with the reason where they gave one; write nothing that earns the same reason:
+{turned_down(ideas)}
+{late}
+What makes a post travel:
+{TRAVELS}
+
+What makes one right for this account:
+{bullets(kit['criteria'])}
+
+Every post:
+{CRAFT}
+{bullets(kit['musts'])}
+
+Already posted or made, so never again:
+{json.dumps(avoid[:80], ensure_ascii=False)}
+
+First plan 20 posts for this angle, each with a different subject, and spread them over different feelings, different people who would share them and different shapes; then write only the {n} strongest, the ones that would sit beside the owner's kept lines and do most of what makes a post travel. Count the words: a post, or a list's opening line, over {longest(kit, angle)} words is thrown away, however good. Return only a JSON array of objects:
+{{"id": "short_snake_id", "feeling": "what the reader feels", "shared_by": "who passes it on, and why", "observation": "the post, or a list's opening line", "list": ["one entry each, for a list; empty otherwise"]}}"""
+
+
+def examples(kit: dict, a: dict) -> str:
+    if a["liked"]:
+        return f"The owner kept these in this angle. They are the bar. Match their length, rhythm and the kind of turn they take; never reuse a subject:\n{bullets(a['liked'])}"
+    voice = sorted(liked(kit), key=lambda x: hashlib.sha1(x.encode()).hexdigest())[:12]
+    if not voice:  # a new project (12-22: Empyr): the owner's taste lines above set the voice until the first marks
+        return "This account is new: the owner has not marked any of its posts yet."
+    return f"This angle is new: the owner has not seen it. These lines the owner kept in other angles show the voice, length and the kind of turn, never the subject:\n{bullets(voice)}"
+
+
+def concept_prompt(kit: dict, n: int) -> str:
+    ideas = kit["ideas"]
+    known = "\n".join(f"- {name}: {a['what']} For example: {one(a['liked'][0]) if a['liked'] else ''}" for name, a in ideas["angles"].items())
+    return f"""You find new kinds of Threads posts for {kit['project']}.
+
+Who reads them:
+{kit['audience']}
+
+The goal of every post: {GOAL}
+
+What makes a post travel:
+{TRAVELS}
+
+What makes one right for this account:
+{bullets(kit['criteria'])}
+
+What the owner wants:
+{bullets(ideas['taste'])}
+
+The owner's angles so far:
+{known}
+
+Concepts the owner already turned down:
+{bullets(ideas.get('concepts_turned_down', []))}
+
+Lines the owner rejected, with the reason where they gave one:
+{turned_down(ideas)}
+
+Propose {2 * n} new concepts, strongest first, that this audience would stop scrolling for, each a different kind of post from every angle above and from each other: a different subject, a different mechanism for the surprise, a different feeling, a different reason to share it, or a different shape (a list, a contrast, a claim, a scene). Each starts from something named in who reads them above, never from life in general. Each must give a fresh post every day for months, never one joke. Return only a JSON array of objects:
+{{"name": "a short name", "what": "one sentence: what a post in this concept does, what it starts from in these readers' lives, the feeling it leaves and why they pass it on"}}"""
+
+
+def first(ask, order: list[str], prompt: str, parse, log=print, what: str = "writer") -> tuple[str, list]:
+    """The first writer in `order` whose answer parses to something. A busy or failing writer hands the work on to the
+    next at once (12-19: NVIDIA said busy all morning while Gemini, Groq and Requesty sat free). When none answers and any
+    was only busy, the work waits its turn and goes round again (12-19: with Gemini resting, 123 pitches gave up after two
+    minutes and most new concepts were never written). When every writer with room has its slots taken by our own work,
+    the work queues for the first such writer's next free slot instead of going round again (12-22)."""
+    last: Exception | None = None
+    for round_ in range(TURNS_WAITED):
+        busy, full = False, []
+        for w in order:
+            try:
+                got = parse(ask(w, prompt, rounds=1))
+                if got:
+                    return w, got
+                last = RuntimeError(f"{w}: nothing usable")
+            except M.Full as e:
+                last, busy = e, True
+                full.append(w)
+                continue
+            except Exception as e:
+                last, busy = e, busy or isinstance(e, M.Busy)
+            log(f"{what} {w}: {last}")
+        if full:
+            try:
+                got = parse(ask(full[0], prompt))
+                if got:
+                    return full[0], got
+                last = RuntimeError(f"{full[0]}: nothing usable")
+            except Exception as e:
+                last = e
+            log(f"{what} {full[0]}: {last}")
+            continue
+        if not busy:
+            break
+        time.sleep(min(WAIT_MAX_S, M.BUSY_WAIT_S * 2 ** round_))
+    raise RuntimeError(str(last)[:300])
+
+
+def named(concept: str) -> set[str]:
+    """The telling words of a concept's name, singular."""
+    found = {w[:-1] if w.endswith("s") and not w.endswith("ss") else w for w in re.findall(r"[a-z]{4,}", concept.lower())}
+    return found - COMMON - STOP
+
+
+def concepts(kit: dict, ask, writers: list[str], n: int, log=print) -> dict[str, dict]:
+    """New concepts beyond the owner's angles and the ones they turned down, from the first writer that answers."""
+    taken = set().union(*(named(c) for c in [*kit["ideas"]["angles"], *kit["ideas"]["concepts_turned_down"]]))
+
+    def fresh(answer: str) -> dict[str, dict]:
+        out, seen = {}, set(taken)
+        for c in drafts_in(answer, "name"):
+            name = c["name"].strip()[:60]
+            # one telling word in common is the same concept reworded (12-19: "Textbook vs. Street Contrast")
+            if named(name) and not named(name) & seen and isinstance(c.get("what"), str) and len(out) < n:
+                out[name] = {"what": c["what"].strip()[:400], "marks": [0, 0], "liked": [], "new": True}
+                seen |= named(name)
+        return out
+
+    try:
+        return first(ask, writers, concept_prompt(kit, n), fresh, log, "concepts")[1]
+    except RuntimeError:
+        return {}
+
+
+def punch_prompt(kit: dict, misses: list[dict], avoid: list[str]) -> str:
+    near = "\n".join(f'{n + 1}. ({c["angle"]}) {one(text(c))}' for n, c in enumerate(misses))
+    return f"""You punch up Threads posts for {kit['project']}. Each draft below nearly made it: it scored just under the lines its owner kept.
+
+Who reads them:
+{kit['audience']}
+
+The goal of every post: {GOAL}
+
+The owner kept these. They are the bar:
+{bullets(liked(kit))}
+
+What the owner wants:
+{bullets(kit['ideas']['taste'])}
+
+What makes a post travel:
+{TRAVELS}
+
+What makes one right for this account:
+{bullets(kit['criteria'])}
+
+Every post:
+{CRAFT}
+{bullets(kit['musts'])}
+
+Already posted or made, so never again:
+{json.dumps(avoid[:80], ensure_ascii=False)}
+
+The near misses:
+{near}
+
+Rewrite each one twice so it sits beside the kept lines: shorter, the turn sharper and in the last words, the same subject or a better one in the same angle. Return only a JSON array of objects:
+{{"from": the near miss's number, "observation": "the post, or a list's opening line", "list": ["one entry each, for a list; empty otherwise"]}}"""
+
+
+def problems(kit: dict, card: dict, avoid: list[str]) -> list[str]:
+    ideas = kit["ideas"]
+    if not (isinstance(card.get("observation"), str) and card["observation"].strip()):
+        return ["has no observation"]
+    if card.get("angle") not in ideas["angles"]:
+        return ["angle is not one of the owner's"]
+    if not isinstance(card.get("list", []), list):
+        return ["list is not a list"]
+    said, out = text(card), []
+    n, cap = len(card["observation"].split()), longest(kit, card["angle"])
+    if n > cap:  # the free writers padded with scenes (12-18, "At 8:15 in a Buenos Aires bakery..."); the owner keeps short lines
+        out.append(f"too long: {n} words, the most here is {cap}")
+    cap = longest_entry(ideas["angles"][card["angle"]])
+    if long := [e for e in entries(card) if len(e.split()) > cap]:
+        out.append(f"a list entry is over {cap} words: {long[0][:60]}")
+    if FIRST_PERSON.search(LETTERS.sub(" ", QUOTED.sub(" ", said))):
+        out.append("says I, me or my")
+    if ASKS.search(QUOTED.sub(" ", card["observation"])) or card["observation"].strip().endswith("?"):
+        out.append("is an ask, not a statement")
+    if hit := CITED.search(said):
+        out.append(f"cites a figure or study: {hit[0]}")
+    out += [f"uses '{w}'" for w in [*WORN, *ideas.get("overused", [])] if w in said.lower()]
+    out += T.problems(kit, said)
+    for s in ideas.get("sets", []):  # Stellr: a list for every house or sign names each one, in order
+        if re.search(s["when"], card["observation"], re.I) and [e.split(":")[0].strip() for e in entries(card)] != s["starts"]:
+            out.append(f"must list {', '.join(s['starts'])}, in that order, one line each")
+    if hit := next((a for a in avoid if close(card["observation"], a)), None):
+        out.append(f"repeats: {hit[:80]}")
+    return out
+
+
+_cache_lock = threading.Lock()
+
+
+def vectors(ask, texts: list[str]) -> np.ndarray:
+    """Unit vectors for texts, cached on disk: the owner's lines are embedded once, not every run."""
+    with _cache_lock:
+        cache = json.loads(CACHE.read_text()) if CACHE.is_file() else {}
+    key = lambda t: hashlib.sha1(f"{EMBEDDER}\n{t}".encode()).hexdigest()
+    missing = list(dict.fromkeys(t for t in texts if key(t) not in cache))
+    for i in range(0, len(missing), EMBED_BATCH):
+        part = missing[i:i + EMBED_BATCH]
+        cache.update({key(t): v for t, v in zip(part, ask.embed(EMBEDDER, part))})
+    if missing:
+        with _cache_lock:
+            CACHE.parent.mkdir(parents=True, exist_ok=True)
+            CACHE.write_text(json.dumps({**(json.loads(CACHE.read_text()) if CACHE.is_file() else {}), **cache}))
+    x = np.array([cache[key(t)] for t in texts], dtype=float)
+    return x / np.linalg.norm(x, axis=1, keepdims=True)
+
+
+def fit(x: np.ndarray, kept: np.ndarray) -> dict:
+    """Ridge on the owner's verdicts (kept +1, rejected -1). Every line also gets the score of a model trained without
+    it (exact leave-one-out), so `agree` counts the kept-over-rejected pairs ordered right on lines the model never saw.
+    The bar is the leave-one-out score three in four of the owner's kept lines reach."""
+    t, mid = np.where(kept, 1.0, -1.0), x.mean(axis=0)
+    x = x - mid  # this embedder puts every short line close together; what sets them apart is how they differ from the average
+    k = x @ x.T
+    inv = np.linalg.inv(k + RIDGE * np.eye(len(t)))
+    alpha = inv @ t
+    hat = k @ inv
+    loo = (k @ alpha - np.diag(hat) * t) / (1 - np.diag(hat))
+    pos, neg = loo[kept], loo[~kept]
+    agree = float(sum((p > n) + 0.5 * (p == n) for p in pos for n in neg))
+    return {"w": x.T @ alpha, "mid": mid, "bar": float(np.quantile(pos, 0.25)), "agree": agree, "of": len(pos) * len(neg)}
+
+
+def taste(kit: dict, ask) -> dict | None:
+    """The owner's taste as a model, or None while the owner has not yet both kept and turned down lines here: a new
+    project's first trial shows its drafts unjudged, and the owner's marks on them start the model."""
+    if not liked(kit) or not kit["ideas"]["rejected"]:
+        return None
+    lines = [*liked(kit), *(r["text"] for r in kit["ideas"]["rejected"])]
+    x, n = vectors(ask, lines), len(liked(kit))
+    return {**fit(x, np.arange(len(lines)) < n), "kept": x[:n], "lines": lines[:n]}
+
+
+def scored(ask, model: dict | None, cards: list[dict]) -> None:
+    if not cards:
+        return
+    if model is None:
+        for c in cards:
+            c["verdict"] = "unjudged"
+        return
+    x = vectors(ask, [text(c) for c in cards])
+    s, near = (x - model["mid"]) @ model["w"], x @ model["kept"].T
+    for c, v, n in zip(cards, s, near):
+        if n.max() >= SAME:  # the taste model loves a copy; the owner has read it already
+            c.update({"verdict": "cut", "checks": [f"rewords a kept line: {one(model['lines'][int(n.argmax())])[:80]}"]})
+            continue
+        c.update({"score": round(float(v - model["bar"]), 3), "verdict": "kept" if v >= model["bar"] else "cut"})
+
+
+def checked(kit: dict, drafted: list[dict], avoid: list[str], seen: list[str]) -> list[dict]:
+    cards = []
+    for c in drafted:
+        if c.get("verdict") == "failed":
+            cards.append(c)
+            continue
+        why = problems(kit, c, [*avoid, *seen])
+        if not why:
+            seen.append(c["observation"])
+        cards.append({**c, "checks": why, "verdict": "cut" if why else "judging"})
+    return cards
+
+
+def ideas(kit: dict, avoid: list[str], ask, writers: list[str], seed: int = 0, lately=(), log=print, explore: int = 0,
+          only: list[str] | None = None) -> dict:
+    """Pitch, check, score on the owner's taste, punch up the drafts just under the bar, score again. With `explore`, a
+    trial also invents that many new concepts and pitches them. With `only`, just those of the owner's angles are
+    written in. Every draft comes back with its checks, score and verdict (kept first, best first), and how well the
+    taste model predicts the owner."""
+    model = taste(kit, ask)
+    avoid = [*avoid, *(x.split("\n")[0] for x in liked(kit))]
+    new = concepts(kit, ask, writers, explore, log) if explore else {}
+    kit = {**kit, "ideas": {**kit["ideas"], "angles": {**kit["ideas"]["angles"], **new}}}
+    angles = list(kit["ideas"]["angles"])
+    calls = [(w, a) for a in only or angles if a not in new for w in writers]
+    calls += [(writers[(i + j) % len(writers)], a) for i, a in enumerate(new) for j in range(min(CONCEPT_WRITERS, len(writers)))]
+
+    def draft(k: int, call: tuple[str, str]) -> list[dict]:
+        w, a = call
+        order = writers[writers.index(w):] + writers[:writers.index(w)]  # its own writer first, then whoever is free
+        try:
+            w, got = first(ask, order, write_prompt(kit, a, avoid, list(lately), PER_CALL), drafts_in, log)
+            return [{**c, "id": f"{M.lab(w)}{writers.index(w)}_{k}_{i}", "angle": a, "writer": w, **({"new": True} if a in new else {})}
+                    for i, c in enumerate(got)]
+        except Exception as e:
+            return [{"id": f"pitch {k}", "angle": a, "writer": w, "verdict": "failed", "why": [str(e)[:300]]}]
+
+    with ThreadPoolExecutor(len(calls)) as ex:
+        drafted = [c for batch in ex.map(draft, range(len(calls)), calls) for c in batch]
+    seen: list[str] = []
+    cards = checked(kit, drafted, avoid, seen)
+    scored(ask, model, [c for c in cards if c["verdict"] == "judging"])
+
+    misses = sorted([c for c in cards if c["verdict"] == "cut" and "score" in c], key=lambda c: -c["score"])[:PUNCH]
+    if misses:
+        def rewrites(answer: str) -> list[dict]:
+            return [c for c in drafts_in(answer) if str(c.get("from", "")).isdigit() and 1 <= int(c["from"]) <= len(misses)]
+
+        try:
+            w, got = first(ask, writers, punch_prompt(kit, misses, avoid), rewrites, log, "punch-up")
+            punched = [{**c, "id": f"punch_{i}", "angle": misses[int(c["from"]) - 1]["angle"], "writer": w,
+                        "from": text(misses[int(c["from"]) - 1]), **({"new": True} if misses[int(c["from"]) - 1].get("new") else {})}
+                       for i, c in enumerate(got)]
+        except RuntimeError:
+            punched = []
+        more = checked(kit, punched, avoid, seen)
+        scored(ask, model, [c for c in more if c["verdict"] == "judging"])
+        cards += more
+
+    rank = {"kept": 0, "unjudged": 1, "cut": 2, "failed": 3}
+    return {"ideas": sorted(cards, key=lambda c: (rank[c["verdict"]], -c.get("score", -99))),
+            "calibration": {"agree": model["agree"], "of": model["of"]} if model else None,
+            "concepts": [{"name": n, "what": c["what"]} for n, c in new.items()]}
+
+
+def proven(angle: dict) -> bool:
+    won, shown = angle["marks"]
+    return (won + 1) / (shown + 2) >= PROVEN
+
+
+def best(cards: list[dict], n: int, verdicts=("kept",)) -> list[dict]:
+    """The n best-scored drafts with one of `verdicts`, taking the angles in turn so a batch never leans on one."""
+    by: dict[str, list[dict]] = {}
+    for c in sorted(cards, key=lambda c: -c.get("score", -99)):
+        if c["verdict"] in verdicts and ("score" in c or c["verdict"] == "unjudged"):
+            by.setdefault(c["angle"], []).append(c)
+    out: list[dict] = []
+    while len(out) < n and any(by.values()):
+        for a in list(by):
+            if by[a] and len(out) < n:
+                out.append(by[a].pop(0))
+    return out
+
+
+def models() -> list[str]:
+    return list(dict.fromkeys([*WRITERS, EMBEDDER]))
+
+
+def make_threads(client, job: dict, log=print) -> dict:
+    p = job["payload"]
+    kit = T.load_kit(str(p["project"]))
+    brief = p["brief"]
+    angles = {a: x for a, x in kit["ideas"]["angles"].items() if proven(x)}
+    if not angles:
+        return {"posts": [], "holds": [{"id": "angles", "why": ["the owner's marks have not proved any angle yet"], "text": "", "writer": ""}], "drafts": 0}
+
+    def run(ask) -> dict:
+        got = ideas(kit, [str(a) for a in brief["avoid"]], ask, WRITERS, seed=int(time.time()),
+                    lately=[*brief.get("asks", []), *brief.get("notes", [])], log=log, only=list(angles))
+        posts = [{"id": c["id"], "text": text(c), "pattern": c["angle"], "writer": c["writer"], "score": c["score"]}
+                 for c in best(got["ideas"], int(brief["count"]))]
+        holds = [{"id": str(c.get("id")), "why": [*c.get("checks", []), *c.get("why", [])][:3] or [f"scored {c.get('score')} under the owner's bar"],
+                  "text": text(c) if c.get("observation") else "", "writer": c["writer"]}
+                 for c in got["ideas"] if c["verdict"] in ("cut", "failed")][:20]
+        return {"posts": posts, "holds": holds, "drafts": len(got["ideas"]), "calibration": got["calibration"]}
+
+    return T.with_keys(client, job, models(), run, log)
+
+
+def make_ideas(client, job: dict, log=print) -> dict:
+    p = job["payload"]
+    kit = T.load_kit(str(p["project"]))
+
+    def run(ask) -> dict:
+        got = ideas(kit, [str(a) for a in p.get("avoid", [])], ask, WRITERS, seed=int(time.time()), log=log, explore=NEW_CONCEPTS)
+        # the owner marks these, and every mark trains the model: the best new concepts' drafts beside the best known
+        fresh = best([c for c in got["ideas"] if c.get("new")], SHOWN // 2, ("kept", "unjudged", "cut"))
+        known = best([c for c in got["ideas"] if not c.get("new")], SHOWN - len(fresh), ("kept", "unjudged", "cut"))
+        shown = [c["id"] for pair in zip_longest(known, fresh) for c in pair if c]
+        record = [{"angle": a, "liked": x["marks"][0], "shown": x["marks"][1], "live": proven(x)} for a, x in kit["ideas"]["angles"].items()]
+        return {"writers": WRITERS, **got, "record": record, "shown": shown, "kept": sum(c["verdict"] == "kept" for c in got["ideas"])}
+
+    return T.with_keys(client, job, models(), run, log)

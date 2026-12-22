@@ -1,0 +1,320 @@
+"""The council's way out to models: `ask(model, prompt) -> text` over pool keys. Model names are "nim:<id>" (NVIDIA,
+OpenAI-style chat, streamed: long answers outlast the gateway's timeout otherwise), "gemini:<id>", "cloudflare:<id>"
+(Workers AI, the id without its "@cf/"), "groq:<id>" or "requesty:<id>". A busy model
+(an NVIDIA 429 or a Gemini per-minute 429) is tried on the next key; NVIDIA 503/504 or a stream silent for
+NIM_SILENCE_S is the model saturated for everyone, so the round ends there; and
+when every key is busy the call waits and tries the round again, up to `rounds` times (BUSY_ROUNDS unless the caller
+has another model to hand the work to: then 1). A per-day quota is per
+model (12-18: Gemini 4 Hydrogen ran out on every key while Gemini Flash had room), so it retires that model on that key
+for the job; a key is spent only when every model the job tried on it is. When every key it holds is busy or spent, it takes the pool's other keys with room (`more`,
+at most once every MORE_EVERY_S per provider) and goes on with them at once; keys added to the pool mid-batch join
+that way. When every key fails the call raises and the council treats that model as absent. A model that ends a call
+busy rests for every caller in the process, not just the one that heard it, for longer each time it is still busy; when
+the rest ends one caller tries it while the others wait on that answer."""
+from __future__ import annotations
+
+import json
+import re
+import threading
+import time
+import urllib.error
+import urllib.request
+
+NIM = "https://integrate.api.nvidia.com/v1/chat/completions"
+GEMINI = "https://generativelanguage.googleapis.com/v1beta/models/{}:generateContent"
+WORKERS_AI = "https://api.cloudflare.com/client/v4/accounts/{}/ai/run/@cf/{}"
+CHAT = {"groq": "https://api.groq.com/openai/v1/chat/completions",
+        "requesty": "https://router.requesty.ai/v1/chat/completions"}
+
+
+# Calls in flight at once per provider, across every job in the process. A call waits for a slot instead of going out
+# into a crowd (12-19: 240 pitches went out at once, about 1,600 attempts for 20-60 answers a trial, nearly all of them
+# 429s, silences and our own full slots). Groq's free tier is about 8,000 tokens a minute per account and a pitch about
+# 5,000; Requesty's free models take two at once; NVIDIA's trial keys 40 a minute each.
+AT_ONCE = {"nim": 6, "gemini": 8, "groq": 2, "requesty": 2, "cloudflare": 4}
+_gates = {p: threading.Semaphore(n) for p, n in AT_ONCE.items()}
+BUSY_ROUNDS = 4
+BUSY_WAIT_S = 20.0
+NIM_SILENCE_S = 120.0  # an NVIDIA stream that says nothing this long is queued behind everyone else: busy (12-19: calls hung 15 minutes)
+MORE_EVERY_S = 30.0
+REST_MAX_S = 300.0  # the longest a busy model rests before someone tries it again
+
+# 12-21: four trials' pitches each asked Kimi on their own and got about 3,000 answers of 429 or silence in 90 minutes;
+# the flood was itself what kept it busy. Now the first busy answer rests the model for everyone.
+_rest: dict[str, float] = {}  # model -> when it may be tried again
+_strikes: dict[str, int] = {}  # model -> busy answers in a row
+_rest_lock = threading.Lock()
+
+
+def lab(model: str) -> str:
+    """Models from one lab share instincts, so a judge never comes from the draft's own lab."""
+    provider, name = model.split(":", 1)
+    return name.split("/")[0] if "/" in name else {"gemini": "google"}.get(provider, provider)
+
+
+class Spent(RuntimeError):
+    """A key's daily quota is gone (a Gemini 429 naming a per-day quota)."""
+
+
+class Busy(RuntimeError):
+    """The model is saturated or a per-minute limit hit: worth trying again after `wait` seconds."""
+
+    def __init__(self, msg: str, wait: float = 0.0, wide: bool = False):
+        super().__init__(msg)
+        self.wait, self.wide = wait, wide  # wide: the model is saturated for everyone, so the job's other keys won't help
+
+
+class Full(Busy):
+    """Every slot this process allows the provider is in use: our own crowd, so the model itself does not rest."""
+
+
+def _turn(model: str, wait: bool) -> None:
+    """Waits out a model's rest, or (a caller with another model to hand the work to) says it is resting. The first caller
+    after a rest goes as its probe and holds the others off until it hears back."""
+    while True:
+        with _rest_lock:
+            now = time.monotonic()
+            until = _rest.get(model, 0.0)
+            if now >= until:
+                if model in _strikes:
+                    _rest[model] = now + NIM_SILENCE_S
+                return
+        if not wait:
+            raise Busy(f"{model}: resting {until - now:.0f}s", wait=until - now, wide=True)
+        time.sleep(until - now)
+
+
+def _rested(model: str, busy: Busy | None) -> None:
+    """An answer ends the model's rest; a busy one doubles it."""
+    with _rest_lock:
+        if busy is None:
+            _rest.pop(model, None)
+            _strikes.pop(model, None)
+            return
+        n = _strikes[model] = _strikes.get(model, 0) + 1
+        _rest[model] = time.monotonic() + min(REST_MAX_S, max(busy.wait, BUSY_WAIT_S * 2 ** (n - 1)))
+
+
+def _nim_error(e: urllib.error.HTTPError, model: str) -> Exception:
+    """NVIDIA's 429 is the key's rate, 503/504 the model's; a function it marks DEGRADED is down for everyone for a while
+    (12-21: its embedder answered 400 DEGRADED to every call for two days and failed every trial)."""
+    text = e.read().decode(errors="replace")
+    if "DEGRADED" in text:
+        return Busy(f"nim {model}: degraded", wide=True)
+    if e.code in (429, 503, 504):
+        return Busy(f"nim {model}: {e.code}", wide=e.code != 429)
+    return RuntimeError(f"nim {model}: {e.code} {text[:200]}")
+
+
+def _nim(key: str, model: str, prompt: str, timeout: float) -> str:
+    body = {"model": model, "messages": [{"role": "user", "content": prompt}], "temperature": 0.9, "max_tokens": 24000, "stream": True}
+    req = urllib.request.Request(NIM, json.dumps(body).encode(), {"authorization": f"Bearer {key}", "content-type": "application/json"})
+    parts = []
+    try:
+        with urllib.request.urlopen(req, timeout=min(timeout, NIM_SILENCE_S)) as resp:
+            for raw in resp:
+                line = raw.decode().strip()
+                if not line.startswith("data:") or line.endswith("[DONE]"):
+                    continue
+                ch = json.loads(line[5:]).get("choices") or [{}]
+                parts.append((ch[0].get("delta") or {}).get("content") or "")
+    except urllib.error.HTTPError as e:
+        raise _nim_error(e, model) from e
+    except (TimeoutError, urllib.error.URLError) as e:
+        if isinstance(e, TimeoutError) or isinstance(getattr(e, "reason", None), TimeoutError):
+            raise Busy(f"nim {model}: silent {NIM_SILENCE_S:.0f}s", wide=True) from e
+        raise
+    return "".join(parts)
+
+
+def _gemini(key: str, model: str, prompt: str, timeout: float) -> str:
+    d = _gemini_post(key, model, GEMINI.format(model), {"contents": [{"parts": [{"text": prompt}]}], "generationConfig": {"temperature": 1.0}}, timeout)
+    return "".join(p.get("text", "") for p in d["candidates"][0]["content"]["parts"] if not p.get("thought"))
+
+
+def _gemini_post(key: str, model: str, url: str, body: dict, timeout: float) -> dict:
+    req = urllib.request.Request(url, json.dumps(body).encode(), {"x-goog-api-key": key, "content-type": "application/json"})
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as r:
+            d = json.loads(r.read())
+    except urllib.error.HTTPError as e:
+        if e.code == 429:
+            body = e.read().decode(errors="replace")
+            if "PerDay" in body:
+                raise Spent(f"gemini {model}: quota") from e
+            delay = re.search(r'"retryDelay":\s*"([\d.]+)s"', body)
+            raise Busy(f"gemini {model}: busy", float(delay.group(1)) if delay else 0.0) from e
+        if e.code in (500, 503, 504):
+            raise Busy(f"gemini {model}: {e.code}") from e
+        raise
+    return d
+
+
+def _cloudflare_post(key: str, model: str, body: dict, timeout: float) -> dict:
+    """Workers AI; a pool key is "<account id>:<token>". Error 4006 is the account's free neurons for the day running out."""
+    account, token = key.split(":", 1)
+    req = urllib.request.Request(WORKERS_AI.format(account, model), json.dumps(body).encode(), {"authorization": f"Bearer {token}", "content-type": "application/json"})
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as r:
+            return json.loads(r.read()).get("result") or {}
+    except urllib.error.HTTPError as e:
+        text = e.read().decode(errors="replace")
+        if "4006" in text or "daily free allocation" in text:
+            raise Spent(f"cloudflare {model}: quota") from e
+        if e.code in (429, 500, 502, 503, 504):
+            raise Busy(f"cloudflare {model}: {e.code}") from e
+        raise RuntimeError(f"cloudflare {model}: {e.code} {text[:200]}") from e
+
+
+def _cloudflare_embed(key: str, model: str, texts: list[str], timeout: float) -> list[list[float]]:
+    return _cloudflare_post(key, model, {"text": texts}, timeout)["data"]
+
+
+def _cloudflare(key: str, model: str, prompt: str, timeout: float) -> str:
+    res = _cloudflare_post(key, model, {"messages": [{"role": "user", "content": prompt}], "temperature": 0.9, "max_tokens": 8000}, timeout)
+    answer = res.get("response")
+    if isinstance(answer, str):
+        return answer
+    if answer is not None:  # Workers AI hands back JSON it could parse as an object
+        return json.dumps(answer)
+    if res.get("choices"):
+        return (res["choices"][0].get("message") or {}).get("content") or ""
+    return "".join(c.get("text", "") for o in res.get("output") or [] if o.get("type") == "message" for c in o.get("content") or [])
+
+
+
+def _chat(provider: str):
+    """Groq and Requesty: plain OpenAI-style chat. A 429 that names a daily or monthly allowance retires the key
+    for the job; any other 429, or an upstream that is down, is busy; anything else says what the provider answered.
+    The user agent is named: Groq's Cloudflare refuses Python's default one (error 1010)."""
+    def call(key: str, model: str, prompt: str, timeout: float) -> str:
+        body = {"model": model, "messages": [{"role": "user", "content": prompt}], "temperature": 0.9}
+        req = urllib.request.Request(CHAT[provider], json.dumps(body).encode(), {"authorization": f"Bearer {key}", "content-type": "application/json",
+                                                                                       "user-agent": "godseye-runner/1"})
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                d = json.loads(r.read())
+        except urllib.error.HTTPError as e:
+            text = e.read().decode(errors="replace")
+            if e.code == 429 and re.search(r"per day|per-day|daily|requests per day|\bRPD\b|\bTPD\b|monthly|per month", text, re.I):
+                raise Spent(f"{provider} {model}: quota") from e
+            if e.code in (429, 500, 502, 503, 504):
+                raise Busy(f"{provider} {model}: {e.code}") from e
+            raise RuntimeError(f"{provider} {model}: {e.code} {text[:200]}") from e
+        return (d["choices"][0].get("message") or {}).get("content") or ""
+    return call
+
+
+_groq, _requesty = _chat("groq"), _chat("requesty")
+
+
+class Models:
+    """Keys by provider; counts every call per key so the runner can settle the pool's ledger."""
+
+    def __init__(self, keys: dict[str, list[str]], timeout: float = 900, more=None):
+        self.keys, self.timeout, self.used, self.more = keys, timeout, {}, more
+        self.asked: dict[str, float] = {}
+        self.lock = threading.Lock()
+        self.turn = 0
+        self.out: dict[str, set[str]] = {}  # key -> the models whose quota on it ran out
+        self.tried: dict[str, set[str]] = {}
+        self.attempted: set[str] = set()
+        self.stats: dict[str, dict[str, int]] = {}
+
+    def __call__(self, model: str, prompt: str, rounds: int = BUSY_ROUNDS) -> str:
+        provider, name = model.split(":", 1)
+        fn = {"nim": _nim, "gemini": _gemini, "cloudflare": _cloudflare, "groq": _groq, "requesty": _requesty}[provider]
+        return self._try(model, lambda key: fn(key, name, prompt, self.timeout), rounds)
+
+    def embed(self, model: str, texts: list[str]) -> list[list[float]]:
+        """One vector per text ("cloudflare:<embedding model>"), over the same keys, waits and retirements as a call."""
+        provider, name = model.split(":", 1)
+        fn = {"cloudflare": _cloudflare_embed}[provider]
+        return self._try(model, lambda key: fn(key, name, texts, self.timeout))
+
+    def _try(self, model: str, call, rounds: int = BUSY_ROUNDS):
+        provider = model.split(":", 1)[0]
+        keys = self.keys.setdefault(provider, [])
+        if not keys and not self.top_up(provider):
+            raise RuntimeError(f"no {provider} key")
+        _turn(model, wait=rounds > 1)
+        gate = _gates[provider]
+        # a caller with another model to hand to (rounds 1) never queues for a slot (12-19: 160 drafts waited on
+        # Requesty's two while Gemini Flash sat free); one with nobody else waits its turn
+        if not gate.acquire(blocking=rounds > 1):
+            raise Full(f"{model}: every slot in use", wide=True)
+        try:
+            return self._keys(model, provider, keys, call, rounds)
+        finally:
+            gate.release()
+
+    def _keys(self, model: str, provider: str, keys: list[str], call, rounds: int):
+        with self.lock:
+            self.turn += 1
+            start = self.turn
+        last: Exception | None = None
+        for round_ in range(rounds):
+            wait = 0.0
+            for i in range(len(keys)):
+                key = keys[(start + i) % len(keys)]
+                with self.lock:
+                    if model in self.out.get(key, ()):
+                        continue
+                    self.attempted.add(key)
+                    self.tried.setdefault(key, set()).add(model)
+                    stats = self.stats.setdefault(model, {"attempts": 0, "answers": 0, "elapsed_ms": 0})
+                    stats["attempts"] += 1
+                start_call = time.monotonic()
+                try:
+                    text = call(key)
+                    if not text or (isinstance(text, str) and not text.strip()):
+                        raise RuntimeError("empty answer")
+                    with self.lock:
+                        self.used[key] = self.used.get(key, 0) + 1
+                        stats["answers"] += 1
+                    _rested(model, None)
+                    return text
+                except Spent as e:
+                    with self.lock:
+                        self.out.setdefault(key, set()).add(model)
+                    last = e
+                except Busy as e:
+                    wait = max(wait, e.wait)
+                    last = e
+                except Exception as e:
+                    last = e
+                finally:
+                    with self.lock:
+                        stats["elapsed_ms"] += round(1000 * (time.monotonic() - start_call))
+                if isinstance(last, Busy) and last.wide:
+                    break  # every key would queue behind the same crowd
+            if isinstance(last, (Busy, Spent)) and self.top_up(provider):
+                continue  # fresh keys: straight on with them
+            if not isinstance(last, Busy) or round_ == rounds - 1:
+                break
+            time.sleep(max(wait, BUSY_WAIT_S * 2 ** round_))
+        if isinstance(last, Busy):
+            _rested(model, last)
+        raise (Busy if isinstance(last, Busy) else RuntimeError)(f"{model}: {type(last).__name__}: {str(last)[:240]}" if last else f"{model}: quota")
+
+    @property
+    def spent(self) -> set[str]:
+        """Keys with no room left for anything the job tried on them."""
+        return {k for k, ms in self.tried.items() if ms <= self.out.get(k, set())}
+
+    def models_out(self, key: str) -> list[str]:
+        """The models out of quota on a key that still has room for others."""
+        return [] if key in self.spent else sorted(m.split(":", 1)[1] for m in self.out.get(key, ()))
+
+    def top_up(self, provider: str) -> bool:
+        """Take the pool's other keys of a provider with room; True when any came."""
+        if not self.more:
+            return False
+        with self.lock:
+            if time.monotonic() - self.asked.get(provider, -MORE_EVERY_S) < MORE_EVERY_S:
+                return False
+            self.asked[provider] = time.monotonic()
+        fresh = [k for k in self.more(provider) if k not in self.keys.get(provider, [])]
+        with self.lock:
+            self.keys.setdefault(provider, []).extend(fresh)
+        return bool(fresh)

@@ -1,0 +1,350 @@
+{
+ "banned": [
+  "kundli",
+  "graha",
+  "bhava",
+  "darakaraka",
+  "guaranteed",
+  "stellr",
+  "uranus",
+  "neptune",
+  "pluto",
+  "lilith",
+  "chiron",
+  "square",
+  "trine",
+  "sextile",
+  "retrograde mercury"
+ ],
+ "audience": "People in their 20s and 30s, mostly in the US, UK and India, into Vedic (sidereal) astrology or moving to it from Western: they know their moon sign and lagna, and check which mahadasha and antardasha they are in when something in love or work keeps repeating: the same kind of partner, a relationship that won't move forward, waiting for marriage while friends settle, a career that stalls however hard they push. They want to know why it keeps happening and when it changes, and that is what they'd pay a reading for. Write about those patterns and the placement or period behind them, so they go and look at their own chart more closely. Astrology fans who only want a laugh will join in, but every post is for this person.",
+ "criteria": [
+  "Every reader finds their own line: their house, sign, lagna, or period.",
+  "The line names something they do or want that they have not told anyone, so they send it to the friend it also describes.",
+  "It makes them open their own chart to check."
+ ],
+ "musts": [
+  "astrology (must): correct in Vedic terms, the shorthand people use (MD, AD, Moon in the 8th, Libra lagna), no promise, no fear"
+ ],
+ "ideas": {
+  "angles": {
+   "a planet through every house": {
+    "what": "One graha through all 12 houses, one short line each on one theme (where love finds them, how they fight, where life makes them wait).",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [
+     "Venus in each house, and where love finds them:\n1st: in the mirror first\n2nd: over a good meal\n3rd: in the DMs\n4th: through family\n5th: at a party, fast\n6th: at work, by helping\n7th: one serious partner\n8th: in a secret\n9th: abroad or on a course\n10th: through work\n11th: through friends\n12th: far away, unsaid",
+     "Rahu in each house, and what it never stops wanting:\n1st: a new identity\n2nd: more money\n3rd: followers\n4th: a bigger house\n5th: to be famous\n6th: to win every fight\n7th: an unusual partner\n8th: secrets\n9th: its own guru\n10th: the top job\n11th: more income streams\n12th: a one-way ticket",
+     "Ketu in each house, and what it has already let go of:\n1st: needing to be seen\n2nd: saving for later\n3rd: proving a point\n4th: a fixed home\n5th: needing applause\n6th: fighting back\n7th: the fairytale\n8th: fear of the unknown\n9th: borrowed beliefs\n10th: titles\n11th: big friend groups\n12th: sleep",
+     "Saturn in each house, and where life makes them wait:\n1st: confidence\n2nd: savings\n3rd: courage\n4th: a home of their own\n5th: children, romance\n6th: nothing, they win\n7th: marriage, then it lasts\n8th: answers, long life\n9th: faith\n10th: the top, then they stay\n11th: big gains after 35\n12th: real rest",
+     "Mars in each house, and how they fight:\n1st: first, loudest\n2nd: with words\n3rd: by text, at length\n4th: at home\n5th: to win\n6th: and always win\n7th: with the partner\n8th: silently, for years\n9th: about beliefs\n10th: at work\n11th: for friends\n12th: in their head",
+     "Moon in each house, and what they need to feel safe:\n1st: to be understood\n2nd: money in the bank\n3rd: someone to talk to\n4th: home, and mum\n5th: someone to adore\n6th: a routine\n7th: a partner nearby\n8th: the whole truth\n9th: faith, or a journey\n10th: to be respected\n11th: friends\n12th: time alone",
+     "Jupiter in each house, and where luck finds them:\n1st: in themselves\n2nd: money and family\n3rd: their own effort\n4th: home and land\n5th: children, ideas\n6th: beating rivals\n7th: a good partner\n8th: other people's money\n9th: teachers, travel\n10th: career\n11th: gains, friends\n12th: abroad, spirit",
+     "Sun in each house, and where they need to be seen:\n1st: everywhere\n2nd: in what they own\n3rd: in what they say\n4th: at home\n5th: on stage\n6th: at work, fixing\n7th: next to a partner\n8th: rarely, by choice\n9th: as the teacher\n10th: at the top\n11th: in the group\n12th: not at all",
+     "Mercury in each house, and how they talk:\n1st: non-stop\n2nd: about money\n3rd: in long texts\n4th: about family\n5th: in jokes\n6th: in lists\n7th: with the partner\n8th: in secrets\n9th: in big ideas\n10th: like a boss\n11th: in group chats\n12th: to themselves"
+    ]
+   },
+   "a planet through every sign": {
+    "what": "One graha (or Rahu) through all 12 sidereal signs, one short line each on one theme.",
+    "marks": [
+     4,
+     4
+    ],
+    "liked": [
+     "Venus in each sign, and how they show love:\nAries: chases first\nTaurus: feeds them\nGemini: endless texts\nCancer: takes care\nLeo: big gestures\nVirgo: fixes problems\nLibra: sweet words\nScorpio: total loyalty\nSagittarius: adventures\nCapricorn: plans a future\nAquarius: space and honesty\nPisces: gives everything",
+     "Saturn in each sign, and the lesson it teaches:\nAries: patience\nTaurus: letting go of things\nGemini: focus\nCancer: self-care\nLeo: humility\nVirgo: enough is enough\nLibra: fairness, done right\nScorpio: trust\nSagittarius: real beliefs\nCapricorn: discipline\nAquarius: service\nPisces: boundaries",
+     "Rahu in each sign, and its obsession:\nAries: winning\nTaurus: money\nGemini: information\nCancer: home\nLeo: fame\nVirgo: perfection\nLibra: the right partner\nScorpio: secrets\nSagittarius: truth\nCapricorn: status\nAquarius: the future\nPisces: escape",
+     "Venus in each sign, and what they notice first:\nAries: the way they talk\nTaurus: the scent\nGemini: the hands\nCancer: the tired eyes\nLeo: the hair\nVirgo: a chipped nail\nLibra: the jewelry\nScorpio: the gaze\nSagittarius: the accent\nCapricorn: the watch\nAquarius: the odd accessory\nPisces: the expression",
+     "Ketu in each sign, and what stopped mattering:\nAries: races nobody watched\nTaurus: nice things for show\nGemini: the last word\nCancer: being the responsible one\nLeo: applause from strangers\nVirgo: correcting other people\nLibra: keeping everyone comfortable\nScorpio: the revenge planned at nineteen\nSagittarius: converting anyone\nCapricorn: the corner office\nAquarius: fitting in anywhere\nPisces: holding on at all",
+     "Mars in each sign, and what makes them snap:\nAries: being interrupted\nTaurus: the third change of plan\nGemini: being talked over\nCancer: a joke about their family\nLeo: credit given to someone else\nVirgo: good enough, said out loud\nLibra: a decision made for them\nScorpio: a lie they already knew\nSagittarius: hearing 'be realistic'\nCapricorn: covering for someone, again\nAquarius: hearing 'that's how it's done'\nPisces: cruelty dressed as a joke",
+     "Sun in each sign, and how they quit:\nAries: walks out mid-shift\nTaurus: saves up first, then resigns\nGemini: announces it before deciding\nCancer: leaves a note for everyone\nLeo: makes the exit an event\nVirgo: trains the replacement first\nLibra: quits so gently nobody's hurt\nScorpio: gone between Friday and Monday\nSagittarius: sends it from the airport\nCapricorn: leaves everything documented\nAquarius: resigns by email, no drama\nPisces: cries, then feels free"
+    ]
+   },
+   "every lagna": {
+    "what": "Each of the 12 lagnas, one short line each on one theme (first impression vs the truth, the partner they're drawn to by their 7th sign, their biggest fear, how they get angry).",
+    "marks": [
+     4,
+     4
+    ],
+    "liked": [
+     "Each lagna, first impression vs the truth:\nAries: looks angry, is hungry\nTaurus: calm, holds grudges\nGemini: chatty, says nothing\nCancer: shy, runs the family\nLeo: loud, quietly kind\nVirgo: cold, is worried\nLibra: easy, decides nothing\nScorpio: scary, is soft\nSagittarius: free, is lost\nCapricorn: strict, is funny\nAquarius: distant, cares a lot\nPisces: dreamy, sees everything",
+     "Each lagna, and the partner they're drawn to (their 7th house sign):\nAries: Libra, a charmer\nTaurus: Scorpio, intense\nGemini: Sagittarius, free\nCancer: Capricorn, steady\nLeo: Aquarius, unusual\nVirgo: Pisces, a dreamer\nLibra: Aries, bold\nScorpio: Taurus, loyal\nSagittarius: Gemini, witty\nCapricorn: Cancer, caring\nAquarius: Leo, warm\nPisces: Virgo, practical",
+     "Each lagna, and the work they're made for (their 10th house sign):\nAries: Capricorn, builds\nTaurus: Aquarius, invents\nGemini: Pisces, creates\nCancer: Aries, leads\nLeo: Taurus, earns\nVirgo: Gemini, writes\nLibra: Cancer, cares\nScorpio: Leo, stars\nSagittarius: Virgo, fixes\nCapricorn: Libra, deals\nAquarius: Scorpio, digs\nPisces: Sagittarius, teaches",
+     "Each lagna, and what they're like when they're angry:\nAries: loud, then fine\nTaurus: silent for weeks\nGemini: sarcastic\nCancer: cries, remembers\nLeo: wounded pride\nVirgo: a list of mistakes\nLibra: pretends it's fine\nScorpio: never forgets\nSagittarius: walks out\nCapricorn: cold and polite\nAquarius: detaches\nPisces: disappears",
+     "Each lagna, and their biggest fear:\nAries: being ignored\nTaurus: losing security\nGemini: boredom\nCancer: being left\nLeo: being ordinary\nVirgo: getting it wrong\nLibra: conflict\nScorpio: betrayal\nSagittarius: being trapped\nCapricorn: failure\nAquarius: losing freedom\nPisces: harsh reality",
+     "Placements linked with a partner from a different background:\nRahu in the 7th: drawn to whoever feels unfamiliar\n7th lord in the 9th: the partner from another culture or city\n7th lord with Rahu: love first, explanations later\nVenus with Rahu: the type the family wouldn't guess\n9th lord in the 7th: the partner changes what they believe",
+     "Placements linked with meeting the partner through friends:\n7th lord in the 11th: the friend group is the matchmaker\nVenus in the 11th: love shows up at the party\n11th lord in the 7th: someone in the circle introduces them\nMercury with Venus: starts as friendship, stays that way\nJupiter aspecting the 7th: an elder makes the introduction",
+     "Each lagna, and what they actually want in a partner:\nAries: a challenge\nTaurus: a plan\nGemini: a debate\nCancer: a hug\nLeo: a spotlight\nVirgo: a system\nLibra: a compromise\nScorpio: a secret\nSagittarius: a passport\nCapricorn: a legacy\nAquarius: a space\nPisces: a dream",
+     "Each lagna, and the thing they can't stand in others:\nAries: a long pause\nTaurus: a changing plan\nGemini: a silent room\nCancer: a cold shoulder\nLeo: being ignored\nVirgo: a messy desk\nLibra: a loud argument\nScorpio: a fake smile\nSagittarius: a locked door\nCapricorn: a late arrival\nAquarius: a strict rule\nPisces: a harsh word"
+    ]
+   },
+   "one mahadasha by antardasha": {
+    "what": "One MD, one line per AD in the real order, on one theme.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [
+     "Saturn MD, one line per AD:\nSaturn AD: the long grind\nMercury AD: work starts paying\nKetu AD: letting go\nVenus AD: the softer years\nSun AD: clashes with bosses\nMoon AD: a heavy heart\nMars AD: short fuse, big push\nRahu AD: ambition and confusion\nJupiter AD: the reward at the end"
+    ]
+   },
+   "placements linked with one life event": {
+    "what": "Five or six placements known in Vedic texts for one life event (marrying late, settling abroad, sudden money, fame, starting a business).",
+    "marks": [
+     4,
+     4
+    ],
+    "liked": [
+     "Placements known for marrying later than friends:\nSaturn in the 7th\nSaturn aspecting the 7th or its lord\n7th lord in the 12th\nVenus with Saturn\nKetu in the 7th",
+     "Placements linked with settling abroad:\nRahu in the 12th\n4th lord in the 12th\nMoon in the 12th\na strong 9th and 12th house together\n12th lord in the lagna",
+     "Placements linked with marrying a friend:\n7th lord in the 11th\n11th lord in the 7th\nVenus in the 11th\nJupiter in the 11th\nMoon in the 11th",
+     "Placements linked with wealth that comes later in life:\nSaturn in the 11th\nSaturn in the 2nd\n2nd lord with the 11th lord\nJupiter aspecting the 11th\na strong 10th lord",
+     "Placements linked with fame:\nSun in the 10th\nRahu in the 10th\n10th lord in the lagna\nMoon and Jupiter together\na strong 5th lord",
+     "Placements linked with sudden money:\nRahu in the 11th\n8th lord in the 11th\nJupiter in the 8th\n5th lord with the 11th lord",
+     "Placements linked with leaving a job to start a business:\n10th lord in the 7th\nMars in the 10th\nRahu in the 3rd or 10th\na strong Mercury\n7th lord in the 10th",
+     "Placements linked with profit from foreign trade:\n12th lord in the 11th\n7th lord in the 12th\nMercury in the 12th\nRahu in the 7th\n11th lord in the 12th",
+     "Placements linked with a partner from another country:\n7th lord in the 12th\n12th lord in the 7th\nVenus in the 12th\nRahu in the 7th\nVenus with Rahu\n7th lord with Rahu",
+     "Placements linked with switching careers completely:\n10th lord in the 8th\nRahu in the 10th\nKetu in the 10th\n10th lord with Rahu or Ketu\n10th lord in the 12th",
+     "Placements linked with living with in-laws:\n4th lord in the 7th\n7th lord in the 4th\nSaturn in the 4th\nMoon with the 7th lord\n4th lord with Rahu"
+    ]
+   }
+  },
+  "taste": [
+   "Vedic only: sidereal signs, moon sign and lagna, the 12 houses, the nine grahas, nakshatras, MD and AD, sade sati. Never Uranus, Neptune, Pluto, Lilith, Chiron or Western aspects.",
+   "Every post covers something for every reader, so each person finds their own line: all 12 houses, all 12 signs or lagnas, or a full MD by AD.",
+   "Each entry is a plain, specific thing a person does or wants, a few words long, never a trait word or a definition.",
+   "Kept by the owner: every planet-through-the-houses, lagna and placements-that list. Rejected: one-liners and jokes, MD lists for Jupiter and Rahu, anything that promises an event or frightens."
+  ],
+  "rejected": [
+   {
+    "text": "if one comment from your mother can undo a perfectly good day",
+    "why": "the owner did not like any Stellr post so far"
+   },
+   {
+    "text": "where your venus is says what actually makes you feel wanted",
+    "why": "the owner did not like any Stellr post so far"
+   },
+   {
+    "text": "Venus in the 6th isn't choosing the wrong people, it's choosing the same person: whoever turns up with more to fix than the last one did.",
+    "why": "12-17 owner: too long and explained, not funny",
+    "reason": "too long and explained, not funny"
+   },
+   {
+    "text": "Jupiter through the 7th can fill the fridge with other people's save-the-dates without producing a proposal, because a partnership season is not the same as marriage timing.",
+    "why": "12-17 owner: too long and explained, not funny",
+    "reason": "too long and explained, not funny"
+   },
+   {
+    "text": "Each moon sign at 2am:\nAries: arguing with the ceiling\nTaurus: snack, then sleep\nGemini: 14 tabs open\nCancer: rereading old chats\nLeo: rehearsing a speech\nVirgo: replaying one sentence\nLibra: typing, deleting\nScorpio: checking who viewed it\nSagittarius: booking a trip\nCapricorn: still working\nAquarius: a new theory\nPisces: crying at a song",
+    "why": "12-17 owner: not picked: the owner wants the full Vedic sets (a planet in each house, every lagna, every AD of one MD)",
+    "reason": "the owner wants the full Vedic sets (a planet in each house, every lagna, every AD of one MD)"
+   },
+   {
+    "text": "The nine mahadashas, one line each:\nKetu: losing interest in old dreams\nVenus: life gets softer\nSun: proving yourself\nMoon: feelings run the show\nMars: fights and fast moves\nRahu: wanting more of everything\nJupiter: growth and good teachers\nSaturn: slow work that lasts\nMercury: deals, plans, learning",
+    "why": "12-17 owner: not picked: the owner wants the full Vedic sets (a planet in each house, every lagna, every AD of one MD)",
+    "reason": "the owner wants the full Vedic sets (a planet in each house, every lagna, every AD of one MD)"
+   },
+   {
+    "text": "Sade sati isn't seven and a half years of bad luck. It's Saturn checking which parts of life were built properly.",
+    "why": "12-17 owner: not picked: the owner wants the full Vedic sets (a planet in each house, every lagna, every AD of one MD)",
+    "reason": "the owner wants the full Vedic sets (a planet in each house, every lagna, every AD of one MD)"
+   },
+   {
+    "text": "Jupiter MD, one line per AD:\nJupiter AD: growth, good teachers\nSaturn AD: duty arrives\nMercury AD: study and deals\nKetu AD: a spiritual pull\nVenus AD: comfort, love\nSun AD: recognition\nMoon AD: peace at home\nMars AD: energy, property\nRahu AD: big ambition, mixed results",
+    "why": "12-17 owner: not picked"
+   },
+   {
+    "text": "Rahu MD, one line per AD:\nRahu AD: wanting everything at once\nJupiter AD: a mentor appears\nSaturn AD: hard work, slow pay\nMercury AD: clever deals\nKetu AD: sudden detachment\nVenus AD: luxury and romance\nSun AD: clashes with authority\nMoon AD: restless mind\nMars AD: risk and courage",
+    "why": "12-17 owner: not picked"
+   },
+   {
+    "text": "Moon in each house, and where the mind goes at 3am:\n1st: every word said out loud today\n2nd: the EMI, the raise not asked for\n3rd: the message sent, the reply it got\n4th: the thing their mother said in 2016\n5th: the one who left, scene by scene\n6th: tomorrow's to-do list, twice\n7th: whether it's going anywhere\n8th: every way it could go wrong\n9th: if any of it means anything\n10th: the work mistake from 2019\n11th: who from school is doing better\n12th: everything at once, sleep at 5",
+    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
+    "reason": "too written, too long, no sharp turn"
+   },
+   {
+    "text": "Jupiter in each house, and what they overdo:\n1st: saying yes to everything\n2nd: the bill at every dinner\n3rd: advice, asked for or not\n4th: the guest list, every Diwali\n5th: hope for someone they just met\n6th: other people's problems\n7th: the partner's potential\n8th: the research rabbit hole\n9th: gurus, one after another\n10th: the five-year plan\n11th: every plan the group makes\n12th: the long sleep, the bigger dream",
+    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
+    "reason": "too written, too long, no sharp turn"
+   },
+   {
+    "text": "Moon in each sign, after we need to talk:\nAries: shoes on, ready to talk now\nTaurus: dinner gets made before the reply\nGemini: the whole chat gets checked for clues\nCancer: their sister hears it first\nLeo: they dress well for it\nVirgo: a list of their own mistakes\nLibra: Sunday suddenly looks better\nScorpio: the last message, read twice\nSagittarius: a train gets booked\nCapricorn: the workday gets finished first\nAquarius: one meme, then offline\nPisces: asleep with the phone nearby",
+    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
+    "reason": "too written, too long, no sharp turn"
+   },
+   {
+    "text": "Moon in each sign, and what they do the minute they're hurt:\nAries: blows up, over it by dinner\nTaurus: eats, then naps it off\nGemini: texts three people at once\nCancer: cries behind a closed door\nLeo: waits to be noticed first\nVirgo: starts a list instead\nLibra: turns it into a joke\nScorpio: says nothing, remembers everything\nSagittarius: books a trip that night\nCapricorn: opens the laptop\nAquarius: disappears for two days\nPisces: replays it with a playlist on",
+    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
+    "reason": "too written, too long, no sharp turn"
+   },
+   {
+    "text": "Mars in each sign, and how they go after someone they want:\nAries: asks on day one\nTaurus: shows up until it's normal\nGemini: flirts in three chats at once\nCancer: feeds them first\nLeo: wins the room, then them\nVirgo: memorizes their coffee order\nLibra: engineers the group hangout\nScorpio: studies them for a month\nSagittarius: invites them on the trip\nCapricorn: runs it like a five-year plan\nAquarius: opens with a meme\nPisces: pulls their chart before date one",
+    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
+    "reason": "too written, too long, no sharp turn"
+   },
+   {
+    "text": "Ketu in each sign, and the skill they never had to learn:\nAries: says the hard thing first\nTaurus: cooks without a recipe\nGemini: picks up languages in weeks\nCancer: reads the mood before a word\nLeo: takes the stage cold\nVirgo: finds the typo every time\nLibra: ends fights between friends\nScorpio: knows who's lying\nSagittarius: explains anything simply\nCapricorn: runs things from day one\nAquarius: fixes what has no manual\nPisces: wakes up already knowing",
+    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
+    "reason": "too written, too long, no sharp turn"
+   },
+   {
+    "text": "Placements linked with love marriage:\n5th lord in the 7th\n7th lord in the 5th\n5th lord with the 7th lord\n5th and 7th lords aspecting each other\nVenus with Mars\nVenus with Rahu",
+    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
+    "reason": "too written, too long, no sharp turn"
+   },
+   {
+    "text": "Placements linked with a home in their own name:\n4th lord in the 4th\n4th lord with Mars\nMars aspecting the 4th or its lord\n4th lord in the 11th\n11th lord in the 4th\nVenus in the 4th",
+    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
+    "reason": "too written, too long, no sharp turn"
+   },
+   {
+    "text": "Venus in each house, and what they mistake for commitment:\n1st: a compliment on their photo\n2nd: dinner paid for\n3rd: good morning texts\n4th: a key to the house\n5th: being claimed at the party\n6th: their laundry done\n7th: exclusivity by date three\n8th: the phone password\n9th: a flight booked together\n10th: a plus-one at the work dinner\n11th: a shared five-year plan\n12th: a 3am reply, then silence",
+    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
+    "reason": "too written, too long, no sharp turn"
+   },
+   {
+    "text": "Saturn in each house, and what takes three drafts:\n1st: the first no\n2nd: the raise request\n3rd: the first text\n4th: the message about moving out\n5th: the crush confession\n6th: the sick-day message\n7th: where this is going\n8th: the debt confession\n9th: disagreeing with the guru\n10th: the resignation email\n11th: the birthday invitation\n12th: the cancellation with no excuse",
+    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
+    "reason": "too written, too long, no sharp turn"
+   },
+   {
+    "text": "Jupiter in each house, and where they say yes too fast:\n1st: one more advice call\n2nd: lending the deposit\n3rd: writing the whole plan\n4th: one more relative staying\n5th: forever on date two\n6th: covering Sunday's shift\n7th: a joint lease by month two\n8th: merging the accounts\n9th: another course before finishing this one\n10th: a bigger title, same pay\n11th: planning the group trip\n12th: a retreat costing a month's rent",
+    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
+    "reason": "too written, too long, no sharp turn"
+   },
+   {
+    "text": "Mercury in each house, and the search history:\n1st: their own name\n2nd: the salary they should be on\n3rd: better ways to say sorry\n4th: house prices back home\n5th: the crush's moon sign\n6th: one symptom, worst case first\n7th: the partner's ex\n8th: what last night's dream meant\n9th: whether the course is worth it\n10th: their boss's age\n11th: the friend's new startup\n12th: how to disappear for a month",
+    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
+    "reason": "too written, too long, no sharp turn"
+   },
+   {
+    "text": "Mercury in each sign, the text they rewrite:\nAries: sorry, without the sharp bit\nTaurus: asking for a straight answer\nGemini: the joke that said too much\nCancer: no worries, after hours of worry\nLeo: putting their name back on it\nVirgo: one comma in the notice email\nLibra: either is fine, when it isn't\nScorpio: asking without giving a clue\nSagittarius: the truth, softened twice\nCapricorn: leave request, loan-form formal\nAquarius: the point nobody asked for\nPisces: draft three, still maybe",
+    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
+    "reason": "too written, too long, no sharp turn"
+   },
+   {
+    "text": "Jupiter in each sign, the help given unasked:\nAries: a plan before the answer\nTaurus: the sturdier one, already bought\nGemini: five links after one question\nCancer: dinner after everyone said they ate\nLeo: introducing them to the room\nVirgo: resume fixes at midnight\nLibra: mediating somebody else's breakup\nScorpio: secrecy nobody requested\nSagittarius: the meaning of the delay\nCapricorn: a partner's five-year plan\nAquarius: a new system for one delay\nPisces: the bill paid, called nothing",
+    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
+    "reason": "too written, too long, no sharp turn"
+   },
+   {
+    "text": "Mercury in each sign, and what the mind does at 3am:\nAries: replays the argument and wins\nTaurus: checks the bank balance again\nGemini: opens five tabs in the head\nCancer: rewinds one sentence from 2019\nLeo: rehearses the entrance\nVirgo: fixes yesterday's email\nLibra: rewrites the text, doesn't send\nScorpio: Googles a name they shouldn't\nSagittarius: solves the meaning of life\nCapricorn: redoes the ten-year plan\nAquarius: designs an app, never builds it\nPisces: gives the day a new ending",
+    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
+    "reason": "too written, too long, no sharp turn"
+   },
+   {
+    "text": "Jupiter in each sign, and advice they give unasked:\nAries: says start now, goes first\nTaurus: says wait, buys anyway\nGemini: three links, no summary\nCancer: feeds you first, talks later\nLeo: turns it into their own story\nVirgo: fixes your list, then answers\nLibra: gives three options, picks none\nScorpio: says what it means, quietly\nSagittarius: books the ticket mid-talk\nCapricorn: hands you a five-year plan\nAquarius: shares what nobody read\nPisces: says it's fine, changes subject",
+    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
+    "reason": "too written, too long, no sharp turn"
+   },
+   {
+    "text": "Each lagna, and their crush move (5th):\nAries: Leo, tells their best story\nTaurus: Virgo, fixes their phone\nGemini: Libra, lets them pick the film\nCancer: Scorpio, asks about childhood\nLeo: Sagittarius, plans a day trip\nVirgo: Capricorn, checks their CV\nLibra: Aquarius, adds more guests\nScorpio: Pisces, sends a song at 1:13am\nSagittarius: Aries, suggests a detour\nCapricorn: Taurus, brings their coffee\nAquarius: Gemini, sends odd links\nPisces: Cancer, checks they got home",
+    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
+    "reason": "too written, too long, no sharp turn"
+   },
+   {
+    "text": "Each lagna, and what they do when work stalls:\nAries: takes on another deadline\nTaurus: arrives earlier, changes nothing\nGemini: starts a course at midnight\nCancer: takes the office tension home\nLeo: presents the same work louder\nVirgo: renames every file again\nLibra: asks for one more opinion\nScorpio: stops discussing the project\nSagittarius: browses jobs abroad\nCapricorn: gives it one more year\nAquarius: drafts a resignation letter\nPisces: waits to feel like starting",
+    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
+    "reason": "too written, too long, no sharp turn"
+   },
+   {
+    "text": "Placements linked with government or administrative work:\nSun in the 10th\nSun with the 10th lord\nSun aspecting the 10th or its lord\nSun in the 6th\nSun in the 11th\n10th lord in the 6th",
+    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
+    "reason": "too written, too long, no sharp turn"
+   },
+   {
+    "text": "Placements linked with more than one source of income:\nMercury in the 2nd\nMercury in the 11th\n2nd lord with Mercury\n11th lord with Mercury\n2nd lord with the 11th lord\n2nd or 11th lord in a dual sign",
+    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
+    "reason": "too written, too long, no sharp turn"
+   },
+   {
+    "text": "Placements linked with buying a home before friends do:\nMars in the 4th: already measuring the walls on the first viewing\nVenus in the 4th: picks the house for how the light comes in\n4th lord in the 11th: every bonus turns into a down payment\n4th lord in the lagna: the house tour is the whole personality\nJupiter aspecting the 4th: finds the house before it's even listed\nMoon in the 4th: buys down the street from the parents",
+    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
+    "reason": "too written, too long, no sharp turn"
+   },
+   {
+    "text": "Friends post baby photos, then school forms, and the chart is still being checked. Placements in the chart linked with a child arriving later than planned:\n/ 5th lord in the 8th or 12th\n/ 5th lord with Rahu or Ketu\n/ Rahu in the 5th\n/ Saturn in the 5th, or aspecting it\n/ Jupiter in the 8th\n/ Moon in the 5th with Saturn",
+    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
+    "reason": "too written, too long, no sharp turn"
+   },
+   {
+    "text": "Mars in each sign, the work they take on:\nAries: Friday's launch\nTaurus: the budget nobody will reopen\nGemini: a handover with no notes\nCancer: a teammate's school-run cover\nLeo: presenting to a silent room\nVirgo: the file everyone avoided\nLibra: the client nobody calls anymore\nScorpio: the problem nobody will name\nSagittarius: the trip before the plan exists\nCapricorn: the deadline with no owner\nAquarius: testing the tool before asking\nPisces: the midnight edit nobody sees",
+    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
+    "reason": "too written, too long, no sharp turn"
+   },
+   {
+    "text": "Moon in each sign, and how they end the day:\nAries: angry text sent at 11:47pm\nTaurus: eats on the couch again\nGemini: group chat on till 2am\nCancer: calls home, checks they ate\nLeo: asks who noticed, wants it again\nVirgo: rewrites tomorrow's list twice\nLibra: rereads the text, sends nothing\nScorpio: door locked, phone checked\nSagittarius: books next month at midnight\nCapricorn: deck finished, crash at 1am\nAquarius: outside at 3am, no headphones\nPisces: music on, unanswered text left",
+    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
+    "reason": "too written, too long, no sharp turn"
+   },
+   {
+    "text": "Each lagna, and what they need at home (4th):\nAries: Cancer, dinner made for them\nTaurus: Leo, a tour for guests\nGemini: Virgo, labeled drawers\nCancer: Libra, no slammed doors\nLeo: Scorpio, no surprise visitors\nVirgo: Sagittarius, room for suitcases\nLibra: Capricorn, bills paid on the first\nScorpio: Aquarius, their own odd routine\nSagittarius: Pisces, somewhere to disappear\nCapricorn: Aries, their own keys\nAquarius: Taurus, the same mug daily\nPisces: Gemini, someone awake at midnight",
+    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
+    "reason": "too written, too long, no sharp turn"
+   },
+   {
+    "text": "Each lagna, and what they do after sending a risky text:\nAries: puts the phone in another room\nTaurus: starts chopping onions\nGemini: messages someone else immediately\nCancer: rereads their own message twice\nLeo: decides it was casual\nVirgo: spots a typo\nLibra: sends the screenshot to a friend\nScorpio: turns off last seen\nSagittarius: goes out without the phone\nCapricorn: opens the work laptop\nAquarius: archives the whole chat\nPisces: watches for typing bubbles",
+    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
+    "reason": "too written, too long, no sharp turn"
+   },
+   {
+    "text": "A book lands at 2am and the phone stays face down. Placements in the chart linked with a spiritual turn in the middle of life:\n/ Rahu in the 9th or 12th\n/ Ketu in the 9th\n/ Sun in the 12th\n/ Jupiter in the 12th\n/ 9th lord in the 5th or 12th\n/ 9th lord with Rahu or Ketu",
+    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
+    "reason": "too written, too long, no sharp turn"
+   },
+   {
+    "text": "Sun in each house, and where the father shows up:\n1st: in the way they walk\n2nd: in the family name\n3rd: in the advice, unasked\n4th: in the house rules\n5th: in how they raise the kids\n6th: in the hours they put in\n7th: in the partner they chose\n8th: in what goes unsaid\n9th: in the beliefs\n10th: in the job they can't quit\n11th: in the doors his name opened\n12th: in his absence",
+    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
+    "reason": "too written, too long, no sharp turn"
+   }
+  ],
+  "overused": [
+   "mercury retrograde",
+   "red flag",
+   "toxic trait",
+   "main character energy",
+   "manifest"
+  ],
+  "sets": [
+   {
+    "when": "\\bin each house\\b|\\bthrough the houses\\b|\\bin every house\\b",
+    "starts": [
+     "1st",
+     "2nd",
+     "3rd",
+     "4th",
+     "5th",
+     "6th",
+     "7th",
+     "8th",
+     "9th",
+     "10th",
+     "11th",
+     "12th"
+    ]
+   },
+   {
+    "when": "\\beach lagna\\b|\\bin each sign\\b|\\beach moon sign\\b|\\bevery moon sign\\b",
+    "starts": [
+     "Aries",
+     "Taurus",
+     "Gemini",
+     "Cancer",
+     "Leo",
+     "Virgo",
+     "Libra",
+     "Scorpio",
+     "Sagittarius",
+     "Capricorn",
+     "Aquarius",
+     "Pisces"
+    ]
+   }
+  ],
+  "concepts_turned_down": [
+   "Western astrology",
+   "one-liners and jokes"
+  ]
+ }
+}
