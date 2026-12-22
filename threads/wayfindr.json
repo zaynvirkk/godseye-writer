@@ -6,122 +6,54 @@
   "only 1%",
   "98%"
  ],
- "audience": "Curious adults aged 20 to 45, often the quick one at school or a former gifted kid: they overthink, love arguing about what being smart really means, and quietly wonder where they'd land on a real IQ test.",
+ "audience": "Curious adults aged 20 to 45 who love a good mind: the quick one at school, the former gifted kid, anyone who wonders where they'd land on a real IQ test. They stop for true stories of people who outthought everyone around them, the hidden methods and strange habits of brilliant people, and what intelligence really is: things they've never heard, read out of pure curiosity and retold the same day.",
  "criteria": [
-  "The reader sees their own mind in it: the overthinker, the former gifted kid, the one who always notices.",
-  "It settles or starts an argument about what being smart means, or makes the reader check something about their own mind.",
-  "Said straight. Never a gadget metaphor for the brain (subscriptions, energy ratings, operating systems) and never an anecdote about a stranger at a party.",
-  "A mind-bender is a true thing about everyone's own life that they have never noticed."
+  "The first words open a gap a stranger has to close: a true story, a person or a fact they've never heard, so they read on with no context at all.",
+  "Something people don't know: if a curious reader has seen it in a viral thread, a TED talk or a pop-science book, it fails.",
+  "About minds that outthink: the move, the method or the strange habit behind it. Never a roast of overthinkers or former gifted kids, never a puzzle.",
+  "True and on the record: every person, event, date and number is real and checkable, and a story is never invented or embellished."
  ],
  "musts": [
   "true (must): any fact about the brain or intelligence is on the record"
  ],
  "ideas": {
   "angles": {
-   "how clever people act": {
-    "what": "A fond roast of clever people and former gifted kids: what they do with email, at parties, in group projects, on the phone.",
-    "marks": [
-     3,
-     4
-    ],
-    "liked": [
-     "Former gifted kids can explain black holes at a party and still need three days to answer one email.",
-     "Overthinkers rehearse a two-minute phone call eleven times and still open with 'hi, sorry, quick question'.",
-     "The most annoying habit of clever people: explaining the joke right after it already landed.",
-     "Every group project had one person quietly redoing everyone's part at 1am, and it was always the gifted kid.",
-     "Overthinkers end every message with 'no worries if not' and then worry anyway.",
-     "Former gifted kids feel guilty resting, like a version of them is still doing extra credit somewhere.",
-     "Former gifted kids don't have a work ethic, they just have a panic threshold."
-    ]
-   },
-   "takes on intelligence": {
-    "what": "A sharp claim about what being smart really is, one people want to argue with.",
-    "marks": [
-     10,
-     10
-    ],
-    "liked": [
-     "Being smart is mostly being comfortable saying 'wait, that doesn't make sense'.",
-     "The kid who asked 'will this be on the test' was the only one in the room thinking strategically.",
-     "The people most certain they'd ace an IQ test are the ones who skip the instructions.",
-     "Every recall rewrites the memory a little, so your most-told story is the least reliable one you own.",
-     "The sleep-deprived brain is the only tool that gets worse and stays certain it's fine.",
-     "Smart people aren't right more often at first. They just stop being wrong faster.",
-     "Chess masters don't out-calculate you, they recognize the board the way you recognize a face.",
-     "Accurately predicting how people will behave usually just gets called cynicism.",
-     "Overthinking isn't having too many thoughts. It's running the same problem on a loop with no new information.",
-     "Asking 'what if' repeatedly is more diagnostic than any standardized intelligence metric.",
-     "Smart people aren't those who avoid errors; they're the ones who catalog each one.",
-     "Overthinking is just the brain trying to solve a feeling with logic.",
-     "Overcomplicating an easy task is usually just a restless mind inventing friction so it has something to push against."
-    ]
-   },
-   "what-if worlds": {
-    "what": "One change to how intelligence works in the world, pushed to its funny or uncomfortable result.",
-    "marks": [
-     3,
-     6
-    ],
-    "liked": [
-     "If IQ scores were printed on driving licences, dating apps would have a filter for it by Friday.",
-     "A pill that added 30 IQ points but erased every memory before age ten would still sell out in an hour.",
-     "If intelligence could be traded like money, common sense would be the first thing sold, and nobody would notice it was gone.",
-     "If sleep recorded the argument exactly as it happened, some people would choose insomnia.",
-     "If CVs had an IQ field, the highest scores would belong to people who left it blank.",
-     "If brain attention were a currency, people would hoard focus like gold and spend it on scrolling."
-    ]
-   },
-   "mind-benders": {
-    "what": "A short true line that makes something obvious suddenly strange.",
-    "marks": [
-     4,
-     4
-    ],
-    "liked": [
-     "Nobody has ever seen their own face, only reflections and photos of it.",
-     "Every word in a dictionary is defined using other words from the same dictionary.",
-     "Everyone passes the date of their own death once a year without knowing which day it is.",
-     "The brain is the only organ that ever named itself.",
-     "The brain feels pain everywhere except itself, and some of its surgeries happen with the patient mid-sentence.",
-     "Falling asleep can never be witnessed, because the only witness is the thing switching off.",
-     "When you daydream, the brain’s default mode network fires, sparking ideas before you even try.",
-     "The brain processes information with a lag, meaning you have never actually experienced the present moment."
-    ]
-   },
-   "puzzles that look easy": {
-    "what": "A hook line, then one puzzle that looks simple and that most people get wrong: a hidden rule in a sequence, a clock, a fold, a list in disguise. It must have one clean answer.",
+   "outthinking stories": {
+    "what": "A true story, cut to a line or two, of someone who outthought a system, an opponent or the experts: the move nobody else saw lands in the last words.",
     "marks": [
      0,
-     2
+     0
     ],
-    "liked": [
-     "This order isn't random, and almost nobody sees why.\nPuzzle: 8, 5, 4, 9, 1, 7, 6, 3, 2, 0. What rule puts the digits in this order?",
-     "Most people answer 24 and are wrong.\nPuzzle: How many times in one day do the hour and minute hands of a clock exactly overlap?",
-     "Nearly everyone says 10 seconds.\nPuzzle: A clock takes 5 seconds to strike 6. How long does it take to strike 12?",
-     "Looks random. It is a list every kid learns at school.\nPuzzle: 1, 4, 9, 61, 52, 63, 94. What comes next?",
-     "Sounds false. Do the doubling.\nPuzzle: A sheet of paper 0.1 mm thick, folded in half 42 times, would be thick enough to reach the Moon. True or false?",
-     "Say each line out loud and it clicks.\nPuzzle: 1, 11, 21, 1211, 111221. What comes next?",
-     "Count the right thing and it clicks.\nPuzzle: 3, 3, 5, 4, 4, 3, 5, 5, 4. What comes next?",
-     "These letters are in the sky.\nPuzzle: M, V, E, M, J, S, U. What comes next?",
-     "Look down and it clicks.\nPuzzle: Q, W, E, R, T. What comes next?",
-     "These letters come after the rain.\nPuzzle: R, O, Y, G, B, I. What comes next?",
-     "Every one of these numbers is on a wall somewhere.\nPuzzle: 31, 28, 31, 30, 31, 30. What comes next?"
-    ]
+    "liked": []
    },
-   "perspective paradox": {
-    "what": "A single, mind‑bending statement that takes a familiar fact and shows it from a hidden angle, making the obvious feel strange right at the end.",
+   "masterminds": {
+    "what": "One real brilliant person and the little-known way they actually thought or worked: the method, rule or odd habit behind what they're famous for.",
     "marks": [
-     1,
-     1
+     0,
+     0
     ],
-    "liked": [
-     "Pain never actually happens in the cut finger; your brain manufactures the sensation in the dark and projects it outward."
-    ]
+    "liked": []
+   },
+   "what nobody tells you about smart people": {
+    "what": "A true, on-the-record pattern in very intelligent people that most people have backwards: how they fail, decide, learn, rest or are treated.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": []
+   },
+   "what intelligence really is": {
+    "what": "A true, little-known finding about how intelligence or thinking actually works, that makes the reader see their own mind differently.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": []
    }
   },
   "taste": [
-   "One sentence, two at most; the turn lands at the end.",
-   "Puzzles are one angle among several, never the whole feed."
+   "One or two sentences; the reveal lands in the last words.",
+   "12-23 owner: a completely different angle. Outthinking stories, masterminds, what people don't know about smart people and intelligence: the reader stops out of curiosity and reads it with no context."
   ],
   "rejected": [
    {
@@ -460,13 +392,68 @@
    {
     "text": "The sequence 8, 5, 4, 9, 1, 7, 6, 3, 2 defeats every mathematical test because the digits are ordered alphabetically.",
     "why": "12-19: the owner rejected TQ12: not good"
+   },
+   {
+    "text": "You never decide to notice a sound; your brain decides it matters before you hear it.",
+    "reason": "12-23 owner: wants a completely different angle"
+   },
+   {
+    "text": "They said stop mid-sentence, mid-pattern, mid-thought; you still finish tasks in your head before moving on.",
+    "reason": "12-23 owner: wants a completely different angle"
+   },
+   {
+    "text": "Your brain decides what you will say before you are aware of the thought.",
+    "reason": "12-23 owner: wants a completely different angle"
+   },
+   {
+    "text": "Insisting on the technical definition of 'anxious' because vague fear has no edges.",
+    "reason": "12-23 owner: wants a completely different angle"
+   },
+   {
+    "text": "The feeling of being 'stuck' is just the brain refusing to accept an imprecise answer.",
+    "reason": "12-23 owner: wants a completely different angle"
+   },
+   {
+    "text": "See a dragon in the clouds; the sky didn't paint it your brain just refuses to accept random noise",
+    "reason": "12-23 owner: wants a completely different angle"
+   },
+   {
+    "text": "If every \"I don't know\" cost a point, silence becomes status.",
+    "reason": "12-23 owner: wants a completely different angle"
+   },
+   {
+    "text": "When the answer doesn't come instantly, the brain treats the delay as a diagnostic of stupidity.",
+    "reason": "12-23 owner: wants a completely different angle"
+   },
+   {
+    "text": "Dreams aren't stories; they are the brain's attempt to narrate the random noise it makes while cleaning.",
+    "reason": "12-23 owner: wants a completely different angle"
+   },
+   {
+    "text": "The brain spends an hour rehearsing a firm 'no' only for the mouth to say 'sure'.",
+    "reason": "12-23 owner: wants a completely different angle"
+   },
+   {
+    "text": "Every sound you hear is just the brain translating a vibration in the air.",
+    "reason": "12-23 owner: wants a completely different angle"
+   },
+   {
+    "text": "Overthinkers don't solve problems; they simulate disasters until reality feels disappointing.",
+    "reason": "12-23 owner: wants a completely different angle"
    }
   ],
   "overused": [
    "bat and ball",
    "monty hall",
    "only geniuses",
-   "99% fail"
+   "99% fail",
+   "einstein",
+   "10,000 hours",
+   "growth mindset",
+   "left brain",
+   "right brain",
+   "10% of the brain",
+   "multiple intelligences"
   ],
   "concepts_turned_down": [
    "brain quirks",
@@ -479,7 +466,21 @@
    "intelligence re-framed",
    "metric swap",
    "hidden rule puzzle",
-   "clever consequence list"
+   "clever consequence list",
+   "how clever people act",
+   "takes on intelligence",
+   "what-if worlds",
+   "mind-benders",
+   "puzzles that look easy",
+   "perspective paradox",
+   "overthinker and former-gifted-kid roasts",
+   "puzzles",
+   "the effort flinch",
+   "the pattern ghost",
+   "the precision anchor",
+   "the simulated conversation",
+   "the test memory"
   ]
- }
+ },
+ "lists": false
 }

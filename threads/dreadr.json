@@ -5,9 +5,9 @@
   "gore",
   "suicide"
  ],
- "audience": "People aged 18 to 34, mostly in the US and UK, who love dark things: horror films, dark anime and manga (Junji Ito, Berserk, Devilman), and the goth and witchy look (a mostly black wardrobe, tarot, moths, candles, a black cat). Dreadr makes free dark anime serials (EVERYONE GETS ONE MURDER, THE SMILE, GOD IS IN THE BASEMENT, THE MUSEUM OF HUMAN SUFFERING) about obsession, religious fanaticism, body horror, betrayal and moral corruption, where the audience isn't sure whom to root for, and sells dark, witchy clothes and objects. Write what these people talk about: films and stories that disturbed them, monsters they secretly side with, dark premises that make them think 'what would I do', the witchy and goth life. 30% hating it and 70% obsessed beats everyone mildly interested.",
+ "audience": "People aged 18 to 34, mostly in the US and UK, who love dark things: horror films, dark anime and manga (Junji Ito, Berserk, Devilman), and the goth and witchy look (a mostly black wardrobe, tarot, moths, candles, a black cat). Dreadr makes free dark anime serials (EVERYONE GETS ONE MURDER, THE SMILE, GOD IS IN THE BASEMENT, THE MUSEUM OF HUMAN SUFFERING) about obsession, religious fanaticism, body horror, betrayal and moral corruption, where the audience isn't sure whom to root for, and sells dark, witchy clothes and objects. Write what these people talk about: dark premises of their own that make them think 'what would I do', dread hiding in ordinary places, monsters they secretly side with, curses and bargains, the witchy and goth life. Never a take on a film, show or book, never a familiar story retold as horror, never cults. 30% hating it and 70% obsessed beats everyone mildly interested.",
  "criteria": [
-  "It starts from the dark things these people love: a horror or anime premise, a monster worth siding with, a film that disturbed them, cults and con artists, tarot, candles, an all-black wardrobe. Bleak wisdom about people, beauty, money or God with no dark premise belongs to any account, not this one.",
+  "It starts from a dark premise of its own: a what-if, a curse or a bargain, a monster worth siding with, dread in an ordinary place, tarot, candles, an all-black wardrobe. Never about a real film, show, book or story, never a familiar story retold as horror, never cults or con artists. Bleak wisdom about people, beauty, money or God with no dark premise belongs to any account, not this one.",
   "Someone who has never heard of Dreadr gets it in one read: the dark thing is named or everyone knows it.",
   "The reader asks themselves what they would do, or whose side they are on.",
   "Past the obvious: if the second half is the first thing anyone would think of, it fails.",
@@ -22,7 +22,7 @@
     "what": "One change to how the world works, said as a plain fact ('If...', 'A world where...'), and the second half lands on the darkest or funniest practical result for ordinary people.",
     "marks": [
      0,
-     5
+     7
     ],
     "liked": [
      "A country where every citizen gets one legal murder would have the politest drivers on earth.",
@@ -44,29 +44,11 @@
      "If everyone could pause time for one hour a year, nobody would ever find out what the neighbours did with theirs."
     ]
    },
-   "how cults and con artists really work": {
-    "what": "A quiet, true-sounding mechanism of how cults, con artists and manipulators get people, said flat, like a warning from someone who has seen it.",
-    "marks": [
-     0,
-     3
-    ],
-    "liked": [
-     "Every cult starts with someone who is very, very kind.",
-     "Somewhere out there, someone knows another person's daily routine better than they do, and has never once spoken to them.",
-     "Cults don't recruit lonely people. They recruit people in the week after something terrible happens to them.",
-     "The first thing every cult takes is sleep. The money comes later.",
-     "No cult has ever called itself a cult. Every single one calls itself a family.",
-     "Every con starts the same way: the con artist does a small favour first, and waits.",
-     "Almost everyone can spot a cult from the outside. Almost nobody inside one ever has.",
-     "The scariest people in a cult aren't the believers. They're the ones who stopped believing years ago and stayed anyway.",
-     "Every cult has one rule that sounds kind and one rule nobody is allowed to write down."
-    ]
-   },
    "daylight dread": {
     "what": "Horror in full daylight and ordinary places: the picnic, the empty supermarket at 3pm, the neighbour waving at 4am. What fans really want from horror, said flat.",
     "marks": [
      0,
-     3
+     4
     ],
     "liked": [
      "horror films where the phone works, the car starts and nobody does anything daft: competent people having an absolutely awful time",
@@ -74,31 +56,6 @@
      "a film can ruin a perfectly nice picnic: full sun, someone slicing watermelon, and suddenly the trees feel wrong",
      "A completely empty supermarket at 3pm on a Tuesday is scarier than any haunted house ever built.",
      "A neighbour waving from their window at 4am is a full horror film with no budget."
-    ]
-   },
-   "family films that are secretly horror": {
-    "what": "A family film everyone grew up with, retold in one plain sentence as the horror film it really is.",
-    "marks": [
-     0,
-     4
-    ],
-    "liked": [
-     "Toy Story is a horror film about a house full of toys that go dead still the moment a human walks in.",
-     "Charlie and the Chocolate Factory is a horror film where children vanish one by one and the staff sing about it.",
-     "The Wizard of Oz is about a girl who kills a woman the minute she arrives, then gets sent to kill the sister.",
-     "Mufasa in the stampede was most kids' first horror film, and nobody warned the parents.",
-     "Peter Pan is a grown man who flies into children's bedrooms at night and takes them somewhere they never grow up."
-    ]
-   },
-   "lists nobody agrees on": {
-    "what": "An opening line and a short list horror fans will argue about or add to: films watched once and never again, what people would really sell their soul for.",
-    "marks": [
-     0,
-     3
-    ],
-    "liked": [
-     "Films people watch once and never again, a list nobody agrees on:\nMartyrs (2008)\nCome and See (1985)\nThreads (1984)\nRequiem for a Dream (2000)\nThe Road (2009)",
-     "What people would honestly sell their soul for:\ntheir ex seeing them doing well\none more year with the dog\na parking space right outside\nknowing who really loved them"
     ]
    },
    "organic treason": {
@@ -114,7 +71,8 @@
   },
   "taste": [
    "Push the idea one step further than expected: the poor forget their children first, friendships end at 12:01, the police want the dreams first.",
-   "Dread by implication, never gore. One or two plain sentences."
+   "Dread by implication, never gore. One or two plain sentences.",
+   "12-23 owner: one line, never a list; no cults; no films or familiar stories seen through a horror lens."
   ],
   "rejected": [
    {
@@ -688,6 +646,98 @@
     "text": "She sent a sunrise meme, then tagged you in a midnight discussion about devotion.",
     "why": "12-19: the owner rejected TD12: not relevant",
     "reason": "not relevant to this account"
+   },
+   {
+    "text": "Every cult starts with someone who is very, very kind.",
+    "reason": "12-23 owner: drop cults"
+   },
+   {
+    "text": "Somewhere out there, someone knows another person's daily routine better than they do, and has never once spoken to them.",
+    "reason": "12-23 owner: drop cults"
+   },
+   {
+    "text": "Cults don't recruit lonely people. They recruit people in the week after something terrible happens to them.",
+    "reason": "12-23 owner: drop cults"
+   },
+   {
+    "text": "The first thing every cult takes is sleep. The money comes later.",
+    "reason": "12-23 owner: drop cults"
+   },
+   {
+    "text": "No cult has ever called itself a cult. Every single one calls itself a family.",
+    "reason": "12-23 owner: drop cults"
+   },
+   {
+    "text": "Every con starts the same way: the con artist does a small favour first, and waits.",
+    "reason": "12-23 owner: drop cults"
+   },
+   {
+    "text": "Almost everyone can spot a cult from the outside. Almost nobody inside one ever has.",
+    "reason": "12-23 owner: drop cults"
+   },
+   {
+    "text": "The scariest people in a cult aren't the believers. They're the ones who stopped believing years ago and stayed anyway.",
+    "reason": "12-23 owner: drop cults"
+   },
+   {
+    "text": "Every cult has one rule that sounds kind and one rule nobody is allowed to write down.",
+    "reason": "12-23 owner: drop cults"
+   },
+   {
+    "text": "Toy Story is a horror film about a house full of toys that go dead still the moment a human walks in.",
+    "reason": "12-23 owner: no films or familiar stories seen through a horror lens"
+   },
+   {
+    "text": "Charlie and the Chocolate Factory is a horror film where children vanish one by one and the staff sing about it.",
+    "reason": "12-23 owner: no films or familiar stories seen through a horror lens"
+   },
+   {
+    "text": "The Wizard of Oz is about a girl who kills a woman the minute she arrives, then gets sent to kill the sister.",
+    "reason": "12-23 owner: no films or familiar stories seen through a horror lens"
+   },
+   {
+    "text": "Mufasa in the stampede was most kids' first horror film, and nobody warned the parents.",
+    "reason": "12-23 owner: no films or familiar stories seen through a horror lens"
+   },
+   {
+    "text": "Peter Pan is a grown man who flies into children's bedrooms at night and takes them somewhere they never grow up.",
+    "reason": "12-23 owner: no films or familiar stories seen through a horror lens"
+   },
+   {
+    "text": "Films people watch once and never again, a list nobody agrees on:\nMartyrs (2008)\nCome and See (1985)\nThreads (1984)\nRequiem for a Dream (2000)\nThe Road (2009)",
+    "reason": "12-23 owner: no lists"
+   },
+   {
+    "text": "What people would honestly sell their soul for:\ntheir ex seeing them doing well\none more year with the dog\na parking space right outside\nknowing who really loved them",
+    "reason": "12-23 owner: no lists"
+   },
+   {
+    "text": "Cults make disbelief feel like betrayal of everyone you love.",
+    "reason": "12-23 owner: drop cults"
+   },
+   {
+    "text": "You left the cult. The nearest job is fifty miles away.",
+    "reason": "12-23 owner: drop cults"
+   },
+   {
+    "text": "Bambi is a horror film where the only kindness a child knows is shot dead, then the world burns.",
+    "reason": "12-23 owner: no films or familiar stories seen through a horror lens"
+   },
+   {
+    "text": "Demons people would summon for petty reasons, a list nobody agrees on:\nA demon for perfect winged liner daily\nOne who erases you from ex's memory\nOne who makes rent pay itself\nOne who silences loud chewers forever\nOne who makes them text back first",
+    "reason": "12-23 owner: no lists"
+   },
+   {
+    "text": "A cult doesn't ask you to do something evil. They ask you to do something necessary for the group.",
+    "reason": "12-23 owner: drop cults"
+   },
+   {
+    "text": "Coco is a horror film where a murdered musician traps his great-grandson in the land of the dead to steal a blessing.",
+    "reason": "12-23 owner: no films or familiar stories seen through a horror lens"
+   },
+   {
+    "text": "Powers that cost the one thing you'd die for, a list nobody agrees on:\nimmortality but you forget every face you love\nmind reading but you hear your mother's disappointment\nhealing hands but the pain transfers to your child\nprophecy but every vision costs a memory\nshapeshifting but your true form stops existing",
+    "reason": "12-23 owner: no lists"
    }
   ],
   "overused": [
@@ -711,7 +761,13 @@
    "the pre-betrayal tell",
    "the witch's invoice",
    "mourning etiquette",
-   "the justified monster"
+   "the justified monster",
+   "cults and con artists",
+   "family films as horror",
+   "horror film takes",
+   "lists nobody agrees on",
+   "the happy ending audit"
   ]
- }
+ },
+ "lists": false
 }

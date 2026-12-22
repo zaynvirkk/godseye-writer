@@ -20,8 +20,8 @@
    "blunt truths with a turn": {
     "what": "A short truth lifters repeat to each other, with a turn in the second half that makes it land (a bad session still counts, the perfect one that never happened doesn't).",
     "marks": [
-     7,
-     9
+     9,
+     15
     ],
     "liked": [
      "Nobody at the gym is judging the beginner. They're all too busy judging themselves in the mirror.",
@@ -39,14 +39,16 @@
      "Soreness is proof the muscles remembered you showed up.",
      "The weight doesn't actually get lighter. The fear of it just gets smaller.",
      "The sets that feel like a waste of time are the ones that make the PR possible.",
-     "Skipping a warm‑up feels like saving time, until the first rep reminds you why it exists."
+     "Skipping a warm‑up feels like saving time, until the first rep reminds you why it exists.",
+     "Feeling strong is a mood. Moving the weight is a fact.",
+     "The heaviest set is the one you spent too long thinking about."
     ]
    },
    "gym moments everyone has had": {
     "what": "A small, exact moment every regular has lived, said plainly, the funny part in the detail.",
     "marks": [
-     2,
-     9
+     3,
+     10
     ],
     "liked": [
      "walking the dumbbells back to the rack after a heavy set is the real final boss of push day",
@@ -57,7 +59,8 @@
      "Every lifter has one song that has been carrying their PRs for five years.",
      "Every lifter has one exercise they quietly skip and hope nobody notices.",
      "adjusting the bench height for three minutes only to realize it was correct the first time",
-     "hunting for the matching dumbbell only to find it in the squat rack"
+     "hunting for the matching dumbbell only to find it in the squat rack",
+     "Grabbing the wrong dumbbells and doing the set because reracking feels like quitting"
     ]
    }
   },
@@ -357,6 +360,42 @@
    {
     "text": "Dust settles on plates like confetti, yet the only celebration is the hand that never slipped.",
     "why": "12-19: the owner rejected TR12: not good"
+   },
+   {
+    "text": "The most productive set is the one that felt like a mistake.",
+    "reason": "12-23 owner: Intriguing, but it never says what 'felt like a mistake' means. R5 makes the same point."
+   },
+   {
+    "text": "You finally accept the sad song. The set moves better than the ones you skipped for.",
+    "reason": "12-23 owner: Lost: 'accept the sad song' and the set that 'moves better' don't connect for a stranger."
+   },
+   {
+    "text": "The weight didn't get heavier. The rent just got more expensive.",
+    "reason": "12-23 owner: Lost: the rent turn has no logic a reader can follow."
+   },
+   {
+    "text": "The workout you hated is usually the one that changed you most.",
+    "reason": "12-23 owner: Same point as R1, and the gym-poster version of it."
+   },
+   {
+    "text": "Hit the PR you both chased. The only witness was the mirror you used to hate.",
+    "reason": "12-23 owner: A real gym-friend moment, but 'the mirror you used to hate' muddles it. End on the empty spot beside you."
+   },
+   {
+    "text": "Walking down the stairs after leg day proves the program worked better than the log does.",
+    "reason": "12-23 owner: True and relatable, but 'better than the log does' weakens it, and R12 says the log is the only reality."
+   },
+   {
+    "text": "Training is the boring sessions. Testing is the one you post.",
+    "reason": "12-23 owner: would not post it"
+   },
+   {
+    "text": "Owner learns your name. You realize you never told him.",
+    "reason": "12-23 owner: Reads as creepy rather than gym. A stranger doesn't know what happened."
+   },
+   {
+    "text": "The strongest person is a benchmark. The log is the only reality.",
+    "reason": "12-23 owner: Muddled: 'the strongest person is a benchmark' says nothing a reader can picture."
    }
   ],
   "overused": [
@@ -382,7 +421,13 @@
    "chalk-dust confetti",
    "locker-mirror time-travel",
    "plate-clink forecast",
-   "water-bottle rest-marker"
+   "water-bottle rest-marker",
+   "the gym friend drift",
+   "the new guy recognition",
+   "the phantom plateau",
+   "the playlist shuffle",
+   "the sore stairs"
   ]
- }
+ },
+ "lists": true
 }

@@ -6,6 +6,7 @@
  ],
  "audience": "Adults in the US, UK, Canada and Australia who have decided to speak Spanish: the ones who studied for years and still freeze when it's their turn, people moving abroad, people whose partner's family speaks Spanish, anyone who wants the fastest route. They are done with apps and want to actually talk.",
  "criteria": [
+  "A stranger who has never studied Spanish gets it at once: the first words say it is about speaking Spanish, and nothing needs a learner's words (subjunctive, conjugation, tenses, immersion, input, drills, streaks, levels), a coined term or a situation the reader wasn't told.",
   "It makes someone who freezes, or speaks no Spanish at all, want to try saying something today.",
   "About the feeling and the moment of speaking, in English. It teaches no phrase, word or grammar rule.",
   "A scene any learner can picture: the phone call, the follow-up question, the joke that lands. Never a tip for a shop, a bill or a repair.",
@@ -20,7 +21,7 @@
     "what": "A short, confident truth about how people really get to speak a language, a different point every time, with a turn at the end.",
     "marks": [
      1,
-     8
+     13
     ],
     "liked": [
      "Six hours a day for three months beats one lesson a week for ten years, and it isn't close.",
@@ -41,7 +42,7 @@
     "what": "The exact moment Spanish stops being a lesson: a phone call, a follow-up question, a taxi, the teacher's mother, the coffee that arrives.",
     "marks": [
      1,
-     7
+     11
     ],
     "liked": [
      "A 900-day Spanish streak and one phone call to a dentist in Madrid are two very different levels.",
@@ -59,7 +60,7 @@
     "what": "The gap between the Spanish courses teach and what a learner actually meets: the phrasebook line nobody needs, the place that speaks another language, the country that speaks it fastest, and where Spanish is spoken more than anyone thinks.",
     "marks": [
      0,
-     6
+     10
     ],
     "liked": [
      "Spanish courses teach '¿dónde está la biblioteca?' like the library is the first stop after landing in Madrid.",
@@ -72,7 +73,7 @@
     "what": "A bold comparison between a few minutes of real speaking and a long stretch of studying, said flatly, so learners argue about it. Plainly an opinion: never a score, a study or a measurement.",
     "marks": [
      1,
-     1
+     4
     ],
     "liked": [
      "Five minutes of role‑play with a native equals three months of textbook study."
@@ -81,7 +82,8 @@
   },
   "taste": [
    "Short and confident, a little funny; it makes the reader want to try speaking.",
-   "Each line makes its own point; a line that repeats one already posted is caught in code, so judge only whether the owner would like it."
+   "Each line makes its own point; a line that repeats one already posted is caught in code, so judge only whether the owner would like it.",
+   "12-23 owner: most people reading have no context; none of the trial posts felt right."
   ],
   "rejected": [
    {
@@ -604,6 +606,102 @@
    {
     "text": "At the local bike repair shop, “¿Qué cadena está fallando?” instantly gets a Spanish conversation rolling.",
     "why": "12-19: the owner rejected TF12: not good"
+   },
+   {
+    "text": "Building the perfect sentence in your head is just a polite way of staying silent.",
+    "reason": "12-23 owner: none feel right; a stranger with no context doesn't get it"
+   },
+   {
+    "text": "A child’s blunt ‘los libros, no las libros’ (the books, not the books) silences the inner critic.",
+    "reason": "12-23 owner: none feel right; a stranger with no context doesn't get it"
+   },
+   {
+    "text": "Surviving ten minutes of fast-paced party small talk beats six months of conjugation tables.",
+    "reason": "12-23 owner: none feel right; a stranger with no context doesn't get it"
+   },
+   {
+    "text": "Desperation is the only teacher that actually works. A ninety-day deadline beats a ten-year hobby every single time.",
+    "reason": "12-23 owner: none feel right; a stranger with no context doesn't get it"
+   },
+   {
+    "text": "Learning the subjunctive for a year only to find out natives ignore it half the time.",
+    "reason": "12-23 owner: none feel right; a stranger with no context doesn't get it"
+   },
+   {
+    "text": "The most satisfying silence is when your partner stops translating because you finally asked '¿qué dijo?' (what did he say?).",
+    "reason": "12-23 owner: none feel right; a stranger with no context doesn't get it"
+   },
+   {
+    "text": "The hardest part of Spanish isn't the verbs; it's the native speaker who doesn't stop to breathe.",
+    "reason": "12-23 owner: none feel right; a stranger with no context doesn't get it"
+   },
+   {
+    "text": "Barber asks \"¿degradado o tijera?\" \"¿línea?\" You want a fade. The vocabulary of haircuts lives in no app.",
+    "reason": "12-23 owner: none feel right; a stranger with no context doesn't get it"
+   },
+   {
+    "text": "Confidence isn't the result of fluency. Fluency is the result of being okay with not having it.",
+    "reason": "12-23 owner: none feel right; a stranger with no context doesn't get it"
+   },
+   {
+    "text": "Thumbs hovering over the call button is the most stressful part of learning Spanish. The conversation is usually easier.",
+    "reason": "12-23 owner: none feel right; a stranger with no context doesn't get it"
+   },
+   {
+    "text": "Ten minutes arguing with a taxi driver equals six months of app lessons.",
+    "reason": "12-23 owner: none feel right; a stranger with no context doesn't get it"
+   },
+   {
+    "text": "You give the taxi address, driver replies '¿a dónde?' (where to) and your mind goes blank.",
+    "reason": "12-23 owner: none feel right; a stranger with no context doesn't get it"
+   },
+   {
+    "text": "The first time you successfully interrupt a Spanish conversation is better than any certificate.",
+    "reason": "12-23 owner: none feel right; a stranger with no context doesn't get it"
+   },
+   {
+    "text": "The accent tax collects on rhythm, not grammar. Your drills bought silence.",
+    "reason": "12-23 owner: none feel right; a stranger with no context doesn't get it"
+   },
+   {
+    "text": "One night of brave mistakes beats a year of polite silence.",
+    "reason": "12-23 owner: none feel right; a stranger with no context doesn't get it"
+   },
+   {
+    "text": "Student: \"I'm not ready to speak.\" Immigrant: breaks tooth day three, explains it to a dentist in broken Spanish, learns \"molar\" before lunch.",
+    "reason": "12-23 owner: none feel right; a stranger with no context doesn't get it"
+   },
+   {
+    "text": "Two minutes ordering a café con leche in a busy Madrid bar beats a month of flashcards.",
+    "reason": "12-23 owner: none feel right; a stranger with no context doesn't get it"
+   },
+   {
+    "text": "Months on subjunctive. The taxi driver skips it entirely.",
+    "reason": "12-23 owner: none feel right; a stranger with no context doesn't get it"
+   },
+   {
+    "text": "Understanding a piece of gossip in a crowded bar is a higher level than any certificate.",
+    "reason": "12-23 owner: none feel right; a stranger with no context doesn't get it"
+   },
+   {
+    "text": "A messy conversation is just a successful one that sounds ugly.",
+    "reason": "12-23 owner: none feel right; a stranger with no context doesn't get it"
+   },
+   {
+    "text": "The gap between understanding a sentence and finding the courage to reply is where the panic lives.",
+    "reason": "12-23 owner: none feel right; a stranger with no context doesn't get it"
+   },
+   {
+    "text": "The moment a native switches to English to save you is the loudest silence in the room.",
+    "reason": "12-23 owner: none feel right; a stranger with no context doesn't get it"
+   },
+   {
+    "text": "Your brain knows the word. Your mouth just doesn't have the permit to say it.",
+    "reason": "12-23 owner: none feel right; a stranger with no context doesn't get it"
+   },
+   {
+    "text": "Three beers and you're fluent. Coffee next morning and you've forgotten everything.",
+    "reason": "12-23 owner: none feel right; a stranger with no context doesn't get it"
    }
   ],
   "overused": [
@@ -624,7 +722,16 @@
    "textbook vs. street contrast",
    "conversation reflex checklist",
    "unexpected spanish hotspot",
-   "real-time feedback moment"
+   "real-time feedback moment",
+   "the accent tax",
+   "the first call flinch",
+   "the five-minute immigrant",
+   "the plumber test",
+   "the second question trap",
+   "the silent translator",
+   "the three-month diplomat",
+   "the toddler tutor"
   ]
- }
+ },
+ "lists": false
 }

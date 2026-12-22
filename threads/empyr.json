@@ -1,51 +1,147 @@
 {
-  "banned": ["empyr", "hustle", "grindset", "sigma", "alpha male", "passive income", "millionaire mindset", "side hustle", "financial freedom"],
-  "audience": "Anyone at any level, from a first job to buying a company, who wants to be the sharpest one in the room: the one who reads the negotiation, the deal, the boss and the market three moves ahead, and who loves seeing how the real power players actually think.",
-  "criteria": [
-    "The reader feels a step sharper for reading it, and could use it at work this week or retell it at dinner.",
-    "It shows the move behind the move: what the person who is three moves ahead sees that everyone else misses.",
-    "Cool and certain, like the sharpest person in the room talking. Never a motivational poster, a hustle slogan, or a promise of getting rich.",
-    "True to how business really works: a real company, deal or person named only when what is said about them is on the record."
-  ],
-  "musts": [
-    "true (must): any company, deal, person or figure named is on the record and checkable",
-    "never advice to lie to, cheat or pressure someone"
-  ],
-  "ideas": {
-    "angles": {
-      "the move behind the move": {
-        "what": "A short, true line about what the sharp one does in a negotiation, a meeting, a deal or a pay talk: the move most people never think of.",
-        "marks": [0, 0],
-        "liked": []
-      },
-      "how empires were really built": {
-        "what": "One real, checkable business story cut to a line or two: the overlooked move behind a famous company, deal or fortune.",
-        "marks": [0, 0],
-        "liked": []
-      },
-      "what the room is really saying": {
-        "what": "Reading people at work: what a phrase, a pause, a first offer, a meeting invite or a short email really means.",
-        "marks": [0, 0],
-        "liked": []
-      },
-      "takes on money and power": {
-        "what": "A sharp claim about money, leverage, pricing or power that people want to argue with.",
-        "marks": [0, 0],
-        "liked": []
-      },
-      "two people, one situation": {
-        "what": "The same moment at work handled two ways: what most people do, then what the one three moves ahead does. The second half can't be guessed from the first.",
-        "marks": [0, 0],
-        "liked": []
-      }
-    },
-    "taste": [
-      "One sentence, two at most; the turn lands at the end.",
-      "For anyone at any level; never only for founders, freelancers or shop owners.",
-      "Evokes the sharp operator from fiction without ever naming a character or a show."
+ "banned": [
+  "empyr",
+  "hustle",
+  "grindset",
+  "sigma",
+  "alpha male",
+  "passive income",
+  "millionaire mindset",
+  "side hustle",
+  "financial freedom"
+ ],
+ "audience": "Anyone at any level, from a first job to buying a company, who wants to think like the few operators who are ten moves ahead: the dealmaker who reads a term sheet and knows who really gets paid, the investor who sees the structure behind a famous fortune, the negotiator who has won before the meeting starts. They follow for what they can't get anywhere else: the mechanics of money, deals, ownership and power that most people, and most professionals, never learn.",
+ "criteria": [
+  "Something most people, even most people in business, have never heard. If a smart reader could have guessed it, or has seen it in a business book, a viral thread or office-politics advice, it fails.",
+  "Ten moves ahead: the structure under the deal, the clause or number that decides who really wins, the second and third move behind the obvious first one.",
+  "The reader feels they just saw how the game is really played and follows for more. Cool and certain, like a dealmaker talking off the record; never a motivational poster, a hustle slogan or a promise of getting rich.",
+  "Plain words a first-jobber can follow: the one term it needs is explained in the line.",
+  "True to how business really works: a real company, deal or person named only when what is said about them is on the record."
+ ],
+ "musts": [
+  "true (must): any company, deal, person or figure named is on the record and checkable",
+  "never advice to lie to, cheat or pressure someone"
+ ],
+ "ideas": {
+  "angles": {
+   "the clause that decides": {
+    "what": "One term, clause or structure in a deal (a liquidation preference, an earn-out, a ratchet, a personal guarantee, a waterfall, a most-favoured-nation clause) and who it quietly makes rich or poor, in plain words.",
+    "marks": [
+     0,
+     0
     ],
-    "rejected": [],
-    "overused": ["work smarter not harder", "your network is your net worth", "cash is king", "rich dad", "48 laws", "the rich get richer", "pay yourself first"],
-    "concepts_turned_down": []
-  }
+    "liked": []
+   },
+   "what the number hides": {
+    "what": "A number everyone quotes (a valuation, a fund's return, revenue, a raise, a discount, an ownership share) and what it hides, which the sharp operator reads instead.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": []
+   },
+   "the move ten steps ahead": {
+    "what": "A move that looks wrong or pointless today and wins several steps later: taking the lower price for better terms, buying the boring asset, owning the channel, giving away what leads to what pays.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": []
+   },
+   "how fortunes were really built": {
+    "what": "A real, checkable fortune, company or deal through the little-known structure that made it, never the part everyone already knows.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": []
+   }
+  },
+  "taste": [
+   "One sentence, two at most; the turn lands at the end.",
+   "For anyone at any level; never only for founders, freelancers or shop owners.",
+   "Evokes the sharp operator from fiction without ever naming a character or a show.",
+   "12-23 owner: never basic. A mastermind's view, ten moves ahead, that the reader can only find on this account."
+  ],
+  "rejected": [
+   {
+    "text": "They keep talking because you stopped first.",
+    "reason": "12-23 owner: far too basic; most people already know it"
+   },
+   {
+    "text": "They offered thirty percent under. She drank water. Let the silence stretch. They raised it themselves before she spoke.",
+    "reason": "12-23 owner: far too basic; most people already know it"
+   },
+   {
+    "text": "Railroads paid Standard Oil a rebate on every barrel competitors shipped",
+    "reason": "12-23 owner: far too basic; most people already know it"
+   },
+   {
+    "text": "Rockefeller didn't win by finding more oil, but by owning the pipes it traveled through.",
+    "reason": "12-23 owner: far too basic; most people already know it"
+   },
+   {
+    "text": "\"Quick sync\" invite, no agenda, your boss optional.",
+    "reason": "12-23 owner: far too basic; most people already know it"
+   },
+   {
+    "text": "\"We're looking for a culture fit\" usually means you're a threat to the existing hierarchy.",
+    "reason": "12-23 owner: far too basic; most people already know it"
+   },
+   {
+    "text": "The person who needs the deal least writes the terms everyone else signs.",
+    "reason": "12-23 owner: far too basic; most people already know it"
+   },
+   {
+    "text": "Your review was written before you walked in; the meeting is just theater.",
+    "reason": "12-23 owner: far too basic; most people already know it"
+   },
+   {
+    "text": "Most congratulate. The sharp one studies what they traded for the title.",
+    "reason": "12-23 owner: far too basic; most people already know it"
+   },
+   {
+    "text": "Client threatens to leave. You don't discount. You ask what they lose by staying.",
+    "reason": "12-23 owner: far too basic; most people already know it"
+   },
+   {
+    "text": "The deadline they gave you isn't the one they have.",
+    "reason": "12-23 owner: far too basic; most people already know it"
+   },
+   {
+    "text": "The budget was approved before the pitch deck opened.",
+    "reason": "12-23 owner: far too basic; most people already know it"
+   }
+  ],
+  "overused": [
+   "work smarter not harder",
+   "your network is your net worth",
+   "cash is king",
+   "rich dad",
+   "48 laws",
+   "the rich get richer",
+   "pay yourself first",
+   "culture fit",
+   "speaks first",
+   "quick sync",
+   "owning the pipes"
+  ],
+  "concepts_turned_down": [
+   "the move behind the move",
+   "what the room is really saying",
+   "takes on money and power",
+   "two people, one situation",
+   "reading the room at work",
+   "office politics",
+   "silence in a negotiation",
+   "meeting and review politics",
+   "divergent reflex",
+   "the archive entry",
+   "the leverage axiom",
+   "the pre-meeting",
+   "the silent counter",
+   "translation layer"
+  ]
+ },
+ "lists": false
 }
