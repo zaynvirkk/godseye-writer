@@ -12,7 +12,10 @@ GodsEye's posts in it: angles passing PROVEN got 11 of their next 16 posts liked
 3. Taste: every kept and rejected line of the owner is embedded (Cloudflare Workers AI embedding, cached) and a ridge model learns
    which side a line falls on. A draft is kept when it scores at least what three in four of the owner's kept lines do.
 4. Punch-up: the best writer rewrites the drafts just under the bar, and they are scored again.
-5. Book: make.threads writes and books only in angles that pass PROVEN, in turn. trial.ideas shows the SHOWN best
+5. Edit: one writer reads the finalists and cuts a false claim and a second post making the same point; a worn turn of
+   phrase appears once a batch (12-22: a trial showed three posts on one idea, a wrong fact about Spanish and a list
+   with no list; embeddings could not tell a reworded idea from a new one).
+6. Book: make.threads writes and books only in angles that pass PROVEN, in turn. trial.ideas shows the SHOWN best
    drafts from every angle, kept or not; each mark of the owner's trains the taste model and the angle's record."""
 from __future__ import annotations
 
@@ -48,7 +51,7 @@ CACHE = Path.home() / ".cache" / "godseye" / "embeddings.json"
 RIDGE = 1.0
 PER_CALL = 8  # drafts a writer returns for one angle
 PUNCH = 8  # drafts just under the bar that the first writer to answer rewrites
-SHOWN = 12  # drafts a trial shows the owner: half from the owner's angles, half from concepts new this run
+SHOWN = 12  # drafts a trial shows the owner: the owner's angles, and new concepts where they outscore them (lineup)
 NEW_CONCEPTS = 6  # concepts a trial invents beyond the owner's angles (12-19: "come up with more concepts instead of repeating the same kind")
 CONCEPT_WRITERS = 2  # writers drafting each new concept
 PROVEN = 0.5  # an angle books live posts while (liked + 1) / (shown + 2) of the owner's marks on GodsEye's own posts in it is at least this
@@ -68,6 +71,12 @@ STOP = set("a an and the of to in on at is it its it's that this for with as or 
 # A figure or study cited as proof is one the writer made up (12-19: "measured by identical CEFR test scores").
 CITED = re.compile(r"\b(?:stud(?:y|ies)|research(?:ers)?|scientists|surveys?|statistics|data) (?:show|sa[yi]|find|found|prove|suggest|confirm)\w*|\b(?:test scores|according to|clinically|proven to|measured by)\b"
                    r"|\d\s?(?:%|percent|per cent) of (?:all |the )?(?:people|adults|men|women|users|learners|lifters|students|couples|brains?)\b", re.I)
+# A line that promises a list (12-22: "The universe builds itself in this order." came with none).
+PROMISES = re.compile(r":\s*$|\bin (?:this|that|the following) order\b|\bas follows\b|\bthe following\b", re.I)
+# Turns of phrase the writers lean on: each may appear once a batch. The owner keeps an occasional contrast ("kids aren't
+# better at languages, they're just not embarrassed"), never three in twelve.
+TICS = {"not X, it's Y": re.compile(r"\b(?:isn't|is not|aren't|are not|wasn't|doesn't|don't)\b[^.;:!?\n]{0,60}[.;,]\s*(?:it's|it is|they're|they are|that's|it was)\b", re.I),
+        "a polite way of": re.compile(r"\bpolite way\b", re.I)}
 # Words a concept's name may share with another's without being the same concept.
 COMMON = set("people everyone moment real horror spanish gym list fact joke line thing post".split())
 
@@ -355,6 +364,8 @@ def problems(kit: dict, card: dict, avoid: list[str]) -> list[str]:
     if not isinstance(card.get("list", []), list):
         return ["list is not a list"]
     said, out = text(card), []
+    if not entries(card) and PROMISES.search(card["observation"]):
+        out.append("promises a list but has none")
     n, cap = len(card["observation"].split()), longest(kit, card["angle"])
     if n > cap:  # the free writers padded with scenes (12-18, "At 8:15 in a Buenos Aires bakery..."); the owner keeps short lines
         out.append(f"too long: {n} words, the most here is {cap}")
@@ -509,18 +520,86 @@ def proven(angle: dict) -> bool:
     return (won + 1) / (shown + 2) >= PROVEN
 
 
-def best(cards: list[dict], n: int, verdicts=("kept",)) -> list[dict]:
-    """The n best-scored drafts with one of `verdicts`, taking the angles in turn so a batch never leans on one."""
+def tics(card: dict) -> set[str]:
+    return {k for k, r in TICS.items() if r.search(text(card))}
+
+
+def best(cards: list[dict], n: int, verdicts=("kept",), used: set[str] = frozenset()) -> list[dict]:
+    """The n best-scored drafts with one of `verdicts`, taking the angles in turn so a batch never leans on one, and each
+    turn of phrase in TICS once (`used`: the ones the batch has already)."""
     by: dict[str, list[dict]] = {}
     for c in sorted(cards, key=lambda c: -c.get("score", -99)):
         if c["verdict"] in verdicts and ("score" in c or c["verdict"] == "unjudged"):
             by.setdefault(c["angle"], []).append(c)
     out: list[dict] = []
+    used = set(used)
     while len(out) < n and any(by.values()):
         for a in list(by):
+            while by[a] and tics(by[a][0]) & used:
+                by[a].pop(0)
             if by[a] and len(out) < n:
-                out.append(by[a].pop(0))
+                out.append(c := by[a].pop(0))
+                used |= tics(c)
     return out
+
+
+def lineup(cards: list[dict], n: int, verdicts: tuple[str, ...]) -> list[dict]:
+    """What a trial shows: the best drafts from the owner's angles, and new concepts' drafts only where they score above
+    the weakest of those (12-22: concepts the writers invented, needing Berserk or Devilman to make sense, filled half the
+    slots while scoring lowest). Before the owner has a taste model nothing is scored, so new concepts take half."""
+    known = best([c for c in cards if not c.get("new")], n, verdicts)
+    fresh = best([c for c in cards if c.get("new")], n // 2, verdicts, set().union(*map(tics, known)))
+    if any("score" in c for c in known):
+        taken = []
+        for f in fresh:
+            weakest = min(known, key=lambda c: c["score"], default=None)
+            if weakest is None or f["score"] <= weakest["score"]:
+                break
+            known.remove(weakest)
+            taken.append(f)
+        fresh = taken
+    else:
+        known = known[:n - len(fresh)]
+    return [c for pair in zip_longest(known, fresh) for c in pair if c]
+
+
+def edit_prompt(cards: list[dict]) -> str:
+    posts = "\n".join(f"{i}. {one(text(c))}" for i, c in enumerate(cards, 1))
+    return f"""You fact-check and edit a Threads account before it posts. These are its next posts, numbered, best first:
+
+{posts}
+
+For each post decide one thing:
+- "false": it states something a well-informed reader knows is untrue, or states a guess about a real person's or company's motive as fact. Jokes, what-ifs and plain opinions are not false.
+- "same": it makes the same point as an earlier post in this list, even in other words. Name that post.
+- "ok": neither.
+Return only a JSON array with one object per post, in order:
+{{"n": the post's number, "check": "ok" or "false" or "same", "same_as": the earlier post's number, or 0, "why": "one short sentence; empty when ok"}}"""
+
+
+def edit(ask, writers: list[str], cards: list[dict], log=print) -> None:
+    """One writer reads the finalists, best first, and cuts a false claim and a later post making an earlier one's point.
+    An answer that leaves a post out is no answer: the next writer reads them all (fail closed)."""
+    if not cards:
+        return
+
+    def parse(answer: str) -> dict[int, dict]:
+        got = {int(c["n"]): c for c in drafts_in(answer, "check") if str(c.get("n", "")).isdigit()}
+        if set(got) != set(range(1, len(cards) + 1)) or any(c["check"] not in ("ok", "false", "same") for c in got.values()):
+            raise ValueError("the edit did not read every post")
+        return got
+
+    w, got = first(ask, writers, edit_prompt(cards), parse, log, "editor")
+    for i, c in enumerate(cards, 1):
+        e = got[i]
+        if e["check"] == "false":
+            why = f"edit, false: {e.get('why') or 'a claim is untrue'}"
+        elif e["check"] == "same" and str(e.get("same_as", "")).isdigit() and 1 <= int(e["same_as"]) < i:
+            why = f"edit, same point as: {one(text(cards[int(e['same_as']) - 1]))[:80]}"
+        else:
+            continue
+        c.pop("score", None)
+        c.update({"verdict": "cut", "checks": [*c.get("checks", []), why], "editor": w})
 
 
 def models() -> list[str]:
@@ -538,6 +617,7 @@ def make_threads(client, job: dict, log=print) -> dict:
     def run(ask) -> dict:
         got = ideas(kit, [str(a) for a in brief["avoid"]], ask, WRITERS, seed=int(time.time()),
                     lately=[*brief.get("asks", []), *brief.get("notes", [])], log=log, only=list(angles))
+        edit(ask, WRITERS, best(got["ideas"], 2 * int(brief["count"])), log)
         posts = [{"id": c["id"], "text": text(c), "pattern": c["angle"], "writer": c["writer"], "score": c["score"]}
                  for c in best(got["ideas"], int(brief["count"]))]
         holds = [{"id": str(c.get("id")), "why": [*c.get("checks", []), *c.get("why", [])][:3] or [f"scored {c.get('score')} under the owner's bar"],
@@ -554,10 +634,12 @@ def make_ideas(client, job: dict, log=print) -> dict:
 
     def run(ask) -> dict:
         got = ideas(kit, [str(a) for a in p.get("avoid", [])], ask, WRITERS, seed=int(time.time()), log=log, explore=NEW_CONCEPTS)
-        # the owner marks these, and every mark trains the model: the best new concepts' drafts beside the best known
-        fresh = best([c for c in got["ideas"] if c.get("new")], SHOWN // 2, ("kept", "unjudged", "cut"))
-        known = best([c for c in got["ideas"] if not c.get("new")], SHOWN - len(fresh), ("kept", "unjudged", "cut"))
-        shown = [c["id"] for pair in zip_longest(known, fresh) for c in pair if c]
+        # the owner marks these, and every mark trains the model; the editor reads twice as many as are shown, so what it
+        # cuts is replaced by the next best
+        marked = ("kept", "unjudged", "cut")
+        edit(ask, WRITERS, best([c for c in got["ideas"] if not c.get("new")], 2 * SHOWN, marked)
+             + best([c for c in got["ideas"] if c.get("new")], SHOWN, marked), log)
+        shown = [c["id"] for c in lineup(got["ideas"], SHOWN, marked)]
         record = [{"angle": a, "liked": x["marks"][0], "shown": x["marks"][1], "live": proven(x)} for a, x in kit["ideas"]["angles"].items()]
         return {"writers": WRITERS, **got, "record": record, "shown": shown, "kept": sum(c["verdict"] == "kept" for c in got["ideas"])}
 
