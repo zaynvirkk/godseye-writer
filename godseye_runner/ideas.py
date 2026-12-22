@@ -12,9 +12,10 @@ GodsEye's posts in it: angles passing PROVEN got 11 of their next 16 posts liked
 3. Taste: every kept and rejected line of the owner is embedded (Cloudflare Workers AI embedding, cached) and a ridge model learns
    which side a line falls on. A draft is kept when it scores at least what three in four of the owner's kept lines do.
 4. Punch-up: the best writer rewrites the drafts just under the bar, and they are scored again.
-5. Edit: one writer reads the finalists and cuts a false claim and a second post making the same point; a worn turn of
-   phrase appears once a batch (12-22: a trial showed three posts on one idea, a wrong fact about Spanish and a list
-   with no list; embeddings could not tell a reworded idea from a new one).
+5. Edit: one writer reads the finalists and cuts a false claim, a post a stranger can't follow and a second post making
+   the same point; a worn turn of phrase appears once a batch (12-22: a trial showed three posts on one idea, a wrong
+   fact about Spanish, posts that needed Berserk to make sense and a list with no list; embeddings could not tell a
+   reworded idea from a new one).
 6. Book: make.threads writes and books only in angles that pass PROVEN, in turn. trial.ideas shows the SHOWN best
    drafts from every angle, kept or not; each mark of the owner's trains the taste model and the angle's record."""
 from __future__ import annotations
@@ -65,7 +66,12 @@ QUOTED = re.compile(r"'[^']*'|\"[^\"]*\"|“[^”]*”|‘[^’]*’")  # quoted
 LETTERS = re.compile(r"\b(?:[A-Z],\s*){2,}[A-Z]\b")  # a puzzle's letter run (R, O, Y, G, B, I) is not the word I
 FIRST_PERSON = re.compile(r"\b(i|i'm|im|i've|i'd|i'll|me|my|mine|myself)\b", re.I)
 ASKS = re.compile(r"\brecommend me\b|\bis it just me\b|\bbe honest\b|\banyone else\b|\bwho else\b|\bam i the only\b|\btell me\b|\bthoughts\b", re.I)
-WORN = ["nobody talks about", "unpopular opinion", "hits different", "core memory", "rent free", "it's giving", "we need to talk about", "normalize"]
+WORN = ["nobody talks about", "unpopular opinion", "hits different", "core memory", "rent free", "it's giving", "we need to talk about", "normalize",
+        # 12-22, the humanizer and anti-ai-slop-writing skills' stock run-ups, deep-sounding sayings and AI words, none in a
+        # line the owner kept ("quietly", "journey", "unlock" and "the power of" are, so they stay)
+        "here's the thing", "let that sink in", "at its core", "the currency of", "the architecture of", "what really matters",
+        "the deeper issue", "the real win", "make no mistake", "delve", "tapestry", "a testament to", "underscore", "pivotal",
+        "game-changer", "game changer", "in today's world", "the art of", "navigate", "landscape", "resonate", "elevate"]
 STOP = set("a an and the of to in on at is it its it's that this for with as or be are was by from just like when every".split())
 
 # A figure or study cited as proof is one the writer made up (12-19: "measured by identical CEFR test scores").
@@ -95,13 +101,23 @@ TRAVELS = """- Feeling: it makes the reader laugh, wince, feel caught out, feel 
 
 # What the owner's verdicts and the skills (joke-engineering, comedy-writers-room, humanizer) agree on. The owner's own
 # kept lines set the voice: a contrast they kept ("kids aren't better at languages, they're just not embarrassed") stays.
+# 12-22, from the comedy-writing, joke-engineering, humanizer and anti-ai-slop-writing skills, against the posts graded
+# that night: a logic not randomness, never explain, works without the fandom's references (connection resilience),
+# contrasts only when both halves say something, no sayings that only sound deep. Tried and dropped the same night:
+# writing backwards, "one specific lived detail", dropping the first subjects and naming each post's surprise moved the
+# writers into scene-setting (Nemotron wrote Fluenetic scenes wholly in Spanish) and cut Fluenetic's kept drafts from
+# 19 to 5 of 32 and Redlock's from 13 to 9 on the taste model.
 CRAFT = f"""- One line of at most {MAX_WORDS} words, or an opening line and a list (each entry at most {ENTRY_WORDS} words), all inside {T.MAX} characters.
 - A plain statement, never a question or a request ("recommend me", "is it just me", "anyone else"). Never I, me or my.
-- A stranger scrolling with zero context knows the world from the first words.
+- A stranger scrolling with zero context knows the world from the first words, and gets it without knowing any show, game, book or character this audience loves.
 - As short as the owner's kept lines: the fewest words a person would actually type. No scene-setting: no times, cities, weights or names unless the turn needs them.
-- The turn lands in the last words; cut every word before it that isn't needed.
+- The turn lands in the last words, nothing after it; cut every word before it that isn't needed.
+- The turn makes sense the moment it is read: surprise with a logic, never randomness.
+- Never explain it: no lesson, moral or verdict after the turn. Trust the reader to finish it.
 - Push the idea one step further than the reader expects.
 - Never a lesson, a slogan, something basic, or a line they have seen a hundred times.
+- "Isn't X, it's Y" only when both halves tell the reader something; never knock down a view nobody holds.
+- No saying that only sounds deep: when a metaphor makes an ordinary claim sound profound, say the plain thing or drop it.
 - Typed like a person, not written like a writer: no stacked lists of three, no sayings that sound deep and say nothing, no long dashes, no hashtags, emoji or links. Never name the product, never sell, never mention AI."""
 
 
@@ -252,8 +268,8 @@ Concepts the owner already turned down:
 Lines the owner rejected, with the reason where they gave one:
 {turned_down(ideas)}
 
-Propose {2 * n} new concepts, strongest first, that this audience would stop scrolling for, each a different kind of post from every angle above and from each other: a different subject, a different mechanism for the surprise, a different feeling, a different reason to share it, or a different shape (a list, a contrast, a claim, a scene). Each starts from something named in who reads them above, never from life in general. Each must give a fresh post every day for months, never one joke. Return only a JSON array of objects:
-{{"name": "a short name", "what": "one sentence: what a post in this concept does, what it starts from in these readers' lives, the feeling it leaves and why they pass it on"}}"""
+Propose {2 * n} new concepts, strongest first, that this audience would stop scrolling for, each a different kind of post from every angle above and from each other: a different subject, a different mechanism for the surprise, a different feeling, a different reason to share it, or a different shape (a list, a contrast, a claim, a scene). Each starts from something named in who reads them above, never from life in general, and works for a stranger who knows none of the shows, games, books or characters this audience loves: never one built on a single work, franchise or character. Each must give a fresh post every day for months, never one joke. Return only a JSON array of objects:
+{{"name": "a short name", "what": "one sentence: what a post in this concept does, what it starts from in these readers' lives, where the surprise comes from, the feeling it leaves and why they pass it on"}}"""
 
 
 def first(ask, order: list[str], prompt: str, parse, log=print, what: str = "writer") -> tuple[str, list]:
@@ -572,9 +588,10 @@ def edit_prompt(cards: list[dict]) -> str:
 For each post decide one thing:
 - "false": it states something a well-informed reader knows is untrue, or states a guess about a real person's or company's motive as fact. Jokes, what-ifs and plain opinions are not false.
 - "same": it makes the same point as an earlier post in this list, even in other words. Name that post.
-- "ok": neither.
+- "lost": a stranger with no context can't follow it: it only makes sense to fans of one show, game, book or character, or its turn makes no sense once read.
+- "ok": none of these.
 Return only a JSON array with one object per post, in order:
-{{"n": the post's number, "check": "ok" or "false" or "same", "same_as": the earlier post's number, or 0, "why": "one short sentence; empty when ok"}}"""
+{{"n": the post's number, "check": "ok" or "false" or "same" or "lost", "same_as": the earlier post's number, or 0, "why": "one short sentence; empty when ok"}}"""
 
 
 def edit(ask, writers: list[str], cards: list[dict], log=print) -> None:
@@ -585,7 +602,7 @@ def edit(ask, writers: list[str], cards: list[dict], log=print) -> None:
 
     def parse(answer: str) -> dict[int, dict]:
         got = {int(c["n"]): c for c in drafts_in(answer, "check") if str(c.get("n", "")).isdigit()}
-        if set(got) != set(range(1, len(cards) + 1)) or any(c["check"] not in ("ok", "false", "same") for c in got.values()):
+        if set(got) != set(range(1, len(cards) + 1)) or any(c["check"] not in ("ok", "false", "same", "lost") for c in got.values()):
             raise ValueError("the edit did not read every post")
         return got
 
@@ -594,6 +611,8 @@ def edit(ask, writers: list[str], cards: list[dict], log=print) -> None:
         e = got[i]
         if e["check"] == "false":
             why = f"edit, false: {e.get('why') or 'a claim is untrue'}"
+        elif e["check"] == "lost":
+            why = f"edit, lost on a stranger: {e.get('why') or 'needs context the reader lacks'}"
         elif e["check"] == "same" and str(e.get("same_as", "")).isdigit() and 1 <= int(e["same_as"]) < i:
             why = f"edit, same point as: {one(text(cards[int(e['same_as']) - 1]))[:80]}"
         else:
