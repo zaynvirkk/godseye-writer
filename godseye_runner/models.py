@@ -37,6 +37,8 @@ BUSY_ROUNDS = 4
 BUSY_WAIT_S = 20.0
 NIM_SILENCE_S = 120.0  # an NVIDIA stream that says nothing this long is queued behind everyone else: busy (12-19: calls hung 15 minutes)
 MORE_EVERY_S = 30.0
+INSTANT = ":instant"  # a NIM model named with this ending answers without thinking first (12-23: Nemotron Ultra took 92-180s
+# to think before one sentence, 8s without, and long trial calls ran past the writer's limit)
 REST_MAX_S = 300.0  # the longest a busy model rests before someone tries it again
 
 # 12-21: four trials' pitches each asked Kimi on their own and got about 3,000 answers of 429 or silence in 90 minutes;
@@ -107,7 +109,9 @@ def _nim_error(e: urllib.error.HTTPError, model: str) -> Exception:
 
 
 def _nim(key: str, model: str, prompt: str, timeout: float) -> str:
-    body = {"model": model, "messages": [{"role": "user", "content": prompt}], "temperature": 0.9, "max_tokens": 24000, "stream": True}
+    instant = model.endswith(INSTANT)
+    body = {"model": model.removesuffix(INSTANT), "messages": [{"role": "user", "content": prompt}], "temperature": 0.9, "max_tokens": 24000, "stream": True,
+            **({"chat_template_kwargs": {"enable_thinking": False}} if instant else {})}
     req = urllib.request.Request(NIM, json.dumps(body).encode(), {"authorization": f"Bearer {key}", "content-type": "application/json"})
     parts = []
     try:

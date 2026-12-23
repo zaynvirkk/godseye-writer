@@ -30,6 +30,7 @@ jobs:
           GODSEYE_URL: ${{ secrets.GODSEYE_URL }}
           RUNNER_SECRET: ${{ secrets.RUNNER_SECRET }}
           RUNNER_ID: github-actions
+          PYTHONUNBUFFERED: "1"  # the log streams, so a run that hits its limit still shows where its time went
           SENTRY_DSN: https://bb9f4b454e5d019e8fe8e826deb58123@o4511443865829376.ingest.us.sentry.io/4512602175242240
       - uses: actions/cache/save@v6
         if: always()
