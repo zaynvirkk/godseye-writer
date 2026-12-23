@@ -46,7 +46,8 @@
      "Wiles worked in total secrecy for seven years, told only his wife, published Fermat as a moderate paper.",
      "Perelman solved Poincaré in isolation, posted it free, then refused the million-dollar prize and vanished.",
      "Erdős believed God kept a 'Book' of the most elegant proofs; he spent his life hunting them.",
-     "Johnson hand-calculated the re-entry coordinates the mainframe missed; Glenn flew her numbers."
+     "Johnson hand-calculated the re-entry coordinates the mainframe missed; Glenn flew her numbers.",
+     "Mendeleev played chemical solitaire, writing elements on cards and rearranging them until the hidden pattern emerged."
     ]
    },
    "what nobody tells you about smart people": {
@@ -58,7 +59,8 @@
     "liked": [
      "High numeracy makes people better at twisting data to fit their tribe.",
      "John Glenn refused to orbit until Katherine Johnson verified the computer by hand.",
-     "Feynman cracked Los Alamos safes using default codes and numbers left in drawers; security hunted a spy, found curiosity."
+     "Feynman cracked Los Alamos safes using default codes and numbers left in drawers; security hunted a spy, found curiosity.",
+     "Fermi measured the first atomic blast by dropping paper scraps and watching them scatter."
     ]
    },
    "what intelligence really is": {
@@ -92,7 +94,8 @@
     "liked": [
      "Mendeleev left gaps in his periodic table for elements that didn't exist; then they were found.",
      "Rubin clocked stars orbiting too fast at galaxy edges; the data screamed dark matter but the field looked away for decades.",
-     "Dan Shechtman found a crystal that couldn't exist; his lab chief handed him a textbook and told him to read it."
+     "Dan Shechtman found a crystal that couldn't exist; his lab chief handed him a textbook and told him to read it.",
+     "Wiles worked on Fermat's Last Theorem in total secrecy for seven years; colleagues assumed his career had stalled."
     ]
    },
    "The Contrary Fact Hunter": {
@@ -104,7 +107,8 @@
     "liked": [
      "Prusiner chased an infectious agent with no DNA; colleagues called it heresy, the data called it prions.",
      "While others chased uranium, Curie kept the discarded impurities; the radium was in the trash.",
-     "Stanislaw Ulam discovered the Monte Carlo method while playing solitaire; he stopped calculating and started simulating."
+     "Stanislaw Ulam discovered the Monte Carlo method while playing solitaire; he stopped calculating and started simulating.",
+     "Pasteur bent the necks of his flasks to trap dust; he proved the air was full of invisible killers."
     ]
    },
    "The Cross-Domain Heist": {
@@ -114,7 +118,8 @@
      0
     ],
     "liked": [
-     "Surgeons cut fatal errors by stealing the pre-flight checklist from pilots."
+     "Surgeons cut fatal errors by stealing the pre-flight checklist from pilots.",
+     "The Shinkansen's sonic boom vanished when engineers reshaped the nose to match a kingfisher's beak; the bird solved the tunnel pressure wave."
     ]
    },
    "The Negative Constraint": {
@@ -625,6 +630,34 @@
    {
     "text": "Linus Torvalds built Linux out of sheer pride, not a plan.",
     "reason": "12-23 Claude, owner-endorsed (C): Not the record: Torvalds called it a hobby."
+   },
+   {
+    "text": "Perelman solved Poincare, declined the Fields Medal, and lives in seclusion in St. Petersburg.",
+    "reason": "12-23 Claude, owner-endorsed (B): True, but the rewrite lost the turn."
+   },
+   {
+    "text": "Blindfold chess was banned in the USSR in 1930 as a health hazard, though it can increase playing strength.",
+    "reason": "12-23 Claude, owner-endorsed (B): True and odd, but clumsy."
+   },
+   {
+    "text": "Astronomers found the first pulsar because they thought their telescope was picking up a signal from aliens.",
+    "reason": "12-23 Claude, owner-endorsed (B): Overstated: they named it LGM-1 as a joke."
+   },
+   {
+    "text": "Darwin spent eight years classifying barnacles while peers waited for his 'big theory'; the crustaceans provided the proof.",
+    "reason": "12-23 Claude, owner-endorsed (B): True, but the payoff is vague."
+   },
+   {
+    "text": "Da Vinci banned the hard line, blurring edges to capture how the eye actually sees.",
+    "reason": "12-23 Claude, owner-endorsed (B): True, but plain."
+   },
+   {
+    "text": "Le Verrier found Neptune using only math; he told an astronomer exactly where to look.",
+    "reason": "12-23 Claude, owner-endorsed (B): Neptune again, from last round."
+   },
+   {
+    "text": "Alan Turing chained his mug to the radiator so the fear of theft couldn't interrupt his logic.",
+    "reason": "12-23 Claude, owner-endorsed (B): The chained mug is true; the motive is invented."
    }
   ],
   "overused": [

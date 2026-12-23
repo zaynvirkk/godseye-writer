@@ -75,7 +75,8 @@ READS = 3  # readings the editor makes, each of the next best unread drafts, unt
 PASSAGES = 4  # their passages sharing most words with the post, handed to the proof
 EDIT_BY = 160 * 60  # seconds into a job after which the editor starts no new reading and the job ends with what passed (12-23:
 # five trials ran past the writer's 150 minutes and every post was lost)
-BAR = 12  # the owner's newest rejected lines, with their reasons, and kept lines the stranger is shown as the account's bar
+BAR = 12  # the owner's newest rejected lines, with their reasons, the stranger is shown as the account's bar
+POSTED = 30  # and the lines it already posted, so a post saying one again is cut (12-23: "the recording shows a limp", then "a spasm")
 MAX_WORDS = 28  # the posts that travel are one line or a short list
 SAME = 0.835  # a draft this close to a line the owner kept is that line reworded (12-22: on bge-small this marks as many of the owner's 554 lines as Nemotron's 0.83 did, where copies sat at 0.83-0.88)
 TURNS_WAITED = 60  # rounds a piece of work waits while its writers are only busy, at most WAIT_MAX_S apart: about an hour
@@ -689,10 +690,10 @@ def bar(kit: dict | None) -> str:
     (12-23: Nemotron read "Doubt compounds at 400% APR; the first what-if bankrupts the saint" as clear)."""
     if not kit:
         return ""
-    kept = [one(x) for a in kit["ideas"]["angles"].values() for x in a["liked"][-2:]][-BAR:]
+    kept = [one(x) for a in kit["ideas"]["angles"].values() for x in a["liked"][-3:]][-POSTED:]
     down = [(one(r["text"]), re.sub(r"^\d\d-\d\d (?:Claude, owner-endorsed \([ABC]\)|owner): ", "", r.get("reason", "")))
             for r in reversed(kit["ideas"]["rejected"]) if r.get("reason")][:BAR]
-    return ("\n\nIts owner posted lines like these:\n" + bullets(kept) + "\n\nand turned these down, for the reason given:\n"
+    return ("\n\nThis account already posted these:\n" + bullets(kept) + "\n\nand turned these down, for the reason given:\n"
             + "\n".join(f"- {t} ({why})" for t, why in down) + "\n\nHold its next posts to that bar.") if kept and down else ""
 
 
@@ -704,7 +705,7 @@ def reader_prompt(cards: list[dict], kit: dict | None = None) -> str:
 First sort the posts by the point they make: posts that make the same claim or the same joke, even in other words or about another example, share one point. A point is one claim, never a topic: two posts about the same situation that say different things are two points. Then, for each post, say in plain words what it means and decide:
 - "clear": you knew at once what it means, and it made you stop: a surprise, a laugh, a wince or dread.
 - "lost": you had to guess or read it twice: it leans on a term of art the post doesn't explain (from finance, law, deals, science or language learning: EBITDA, add-back, peg, pro-rata, subjunctive), a coined term, a word in another language, a show, game, book, person or situation you weren't told about; a metaphor you have to decode; or its parts don't add up once read (who does what, and why it follows).
-- "flat": you got it and would scroll on: a slogan or poster line, something everyone already knows, a pun, or a second half that is the first thing anyone would think of.
+- "flat": you got it and would scroll on: a slogan or poster line, something everyone already knows, a pun, a second half that is the first thing anyone would think of, or the point of a line this account already posted (below), in other words.
 Return only a JSON array with one object per point, every post in exactly one point, points in the order of their first post:
 {{"point": "the point in plain words", "posts": [{{"n": a post's number, "means": "what it means, in plain words", "check": "clear" or "lost" or "flat", "why": "one short sentence; empty when clear"}}]}}"""
 

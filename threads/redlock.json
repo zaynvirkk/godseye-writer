@@ -45,7 +45,9 @@
      "Hitting a PR feels great until you see the person next to you warming up with it.",
      "The time you spend deciding to add weight is the heaviest part of the lift.",
      "Pre-workout makes you feel invincible. The opening set reminds you that you're still weak.",
-     "Racking the weight early feels smart until you spend the drive home knowing you had more."
+     "Racking the weight early feels smart until you spend the drive home knowing you had more.",
+     "The feeling of being the strongest person in the room lasts until you change gyms.",
+     "Weighing the peanut butter. Licking the spoon. Logging the jar weight."
     ]
    },
    "gym moments everyone has had": {
@@ -91,7 +93,9 @@
      "A week of light weights makes you forget how to struggle. Then the first heavy set remembers for you.",
      "Lifting light weights in the heavy rack feels like wearing pajamas to a party.",
      "The couch feels safe until the brain starts calculating muscle mass by the hour.",
-     "Lifting light all week makes the first heavy set feel like an interrogation."
+     "Lifting light all week makes the first heavy set feel like an interrogation.",
+     "Lifting light in a crowded gym feels like you're undercover.",
+     "Leaving the gym without a pump feels like you forgot something at home."
     ]
    },
    "The Life-Leak Warmup": {
@@ -124,6 +128,16 @@
     "liked": [
      "When the pre-workout wears off mid-session, you find out how tired you actually were.",
      "The first sign of the pre-workout is the ego deciding to add weight."
+    ]
+   },
+   "The Spotter Contract": {
+    "what": "A post about the unspoken panic when a stranger asks for a spot on a weight you cannot row, forcing you to negotiate hand position and prayer instead of safety.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [
+     "Spotting a weight you can't move. Now you're just a very stressed spectator."
     ]
    }
   },
@@ -591,6 +605,34 @@
    {
     "text": "Work stress makes the warmup feel impossible. The heavy set moves because the anger is finally useful.",
     "reason": "12-23 Claude, owner-endorsed (C): Same point as R7, and a liked line reworded."
+   },
+   {
+    "text": "When the pre-workout fades mid-set, the weight suddenly remembers how heavy it is.",
+    "reason": "12-23 Claude, owner-endorsed (B): A liked line reworded."
+   },
+   {
+    "text": "Brain fog through the warmup. Body hits the working weight before you notice.",
+    "reason": "12-23 Claude, owner-endorsed (C): Muddled."
+   },
+   {
+    "text": "Waking up and smelling the gym. The sleep was better than the shower.",
+    "reason": "12-23 Claude, owner-endorsed (C): Muddled."
+   },
+   {
+    "text": "The session that changes everything looks exactly like the one you almost skipped.",
+    "reason": "12-23 Claude, owner-endorsed (B): A poster line, though a good one."
+   },
+   {
+    "text": "Felt like power. The recording shows a spasm.",
+    "reason": "12-23 Claude, owner-endorsed (C): The recording line a third time."
+   },
+   {
+    "text": "A public embarrassment makes the warmup feel heavy. The heavy set moves to delete the memory.",
+    "reason": "12-23 Claude, owner-endorsed (B): The stress-into-the-heavy-set point again."
+   },
+   {
+    "text": "A failed exam makes the warmup feel heavy. The top set moves because the grade is already gone.",
+    "reason": "12-23 Claude, owner-endorsed (C): Same point as R8."
    }
   ],
   "overused": [

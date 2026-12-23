@@ -37,7 +37,8 @@
      "Spanish only sounds fast until the ear learns where one word ends and the next begins.",
      "A single, messy sentence a day builds more confidence than a perfect paragraph studied in silence.",
      "They switch to English not because you're bad. They switch because you stopped moving.",
-     "You spend ten seconds picking the right tense and the conversation has already moved on."
+     "You spend ten seconds picking the right tense and the conversation has already moved on.",
+     "The grocery checkout is the only oral exam where the cashier grades you by how fast the line moves."
     ]
    },
    "the moment Spanish gets real": {
@@ -104,7 +105,8 @@
      0
     ],
     "liked": [
-     "The spreadsheet for moving abroad is beautiful. The first hour on the ground is a series of panicked nods."
+     "The spreadsheet for moving abroad is beautiful. The first hour on the ground is a series of panicked nods.",
+     "You feel fluent for the whole eleven hour flight. You forget everything the moment the doors open."
     ]
    },
    "The Voice Note Loop": {
@@ -134,7 +136,28 @@
      0
     ],
     "liked": [
-     "Talking to a dog in Spanish is the only time a confused look doesn't feel like a failure."
+     "Talking to a dog in Spanish is the only time a confused look doesn't feel like a failure.",
+     "The cat ignores 'ven aquí' perfectly in both languages. Consistency is fluency."
+    ]
+   },
+   "The 'No Sabo' Kid Reversal": {
+    "what": "Begins with the reader's shame of being the adult who speaks worse than a toddler, then pivots to the toddler's actual superpower: zero fear of looking stupid, landing the truth that the child isn't better at Spanish—they're just willing to be wrong louder, which the reader sends to their perfectionist partner.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [
+     "You hand the phone to your toddler. \"Habla con abuela.\" The toddler chats for twenty minutes. You studied for three years."
+    ]
+   },
+   "The 'Slow Down' Lie": {
+    "what": "Sets up the learner's gratitude when a native says 'I'll speak slower,' then reveals the brutal truth: they speak slower for three sentences then accelerate back to warp speed, leaving the reader feeling caught out by a universal betrayal they repost to warn the next newcomer.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [
+     "A native speaker slows down for two sentences, then assumes you've suddenly become fluent."
     ]
    }
   },
@@ -912,6 +935,34 @@
    {
     "text": "The first broken sentence that works feels like a superpower; the perfect one feels like homework.",
     "reason": "12-23 Claude, owner-endorsed (B): Decent, but pat."
+   },
+   {
+    "text": "Reading the voice note takes ten seconds. Replying without a twenty-second pause takes courage.",
+    "reason": "12-23 Claude, owner-endorsed (B): The voice-note theme again."
+   },
+   {
+    "text": "Two minutes at customs in Spanish does the work of six months of classroom role-plays.",
+    "reason": "12-23 Claude, owner-endorsed (C): The 'X minutes beat Y months' template again."
+   },
+   {
+    "text": "Leaving the Spanish radio on is just wallpaper until the news anchor mentions a city you recognize.",
+    "reason": "12-23 Claude, owner-endorsed (B): Real, but mild."
+   },
+   {
+    "text": "Grandma tells a story at double speed. You catch the ending. That is the exam.",
+    "reason": "12-23 Claude, owner-endorsed (B): Real, but mild."
+   },
+   {
+    "text": "Describing a cold is easy. Explaining a strange rash is the real work.",
+    "reason": "12-23 Claude, owner-endorsed (B): A half-landed joke."
+   },
+   {
+    "text": "You understand everything they say. Then they ask you a question and the world goes silent.",
+    "reason": "12-23 Claude, owner-endorsed (B): A familiar point."
+   },
+   {
+    "text": "Forgetting the English word for a second is the only real breakthrough.",
+    "reason": "12-23 Claude, owner-endorsed (B): Familiar."
    }
   ],
   "overused": [

@@ -47,7 +47,8 @@
      "If shadows could be arrested for their owner's crimes, alibis would require a cloudy day.",
      "If memories could be borrowed, the elderly would rent out their childhoods.",
      "If every goodbye took a memory, the elderly would forget how to leave.",
-     "If 3am bargains were legally binding, the courts would be full of people arguing with demons over the fine print."
+     "If 3am bargains were legally binding, the courts would be full of people arguing with demons over the fine print.",
+     "If sleep debt had a collector, they'd knock at 3am and take the dream you were just about to remember."
     ]
    },
    "daylight dread": {
@@ -70,7 +71,10 @@
      "A sunny afternoon where you realize your shadow is holding something you aren't.",
      "Window reflection shows the station burning. Outside, commuters read papers.",
      "A bright kitchen where the reflection in the toaster shows you're standing behind yourself.",
-     "Your reflection blinks one second after you do. The delay is growing."
+     "Your reflection blinks one second after you do. The delay is growing.",
+     "The toaster pops. The reflection in the chrome shows the kitchen on fire.",
+     "Full sun, but every shadow points away from the light source. The geometry is wrong.",
+     "A laundromat at 2pm where the dryers are spinning clothes for people who died years ago."
     ]
    },
    "organic treason": {
@@ -112,7 +116,8 @@
      0
     ],
     "liked": [
-     "If candle flames guttered during self-deception, the 'happiest' homes would be the darkest on the street."
+     "If candle flames guttered during self-deception, the 'happiest' homes would be the darkest on the street.",
+     "Funeral parlors would be pitch black if candles guttered every time someone said 'they're in a better place.'"
     ]
    },
    "Ancestral Timeshare": {
@@ -122,7 +127,8 @@
      0
     ],
     "liked": [
-     "Night terrors at 3am are your great-grandmother's memory of soldiers breaking down the door."
+     "Night terrors at 3am are your great-grandmother's memory of soldiers breaking down the door.",
+     "A sudden chill in a warm room is your grandmother remembering the fire going out."
     ]
    }
   },
@@ -951,6 +957,30 @@
    {
     "text": "If candle flames died during self-deception, the 'perfect' couple would spend every anniversary dinner in total darkness.",
     "reason": "12-23 Claude, owner-endorsed (B): A liked line reworded."
+   },
+   {
+    "text": "If prayers came with itemized receipts, the 'thoughts and prayers' crowd would be bankrupt by Tuesday.",
+    "reason": "12-23 Claude, owner-endorsed (B): Satire more than dread, and 'Tuesday' again."
+   },
+   {
+    "text": "Death makes everything in the house rot, except for the things you stole.",
+    "reason": "12-23 Claude, owner-endorsed (C): Muddled: why would stolen things not rot?"
+   },
+   {
+    "text": "Thrift stores are just piles of discarded Tuesdays, waiting for someone else to put on the hole in the back.",
+    "reason": "12-23 Claude, owner-endorsed (C): Muddled, and 'Tuesdays' again."
+   },
+   {
+    "text": "The skin bristles at a touch the mind spent years pretending never happened.",
+    "reason": "12-23 Claude, owner-endorsed (B): Clear, but heavy rather than dread."
+   },
+   {
+    "text": "That hesitation to trust a smile is the ancestral memory of a knife in the dark.",
+    "reason": "12-23 Claude, owner-endorsed (B): The ancestral-memory idea again."
+   },
+   {
+    "text": "If every posed photo stole the memory of how the moment actually felt, influencers would be the only ones who never existed.",
+    "reason": "12-23 Claude, owner-endorsed (C): Muddled ending."
    }
   ],
   "overused": [

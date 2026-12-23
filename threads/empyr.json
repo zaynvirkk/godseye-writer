@@ -34,7 +34,8 @@
     "liked": [
      "The anti-dilution ratchet triggers on a down round led by the same investors who hold the ratchet.",
      "The earnout defines EBITDA using buyer's post-close accounting policies, so the target they agreed to hit no longer exists.",
-     "You buy a competitor because it's cheap. The price reflects the top customer leaving on day one."
+     "You buy a competitor because it's cheap. The price reflects the top customer leaving on day one.",
+     "Platform takes 15%. Mandatory fulfillment adds 12%. Advertising 'required for visibility' adds 18%. Your margin was 20%."
     ]
    },
    "what the number hides": {
@@ -46,7 +47,8 @@
     "liked": [
      "Revenue share sounds fair until 'revenue' excludes returns, discounts, platform fees, and the vendor's own costs.",
      "Pilot succeeds. Rollout costs 3x pilot. Cash covers one. You own a working prototype you can't afford to build.",
-     "Revenue share on 'net revenue.' Platform deducts payment processing, fraud fees, chargebacks, refunds. Your share shrinks 18% before you see a dollar."
+     "Revenue share on 'net revenue.' Platform deducts payment processing, fraud fees, chargebacks, refunds. Your share shrinks 18% before you see a dollar.",
+     "Your top supplier vanishes. You activate the backup. The price is the same, but the payment terms drain your cash."
     ]
    },
    "the move ten steps ahead": {
@@ -86,7 +88,8 @@
      0
     ],
     "liked": [
-     "Treating a concession as a discount instead of a trade is how you pay for the privilege of doing the deal."
+     "Treating a concession as a discount instead of a trade is how you pay for the privilege of doing the deal.",
+     "You drop price 20% to win the deal. You raise it 20% at renewal. You are still 4% below start."
     ]
    },
    "The Incrementality Trap": {
@@ -120,6 +123,16 @@
     ],
     "liked": [
      "You give up 2% so the company can hire. The investors keep their 10%. The founder pays for the growth they promised."
+    ]
+   },
+   "The Consent Map": {
+    "what": "A post draws the hidden dependency chain—third-party IP licenses, government permits, key-customer change-of-control clauses, open-source copyleft—that lets a single counterparty veto the whole transaction or extract a toll after the LOI expires.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [
+     "You buy the user list. The privacy policy forbids transfer. The data is legally useless."
     ]
    }
   },
@@ -341,6 +354,30 @@
    {
     "text": "The model predicts a spike. The policy ignores it. The cash reserve survives the miss.",
     "reason": "12-23 Claude, owner-endorsed (C): Muddled."
+   },
+   {
+    "text": "Competitors bid your brand. You bid higher to defend. The holdout shows they convert at 2%. You're funding their market research.",
+    "reason": "12-23 Claude, owner-endorsed (C): Muddled: who funds whose research?"
+   },
+   {
+    "text": "You automate the refund bug. The bot files $2M in duplicate chargebacks before you catch it. The processor shuts you down.",
+    "reason": "12-23 Claude, owner-endorsed (C): Contrived."
+   },
+   {
+    "text": "One person creates the payee and releases the payment. You aren't scaling; you're gambling.",
+    "reason": "12-23 Claude, owner-endorsed (B): True, but abstract."
+   },
+   {
+    "text": "A major customer leaves. Revenue drops 30%, but costs only drop 5%. The margin gap eats your cash.",
+    "reason": "12-23 Claude, owner-endorsed (B): Basic operating leverage."
+   },
+   {
+    "text": "You pay for impressions on followers who would have seen the post for free. The algorithm calls it incremental.",
+    "reason": "12-23 Claude, owner-endorsed (B): True, but mild."
+   },
+   {
+    "text": "The pilot succeeds. Production needs a change advisory board that meets monthly. You didn't ask. The rollout waits six months.",
+    "reason": "12-23 Claude, owner-endorsed (B): Real, but 'change advisory board' is jargon."
    }
   ],
   "overused": [
