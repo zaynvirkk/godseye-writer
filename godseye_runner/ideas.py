@@ -585,30 +585,52 @@ def subject(kit: dict) -> set[str]:
     return words(" ".join([kit["audience"], *kit["criteria"], *a, *(x["what"] for x in a.values())]))
 
 
-def best(cards: list[dict], n: int, verdicts=("kept",), used: set[str] = frozenset(), cap: int | None = None,
-         about: set[str] | None = None, echoed: Counter | None = None) -> list[dict]:
+def names(card: dict, lower: set[str]) -> set[str]:
+    """The names in a post: capitalised words never written in lower case anywhere in the batch (Feynman, Tuesday)."""
+    return {w.lower() for w in re.findall(r"\b[A-Z][a-z][A-Za-z'-]*", text(card))} - lower
+
+
+PRONOUNS = set("you your you're yours they them their we us our he she his her".split())
+
+
+def overlap(a: dict, b: dict, about: set[str]) -> bool:
+    """Half the words of the shorter post are in the other (12-23: "The brain knows the word. The tongue is just too
+    lazy" beside "Your brain knows the Spanish word. Your tongue just hasn't met it yet")."""
+    x, y = (words(text(c)) - about - PRONOUNS for c in (a, b))
+    return bool(x and y) and len(x & y) / min(len(x), len(y)) >= 0.5
+
+
+def best(cards: list[dict], n: int, verdicts=("kept",), cap: int | None = None, about: set[str] | None = None,
+         before: list[dict] = ()) -> list[dict]:
     """The n best-scored drafts with one of `verdicts`, taking the angles in turn so a batch never leans on one, at most
-    `cap` from one angle, each turn of phrase in TICS once (`used`: the ones the batch has already) and, given the
-    account's subject words (`about`), each distinctive word in at most ECHO posts (`echoed`: the batch's so far)."""
+    `cap` from one angle, and each turn of phrase in TICS once beside what the batch has already (`before`). Given the
+    account's subject words (`about`), a batch is also one post per name, each other distinctive word in at most ECHO
+    posts, and no post sharing half its words with another (12-23: two posts each on Feynman's safes, Prusiner's prions
+    and the tongue that lags the brain passed the editor)."""
     by: dict[str, list[dict]] = {}
     for c in sorted(cards, key=lambda c: -c.get("score", -99)):
         if c["verdict"] in verdicts and ("score" in c or c["verdict"] == "unjudged"):
             by.setdefault(c["angle"], []).append(c)
     out: list[dict] = []
-    used, echoed = set(used), Counter(echoed or {})
+    lower = {w for c in [*cards, *before] for w in re.findall(r"\b[a-z][a-z'-]+", text(c))} if about is not None else set()
 
     def worn(c: dict) -> bool:
-        return bool(tics(c) & used) or (about is not None and any(echoed[w] >= ECHO for w in distinct(c, about)))
+        batch = [*before, *out]
+        if tics(c) & set().union(*map(tics, batch)):
+            return True
+        if about is None:
+            return False
+        echoed = Counter(w for x in batch for w in distinct(x, about))
+        taken = set().union(*(names(x, lower) for x in batch))
+        return (any(echoed[w] >= ECHO for w in distinct(c, about)) or bool((names(c, lower) - about) & taken)
+                or any(overlap(c, x, about) for x in batch))
 
     while len(out) < n and any(by.values()):
         for a in list(by):
             while by[a] and worn(by[a][0]):
                 by[a].pop(0)
             if by[a] and len(out) < n:
-                out.append(c := by[a].pop(0))
-                used |= tics(c)
-                if about is not None:
-                    echoed.update(distinct(c, about))
+                out.append(by[a].pop(0))
                 if cap is not None and sum(x["angle"] == a for x in out) >= cap:
                     by[a] = []
     return out
@@ -620,8 +642,7 @@ def lineup(cards: list[dict], n: int, verdicts: tuple[str, ...], about: set[str]
     slots while scoring lowest), filling first any slot the owner's angles leave empty, PER_ANGLE at most from each. Before
     the owner has a taste model nothing is scored, so new concepts take half."""
     known = best([c for c in cards if not c.get("new")], n, verdicts, cap=PER_ANGLE, about=about)
-    fresh = best([c for c in cards if c.get("new")], n // 2, verdicts, set().union(*map(tics, known)), PER_ANGLE, about,
-                 Counter(w for c in known for w in distinct(c, about or set())) if about is not None else None)
+    fresh = best([c for c in cards if c.get("new")], n // 2, verdicts, PER_ANGLE, about, known)
     if any("score" in c for c in known):
         taken = []
         for f in fresh:
