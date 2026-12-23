@@ -70,9 +70,11 @@ PROVEN = 0.5  # an angle books live posts while (liked + 1) / (shown + 2) of the
 WIKI = "https://en.wikipedia.org/w/api.php"
 AGENT = "godseye-writer/1.0 (https://github.com/zaynvirkk/godseye-writer)"
 ARTICLES = 2  # Wikipedia articles read for a post's named facts, and for each name in it when its search finds none
-READS = 4  # readings the editor makes, each of the next best unread drafts, until a batch has its posts (12-23: the lineup
+READS = 3  # readings the editor makes, each of the next best unread drafts, until a batch has its posts (12-23: the lineup
 # filled with drafts the editor never read and with drafts it cut)
 PASSAGES = 4  # their passages sharing most words with the post, handed to the proof
+EDIT_BY = 160 * 60  # seconds into a job after which the editor starts no new reading and the job ends with what passed (12-23:
+# five trials ran past the writer's 150 minutes and every post was lost)
 BAR = 12  # the owner's newest rejected lines, with their reasons, and kept lines the stranger is shown as the account's bar
 MAX_WORDS = 28  # the posts that travel are one line or a short list
 SAME = 0.835  # a draft this close to a line the owner kept is that line reworded (12-22: on bge-small this marks as many of the owner's 554 lines as Nemotron's 0.83 did, where copies sat at 0.83-0.88)
@@ -785,11 +787,11 @@ def edit(ask, writers: list[str], cards: list[dict], log=print, look=evidence, b
     b = len(before)
     everything = [*before, *cards]
     prompt = reader_prompt(everything, kit)
-    with ThreadPoolExecutor(2) as ex:
+    with ThreadPoolExecutor(3) as ex:  # the second stranger starts two models along, so the two read on different models
         facts = ex.submit(reading, ask, writers, facts_prompt(cards), len(cards), ("true", "false", "unsure"), log, "fact-checker")
         reader = ex.submit(reading, ask, writers, prompt, b + len(cards), ("clear", "lost", "flat"), log, "reader", "point")
-        (fw, f), (rw, r) = facts.result(), reader.result()
-    rw2, r2 = reading(ask, [w for w in writers if w != rw] or writers, prompt, b + len(cards), ("clear", "lost", "flat"), log, "second reader", "point")
+        second = ex.submit(reading, ask, writers[min(2, len(writers) - 1):] + writers[:min(2, len(writers) - 1)], prompt, b + len(cards), ("clear", "lost", "flat"), log, "second reader", "point")
+        (fw, f), (rw, r), (rw2, r2) = facts.result(), reader.result(), second.result()
     r = {i: r[i + b] for i in range(1, len(cards) + 1)}
     r2 = {i: r2[i + b] for i in range(1, len(cards) + 1)}
     named = [i for i in range(1, len(cards) + 1) if f[i]["check"] == "true" and str(f[i].get("look_up") or "").strip()]
@@ -847,16 +849,22 @@ def edit(ask, writers: list[str], cards: list[dict], log=print, look=evidence, b
     return out
 
 
-def vetted(ask, writers: list[str], cards: list[dict], n: int, batch, show, log=print, kit: dict | None = None, look=evidence) -> list[dict]:
+def vetted(ask, writers: list[str], cards: list[dict], n: int, batch, show, log=print, kit: dict | None = None, look=evidence,
+           until: float = float("inf")) -> list[dict]:
     """The n posts `show` picks from the drafts the editor passed. Each reading takes `batch` of the drafts it has not
-    read for the slots still empty, until n pass or READS readings are made: a post nobody read is never shown. A post
-    rewritten from Wikipedia joins the drafts once the code's checks pass it."""
-    for _ in range(READS):
+    read for the slots still empty, until n pass, READS readings are made or the clock passes `until`: a post nobody
+    read is never shown. A post rewritten from Wikipedia joins the drafts once the code's checks pass it."""
+    for k in range(READS):
+        if time.monotonic() > until:
+            log(f"editor: out of time after {k} readings")
+            break
+        t = time.monotonic()
         out = show([c for c in cards if c.get("read") == "kept"])
         todo = batch([c for c in cards if "read" not in c], n - len(out)) if len(out) < n else []
         if not todo:
             return out
         fixed = edit(ask, writers, todo, log, look, before=out, kit=kit)
+        log(f"editor: reading {k + 1} of {len(todo)} drafts took {round(time.monotonic() - t)}s")
         if kit:
             angles = {**kit["ideas"]["angles"], **{c["angle"]: {"what": "", "marks": [0, 0], "liked": []} for c in fixed if c["angle"] not in kit["ideas"]["angles"]}}
             fixed = [c for c in fixed if not problems({**kit, "ideas": {**kit["ideas"], "angles": angles}}, c, [])]
@@ -877,11 +885,14 @@ def make_threads(client, job: dict, log=print) -> dict:
         return {"posts": [], "holds": [{"id": "angles", "why": ["the owner's marks have not proved any angle yet"], "text": "", "writer": ""}], "drafts": 0}
 
     def run(ask) -> dict:
+        start = time.monotonic()
         got = ideas(kit, [str(a) for a in brief["avoid"]], ask, WRITERS, [str(x) for x in p["lessons"]], seed=int(time.time()),
                     lately=[*brief.get("asks", []), *brief.get("notes", [])], log=log, only=list(angles))
+        log(f"{p['project']}: {len(got['ideas'])} drafts in {round(time.monotonic() - start)}s")
         count, about = int(brief["count"]), subject(kit)
         posts = [{"id": c["id"], "text": text(c), "pattern": c["angle"], "writer": c["writer"], "score": c["score"]}
-                 for c in vetted(ask, EDITORS, got["ideas"], count, lambda todo, k: best(todo, 2 * k), lambda ok: best(ok, count, about=about), log, kit)]
+                 for c in vetted(ask, EDITORS, got["ideas"], count, lambda todo, k: best(todo, 2 * k), lambda ok: best(ok, count, about=about), log, kit,
+                                    until=start + EDIT_BY)]
         holds = [{"id": str(c.get("id")), "why": [*c.get("checks", []), *c.get("why", [])][:3] or [f"scored {c.get('score')} under the owner's bar"],
                   "text": text(c) if c.get("observation") else "", "writer": c["writer"]}
                  for c in got["ideas"] if c["verdict"] in ("cut", "failed")][:20]
@@ -895,8 +906,10 @@ def make_ideas(client, job: dict, log=print) -> dict:
     kit = T.load_kit(str(p["project"]))
 
     def run(ask) -> dict:
+        start = time.monotonic()
         got = ideas(kit, [str(a) for a in p.get("avoid", [])], ask, WRITERS, [str(x) for x in p["lessons"]], seed=int(time.time()), log=log,
                     explore=NEW_CONCEPTS)
+        log(f"{p['project']}: {len(got['ideas'])} drafts in {round(time.monotonic() - start)}s")
         # the owner marks these, and every mark trains the model; the editor reads twice as many of the owner's angles as
         # there are empty slots and as many new concepts, so what it cuts is replaced by the next best
         marked, about = ("kept", "unjudged", "cut"), subject(kit)
@@ -904,7 +917,8 @@ def make_ideas(client, job: dict, log=print) -> dict:
         def batch(todo: list[dict], k: int) -> list[dict]:
             return best([c for c in todo if not c.get("new")], 2 * k, marked) + best([c for c in todo if c.get("new")], k, marked)
 
-        shown = [c["id"] for c in vetted(ask, EDITORS, got["ideas"], SHOWN, batch, lambda ok: lineup(ok, SHOWN, marked, about), log, kit)]
+        shown = [c["id"] for c in vetted(ask, EDITORS, got["ideas"], SHOWN, batch, lambda ok: lineup(ok, SHOWN, marked, about), log, kit,
+                                    until=start + EDIT_BY)]
         record = [{"angle": a, "liked": x["marks"][0], "shown": x["marks"][1], "live": proven(x)} for a, x in kit["ideas"]["angles"].items()]
         return {"writers": WRITERS, **got, "record": record, "shown": shown, "kept": sum(c["verdict"] == "kept" for c in got["ideas"])}
 
