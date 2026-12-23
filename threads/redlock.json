@@ -60,7 +60,20 @@
      "Every lifter has one exercise they quietly skip and hope nobody notices.",
      "adjusting the bench height for three minutes only to realize it was correct the first time",
      "hunting for the matching dumbbell only to find it in the squat rack",
-     "Grabbing the wrong dumbbells and doing the set because reracking feels like quitting"
+     "Grabbing the wrong dumbbells and doing the set because reracking feels like quitting",
+     "Seeing your favorite machine taken and suddenly deciding the exercise was optional.",
+     "Form is perfect until someone you actually respect walks by.",
+     "Doing the whole set before realizing your grip was slightly off."
+    ]
+   },
+   "The Deload Guilt": {
+    "what": "Captures the unique paranoia of a scheduled deload week: sitting on the couch feeling lazy while the body screams 'healed,' the mind screams 'atrophy,' and the program says 'trust,' proving rest is the only lift requiring zero strength and maximum faith.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [
+     "The most stressful part of a deload is how easy the weights feel."
     ]
    }
   },
@@ -396,6 +409,38 @@
    {
     "text": "The strongest person is a benchmark. The log is the only reality.",
     "reason": "12-23 owner: Muddled: 'the strongest person is a benchmark' says nothing a reader can picture."
+   },
+   {
+    "text": "Unplanned rest day feels like failure. Recovery calls it strategy.",
+    "reason": "12-23 Claude, owner-endorsed (B): Fine, but a poster line."
+   },
+   {
+    "text": "Staring at the beginner's bad form isn't judgment. It's envy for the newbie gains.",
+    "reason": "12-23 Claude, owner-endorsed (C): The 'isn't judgment, it's envy' shape again, and envy of bad form doesn't ring true."
+   },
+   {
+    "text": "Injury teaches patience. A PR only teaches ego.",
+    "reason": "12-23 Claude, owner-endorsed (B): True, but it's a slogan."
+   },
+   {
+    "text": "Deleted the PR because the grunt sounded weak. Kept the warm-up where you smiled.",
+    "reason": "12-23 Claude, owner-endorsed (C): Lost: deleted which PR, and which warm-up?"
+   },
+   {
+    "text": "The only PR you can't fake is the weight of the gym hamper.",
+    "reason": "12-23 Claude, owner-endorsed (C): A laundry joke that doesn't land."
+   },
+   {
+    "text": "A rest day feels earned. A rest week feels like the beginning of the end.",
+    "reason": "12-23 Claude, owner-endorsed (B): True, but it's a rest-day post next to R1's."
+   },
+   {
+    "text": "Elbows flared, back rounded. Anything to keep the bench moving without the shoulder screaming.",
+    "reason": "12-23 Claude, owner-endorsed (C): Reads like advice to bench with bad form."
+   },
+   {
+    "text": "Choking down a shake you hate just to turn the tracker green.",
+    "reason": "12-23 Claude, owner-endorsed (B): Real, but 'turn the tracker green' points at an app."
    }
   ],
   "overused": [

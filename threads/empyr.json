@@ -30,7 +30,10 @@
      0,
      0
     ],
-    "liked": []
+    "liked": [
+     "The anti-dilution ratchet triggers on a down round led by the same investors who hold the ratchet.",
+     "The earnout defines EBITDA using buyer's post-close accounting policies, so the target they agreed to hit no longer exists."
+    ]
    },
    "what the number hides": {
     "what": "A number everyone quotes (a valuation, a fund's return, revenue, a raise, a discount, an ownership share) and what it hides, which the sharp operator reads instead.",
@@ -38,7 +41,9 @@
      0,
      0
     ],
-    "liked": []
+    "liked": [
+     "Revenue share sounds fair until 'revenue' excludes returns, discounts, platform fees, and the vendor's own costs."
+    ]
    },
    "the move ten steps ahead": {
     "what": "A move that looks wrong or pointless today and wins several steps later: taking the lower price for better terms, buying the boring asset, owning the channel, giving away what leads to what pays.",
@@ -46,7 +51,9 @@
      0,
      0
     ],
-    "liked": []
+    "liked": [
+     "The founder left. Their equity didn't. Without a repurchase right, the company just gained a silent partner who never shows up."
+    ]
    },
    "how fortunes were really built": {
     "what": "A real, checkable fortune, company or deal through the little-known structure that made it, never the part everyone already knows.",
@@ -55,6 +62,36 @@
      0
     ],
     "liked": []
+   },
+   "The Procurement Moat": {
+    "what": "The competitor who wins the enterprise deal isn't the one with the best demo but the one who mapped the buyer's three-layer approval matrix, pre-filled the security questionnaire, and got the MSA redlined before the champion even asked for a pilot.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [
+     "A technical whitepaper is useless if the buyer's actual fear is looking incompetent to the board."
+    ]
+   },
+   "The Obligation Ledger": {
+    "what": "The private register a sharp operator keeps of every verbal promise, email commitment, and handshake deal — dated, owned, and tracked — because the only leverage that survives a dispute is the paper trail you built before you needed it.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [
+     "Treating a concession as a discount instead of a trade is how you pay for the privilege of doing the deal."
+    ]
+   },
+   "The Incrementality Trap": {
+    "what": "The channel reporting a 5:1 ROAS that the operator kills anyway because holdout tests prove 80% of those conversions were organic demand the brand already owned, turning 'marketing spend' into 'margin destruction' overnight.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [
+     "Attribution claims the conversion. The holdout group proves the customer was already yours. The difference is the check you write for nothing."
+    ]
    }
   },
   "taste": [
@@ -111,6 +148,26 @@
    {
     "text": "The budget was approved before the pitch deck opened.",
     "reason": "12-23 owner: far too basic; most people already know it"
+   },
+   {
+    "text": "The GP who recycles a 2009 exit into a 2010 entry owns the vintage; the one who distributes it returns a check the LP can't reinvest.",
+    "reason": "12-23 Claude, owner-endorsed (C): Lost on anyone outside venture funds: GP, vintage, recycling, LP."
+   },
+   {
+    "text": "Your $1B valuation pays founders zero when the 2x liquidation preference clears first at a $500M exit.",
+    "reason": "12-23 Claude, owner-endorsed (B): Right idea, but the preference is on money raised, not valuation; as written it implies the 2x applies to $1B."
+   },
+   {
+    "text": "The IPO bell is theater; the deal only closes when the cash in the bank matches the ownership records.",
+    "reason": "12-23 Claude, owner-endorsed (C): Vague: the 'cash matches the records' turn says nothing a reader can use."
+   },
+   {
+    "text": "Your IP clause and their IP clause cancel; statute says the engineer owns it.",
+    "reason": "12-23 Claude, owner-endorsed (C): Doubtful as law: by default an employer owns its employees' work; the 'engineer owns it' claim needs conditions it doesn't state."
+   },
+   {
+    "text": "Your lawyer calls it standard participation with a cap. The waterfall calls it: Series A gets paid twice, founders get diluted twice.",
+    "reason": "12-23 Claude, owner-endorsed (B): True and sharp, but 'participation with a cap' then 'paid twice' contradicts itself a little."
    }
   ],
   "overused": [

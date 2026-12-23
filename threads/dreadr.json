@@ -41,7 +41,8 @@
      "If everyone could hear what the people around them were thinking for one minute a year, most friendships would end at 12:01.",
      "If dreams could be recorded, the police would want them first.",
      "If the last person someone thought of before dying got a notification, phones would buzz at 3am and nobody would ever say why.",
-     "If everyone could pause time for one hour a year, nobody would ever find out what the neighbours did with theirs."
+     "If everyone could pause time for one hour a year, nobody would ever find out what the neighbours did with theirs.",
+     "If borrowing time charged compound interest, the desperate would age in hours."
     ]
    },
    "daylight dread": {
@@ -55,7 +56,10 @@
      "daylight horror is ruder than the dark: at night you can at least blame the lighting",
      "a film can ruin a perfectly nice picnic: full sun, someone slicing watermelon, and suddenly the trees feel wrong",
      "A completely empty supermarket at 3pm on a Tuesday is scarier than any haunted house ever built.",
-     "A neighbour waving from their window at 4am is a full horror film with no budget."
+     "A neighbour waving from their window at 4am is a full horror film with no budget.",
+     "Shop window reflection blinks late; the delay grows each day.",
+     "An elevator mirror that shows the people on the floor above you.",
+     "Something taps under the floorboards. It's 2pm. You're cutting crusts off a sandwich."
     ]
    },
    "organic treason": {
@@ -66,6 +70,16 @@
     ],
     "liked": [
      "The pupils dilate the same way for the person you love and the thing that is about to kill you."
+    ]
+   },
+   "Moths Eat Memories": {
+    "what": "A post reframes moths not as fabric pests but as memory eaters—they consume the recollection of the last person who wore the garment, so your favorite sweater slowly forgets you ever owned it.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [
+     "If moths eat the wearer's memories, a hole in your sleeve is a Tuesday you'll never remember."
     ]
    }
   },
@@ -738,6 +752,34 @@
    {
     "text": "Powers that cost the one thing you'd die for, a list nobody agrees on:\nimmortality but you forget every face you love\nmind reading but you hear your mother's disappointment\nhealing hands but the pain transfers to your child\nprophecy but every vision costs a memory\nshapeshifting but your true form stops existing",
     "reason": "12-23 owner: no lists"
+   },
+   {
+    "text": "If apologies transferred life force, the most polite people would die young.",
+    "reason": "12-23 Claude, owner-endorsed (B): A clean what-if, but the turn is the first one anyone reaches for."
+   },
+   {
+    "text": "Power cut saves you eight hours of sleep debt. You light your phone flashlight instead. Same interest rate.",
+    "reason": "12-23 Claude, owner-endorsed (C): Lost: the power cut, sleep debt and 'same interest rate' never connect."
+   },
+   {
+    "text": "If tarot cards dictated the house's weather, The Star would bring a rain that only falls on things you cannot replace.",
+    "reason": "12-23 Claude, owner-endorsed (B): A good image, but it needs the tarot rule explained first."
+   },
+   {
+    "text": "The skin bristles the same way for a haunting melody and a predator in the grass.",
+    "reason": "12-23 Claude, owner-endorsed (B): True and eerie, but it reads like a fact more than dread."
+   },
+   {
+    "text": "A world where things hunt by color vision would make the goth aesthetic a requirement for survival.",
+    "reason": "12-23 Claude, owner-endorsed (C): The goth turn is a joke on an aesthetic, not dread."
+   },
+   {
+    "text": "If you could trade your sense of taste for a higher IQ, the smartest people in the world would eat cardboard.",
+    "reason": "12-23 Claude, owner-endorsed (C): Cardboard is a weak payoff, and it isn't dark."
+   },
+   {
+    "text": "The black cat notarizes your 3am bargains. It only refuses the stamp when the cost is yours.",
+    "reason": "12-23 Claude, owner-endorsed (B): Good dark bargain, but 'notarizes' is a clumsy word."
    }
   ],
   "overused": [

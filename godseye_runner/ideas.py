@@ -12,8 +12,9 @@ GodsEye's posts in it: angles passing PROVEN got 11 of their next 16 posts liked
 3. Taste: every kept and rejected line of the owner is embedded (Cloudflare Workers AI embedding, cached) and a ridge model learns
    which side a line falls on. A draft is kept when it scores at least what three in four of the owner's kept lines do.
 4. Punch-up: the best writer rewrites the drafts just under the bar, and they are scored again.
-5. Edit: the finalists are read twice, by a fact-checker and by a stranger who says what each post means; a false or
-   unconfirmed claim, a post the stranger had to guess at and a second post making the same point are cut. A worn turn
+5. Edit: the finalists are read twice, by a fact-checker and by a stranger who sorts them by point and says what each
+   means, and every named fact the fact-checker believes is proved on Wikipedia; a false, unconfirmed or unproved claim,
+   a post the stranger had to guess at or would scroll past, and a second post making the same point are cut. A worn turn
    of phrase appears once a batch, and no angle fills more than PER_ANGLE of a trial (12-22: three posts on one idea, a
    wrong fact about Spanish, posts that needed Berserk; 12-23: one editor reading for all three missed the subjunctive
    again, a wrong Coco plot and every post a stranger couldn't follow, and one angle took half of REDLOCK's twelve).
@@ -26,6 +27,8 @@ import json
 import re
 import threading
 import time
+import urllib.parse
+import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from itertools import zip_longest
 from pathlib import Path
@@ -59,6 +62,10 @@ LESSONS = 6  # lessons of what the project teaches (Empyr's course) handed to ea
 NEW_CONCEPTS = 6  # concepts a trial invents beyond the owner's angles (12-19: "come up with more concepts instead of repeating the same kind")
 CONCEPT_WRITERS = 2  # writers drafting each new concept
 PROVEN = 0.5  # an angle books live posts while (liked + 1) / (shown + 2) of the owner's marks on GodsEye's own posts in it is at least this
+WIKI = "https://en.wikipedia.org/w/api.php"
+AGENT = "godseye-writer/1.0 (https://github.com/zaynvirkk/godseye-writer)"
+ARTICLES = 2  # Wikipedia articles read for a post's named facts
+PASSAGES = 4  # their passages sharing most words with the post, handed to the proof
 MAX_WORDS = 28  # the posts that travel are one line or a short list
 SAME = 0.835  # a draft this close to a line the owner kept is that line reworded (12-22: on bge-small this marks as many of the owner's 554 lines as Nemotron's 0.83 did, where copies sat at 0.83-0.88)
 TURNS_WAITED = 60  # rounds a piece of work waits while its writers are only busy, at most WAIT_MAX_S apart: about an hour
@@ -618,8 +625,10 @@ Read every claim word for word: who did what to whom, which way round, in which 
 - "true": every claim of fact in it is right, or it is plainly a joke, a what-if or an opinion.
 - "false": a claim in it is wrong, or it states a guess about a real person's or company's motive as fact. Say what is right.
 - "unsure": it states a specific fact (a person, company, deal, date, number, plot or event) you can't confirm.
+Then, for a post you call true that names a real person, company, event, study, law, place or number, give the words to
+search Wikipedia for to prove it; leave it empty for a joke, a what-if, an opinion or an everyday moment.
 Return only a JSON array with one object per post, in order:
-{{"n": the post's number, "check": "true" or "false" or "unsure", "why": "what is right, or what you can't confirm; empty when true"}}"""
+{{"n": the post's number, "check": "true" or "false" or "unsure", "why": "what is right, or what you can't confirm; empty when true", "look_up": "a Wikipedia search, or empty"}}"""
 
 
 def reader_prompt(cards: list[dict]) -> str:
@@ -627,43 +636,99 @@ def reader_prompt(cards: list[dict]) -> str:
 
 {numbered(cards)}
 
-For each post, first say in plain words what it means and why someone posted it, then decide:
-- "clear": you knew at once what it means.
+First sort the posts by the point they make: posts that make the same claim or the same joke, even in other words or about another example, share one point. Then, for each post, say in plain words what it means and decide:
+- "clear": you knew at once what it means, and it made you stop: a surprise, a laugh, a wince or dread.
 - "lost": you had to guess: it leans on a coined term, jargon or a learner's word, on a show, game, book, person or situation you weren't told about, or its turn makes no sense once read.
-- "same": it makes the same point as an earlier post in this list, even in other words. Name that post.
+- "flat": you got it and would scroll on: a slogan or poster line, something everyone already knows, a pun, or a second half that is the first thing anyone would think of.
+Return only a JSON array with one object per point, every post in exactly one point, points in the order of their first post:
+{{"point": "the point in plain words", "posts": [{{"n": a post's number, "means": "what it means, in plain words", "check": "clear" or "lost" or "flat", "why": "one short sentence; empty when clear"}}]}}"""
+
+
+def proof_prompt(cards: list[dict], found: list[str]) -> str:
+    each = "\n\n".join(f"{i}. {one(text(c))}\nWikipedia:\n{f or '(nothing found)'}" for i, (c, f) in enumerate(zip(cards, found), 1))
+    return f"""You check a Threads account's posts against Wikipedia before it posts. Under each post are the Wikipedia passages found for it.
+
+{each}
+
+For each post decide, reading every claim word for word (who, what, which way round, how many):
+- "backed": the passages state every specific fact the post claims.
+- "wrong": the passages contradict a claim. Say what they say.
+- "not found": the passages don't state it.
 Return only a JSON array with one object per post, in order:
-{{"n": the post's number, "means": "what it means, in plain words", "check": "clear" or "lost" or "same", "same_as": the earlier post's number, or 0, "why": "one short sentence; empty when clear"}}"""
+{{"n": the post's number, "check": "backed" or "wrong" or "not found", "why": "what the passages say; empty when backed"}}"""
 
 
-def reading(ask, writers: list[str], cards: list[dict], prompt: str, checks: tuple[str, ...], log, what: str) -> tuple[str, dict[int, dict]]:
+def wiki(params: dict) -> dict:
+    url = f"{WIKI}?{urllib.parse.urlencode({**params, 'format': 'json'})}"
+    with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": AGENT}), timeout=30) as r:
+        return json.load(r)
+
+
+def evidence(query: str, post: str) -> str:
+    """The Wikipedia passages that share most words with a post, from the articles its search finds first."""
+    titles = [h["title"] for h in wiki({"action": "query", "list": "search", "srsearch": query, "srlimit": ARTICLES})["query"]["search"]]
+    paras = []
+    for t in titles:
+        page = next(iter(wiki({"action": "query", "prop": "extracts", "explaintext": 1, "redirects": 1, "titles": t})["query"]["pages"].values()))
+        paras += [(t, p) for p in page.get("extract", "").split("\n") if len(p) > 80]
+    want = words(post) | words(query)
+    return "\n".join(f"[{t}] {p[:700]}" for t, p in sorted(paras, key=lambda tp: -len(words(tp[1]) & want))[:PASSAGES])
+
+
+def reading(ask, writers: list[str], prompt: str, n: int, checks: tuple[str, ...], log, what: str, field: str = "check") -> tuple[str, dict[int, dict]]:
     """One reader's word on every post. An answer that leaves a post out is no answer: the next writer reads them all
     (fail closed)."""
     def parse(answer: str) -> dict[int, dict]:
-        got = {int(c["n"]): c for c in drafts_in(answer, "check") if str(c.get("n", "")).isdigit()}
-        if set(got) != set(range(1, len(cards) + 1)) or any(c["check"] not in checks for c in got.values()):
+        if field == "point":  # the stranger's points, each post read under the first post making it
+            got = {}
+            for g in drafts_in(answer, "point"):
+                ps = sorted((p for p in g.get("posts", []) if isinstance(p, dict) and str(p.get("n", "")).isdigit()), key=lambda p: int(p["n"]))
+                for k, p in enumerate(ps):
+                    got[int(p["n"])] = {**p, "same_as": int(ps[0]["n"]) if k else 0}
+        else:
+            got = {int(c["n"]): c for c in drafts_in(answer, field) if str(c.get("n", "")).isdigit()}
+        if set(got) != set(range(1, n + 1)) or any(c.get("check") not in checks for c in got.values()):
             raise ValueError(f"the {what} did not read every post")
         return got
 
     return first(ask, writers, prompt, parse, log, what)
 
 
-def edit(ask, writers: list[str], cards: list[dict], log=print) -> None:
-    """The finalists, best first, read by a fact-checker and by a stranger at once. A false or unconfirmed claim, a post
-    the stranger had to guess at and a later post making an earlier one's point are cut."""
+def edit(ask, writers: list[str], cards: list[dict], log=print, look=evidence) -> None:
+    """The finalists, best first, read by a fact-checker and by a stranger at once, and every named fact the
+    fact-checker believes then proved on Wikipedia (12-23: models vouched for an invented unicycle ruling and a study
+    told backwards). Cut: a false, unconfirmed or unproved claim; a post the stranger had to guess at or would scroll
+    past; a later post making an earlier one's point."""
     if not cards:
         return
     with ThreadPoolExecutor(2) as ex:
-        facts = ex.submit(reading, ask, writers, cards, facts_prompt(cards), ("true", "false", "unsure"), log, "fact-checker")
-        reader = ex.submit(reading, ask, writers, cards, reader_prompt(cards), ("clear", "lost", "same"), log, "reader")
+        facts = ex.submit(reading, ask, writers, facts_prompt(cards), len(cards), ("true", "false", "unsure"), log, "fact-checker")
+        reader = ex.submit(reading, ask, writers, reader_prompt(cards), len(cards), ("clear", "lost", "flat"), log, "reader", "point")
         (fw, f), (rw, r) = facts.result(), reader.result()
+    named = [i for i in range(1, len(cards) + 1) if f[i]["check"] == "true" and str(f[i].get("look_up") or "").strip()]
+    proof, pw = {}, ""
+    if named:
+        found = []
+        for i in named:
+            try:
+                found.append(look(str(f[i]["look_up"]), text(cards[i - 1])))
+            except Exception as e:  # unproved is not shown
+                log(f"wikipedia {f[i]['look_up']}: {e}")
+                found.append("")
+        pw, got = reading(ask, writers, proof_prompt([cards[i - 1] for i in named], found), len(named), ("backed", "wrong", "not found"), log, "proof")
+        proof = {i: got[k] for k, i in enumerate(named, 1)}
     for i, c in enumerate(cards, 1):
         why = []
         if f[i]["check"] != "true":
             why.append((f"edit, {f[i]['check']}: {f[i].get('why') or 'a claim is untrue'}", fw))
-        if r[i]["check"] == "lost":
+        elif i in proof and proof[i]["check"] != "backed":
+            why.append((f"edit, {proof[i]['check']} on Wikipedia: {proof[i].get('why') or f[i]['look_up']}", pw))
+        if r[i]["same_as"]:
+            why.append((f"edit, same point as: {one(text(cards[r[i]['same_as'] - 1]))[:80]}", rw))
+        elif r[i]["check"] == "lost":
             why.append((f"edit, lost on a stranger: {r[i].get('why') or r[i].get('means') or 'needs context the reader lacks'}", rw))
-        elif r[i]["check"] == "same" and str(r[i].get("same_as", "")).isdigit() and 1 <= int(r[i]["same_as"]) < i:
-            why.append((f"edit, same point as: {one(text(cards[int(r[i]['same_as']) - 1]))[:80]}", rw))
+        elif r[i]["check"] == "flat":
+            why.append((f"edit, flat: {r[i].get('why') or 'a stranger would scroll on'}", rw))
         if why:
             c.pop("score", None)
             c.update({"verdict": "cut", "checks": [*c.get("checks", []), *(w for w, _ in why)], "editor": why[0][1]})

@@ -53,7 +53,9 @@
      "Every Spanish learner understands their teacher perfectly and their teacher's mother not at all.",
      "The moment a Spanish-speaking barber asks a follow-up question is the moment the haircut becomes a surprise.",
      "A taxi in Mexico City is where Spanish gets tested properly: fast, no subtitles, and the driver has opinions.",
-     "The real test of Spanish is not ordering wine. It is explaining a leaking pipe to an impatient landlord."
+     "The real test of Spanish is not ordering wine. It is explaining a leaking pipe to an impatient landlord.",
+     "Translating 'biopsy' to your mother in Spanish is the only time fluency feels heavy.",
+     "They laugh. You realize the joke was about your accent. You laugh too. That's the level."
     ]
    },
    "textbook Spanish vs the Spanish people speak": {
@@ -66,7 +68,10 @@
      "Spanish courses teach '¿dónde está la biblioteca?' like the library is the first stop after landing in Madrid.",
      "Chilean Spanish: same language, double the speed, half the consonants, and every sentence ends in 'po'.",
      "Learning Spanish for a holiday in Barcelona, then landing and finding half the signs are in Catalan.",
-     "The US has more Spanish speakers than Spain, so 'when will anyone ever use it' is a bold thing to say in Texas."
+     "The US has more Spanish speakers than Spain, so 'when will anyone ever use it' is a bold thing to say in Texas.",
+     "A Spanish phone call is the final boss of language learning because you can't see the other person's hands.",
+     "The textbook audio is a slow stroll; a native speaker is a sprint through a windstorm.",
+     "Latin America doesn't text. It sends two-minute voice notes you can't skim at 2x."
     ]
    },
    "speed-talk claim": {
@@ -702,6 +707,34 @@
    {
     "text": "Three beers and you're fluent. Coffee next morning and you've forgotten everything.",
     "reason": "12-23 owner: none feel right; a stranger with no context doesn't get it"
+   },
+   {
+    "text": "A native speaker’s \"¿Qué?\" is a faster correction than any textbook.",
+    "reason": "12-23 Claude, owner-endorsed (B): Gets it, but it's the first of three 'a reaction teaches faster than a teacher' posts (F7, F10)."
+   },
+   {
+    "text": "3 days until the flight. You've mastered the grammar, but the taxi driver's first question isn't in chapter one.",
+    "reason": "12-23 Claude, owner-endorsed (B): Clear and real; the ending is soft."
+   },
+   {
+    "text": "A ten‑year‑old reads the teacher’s informe (report); the parent smiles, envying the child’s unshaken español (Spanish).",
+    "reason": "12-23 Claude, owner-endorsed (C): Parenthetical translations, and the sentence is stiff."
+   },
+   {
+    "text": "Explaining a breakup in Spanish for ten minutes outweighs a semester of grammar drills.",
+    "reason": "12-23 Claude, owner-endorsed (B): True, but another 'X beats a semester of Y'."
+   },
+   {
+    "text": "You don't need a teacher to tell you you're wrong. A confused look does it faster.",
+    "reason": "12-23 Claude, owner-endorsed (C): Same point as F1."
+   },
+   {
+    "text": "Giving a three-sentence toast in Spanish is a higher risk than any exam.",
+    "reason": "12-23 Claude, owner-endorsed (B): Fine, but low stakes."
+   },
+   {
+    "text": "A toddler fixes your 'el' to 'la' and you learn faster than any teacher.",
+    "reason": "12-23 Claude, owner-endorsed (C): Same point as F1, and 'el' to 'la' means nothing to a stranger."
    }
   ],
   "overused": [

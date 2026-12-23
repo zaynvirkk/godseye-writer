@@ -24,7 +24,10 @@
      0,
      0
     ],
-    "liked": []
+    "liked": [
+     "Claude Shannon and Edward Thorp hid a computer in their shoes to predict roulette, gaining a 44 percent edge.",
+     "DARPA hid ten red balloons across America; MIT found them all in nine hours by paying strangers to recruit strangers."
+    ]
    },
    "masterminds": {
     "what": "One real brilliant person and the little-known way they actually thought or worked: the method, rule or odd habit behind what they're famous for.",
@@ -32,7 +35,10 @@
      0,
      0
     ],
-    "liked": []
+    "liked": [
+     "Feynman kept a notebook titled 'Things I Don't Know' and worked every problem from scratch, refusing to trust any answer he hadn't derived himself.",
+     "Tesla built complete machines in his mind, ran them for weeks, checked wear on imaginary parts, only then touched copper and steel."
+    ]
    },
    "what nobody tells you about smart people": {
     "what": "A true, on-the-record pattern in very intelligent people that most people have backwards: how they fail, decide, learn, rest or are treated.",
@@ -40,7 +46,9 @@
      0,
      0
     ],
-    "liked": []
+    "liked": [
+     "High numeracy makes people better at twisting data to fit their tribe."
+    ]
    },
    "what intelligence really is": {
     "what": "A true, little-known finding about how intelligence or thinking actually works, that makes the reader see their own mind differently.",
@@ -49,6 +57,16 @@
      0
     ],
     "liked": []
+   },
+   "The Scruffy Ritual": {
+    "what": "One famous mind’s bafflingly mundane or messy daily habit—sleep schedule, walking route, coffee count—that looks like chaos but was the engineered scaffold for their output, revealing the method in the last word.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [
+     "Dalí slept with a key over a tin plate so the sound of it dropping would wake him at the peak of a dream."
+    ]
    }
   },
   "taste": [
@@ -440,6 +458,30 @@
    {
     "text": "Overthinkers don't solve problems; they simulate disasters until reality feels disappointing.",
     "reason": "12-23 owner: wants a completely different angle"
+   },
+   {
+    "text": "A 'no bicycles' ticket failed because a unicycle has one wheel. The law agreed.",
+    "reason": "12-23 Claude, owner-endorsed (C): Couldn't confirm: no record of this case. Likely invented."
+   },
+   {
+    "text": "The most logical person in the room often loses the argument by optimizing for truth instead of persuasion.",
+    "reason": "12-23 Claude, owner-endorsed (B): Arguable, but an opinion, not a story."
+   },
+   {
+    "text": "You can draw a bicycle perfectly until asked to label the pedals, chain, and frame connections.",
+    "reason": "12-23 Claude, owner-endorsed (C): Wrong: the study shows people can't draw a bicycle at all; the line says the opposite."
+   },
+   {
+    "text": "Photographic memory is a bug; the inability to hold every detail is the feature.",
+    "reason": "12-23 Claude, owner-endorsed (B): Arguable, but abstract."
+   },
+   {
+    "text": "Arkhipov was the only officer on B-59 who refused to fire the nuclear torpedo. Two captains agreed. He said no.",
+    "reason": "12-23 Claude, owner-endorsed (B): True and gripping, but the captain and the political officer agreed, not 'two captains'."
+   },
+   {
+    "text": "Newton proved gravity with geometry he'd already made obsolete with calculus.",
+    "reason": "12-23 Claude, owner-endorsed (B): True, but a stranger needs to know why Newton chose geometry."
    }
   ],
   "overused": [
