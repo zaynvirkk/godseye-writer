@@ -90,7 +90,9 @@
      0
     ],
     "liked": [
-     "Attribution claims the conversion. The holdout group proves the customer was already yours. The difference is the check you write for nothing."
+     "Attribution claims the conversion. The holdout group proves the customer was already yours. The difference is the check you write for nothing.",
+     "Churn is low because switching is expensive, not because the product is essential. You are taxing inertia.",
+     "If ad spend doubles and sales double, you bought revenue. If sales stay flat, you bought nothing."
     ]
    }
   },
@@ -168,6 +170,46 @@
    {
     "text": "Your lawyer calls it standard participation with a cap. The waterfall calls it: Series A gets paid twice, founders get diluted twice.",
     "reason": "12-23 Claude, owner-endorsed (B): True and sharp, but 'participation with a cap' then 'paid twice' contradicts itself a little."
+   },
+   {
+    "text": "Treating a debt-like item as part of the price is how you pay for the company's old mistakes.",
+    "reason": "12-23 Claude, owner-endorsed (B): True, but 'debt-like item' is jargon a first-jobber won't follow."
+   },
+   {
+    "text": "Purchase accounting writes up assets. The add-back removes the depreciation. EBITDA grows without a single new customer.",
+    "reason": "12-23 Claude, owner-endorsed (C): Lost: purchase accounting, write-ups and add-backs, unexplained."
+   },
+   {
+    "text": "You track impressions to prove interest, but the buyer tracks the cost to payment to prove the business is dead.",
+    "reason": "12-23 Claude, owner-endorsed (C): Muddled: impressions, cost to payment and a dead business don't connect."
+   },
+   {
+    "text": "The earnout accelerates the remaining target the moment revenue hits 90%, then the buyer’s accounting change wipes out the rest.",
+    "reason": "12-23 Claude, owner-endorsed (C): Muddled: acceleration at 90% then a wipe-out; hard to follow."
+   },
+   {
+    "text": "The buyer pays for the tax shield; the seller cashes out the pre-IPO equity. One gamble, two winners.",
+    "reason": "12-23 Claude, owner-endorsed (C): Lost: tax shield, pre-IPO equity, and who gambles on what."
+   },
+   {
+    "text": "The option pool refresh dilutes the founders. The investors approved it. Their pro-rata rights mean they don't dilute. Only founders do.",
+    "reason": "12-23 Claude, owner-endorsed (C): Wrong reason: the pool refresh hurts founders because it is priced into the pre-money, not because of pro-rata rights."
+   },
+   {
+    "text": "The inventory peg includes dead stock the buyer writes off on day one to lower the final price.",
+    "reason": "12-23 Claude, owner-endorsed (B): A real trick, but 'inventory peg' needs explaining."
+   },
+   {
+    "text": "Buying the whole company instead of the smallest legal deal is how you overpay for assets you don't need.",
+    "reason": "12-23 Claude, owner-endorsed (B): True but vague: which deal, which assets."
+   },
+   {
+    "text": "Cash reserves constrain the move before profitability does. The spreadsheet shows profit. The bank account shows the wall.",
+    "reason": "12-23 Claude, owner-endorsed (B): True, but cash-flow-beats-profit is well known."
+   },
+   {
+    "text": "The earnout metric you shook hands on gets redefined by the buyer's new accounting policy.",
+    "reason": "12-23 Claude, owner-endorsed (B): Last round's earnout point again."
    }
   ],
   "overused": [

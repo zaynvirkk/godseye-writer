@@ -35,7 +35,8 @@
      "Ten minutes of speaking beats an hour of flashcards, and everyone who has done both knows it.",
      "Forgetting a word and describing it instead is what native speakers do all day too.",
      "Spanish only sounds fast until the ear learns where one word ends and the next begins.",
-     "A single, messy sentence a day builds more confidence than a perfect paragraph studied in silence."
+     "A single, messy sentence a day builds more confidence than a perfect paragraph studied in silence.",
+     "They switch to English not because you're bad. They switch because you stopped moving."
     ]
    },
    "the moment Spanish gets real": {
@@ -55,7 +56,9 @@
      "A taxi in Mexico City is where Spanish gets tested properly: fast, no subtitles, and the driver has opinions.",
      "The real test of Spanish is not ordering wine. It is explaining a leaking pipe to an impatient landlord.",
      "Translating 'biopsy' to your mother in Spanish is the only time fluency feels heavy.",
-     "They laugh. You realize the joke was about your accent. You laugh too. That's the level."
+     "They laugh. You realize the joke was about your accent. You laugh too. That's the level.",
+     "Reading a voice note is easy. Replying with one without pausing for twenty seconds is a different sport entirely.",
+     "Grandma talks for an hour. You understand every other word. It still feels like home."
     ]
    },
    "textbook Spanish vs the Spanish people speak": {
@@ -71,7 +74,8 @@
      "The US has more Spanish speakers than Spain, so 'when will anyone ever use it' is a bold thing to say in Texas.",
      "A Spanish phone call is the final boss of language learning because you can't see the other person's hands.",
      "The textbook audio is a slow stroll; a native speaker is a sprint through a windstorm.",
-     "Latin America doesn't text. It sends two-minute voice notes you can't skim at 2x."
+     "Latin America doesn't text. It sends two-minute voice notes you can't skim at 2x.",
+     "Textbooks list hair terms. The barber just points. You nod, and it works."
     ]
    },
    "speed-talk claim": {
@@ -735,6 +739,38 @@
    {
     "text": "A toddler fixes your 'el' to 'la' and you learn faster than any teacher.",
     "reason": "12-23 Claude, owner-endorsed (C): Same point as F1, and 'el' to 'la' means nothing to a stranger."
+   },
+   {
+    "text": "Natives don't slow down for you. They just wait in comfortable silence.",
+    "reason": "12-23 Claude, owner-endorsed (B): Half true; 'comfortable silence' is not what most learners meet."
+   },
+   {
+    "text": "Perfect silence teaches nothing. Wrong, loud, and fast teaches you how to sound like a human.",
+    "reason": "12-23 Claude, owner-endorsed (C): A slogan, not a moment."
+   },
+   {
+    "text": "The silence between your perfect sentences is louder than the accent in your messy ones.",
+    "reason": "12-23 Claude, owner-endorsed (B): The batch's third line about silence."
+   },
+   {
+    "text": "Five minutes of '¿qué?' and 'más despacio' beats six months of 'sí, sí, claro que sí.'",
+    "reason": "12-23 Claude, owner-endorsed (C): Spanish phrases a stranger can't read, and another 'X beats months of study'."
+   },
+   {
+    "text": "Understanding the neighbor's phone argument about the dog proves the ear works even when the mouth is silent.",
+    "reason": "12-23 Claude, owner-endorsed (B): True, but mild."
+   },
+   {
+    "text": "Five minutes trying to flirt in Spanish outweighs three months of study.",
+    "reason": "12-23 Claude, owner-endorsed (B): Funny premise, but the same 'minutes beat months' point as F4."
+   },
+   {
+    "text": "The first Spanish dream you don't translate is the only fluency certificate that counts.",
+    "reason": "12-23 Claude, owner-endorsed (B): A nice idea, but 'fluency certificate' is a stock line."
+   },
+   {
+    "text": "You don't learn Spanish to speak it. You speak it to learn it.",
+    "reason": "12-23 Claude, owner-endorsed (C): A slogan."
    }
   ],
   "overused": [

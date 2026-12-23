@@ -42,7 +42,9 @@
      "If dreams could be recorded, the police would want them first.",
      "If the last person someone thought of before dying got a notification, phones would buzz at 3am and nobody would ever say why.",
      "If everyone could pause time for one hour a year, nobody would ever find out what the neighbours did with theirs.",
-     "If borrowing time charged compound interest, the desperate would age in hours."
+     "If borrowing time charged compound interest, the desperate would age in hours.",
+     "A world where you can hear a person's last thought by touching their belongings would make thrift stores a nightmare.",
+     "If shadows could be arrested for their owner's crimes, alibis would require a cloudy day."
     ]
    },
    "daylight dread": {
@@ -59,7 +61,9 @@
      "A neighbour waving from their window at 4am is a full horror film with no budget.",
      "Shop window reflection blinks late; the delay grows each day.",
      "An elevator mirror that shows the people on the floor above you.",
-     "Something taps under the floorboards. It's 2pm. You're cutting crusts off a sandwich."
+     "Something taps under the floorboards. It's 2pm. You're cutting crusts off a sandwich.",
+     "A bright kitchen at noon where the shadows all point toward you.",
+     "Children's shadows detach from their feet at pickup. Parents pretend not to notice. 3:15pm."
     ]
    },
    "organic treason": {
@@ -79,7 +83,8 @@
      0
     ],
     "liked": [
-     "If moths eat the wearer's memories, a hole in your sleeve is a Tuesday you'll never remember."
+     "If moths eat the wearer's memories, a hole in your sleeve is a Tuesday you'll never remember.",
+     "Darning a hole stitches the memory back wrong. You'll recall a Tuesday that never happened."
     ]
    }
   },
@@ -780,6 +785,34 @@
    {
     "text": "The black cat notarizes your 3am bargains. It only refuses the stamp when the cost is yours.",
     "reason": "12-23 Claude, owner-endorsed (B): Good dark bargain, but 'notarizes' is a clumsy word."
+   },
+   {
+    "text": "If Death transfers debt to the killer, the most indebted people would start paying assassins.",
+    "reason": "12-23 Claude, owner-endorsed (B): Clever, but the logic takes two reads."
+   },
+   {
+    "text": "New mirrors show your reflection blinking three seconds late. You stop using them, but you keep checking the glass just in case.",
+    "reason": "12-23 Claude, owner-endorsed (B): Last round's late-blinking reflection again, told longer."
+   },
+   {
+    "text": "Strawberries in the punnet rot to mush while you're still holding them. 3pm, aisle four.",
+    "reason": "12-23 Claude, owner-endorsed (B): Creepy, but rot is a mild payoff for the setup."
+   },
+   {
+    "text": "Your blink hides your soul for a nanosecond. Something else uses those minutes.",
+    "reason": "12-23 Claude, owner-endorsed (C): Muddled: a nanosecond, then 'those minutes'."
+   },
+   {
+    "text": "A shadow purchases your first kiss memory; you pay with the Tuesday you felt pure.",
+    "reason": "12-23 Claude, owner-endorsed (C): Muddled: who buys what with which memory is unclear."
+   },
+   {
+    "text": "Thrift store sweaters come pre-hollowed. Moths ate the stranger's Tuesday, now they're eating yours.",
+    "reason": "12-23 Claude, owner-endorsed (B): The third 'Tuesday' of the batch; the moth idea is wearing thin."
+   },
+   {
+    "text": "If nightmares were rent, the rich would sleep soundly in the dark.",
+    "reason": "12-23 Claude, owner-endorsed (C): The turn doesn't follow: why would the rich sleep soundly?"
    }
   ],
   "overused": [

@@ -41,7 +41,8 @@
      "The sets that feel like a waste of time are the ones that make the PR possible.",
      "Skipping a warm‑up feels like saving time, until the first rep reminds you why it exists.",
      "Feeling strong is a mood. Moving the weight is a fact.",
-     "The heaviest set is the one you spent too long thinking about."
+     "The heaviest set is the one you spent too long thinking about.",
+     "Hitting a PR feels great until you see the person next to you warming up with it."
     ]
    },
    "gym moments everyone has had": {
@@ -63,7 +64,10 @@
      "Grabbing the wrong dumbbells and doing the set because reracking feels like quitting",
      "Seeing your favorite machine taken and suddenly deciding the exercise was optional.",
      "Form is perfect until someone you actually respect walks by.",
-     "Doing the whole set before realizing your grip was slightly off."
+     "Doing the whole set before realizing your grip was slightly off.",
+     "The start of the set feels like a warm-up. Then the weight actually hits.",
+     "Finishing the set and realizing you've been sitting on the wrong side of the machine.",
+     "The gym is empty and you suddenly have no excuse to skip the hardest exercise."
     ]
    },
    "The Deload Guilt": {
@@ -73,7 +77,8 @@
      0
     ],
     "liked": [
-     "The most stressful part of a deload is how easy the weights feel."
+     "The most stressful part of a deload is how easy the weights feel.",
+     "A week of light weights makes you forget how to struggle. Then the first heavy set remembers for you."
     ]
    }
   },
@@ -441,6 +446,34 @@
    {
     "text": "Choking down a shake you hate just to turn the tracker green.",
     "reason": "12-23 Claude, owner-endorsed (B): Real, but 'turn the tracker green' points at an app."
+   },
+   {
+    "text": "A good set doesn't feel like a victory. It feels like a relief.",
+    "reason": "12-23 Claude, owner-endorsed (B): True, but a poster line."
+   },
+   {
+    "text": "The app asks how it felt after the set almost pinned you.",
+    "reason": "12-23 Claude, owner-endorsed (C): About an app, and not quite a moment."
+   },
+   {
+    "text": "The scroll down the workout list is faster than the decision to avoid it.",
+    "reason": "12-23 Claude, owner-endorsed (C): Lost: what scroll, what decision?"
+   },
+   {
+    "text": "Spending way too long calculating if a piece of toast fits. The craving wins.",
+    "reason": "12-23 Claude, owner-endorsed (B): Real, but mild."
+   },
+   {
+    "text": "Trusting the program to add weight back next week is harder than the heavy set itself.",
+    "reason": "12-23 Claude, owner-endorsed (B): True, but abstract."
+   },
+   {
+    "text": "The first day at a new gym is just a search for the best mirror.",
+    "reason": "12-23 Claude, owner-endorsed (C): A mirror cliché, and not true for most."
+   },
+   {
+    "text": "Last week's PR feels like a dream you're not sure you had.",
+    "reason": "12-23 Claude, owner-endorsed (B): Nice, but soft."
    }
   ],
   "overused": [

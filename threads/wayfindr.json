@@ -26,7 +26,9 @@
     ],
     "liked": [
      "Claude Shannon and Edward Thorp hid a computer in their shoes to predict roulette, gaining a 44 percent edge.",
-     "DARPA hid ten red balloons across America; MIT found them all in nine hours by paying strangers to recruit strangers."
+     "DARPA hid ten red balloons across America; MIT found them all in nine hours by paying strangers to recruit strangers.",
+     "The Eudaemons built a hidden computer to predict roulette spins, turning a casino's game of chance into a math problem.",
+     "Rochefort's team broke JN-25 enough to know 'AF' was Midway; Nimitz trusted a cryptanalyst over his admirals, and the trap worked."
     ]
    },
    "masterminds": {
@@ -37,7 +39,8 @@
     ],
     "liked": [
      "Feynman kept a notebook titled 'Things I Don't Know' and worked every problem from scratch, refusing to trust any answer he hadn't derived himself.",
-     "Tesla built complete machines in his mind, ran them for weeks, checked wear on imaginary parts, only then touched copper and steel."
+     "Tesla built complete machines in his mind, ran them for weeks, checked wear on imaginary parts, only then touched copper and steel.",
+     "Wiles worked in total secrecy for seven years, told only his wife, published Fermat as a moderate paper."
     ]
    },
    "what nobody tells you about smart people": {
@@ -47,7 +50,8 @@
      0
     ],
     "liked": [
-     "High numeracy makes people better at twisting data to fit their tribe."
+     "High numeracy makes people better at twisting data to fit their tribe.",
+     "John Glenn refused to orbit until Katherine Johnson verified the computer by hand."
     ]
    },
    "what intelligence really is": {
@@ -56,7 +60,9 @@
      0,
      0
     ],
-    "liked": []
+    "liked": [
+     "Feynman mastered one obscure calculus trick from a used book and solved integrals that stumped PhDs."
+    ]
    },
    "The Scruffy Ritual": {
     "what": "One famous mind’s bafflingly mundane or messy daily habit—sleep schedule, walking route, coffee count—that looks like chaos but was the engineered scaffold for their output, revealing the method in the last word.",
@@ -66,6 +72,16 @@
     ],
     "liked": [
      "Dalí slept with a key over a tin plate so the sound of it dropping would wake him at the peak of a dream."
+    ]
+   },
+   "The Asymmetric Time Bet": {
+    "what": "A story of a mind spending years on a 'dead end'—barnacles, alchemy, knot theory, a failed diode—that everyone mocked, which turned out to be the only path to the breakthrough, the payoff landing at the end.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [
+     "Mendeleev left gaps in his periodic table for elements that didn't exist; then they were found."
     ]
    }
   },
@@ -482,6 +498,30 @@
    {
     "text": "Newton proved gravity with geometry he'd already made obsolete with calculus.",
     "reason": "12-23 Claude, owner-endorsed (B): True, but a stranger needs to know why Newton chose geometry."
+   },
+   {
+    "text": "The Incas recorded census data using knotted strings, turning tactile geometry into a database for a civilization without a written alphabet.",
+    "reason": "12-23 Claude, owner-endorsed (B): True, but a museum fact, not a mind outthinking anyone."
+   },
+   {
+    "text": "Bardeen putted on his office carpet between theories, the pendulum stroke calibrating the rhythm of paired electrons.",
+    "reason": "12-23 Claude, owner-endorsed (C): Couldn't confirm; reads as embellished."
+   },
+   {
+    "text": "Shannon rode a unicycle while juggling, built a maze-solving mouse, treated information theory as a hobby.",
+    "reason": "12-23 Claude, owner-endorsed (B): True, but the same Shannon point as Q10."
+   },
+   {
+    "text": "Von Neumann could multiply eight-digit numbers instantly but insisted he had no mathematical intuition, only technique.",
+    "reason": "12-23 Claude, owner-endorsed (C): Doubtful quote; von Neumann was famous for intuition."
+   },
+   {
+    "text": "Ada Lovelace wrote the first computer program in 1843, decades before the first machine existed.",
+    "reason": "12-23 Claude, owner-endorsed (B): Well known, and 'first program' is disputed."
+   },
+   {
+    "text": "Shannon founded information theory, then juggled on a unicycle to think.",
+    "reason": "12-23 Claude, owner-endorsed (C): Same Shannon point as Q7."
    }
   ],
   "overused": [

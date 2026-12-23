@@ -29,6 +29,7 @@ import threading
 import time
 import urllib.parse
 import urllib.request
+from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from itertools import zip_longest
 from pathlib import Path
@@ -47,6 +48,9 @@ TRIAL_IDEAS = "trial.ideas"
 # Step 5 on NVIDIA (silent), and on Workers AI GLM 5.3 and DeepSeek V4.1 (not on the free plan) and GPT-OSS (dropped 12-19).
 WRITERS = ["nim:nvidia/nemotron-3-ultra-550b-a55b", "gemini:gemini-4-hydrogen", "requesty:google/gemma-4-31b-it", "groq:qwen/qwen3.8-27b",
            "gemini:gemini-3.8-flash"]  # the punch-up goes to the first that answers
+# The editor's readings go to the strongest reader first (12-23: with Nemotron reading, muddled lines, unexplained
+# jargon and two posts about Shannon's unicycle passed).
+EDITORS = ["gemini:gemini-4-hydrogen", *(w for w in WRITERS if w != "gemini:gemini-4-hydrogen")]
 # 12-22: NVIDIA's Nemotron embedder (71% of the owner's pairs ordered right) was down two days and failed every trial;
 # of the hosted ones bge-small on Workers AI orders 67% (Gemini's 68% would share the writers' Google quota, the other
 # five Workers AI models 65-66%). It runs on the pool's Cloudflare accounts, apart from every writer's quota.
@@ -57,6 +61,7 @@ RIDGE = 1.0
 PER_CALL = 8  # drafts a writer returns for one angle
 PUNCH = 8  # drafts just under the bar that the first writer to answer rewrites
 SHOWN = 12  # drafts a trial shows the owner: the owner's angles, and new concepts where they outscore them (lineup)
+ECHO = 2  # the most of a batch's posts one distinctive word may appear in (12-23: three Dreadr posts on "a Tuesday", three Fluenetic on silence)
 PER_ANGLE = 3  # the most of a trial's drafts one angle or concept may fill
 LESSONS = 6  # lessons of what the project teaches (Empyr's course) handed to each pitch, a different six each time
 NEW_CONCEPTS = 6  # concepts a trial invents beyond the owner's angles (12-19: "come up with more concepts instead of repeating the same kind")
@@ -569,34 +574,54 @@ def tics(card: dict) -> set[str]:
     return {k for k, r in TICS.items() if r.search(text(card))}
 
 
-def best(cards: list[dict], n: int, verdicts=("kept",), used: set[str] = frozenset(), cap: int | None = None) -> list[dict]:
+def distinct(card: dict, subject: set[str]) -> set[str]:
+    """A post's distinctive words: five letters or more, no contraction, and not the account's own subject."""
+    return {w for w in words(text(card)) if len(w) >= 5 and "'" not in w and w not in subject}
+
+
+def subject(kit: dict) -> set[str]:
+    """The words of the account's own subject (who reads it, what it wants, its angles), which every post may share."""
+    a = kit["ideas"]["angles"]
+    return words(" ".join([kit["audience"], *kit["criteria"], *a, *(x["what"] for x in a.values())]))
+
+
+def best(cards: list[dict], n: int, verdicts=("kept",), used: set[str] = frozenset(), cap: int | None = None,
+         about: set[str] | None = None, echoed: Counter | None = None) -> list[dict]:
     """The n best-scored drafts with one of `verdicts`, taking the angles in turn so a batch never leans on one, at most
-    `cap` from one angle, and each turn of phrase in TICS once (`used`: the ones the batch has already)."""
+    `cap` from one angle, each turn of phrase in TICS once (`used`: the ones the batch has already) and, given the
+    account's subject words (`about`), each distinctive word in at most ECHO posts (`echoed`: the batch's so far)."""
     by: dict[str, list[dict]] = {}
     for c in sorted(cards, key=lambda c: -c.get("score", -99)):
         if c["verdict"] in verdicts and ("score" in c or c["verdict"] == "unjudged"):
             by.setdefault(c["angle"], []).append(c)
     out: list[dict] = []
-    used = set(used)
+    used, echoed = set(used), Counter(echoed or {})
+
+    def worn(c: dict) -> bool:
+        return bool(tics(c) & used) or (about is not None and any(echoed[w] >= ECHO for w in distinct(c, about)))
+
     while len(out) < n and any(by.values()):
         for a in list(by):
-            while by[a] and tics(by[a][0]) & used:
+            while by[a] and worn(by[a][0]):
                 by[a].pop(0)
             if by[a] and len(out) < n:
                 out.append(c := by[a].pop(0))
                 used |= tics(c)
+                if about is not None:
+                    echoed.update(distinct(c, about))
                 if cap is not None and sum(x["angle"] == a for x in out) >= cap:
                     by[a] = []
     return out
 
 
-def lineup(cards: list[dict], n: int, verdicts: tuple[str, ...]) -> list[dict]:
+def lineup(cards: list[dict], n: int, verdicts: tuple[str, ...], about: set[str] | None = None) -> list[dict]:
     """What a trial shows: the best drafts from the owner's angles, and new concepts' drafts only where they score above
     the weakest of those (12-22: concepts the writers invented, needing Berserk or Devilman to make sense, filled half the
     slots while scoring lowest), filling first any slot the owner's angles leave empty, PER_ANGLE at most from each. Before
     the owner has a taste model nothing is scored, so new concepts take half."""
-    known = best([c for c in cards if not c.get("new")], n, verdicts, cap=PER_ANGLE)
-    fresh = best([c for c in cards if c.get("new")], n // 2, verdicts, set().union(*map(tics, known)), PER_ANGLE)
+    known = best([c for c in cards if not c.get("new")], n, verdicts, cap=PER_ANGLE, about=about)
+    fresh = best([c for c in cards if c.get("new")], n // 2, verdicts, set().union(*map(tics, known)), PER_ANGLE, about,
+                 Counter(w for c in known for w in distinct(c, about or set())) if about is not None else None)
     if any("score" in c for c in known):
         taken = []
         for f in fresh:
@@ -632,13 +657,13 @@ Return only a JSON array with one object per post, in order:
 
 
 def reader_prompt(cards: list[dict]) -> str:
-    return f"""You are a stranger scrolling Threads. You have never seen this account and know nothing about its subject beyond what everyone knows. These are its next posts, numbered, best first:
+    return f"""You are a stranger scrolling Threads: a sharp 22-year-old in a first job, who has never worked in this account's field and never studied it. You have never seen this account. These are its next posts, numbered, best first:
 
 {numbered(cards)}
 
 First sort the posts by the point they make: posts that make the same claim or the same joke, even in other words or about another example, share one point. Then, for each post, say in plain words what it means and decide:
 - "clear": you knew at once what it means, and it made you stop: a surprise, a laugh, a wince or dread.
-- "lost": you had to guess: it leans on a coined term, jargon or a learner's word, on a show, game, book, person or situation you weren't told about, or its turn makes no sense once read.
+- "lost": you had to guess or read it twice: it leans on a term of art the post doesn't explain (from finance, law, deals, science or language learning: EBITDA, add-back, peg, pro-rata, subjunctive), a coined term, a word in another language, a show, game, book, person or situation you weren't told about; or its parts don't add up once read.
 - "flat": you got it and would scroll on: a slogan or poster line, something everyone already knows, a pun, or a second half that is the first thing anyone would think of.
 Return only a JSON array with one object per point, every post in exactly one point, points in the order of their first post:
 {{"point": "the point in plain words", "posts": [{{"n": a post's number, "means": "what it means, in plain words", "check": "clear" or "lost" or "flat", "why": "one short sentence; empty when clear"}}]}}"""
@@ -749,9 +774,9 @@ def make_threads(client, job: dict, log=print) -> dict:
     def run(ask) -> dict:
         got = ideas(kit, [str(a) for a in brief["avoid"]], ask, WRITERS, [str(x) for x in p["lessons"]], seed=int(time.time()),
                     lately=[*brief.get("asks", []), *brief.get("notes", [])], log=log, only=list(angles))
-        edit(ask, WRITERS, best(got["ideas"], 2 * int(brief["count"])), log)
+        edit(ask, EDITORS, best(got["ideas"], 2 * int(brief["count"])), log)
         posts = [{"id": c["id"], "text": text(c), "pattern": c["angle"], "writer": c["writer"], "score": c["score"]}
-                 for c in best(got["ideas"], int(brief["count"]))]
+                 for c in best(got["ideas"], int(brief["count"]), about=subject(kit))]
         holds = [{"id": str(c.get("id")), "why": [*c.get("checks", []), *c.get("why", [])][:3] or [f"scored {c.get('score')} under the owner's bar"],
                   "text": text(c) if c.get("observation") else "", "writer": c["writer"]}
                  for c in got["ideas"] if c["verdict"] in ("cut", "failed")][:20]
@@ -770,9 +795,9 @@ def make_ideas(client, job: dict, log=print) -> dict:
         # the owner marks these, and every mark trains the model; the editor reads twice as many as are shown, so what it
         # cuts is replaced by the next best
         marked = ("kept", "unjudged", "cut")
-        edit(ask, WRITERS, best([c for c in got["ideas"] if not c.get("new")], 2 * SHOWN, marked)
+        edit(ask, EDITORS, best([c for c in got["ideas"] if not c.get("new")], 2 * SHOWN, marked)
              + best([c for c in got["ideas"] if c.get("new")], SHOWN, marked), log)
-        shown = [c["id"] for c in lineup(got["ideas"], SHOWN, marked)]
+        shown = [c["id"] for c in lineup(got["ideas"], SHOWN, marked, subject(kit))]
         record = [{"angle": a, "liked": x["marks"][0], "shown": x["marks"][1], "live": proven(x)} for a, x in kit["ideas"]["angles"].items()]
         return {"writers": WRITERS, **got, "record": record, "shown": shown, "kept": sum(c["verdict"] == "kept" for c in got["ideas"])}
 
