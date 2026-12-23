@@ -75,7 +75,9 @@
      "A Spanish phone call is the final boss of language learning because you can't see the other person's hands.",
      "The textbook audio is a slow stroll; a native speaker is a sprint through a windstorm.",
      "Latin America doesn't text. It sends two-minute voice notes you can't skim at 2x.",
-     "Textbooks list hair terms. The barber just points. You nod, and it works."
+     "Textbooks list hair terms. The barber just points. You nod, and it works.",
+     "Native speakers don't use sentences; they use one long, breathless word that somehow contains an entire story.",
+     "Say \"estoy aprendiendo español\" and they hear \"speak English to me.\" The switch is instant."
     ]
    },
    "speed-talk claim": {
@@ -85,7 +87,8 @@
      4
     ],
     "liked": [
-     "Five minutes of role‑play with a native equals three months of textbook study."
+     "Five minutes of role‑play with a native equals three months of textbook study.",
+     "Reading Spanish is easy. Standing in a barber's chair while he talks is a panic attack."
     ]
    }
   },
@@ -771,6 +774,42 @@
    {
     "text": "You don't learn Spanish to speak it. You speak it to learn it.",
     "reason": "12-23 Claude, owner-endorsed (C): A slogan."
+   },
+   {
+    "text": "Listening to a three-minute voice note on repeat feels like studying. Replying is the real work.",
+    "reason": "12-23 Claude, owner-endorsed (B): True, but mild."
+   },
+   {
+    "text": "Translated Spanish reaches the screen. The voice note reaches the chest.",
+    "reason": "12-23 Claude, owner-endorsed (C): Sounds deep, says little."
+   },
+   {
+    "text": "A Spanish-only rule in a car with no radio is the fastest way to find the words.",
+    "reason": "12-23 Claude, owner-endorsed (B): A tip, not a moment."
+   },
+   {
+    "text": "You stop translating the joke. You just laugh. The language finally lives in you.",
+    "reason": "12-23 Claude, owner-endorsed (B): Sweet, but 'the language lives in you' is a poster ending."
+   },
+   {
+    "text": "Understanding a Spanish joke is easy. Saying the punchline before the room laughs is the hard part.",
+    "reason": "12-23 Claude, owner-endorsed (B): Real, but the turn is muddled."
+   },
+   {
+    "text": "The brain knows the word. The tongue is just too lazy to say it yet.",
+    "reason": "12-23 Claude, owner-endorsed (C): Same point as F10."
+   },
+   {
+    "text": "Your brain knows the Spanish word. Your tongue just hasn't met it yet.",
+    "reason": "12-23 Claude, owner-endorsed (C): Same point as F9."
+   },
+   {
+    "text": "Textbooks drill \"no entiendo.\" Natives just say \"¿qué?\" and the conversation keeps moving.",
+    "reason": "12-23 Claude, owner-endorsed (C): Spanish phrases a stranger can't read."
+   },
+   {
+    "text": "Knowing a thousand words means nothing when you are stuck on 'the' and 'a'.",
+    "reason": "12-23 Claude, owner-endorsed (C): Learner grammar; a stranger doesn't get it."
    }
   ],
   "overused": [

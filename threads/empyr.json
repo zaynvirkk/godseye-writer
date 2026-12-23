@@ -16,7 +16,8 @@
   "Ten moves ahead: the structure under the deal, the clause or number that decides who really wins, the second and third move behind the obvious first one.",
   "The reader feels they just saw how the game is really played and follows for more. Cool and certain, like a dealmaker talking off the record; never a motivational poster, a hustle slogan or a promise of getting rich.",
   "Plain words a first-jobber can follow: the one term it needs is explained in the line.",
-  "True to how business really works: a real company, deal or person named only when what is said about them is on the record."
+  "True to how business really works: a real company, deal or person named only when what is said about them is on the record.",
+  "12-23 Claude, owner-endorsed: concrete. A real, named case, or a moment the reader can picture (the founder signing, the payout day, the buyer's lawyer reading one line); never an abstract rule about 'the partner', 'the deal' or 'the platform'."
  ],
  "musts": [
   "true (must): any company, deal, person or figure named is on the record and checkable",
@@ -56,7 +57,7 @@
     ]
    },
    "how fortunes were really built": {
-    "what": "A real, checkable fortune, company or deal through the little-known structure that made it, never the part everyone already knows.",
+    "what": "A real, named fortune, company or deal, on the record and checkable on Wikipedia, through the little-known structure that made it, told as what happened in plain words; never the part everyone already knows.",
     "marks": [
      0,
      0
@@ -92,8 +93,17 @@
     "liked": [
      "Attribution claims the conversion. The holdout group proves the customer was already yours. The difference is the check you write for nothing.",
      "Churn is low because switching is expensive, not because the product is essential. You are taxing inertia.",
-     "If ad spend doubles and sales double, you bought revenue. If sales stay flat, you bought nothing."
+     "If ad spend doubles and sales double, you bought revenue. If sales stay flat, you bought nothing.",
+     "The affiliate coupon site ranks for your brand. You pay commission on sales your SEO already earned."
     ]
+   },
+   "the masterstroke": {
+    "what": "One real, named move a famous dealmaker, investor or company made, on the record and checkable on Wikipedia, and why it was ten moves ahead: what they saw that everyone around them missed. Told in plain words, as the story of the move, never as a rule.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": []
    }
   },
   "taste": [
@@ -210,6 +220,50 @@
    {
     "text": "The earnout metric you shook hands on gets redefined by the buyer's new accounting policy.",
     "reason": "12-23 Claude, owner-endorsed (B): Last round's earnout point again."
+   },
+   {
+    "text": "Matching a giant's features is a race to the bottom. Owning the add-on is a monopoly on their users.",
+    "reason": "12-23 Claude, owner-endorsed (B): True, but 'owning the add-on' needs an example."
+   },
+   {
+    "text": "You strip your brand. They put theirs on. They switch vendors. You own a product with no customer.",
+    "reason": "12-23 Claude, owner-endorsed (C): Muddled: who strips which brand?"
+   },
+   {
+    "text": "Equal equity isn't fairness. It's a truce signed by people too afraid to name the boss.",
+    "reason": "12-23 Claude, owner-endorsed (B): Sharp, but the 'isn't X. It's Y' shape again."
+   },
+   {
+    "text": "Platform revenue share where platform changes fee structure quarterly. Your margin is their variable.",
+    "reason": "12-23 Claude, owner-endorsed (C): A fragment that never lands."
+   },
+   {
+    "text": "The deal looks perfect. You test the one assumption that makes it fail. Now you know why it's so cheap.",
+    "reason": "12-23 Claude, owner-endorsed (B): True, but basic diligence advice."
+   },
+   {
+    "text": "Paid social targets your organic followers. Reach drops. The algorithm learns to charge you for audience you already owned.",
+    "reason": "12-23 Claude, owner-endorsed (C): Doubtful: paid social doesn't lower organic reach that way."
+   },
+   {
+    "text": "A gold partner badge is a subscription. Real reach is a list of customers they actually serve.",
+    "reason": "12-23 Claude, owner-endorsed (B): True, but mild."
+   },
+   {
+    "text": "Reimbursing a partner's unapproved spend without adjusting equity is just a gift of ownership.",
+    "reason": "12-23 Claude, owner-endorsed (C): Lost: unapproved spend, equity adjustment, gift of ownership."
+   },
+   {
+    "text": "The partner revenue is growing. The lack of an exit plan makes the end a bloodbath.",
+    "reason": "12-23 Claude, owner-endorsed (C): Vague: which partner, which exit."
+   },
+   {
+    "text": "Brand control means nothing when the maker can switch your supply chain in one call.",
+    "reason": "12-23 Claude, owner-endorsed (B): True, but abstract."
+   },
+   {
+    "text": "Publishing advances are recouped from royalties; creator platform 'advances' are recouped from future earnings; the creator owns neither audience nor IP.",
+    "reason": "12-23 Claude, owner-endorsed (C): Too long and lost."
    }
   ],
   "overused": [

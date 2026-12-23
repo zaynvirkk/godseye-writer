@@ -44,7 +44,8 @@
      "If everyone could pause time for one hour a year, nobody would ever find out what the neighbours did with theirs.",
      "If borrowing time charged compound interest, the desperate would age in hours.",
      "A world where you can hear a person's last thought by touching their belongings would make thrift stores a nightmare.",
-     "If shadows could be arrested for their owner's crimes, alibis would require a cloudy day."
+     "If shadows could be arrested for their owner's crimes, alibis would require a cloudy day.",
+     "If memories could be borrowed, the elderly would rent out their childhoods."
     ]
    },
    "daylight dread": {
@@ -63,7 +64,9 @@
      "An elevator mirror that shows the people on the floor above you.",
      "Something taps under the floorboards. It's 2pm. You're cutting crusts off a sandwich.",
      "A bright kitchen at noon where the shadows all point toward you.",
-     "Children's shadows detach from their feet at pickup. Parents pretend not to notice. 3:15pm."
+     "Children's shadows detach from their feet at pickup. Parents pretend not to notice. 3:15pm.",
+     "A sunny afternoon where you realize your shadow is holding something you aren't.",
+     "Window reflection shows the station burning. Outside, commuters read papers."
     ]
    },
    "organic treason": {
@@ -85,6 +88,16 @@
     "liked": [
      "If moths eat the wearer's memories, a hole in your sleeve is a Tuesday you'll never remember.",
      "Darning a hole stitches the memory back wrong. You'll recall a Tuesday that never happened."
+    ]
+   },
+   "Salt Line Inversion": {
+    "what": "The salt line across the threshold doesn't keep things out — it keeps you in until the house collects what it's owed, so sweeping the porch at noon feels like paying rent to a landlord you never signed a lease with.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [
+     "The porch light flickers when the house decides you're overdue."
     ]
    }
   },
@@ -813,6 +826,38 @@
    {
     "text": "If nightmares were rent, the rich would sleep soundly in the dark.",
     "reason": "12-23 Claude, owner-endorsed (C): The turn doesn't follow: why would the rich sleep soundly?"
+   },
+   {
+    "text": "If you could buy an extra hour of daylight, you'd see who follows you in the gaps.",
+    "reason": "12-23 Claude, owner-endorsed (C): Muddled: why would extra daylight show who follows you?"
+   },
+   {
+    "text": "If apologies knitted flesh, the most violent people would be surrounded by devotees begging to be broken.",
+    "reason": "12-23 Claude, owner-endorsed (C): Muddled: devotees begging to be broken doesn't follow."
+   },
+   {
+    "text": "A moth hole in your cuff erases the Tuesday you first wore it.",
+    "reason": "12-23 Claude, owner-endorsed (B): Another moth-and-Tuesday post."
+   },
+   {
+    "text": "If candles burned the time you had left with someone, the most desperate people would live in total darkness.",
+    "reason": "12-23 Claude, owner-endorsed (B): Dark, but 'live in total darkness' doesn't quite follow."
+   },
+   {
+    "text": "Borrow time from your future and the high achievers wake up ancient by Tuesday.",
+    "reason": "12-23 Claude, owner-endorsed (B): A second 'Tuesday', and the borrowed-time idea from last round."
+   },
+   {
+    "text": "The Hermit kills your phone at 9am. By 11 you recall a murder you didn't commit.",
+    "reason": "12-23 Claude, owner-endorsed (C): Lost: the Hermit card and the murder don't connect."
+   },
+   {
+    "text": "The poor forget their children first because they can't afford new coats.",
+    "reason": "12-23 Claude, owner-endorsed (C): Muddled: why would the poor forget their children first?"
+   },
+   {
+    "text": "If death was a subscription, the poor would just be ghosts waiting for their accounts to clear.",
+    "reason": "12-23 Claude, owner-endorsed (B): Dark, but 'waiting for accounts to clear' is mild."
    }
   ],
   "overused": [

@@ -28,7 +28,8 @@
      "Claude Shannon and Edward Thorp hid a computer in their shoes to predict roulette, gaining a 44 percent edge.",
      "DARPA hid ten red balloons across America; MIT found them all in nine hours by paying strangers to recruit strangers.",
      "The Eudaemons built a hidden computer to predict roulette spins, turning a casino's game of chance into a math problem.",
-     "Rochefort's team broke JN-25 enough to know 'AF' was Midway; Nimitz trusted a cryptanalyst over his admirals, and the trap worked."
+     "Rochefort's team broke JN-25 enough to know 'AF' was Midway; Nimitz trusted a cryptanalyst over his admirals, and the trap worked.",
+     "A 75-cent accounting error led an astronomer to hunt a KGB hacker across the early internet."
     ]
    },
    "masterminds": {
@@ -40,7 +41,8 @@
     "liked": [
      "Feynman kept a notebook titled 'Things I Don't Know' and worked every problem from scratch, refusing to trust any answer he hadn't derived himself.",
      "Tesla built complete machines in his mind, ran them for weeks, checked wear on imaginary parts, only then touched copper and steel.",
-     "Wiles worked in total secrecy for seven years, told only his wife, published Fermat as a moderate paper."
+     "Wiles worked in total secrecy for seven years, told only his wife, published Fermat as a moderate paper.",
+     "Perelman solved Poincaré in isolation, posted it free, then refused the million-dollar prize and vanished."
     ]
    },
    "what nobody tells you about smart people": {
@@ -51,7 +53,8 @@
     ],
     "liked": [
      "High numeracy makes people better at twisting data to fit their tribe.",
-     "John Glenn refused to orbit until Katherine Johnson verified the computer by hand."
+     "John Glenn refused to orbit until Katherine Johnson verified the computer by hand.",
+     "Feynman cracked Los Alamos safes using default codes and numbers left in drawers; security hunted a spy, found curiosity."
     ]
    },
    "what intelligence really is": {
@@ -81,7 +84,28 @@
      0
     ],
     "liked": [
-     "Mendeleev left gaps in his periodic table for elements that didn't exist; then they were found."
+     "Mendeleev left gaps in his periodic table for elements that didn't exist; then they were found.",
+     "Rubin clocked stars orbiting too fast at galaxy edges; the data screamed dark matter but the field looked away for decades."
+    ]
+   },
+   "The Contrary Fact Hunter": {
+    "what": "A post about the private, daily rule a famous scientist enforced on themselves: the instant a fact contradicted their cherished theory, they wrote it down and prioritized it, treating their own confirmation bias as the enemy.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [
+     "Prusiner chased an infectious agent with no DNA; colleagues called it heresy, the data called it prions."
+    ]
+   },
+   "The Cross-Domain Heist": {
+    "what": "A post about a specific crisis where a thinker lifted a structural solution from a wildly unrelated field—biology for engineering, music for code, war for peace—and solved it in hours after years of stagnation.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [
+     "Surgeons cut fatal errors by stealing the pre-flight checklist from pilots."
     ]
    }
   },
@@ -522,6 +546,30 @@
    {
     "text": "Shannon founded information theory, then juggled on a unicycle to think.",
     "reason": "12-23 Claude, owner-endorsed (C): Same Shannon point as Q7."
+   },
+   {
+    "text": "Berners-Lee gave the Web away royalty-free so CERN couldn't control it; the bureaucracy lost, the world won.",
+    "reason": "12-23 Claude, owner-endorsed (B): Royalty-free is true, but 'so CERN couldn't control it' isn't the record."
+   },
+   {
+    "text": "Jim Simons used hidden data patterns to predict stocks; he built the world's most profitable fund.",
+    "reason": "12-23 Claude, owner-endorsed (B): True, but vague: what patterns?"
+   },
+   {
+    "text": "Stanley Prusiner claimed proteins could infect without DNA; the field laughed until mad cow disease proved him right.",
+    "reason": "12-23 Claude, owner-endorsed (C): Same Prusiner story as Q4."
+   },
+   {
+    "text": "Ramanujan bypassed formal proofs to discover patterns that took mathematicians decades to verify.",
+    "reason": "12-23 Claude, owner-endorsed (B): True, but abstract."
+   },
+   {
+    "text": "Feynman cracked Los Alamos safes trying defaults like 27-18-27 and reading combos off drawers. Security hunted a master spy; it was just curiosity.",
+    "reason": "12-23 Claude, owner-endorsed (C): Same Feynman story as Q1."
+   },
+   {
+    "text": "Fermi solved impossible physics problems with back-of-the-envelope estimates, ignoring precise data to find the core truth.",
+    "reason": "12-23 Claude, owner-endorsed (B): True, but abstract."
    }
   ],
   "overused": [

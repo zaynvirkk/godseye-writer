@@ -42,7 +42,9 @@
      "Skipping a warm‑up feels like saving time, until the first rep reminds you why it exists.",
      "Feeling strong is a mood. Moving the weight is a fact.",
      "The heaviest set is the one you spent too long thinking about.",
-     "Hitting a PR feels great until you see the person next to you warming up with it."
+     "Hitting a PR feels great until you see the person next to you warming up with it.",
+     "The time you spend deciding to add weight is the heaviest part of the lift.",
+     "Pre-workout makes you feel invincible. The opening set reminds you that you're still weak."
     ]
    },
    "gym moments everyone has had": {
@@ -67,7 +69,10 @@
      "Doing the whole set before realizing your grip was slightly off.",
      "The start of the set feels like a warm-up. Then the weight actually hits.",
      "Finishing the set and realizing you've been sitting on the wrong side of the machine.",
-     "The gym is empty and you suddenly have no excuse to skip the hardest exercise."
+     "The gym is empty and you suddenly have no excuse to skip the hardest exercise.",
+     "Checking the log to remember the exercise, then forgetting the weight you used.",
+     "Calling the first set a warm-up to hide the fact that it actually felt heavy.",
+     "Adjusting the machine to the perfect height, then realizing it's the wrong exercise."
     ]
    },
    "The Deload Guilt": {
@@ -78,7 +83,8 @@
     ],
     "liked": [
      "The most stressful part of a deload is how easy the weights feel.",
-     "A week of light weights makes you forget how to struggle. Then the first heavy set remembers for you."
+     "A week of light weights makes you forget how to struggle. Then the first heavy set remembers for you.",
+     "Lifting light weights in the heavy rack feels like wearing pajamas to a party."
     ]
    }
   },
@@ -474,6 +480,30 @@
    {
     "text": "Last week's PR feels like a dream you're not sure you had.",
     "reason": "12-23 Claude, owner-endorsed (B): Nice, but soft."
+   },
+   {
+    "text": "You finally have the range of motion back. You just don't have the strength to use it.",
+    "reason": "12-23 Claude, owner-endorsed (B): True for anyone back from injury, but flat."
+   },
+   {
+    "text": "The itch starts on the first rep. Your brain is now stronger than your tendons.",
+    "reason": "12-23 Claude, owner-endorsed (C): Lost: what itch, and why tendons?"
+   },
+   {
+    "text": "\"Just the bar.\" Your shoulder remembers the injury you forgot to mention.",
+    "reason": "12-23 Claude, owner-endorsed (B): Real, but the quote opening is clumsy."
+   },
+   {
+    "text": "Having too much energy during a set is the most stressful part of a deload.",
+    "reason": "12-23 Claude, owner-endorsed (C): 'Deload' is a term a beginner won't know, and it repeats R12."
+   },
+   {
+    "text": "Forgot the belt. Hit the PR anyway. The belt was never the reason it moved.",
+    "reason": "12-23 Claude, owner-endorsed (B): About equipment; the criteria say no belts."
+   },
+   {
+    "text": "Walking into the gym for a deload feels like pretending to work.",
+    "reason": "12-23 Claude, owner-endorsed (B): Same deload point as R9."
    }
   ],
   "overused": [
