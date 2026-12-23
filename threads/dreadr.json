@@ -46,7 +46,8 @@
      "A world where you can hear a person's last thought by touching their belongings would make thrift stores a nightmare.",
      "If shadows could be arrested for their owner's crimes, alibis would require a cloudy day.",
      "If memories could be borrowed, the elderly would rent out their childhoods.",
-     "If every goodbye took a memory, the elderly would forget how to leave."
+     "If every goodbye took a memory, the elderly would forget how to leave.",
+     "If 3am bargains were legally binding, the courts would be full of people arguing with demons over the fine print."
     ]
    },
    "daylight dread": {
@@ -68,7 +69,8 @@
      "Children's shadows detach from their feet at pickup. Parents pretend not to notice. 3:15pm.",
      "A sunny afternoon where you realize your shadow is holding something you aren't.",
      "Window reflection shows the station burning. Outside, commuters read papers.",
-     "A bright kitchen where the reflection in the toaster shows you're standing behind yourself."
+     "A bright kitchen where the reflection in the toaster shows you're standing behind yourself.",
+     "Your reflection blinks one second after you do. The delay is growing."
     ]
    },
    "organic treason": {
@@ -78,7 +80,8 @@
      1
     ],
     "liked": [
-     "The pupils dilate the same way for the person you love and the thing that is about to kill you."
+     "The pupils dilate the same way for the person you love and the thing that is about to kill you.",
+     "Your fingers instinctively catch the falling knife your mind would rather let hit the floor."
     ]
    },
    "Moths Eat Memories": {
@@ -110,6 +113,16 @@
     ],
     "liked": [
      "If candle flames guttered during self-deception, the 'happiest' homes would be the darkest on the street."
+    ]
+   },
+   "Ancestral Timeshare": {
+    "what": "A post states your body is a timeshare between you and every ancestor who survived worse: the panic attack at the grocery store is your great-grandmother's famine memory triggering, the flinch at raised voices is your grandfather's trench reflex, and you're just the current tenant paying rent in cortisol.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [
+     "Night terrors at 3am are your great-grandmother's memory of soldiers breaking down the door."
     ]
    }
   },
@@ -906,6 +919,38 @@
    {
     "text": "A world where eye contact transfers memories would make the subway a minefield.",
     "reason": "12-23 Claude, owner-endorsed (B): Fine premise, mild payoff."
+   },
+   {
+    "text": "Doubt compounds at 400% APR; the first \"what if\" bankrupts the saint.",
+    "reason": "12-23 Claude, owner-endorsed (C): A metaphor you have to decode."
+   },
+   {
+    "text": "If candle flames guttered during self-deception, an apology would just be a way to put out the lights.",
+    "reason": "12-23 Claude, owner-endorsed (C): Muddled: an apology putting out the lights doesn't follow."
+   },
+   {
+    "text": "The windows aren't for looking out; they're for the house to check your expiration date.",
+    "reason": "12-23 Claude, owner-endorsed (B): Creepy, but the 'aren't X; they're Y' shape."
+   },
+   {
+    "text": "If mirrors showed your physical age based on stress, Mondays would be terrifying.",
+    "reason": "12-23 Claude, owner-endorsed (B): A joke more than dread."
+   },
+   {
+    "text": "Fingers remember the lock code even after the thinker erases the house.",
+    "reason": "12-23 Claude, owner-endorsed (C): Muddled: which thinker, which house?"
+   },
+   {
+    "text": "A hole in a funeral shroud erases the grief of the living.",
+    "reason": "12-23 Claude, owner-endorsed (C): Muddled: a hole erasing grief doesn't follow."
+   },
+   {
+    "text": "Daylight horror is worse because the shadows have nowhere to hide their teeth.",
+    "reason": "12-23 Claude, owner-endorsed (C): Muddled: shadows hiding teeth?"
+   },
+   {
+    "text": "If candle flames died during self-deception, the 'perfect' couple would spend every anniversary dinner in total darkness.",
+    "reason": "12-23 Claude, owner-endorsed (B): A liked line reworded."
    }
   ],
   "overused": [

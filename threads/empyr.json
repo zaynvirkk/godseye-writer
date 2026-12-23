@@ -33,7 +33,8 @@
     ],
     "liked": [
      "The anti-dilution ratchet triggers on a down round led by the same investors who hold the ratchet.",
-     "The earnout defines EBITDA using buyer's post-close accounting policies, so the target they agreed to hit no longer exists."
+     "The earnout defines EBITDA using buyer's post-close accounting policies, so the target they agreed to hit no longer exists.",
+     "You buy a competitor because it's cheap. The price reflects the top customer leaving on day one."
     ]
    },
    "what the number hides": {
@@ -43,7 +44,9 @@
      0
     ],
     "liked": [
-     "Revenue share sounds fair until 'revenue' excludes returns, discounts, platform fees, and the vendor's own costs."
+     "Revenue share sounds fair until 'revenue' excludes returns, discounts, platform fees, and the vendor's own costs.",
+     "Pilot succeeds. Rollout costs 3x pilot. Cash covers one. You own a working prototype you can't afford to build.",
+     "Revenue share on 'net revenue.' Platform deducts payment processing, fraud fees, chargebacks, refunds. Your share shrinks 18% before you see a dollar."
     ]
    },
    "the move ten steps ahead": {
@@ -96,7 +99,9 @@
      "Attribution claims the conversion. The holdout group proves the customer was already yours. The difference is the check you write for nothing.",
      "Churn is low because switching is expensive, not because the product is essential. You are taxing inertia.",
      "If ad spend doubles and sales double, you bought revenue. If sales stay flat, you bought nothing.",
-     "The affiliate coupon site ranks for your brand. You pay commission on sales your SEO already earned."
+     "The affiliate coupon site ranks for your brand. You pay commission on sales your SEO already earned.",
+     "The loyalty discount targets your highest churn-resistant users. You subsidize the sale that required no incentive to close.",
+     "Change attribution model. Incremental revenue doubles overnight. Same spend, new math, bonus paid."
     ]
    },
    "the masterstroke": {
@@ -312,6 +317,30 @@
    {
     "text": "The expected value is massive. The 1% failure case kills the company. You're betting the house on an average.",
     "reason": "12-23 Claude, owner-endorsed (B): Well known: the average hides the ruin."
+   },
+   {
+    "text": "Procurement saves off list. You discount the margin. The winner is the cheapest excuse to sign.",
+    "reason": "12-23 Claude, owner-endorsed (C): Muddled: who wins what?"
+   },
+   {
+    "text": "You buy the competitor for a low multiple. You spend three years building the integration the seller didn't.",
+    "reason": "12-23 Claude, owner-endorsed (B): Known: integration costs."
+   },
+   {
+    "text": "You optimize for this month's growth. The exit requires a specific patent. You just sold it to fund the growth.",
+    "reason": "12-23 Claude, owner-endorsed (C): Contrived: selling the patent the exit needs."
+   },
+   {
+    "text": "The business is cheap. You buy it because it's a deal. You just bought a detour from your actual goal.",
+    "reason": "12-23 Claude, owner-endorsed (C): Vague."
+   },
+   {
+    "text": "You pay suppliers on delivery. Customers pay on acceptance. The gap is your working capital to fund.",
+    "reason": "12-23 Claude, owner-endorsed (B): True, but basic working capital."
+   },
+   {
+    "text": "The model predicts a spike. The policy ignores it. The cash reserve survives the miss.",
+    "reason": "12-23 Claude, owner-endorsed (C): Muddled."
    }
   ],
   "overused": [

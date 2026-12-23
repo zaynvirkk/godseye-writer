@@ -75,7 +75,9 @@
      "Calling the first set a warm-up to hide the fact that it actually felt heavy.",
      "Adjusting the machine to the perfect height, then realizing it's the wrong exercise.",
      "Picking up the dumbbells and suddenly remembering why you usually use the lighter ones.",
-     "Doing a whole set before realizing it's the exercise you planned to skip."
+     "Doing a whole set before realizing it's the exercise you planned to skip.",
+     "Realizing mid-set the weight is wrong and deciding to just finish it.",
+     "Spending the whole rest period convincing yourself the weight isn't actually that heavy."
     ]
    },
    "The Deload Guilt": {
@@ -88,7 +90,8 @@
      "The most stressful part of a deload is how easy the weights feel.",
      "A week of light weights makes you forget how to struggle. Then the first heavy set remembers for you.",
      "Lifting light weights in the heavy rack feels like wearing pajamas to a party.",
-     "The couch feels safe until the brain starts calculating muscle mass by the hour."
+     "The couch feels safe until the brain starts calculating muscle mass by the hour.",
+     "Lifting light all week makes the first heavy set feel like an interrogation."
     ]
    },
    "The Life-Leak Warmup": {
@@ -98,7 +101,8 @@
      0
     ],
     "liked": [
-     "A fight before the gym makes the warmup feel impossible, then the heavy set moves out of spite."
+     "A fight before the gym makes the warmup feel impossible, then the heavy set moves out of spite.",
+     "The bad news hits during the first set. The heavy weight moves just to stop the thinking."
     ]
    },
    "The Form Check Gap": {
@@ -118,7 +122,8 @@
      0
     ],
     "liked": [
-     "When the pre-workout wears off mid-session, you find out how tired you actually were."
+     "When the pre-workout wears off mid-session, you find out how tired you actually were.",
+     "The first sign of the pre-workout is the ego deciding to add weight."
     ]
    }
   },
@@ -558,6 +563,34 @@
    {
     "text": "Your muscles thank you. Your brain calls it quitting.",
     "reason": "12-23 Claude, owner-endorsed (B): Deload guilt, but pat."
+   },
+   {
+    "text": "Thinking about a song. The body hits the rhythm and forgets the weight.",
+    "reason": "12-23 Claude, owner-endorsed (B): A fragment; the point is blurry."
+   },
+   {
+    "text": "The set felt powerful. The recording shows a limp.",
+    "reason": "12-23 Claude, owner-endorsed (B): A liked line reworded."
+   },
+   {
+    "text": "The urge to add weight because it's too easy is the only thing that feels heavy.",
+    "reason": "12-23 Claude, owner-endorsed (C): Muddled."
+   },
+   {
+    "text": "The perfect song for a heavy set is just a way to delay failure.",
+    "reason": "12-23 Claude, owner-endorsed (C): Flat."
+   },
+   {
+    "text": "Feel strong for ten minutes. Then the body remembers it's still tired.",
+    "reason": "12-23 Claude, owner-endorsed (B): The pre-workout line again."
+   },
+   {
+    "text": "The first rep of the avoided set is the heaviest part of the day.",
+    "reason": "12-23 Claude, owner-endorsed (B): Decent, but mild."
+   },
+   {
+    "text": "Work stress makes the warmup feel impossible. The heavy set moves because the anger is finally useful.",
+    "reason": "12-23 Claude, owner-endorsed (C): Same point as R7, and a liked line reworded."
    }
   ],
   "overused": [

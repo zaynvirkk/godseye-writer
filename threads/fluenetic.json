@@ -80,7 +80,8 @@
      "Textbooks list hair terms. The barber just points. You nod, and it works.",
      "Native speakers don't use sentences; they use one long, breathless word that somehow contains an entire story.",
      "Say \"estoy aprendiendo español\" and they hear \"speak English to me.\" The switch is instant.",
-     "A phone call is worse than a face-to-face chat. You can't see their hands."
+     "A phone call is worse than a face-to-face chat. You can't see their hands.",
+     "The brain is perfectly fluent until a native speaker asks a question while you're still chewing."
     ]
    },
    "speed-talk claim": {
@@ -104,6 +105,36 @@
     ],
     "liked": [
      "The spreadsheet for moving abroad is beautiful. The first hour on the ground is a series of panicked nods."
+    ]
+   },
+   "The Voice Note Loop": {
+    "what": "Describes the visceral 12-minute cycle of typing, deleting, recording, panicking, and re-recording a 15-second voice note to a landlord or boss, capturing the dread that makes anyone who has held the phone to their chest stop and nod.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [
+     "You analyze the Spanish for an hour after the call. You don't analyze it during it."
+    ]
+   },
+   "The One-Way Door": {
+    "what": "Paints the high-stakes moment with no retry — the ER intake, the police checkpoint, the school call about a sick child — where the spreadsheet burns and the only tool is the messy Spanish living in the body, leaving dread mixed with dark respect for the survivor.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [
+     "The school calls about a sick child. The principal speaks fast. The textbook is a thousand miles away."
+    ]
+   },
+   "The Invisible Homework": {
+    "what": "Lists the unglamorous, unshareable reps that actually build the reflex — talking to the dog, narrating the commute, replaying a voice note until the throat knows the shape — validating the reader's 'weird' habits and making them feel seen, not sold to.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [
+     "Talking to a dog in Spanish is the only time a confused look doesn't feel like a failure."
     ]
    }
   },
@@ -849,6 +880,38 @@
    {
     "text": "You're doing great in Spanish until the native speaker says 'Wow, your English is amazing.'",
     "reason": "12-23 Claude, owner-endorsed (B): The joke takes a second read."
+   },
+   {
+    "text": "Spanish isn't fast. You're just pausing in places they don't.",
+    "reason": "12-23 Claude, owner-endorsed (B): An 'isn't X' turn that half lands."
+   },
+   {
+    "text": "Practicing in the mirror forces the face to make shapes English never asked for.",
+    "reason": "12-23 Claude, owner-endorsed (B): Mild."
+   },
+   {
+    "text": "When they talk down to you, it's not condescision. It's them trying to bridge the gap.",
+    "reason": "12-23 Claude, owner-endorsed (C): A typo, and the 'not X. It's Y' shape."
+   },
+   {
+    "text": "Reading the message is easy. Pressing record while the other person talks is a different sport.",
+    "reason": "12-23 Claude, owner-endorsed (C): Muddled: pressing record while they talk?"
+   },
+   {
+    "text": "A thirty-second taxi ride in Spanish is more intense than a university final.",
+    "reason": "12-23 Claude, owner-endorsed (B): The first-date line again, as a taxi."
+   },
+   {
+    "text": "When a native switches to English, it isn't kindness. It's mercy. And you need both.",
+    "reason": "12-23 Claude, owner-endorsed (C): A slogan."
+   },
+   {
+    "text": "Spanish leaves your mouth before English forms in your head. The lag is gone.",
+    "reason": "12-23 Claude, owner-endorsed (B): Mild."
+   },
+   {
+    "text": "The first broken sentence that works feels like a superpower; the perfect one feels like homework.",
+    "reason": "12-23 Claude, owner-endorsed (B): Decent, but pat."
    }
   ],
   "overused": [

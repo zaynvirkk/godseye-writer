@@ -70,9 +70,10 @@ PROVEN = 0.5  # an angle books live posts while (liked + 1) / (shown + 2) of the
 WIKI = "https://en.wikipedia.org/w/api.php"
 AGENT = "godseye-writer/1.0 (https://github.com/zaynvirkk/godseye-writer)"
 ARTICLES = 2  # Wikipedia articles read for a post's named facts, and for each name in it when its search finds none
-READS = 3  # readings the editor makes, each of the next best unread drafts, until a batch has its posts (12-23: the lineup
+READS = 4  # readings the editor makes, each of the next best unread drafts, until a batch has its posts (12-23: the lineup
 # filled with drafts the editor never read and with drafts it cut)
 PASSAGES = 4  # their passages sharing most words with the post, handed to the proof
+BAR = 12  # the owner's newest rejected lines, with their reasons, and kept lines the stranger is shown as the account's bar
 MAX_WORDS = 28  # the posts that travel are one line or a short list
 SAME = 0.835  # a draft this close to a line the owner kept is that line reworded (12-22: on bge-small this marks as many of the owner's 554 lines as Nemotron's 0.83 did, where copies sat at 0.83-0.88)
 TURNS_WAITED = 60  # rounds a piece of work waits while its writers are only busy, at most WAIT_MAX_S apart: about an hour
@@ -681,10 +682,22 @@ Return only a JSON array with one object per post, in order:
 {{"n": the post's number, "check": "true" or "false" or "unsure", "why": "what is right, or what you can't confirm; empty when true", "look_up": "a Wikipedia search, or empty"}}"""
 
 
-def reader_prompt(cards: list[dict]) -> str:
+def bar(kit: dict | None) -> str:
+    """The account's bar for the stranger: lines its owner kept, and the newest they turned down with their reasons
+    (12-23: Nemotron read "Doubt compounds at 400% APR; the first what-if bankrupts the saint" as clear)."""
+    if not kit:
+        return ""
+    kept = [one(x) for a in kit["ideas"]["angles"].values() for x in a["liked"][-2:]][-BAR:]
+    down = [(one(r["text"]), re.sub(r"^\d\d-\d\d (?:Claude, owner-endorsed \([ABC]\)|owner): ", "", r.get("reason", "")))
+            for r in reversed(kit["ideas"]["rejected"]) if r.get("reason")][:BAR]
+    return ("\n\nIts owner posted lines like these:\n" + bullets(kept) + "\n\nand turned these down, for the reason given:\n"
+            + "\n".join(f"- {t} ({why})" for t, why in down) + "\n\nHold its next posts to that bar.") if kept and down else ""
+
+
+def reader_prompt(cards: list[dict], kit: dict | None = None) -> str:
     return f"""You are a stranger scrolling Threads: a sharp 22-year-old in a first job, who has never worked in this account's field and never studied it. You have never seen this account. These are its next posts, numbered, best first:
 
-{numbered(cards)}
+{numbered(cards)}{bar(kit)}
 
 First sort the posts by the point they make: posts that make the same claim or the same joke, even in other words or about another example, share one point. A point is one claim, never a topic: two posts about the same situation that say different things are two points. Then, for each post, say in plain words what it means and decide:
 - "clear": you knew at once what it means, and it made you stop: a surprise, a laugh, a wince or dread.
@@ -706,6 +719,17 @@ For each post decide, reading every claim word for word (who, what, which way ro
 - "not found": the passages don't state it.
 Return only a JSON array with one object per post, in order:
 {{"n": the post's number, "check": "backed" or "wrong" or "not found", "why": "what the passages say; empty when backed"}}"""
+
+
+def fix_prompt(cards: list[dict], found: list[str], why: list[str]) -> str:
+    each = "\n\n".join(f"{i}. {one(text(c))}\nThe checker: {w}\nWikipedia:\n{f}" for i, (c, f, w) in enumerate(zip(cards, found, why), 1))
+    return f"""You correct a Threads account's posts so every fact in them is true. Under each post is what the checker found wrong and the Wikipedia passages found for it.
+
+{each}
+
+Rewrite each post so every specific fact it states is in its passages: correct or drop what they don't back. Keep its voice, its turn and its length, one line in plain words, no I or me, no dashes. If nothing worth posting is left, leave it empty.
+Return only a JSON array with one object per post, in order:
+{{"n": the post's number, "observation": "the corrected post, or empty"}}"""
 
 
 def wiki(params: dict) -> dict:
@@ -748,25 +772,29 @@ def reading(ask, writers: list[str], prompt: str, n: int, checks: tuple[str, ...
     return first(ask, writers, prompt, parse, log, what)
 
 
-def edit(ask, writers: list[str], cards: list[dict], log=print, look=evidence, before: list[dict] = ()) -> None:
+def edit(ask, writers: list[str], cards: list[dict], log=print, look=evidence, before: list[dict] = (), kit: dict | None = None) -> list[dict]:
     """The finalists, best first, read by a fact-checker and by a stranger at once, and every named fact the
     fact-checker believes then proved on Wikipedia (12-23: models vouched for an invented unicycle ruling and a study
     told backwards). Cut: a false, unconfirmed or unproved claim; a post the stranger had to guess at or would scroll
     past; a later post making an earlier one's point, the posts the editor already passed (`before`) read first.
-    Every card read is marked `read`: kept or cut."""
+    The stranger reads twice, on two models, held to the account's bar, and a post is clear only when both say so
+    (12-23: one reader passed muddled metaphors). Every card read is marked `read`: kept or cut. Returns the posts
+    Wikipedia didn't back, rewritten from its passages, for the next reading."""
     if not cards:
-        return
+        return []
     b = len(before)
+    everything = [*before, *cards]
+    prompt = reader_prompt(everything, kit)
     with ThreadPoolExecutor(2) as ex:
         facts = ex.submit(reading, ask, writers, facts_prompt(cards), len(cards), ("true", "false", "unsure"), log, "fact-checker")
-        reader = ex.submit(reading, ask, writers, reader_prompt([*before, *cards]), b + len(cards), ("clear", "lost", "flat"), log, "reader", "point")
+        reader = ex.submit(reading, ask, writers, prompt, b + len(cards), ("clear", "lost", "flat"), log, "reader", "point")
         (fw, f), (rw, r) = facts.result(), reader.result()
-    everything = [*before, *cards]
+    rw2, r2 = reading(ask, [w for w in writers if w != rw] or writers, prompt, b + len(cards), ("clear", "lost", "flat"), log, "second reader", "point")
     r = {i: r[i + b] for i in range(1, len(cards) + 1)}
+    r2 = {i: r2[i + b] for i in range(1, len(cards) + 1)}
     named = [i for i in range(1, len(cards) + 1) if f[i]["check"] == "true" and str(f[i].get("look_up") or "").strip()]
-    proof, pw = {}, ""
+    proof, pw, found = {}, "", []
     if named:
-        found = []
         for i in named:
             try:
                 found.append(look(str(f[i]["look_up"]), text(cards[i - 1])))
@@ -783,25 +811,56 @@ def edit(ask, writers: list[str], cards: list[dict], log=print, look=evidence, b
             why.append((f"edit, {proof[i]['check']} on Wikipedia: {proof[i].get('why') or f[i]['look_up']}", pw))
         if r[i]["same_as"]:
             why.append((f"edit, same point as: {one(text(everything[r[i]['same_as'] - 1]))[:80]}", rw))
-        elif r[i]["check"] == "lost":
-            why.append((f"edit, lost on a stranger: {r[i].get('why') or r[i].get('means') or 'needs context the reader lacks'}", rw))
-        elif r[i]["check"] == "flat":
-            why.append((f"edit, flat: {r[i].get('why') or 'a stranger would scroll on'}", rw))
+        else:
+            for x, xw in ((r[i], rw), (r2[i], rw2)):
+                if x["check"] == "lost":
+                    why.append((f"edit, lost on a stranger: {x.get('why') or x.get('means') or 'needs context the reader lacks'}", xw))
+                    break
+                if x["check"] == "flat":
+                    why.append((f"edit, flat: {x.get('why') or 'a stranger would scroll on'}", xw))
+                    break
         c["read"] = "cut" if why else "kept"
         if why:
-            c.pop("score", None)
+            c["was"] = {"verdict": c["verdict"], **({"score": c.pop("score")} if "score" in c else {})}
             c.update({"verdict": "cut", "checks": [*c.get("checks", []), *(w for w, _ in why)], "editor": why[0][1]})
+    # 12-23: a true story with one clause Wikipedia doesn't state (Perelman "moved back in with his mother") was lost
+    # whole; the passages are in hand, so it is rewritten from them and read again
+    wrong = [(k, i) for k, i in enumerate(named) if proof[i]["check"] != "backed" and found[k] and cards[i - 1]["read"] == "cut"
+             and not r[i]["same_as"] and r[i]["check"] == r2[i]["check"] == "clear" and not cards[i - 1].get("fixed")]
+    if not wrong:
+        return []
+
+    def fixes(answer: str) -> dict[int, str]:
+        return {int(x["n"]): str(x.get("observation") or "").strip() for x in drafts_in(answer) if str(x.get("n", "")).isdigit()}
+
+    try:
+        _, got = first(ask, writers, fix_prompt([cards[i - 1] for _, i in wrong], [found[k] for k, _ in wrong],
+                                                [proof[i].get("why") or "not in the passages" for _, i in wrong]), fixes, log, "fixer")
+    except RuntimeError:
+        return []
+    out = []
+    for n, (_, i) in enumerate(wrong, 1):
+        c = cards[i - 1]
+        if got.get(n) and got[n] != text(c):
+            out.append({**{k: v for k, v in c.items() if k not in ("read", "was", "checks", "editor", "list")}, **c["was"], "id": f"{c['id']}_fixed",
+                        "observation": got[n], "from": text(c), "fixed": True, "checks": []})
+    return out
 
 
-def vetted(ask, writers: list[str], cards: list[dict], n: int, batch, show, log=print) -> list[dict]:
+def vetted(ask, writers: list[str], cards: list[dict], n: int, batch, show, log=print, kit: dict | None = None, look=evidence) -> list[dict]:
     """The n posts `show` picks from the drafts the editor passed. Each reading takes `batch` of the drafts it has not
-    read for the slots still empty, until n pass or READS readings are made: a post nobody read is never shown."""
+    read for the slots still empty, until n pass or READS readings are made: a post nobody read is never shown. A post
+    rewritten from Wikipedia joins the drafts once the code's checks pass it."""
     for _ in range(READS):
         out = show([c for c in cards if c.get("read") == "kept"])
         todo = batch([c for c in cards if "read" not in c], n - len(out)) if len(out) < n else []
         if not todo:
             return out
-        edit(ask, writers, todo, log, before=out)
+        fixed = edit(ask, writers, todo, log, look, before=out, kit=kit)
+        if kit:
+            angles = {**kit["ideas"]["angles"], **{c["angle"]: {"what": "", "marks": [0, 0], "liked": []} for c in fixed if c["angle"] not in kit["ideas"]["angles"]}}
+            fixed = [c for c in fixed if not problems({**kit, "ideas": {**kit["ideas"], "angles": angles}}, c, [])]
+        cards += fixed
     return show([c for c in cards if c.get("read") == "kept"])
 
 
@@ -822,7 +881,7 @@ def make_threads(client, job: dict, log=print) -> dict:
                     lately=[*brief.get("asks", []), *brief.get("notes", [])], log=log, only=list(angles))
         count, about = int(brief["count"]), subject(kit)
         posts = [{"id": c["id"], "text": text(c), "pattern": c["angle"], "writer": c["writer"], "score": c["score"]}
-                 for c in vetted(ask, EDITORS, got["ideas"], count, lambda todo, k: best(todo, 2 * k), lambda ok: best(ok, count, about=about), log)]
+                 for c in vetted(ask, EDITORS, got["ideas"], count, lambda todo, k: best(todo, 2 * k), lambda ok: best(ok, count, about=about), log, kit)]
         holds = [{"id": str(c.get("id")), "why": [*c.get("checks", []), *c.get("why", [])][:3] or [f"scored {c.get('score')} under the owner's bar"],
                   "text": text(c) if c.get("observation") else "", "writer": c["writer"]}
                  for c in got["ideas"] if c["verdict"] in ("cut", "failed")][:20]
@@ -845,7 +904,7 @@ def make_ideas(client, job: dict, log=print) -> dict:
         def batch(todo: list[dict], k: int) -> list[dict]:
             return best([c for c in todo if not c.get("new")], 2 * k, marked) + best([c for c in todo if c.get("new")], k, marked)
 
-        shown = [c["id"] for c in vetted(ask, EDITORS, got["ideas"], SHOWN, batch, lambda ok: lineup(ok, SHOWN, marked, about), log)]
+        shown = [c["id"] for c in vetted(ask, EDITORS, got["ideas"], SHOWN, batch, lambda ok: lineup(ok, SHOWN, marked, about), log, kit)]
         record = [{"angle": a, "liked": x["marks"][0], "shown": x["marks"][1], "live": proven(x)} for a, x in kit["ideas"]["angles"].items()]
         return {"writers": WRITERS, **got, "record": record, "shown": shown, "kept": sum(c["verdict"] == "kept" for c in got["ideas"])}
 
