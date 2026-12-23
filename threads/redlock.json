@@ -44,7 +44,8 @@
      "The heaviest set is the one you spent too long thinking about.",
      "Hitting a PR feels great until you see the person next to you warming up with it.",
      "The time you spend deciding to add weight is the heaviest part of the lift.",
-     "Pre-workout makes you feel invincible. The opening set reminds you that you're still weak."
+     "Pre-workout makes you feel invincible. The opening set reminds you that you're still weak.",
+     "Racking the weight early feels smart until you spend the drive home knowing you had more."
     ]
    },
    "gym moments everyone has had": {
@@ -72,7 +73,9 @@
      "The gym is empty and you suddenly have no excuse to skip the hardest exercise.",
      "Checking the log to remember the exercise, then forgetting the weight you used.",
      "Calling the first set a warm-up to hide the fact that it actually felt heavy.",
-     "Adjusting the machine to the perfect height, then realizing it's the wrong exercise."
+     "Adjusting the machine to the perfect height, then realizing it's the wrong exercise.",
+     "Picking up the dumbbells and suddenly remembering why you usually use the lighter ones.",
+     "Doing a whole set before realizing it's the exercise you planned to skip."
     ]
    },
    "The Deload Guilt": {
@@ -84,7 +87,38 @@
     "liked": [
      "The most stressful part of a deload is how easy the weights feel.",
      "A week of light weights makes you forget how to struggle. Then the first heavy set remembers for you.",
-     "Lifting light weights in the heavy rack feels like wearing pajamas to a party."
+     "Lifting light weights in the heavy rack feels like wearing pajamas to a party.",
+     "The couch feels safe until the brain starts calculating muscle mass by the hour."
+    ]
+   },
+   "The Life-Leak Warmup": {
+    "what": "Names the session where the bar feels 20kg heavier on the first warmup set because sleep, stress, or a fight leaked in, turning the planned working weight into a mystery until the last second.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [
+     "A fight before the gym makes the warmup feel impossible, then the heavy set moves out of spite."
+    ]
+   },
+   "The Form Check Gap": {
+    "what": "Contrasts how a heavy set feels smooth and controlled in the moment with the shaky, ugly reality revealed watching the video back later, landing on the gap between internal perception and external proof.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [
+     "Felt like a highlight reel. The recording shows a disaster."
+    ]
+   },
+   "The Pre-Workout Window": {
+    "what": "Captures the specific panic of the 20-minute countdown after scooping pre-workout: the rush to start before the tingles fade, the dread of it hitting mid-warmup, and the crash if the session gets delayed.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [
+     "When the pre-workout wears off mid-session, you find out how tired you actually were."
     ]
    }
   },
@@ -504,6 +538,26 @@
    {
     "text": "Walking into the gym for a deload feels like pretending to work.",
     "reason": "12-23 Claude, owner-endorsed (B): Same deload point as R9."
+   },
+   {
+    "text": "Warm-ups that feel easy are the first sign the body is healing.",
+    "reason": "12-23 Claude, owner-endorsed (B): A lesson, not a moment."
+   },
+   {
+    "text": "Skipping the warm-up to save time is borrowing energy from the injury.",
+    "reason": "12-23 Claude, owner-endorsed (C): A slogan."
+   },
+   {
+    "text": "Half-reps make you feel strong. Full depth tells you what you can actually lift.",
+    "reason": "12-23 Claude, owner-endorsed (B): Known and preachy."
+   },
+   {
+    "text": "The panic when the weight starts moving slower than the person watching you.",
+    "reason": "12-23 Claude, owner-endorsed (C): Muddled: slower than the person watching you?"
+   },
+   {
+    "text": "Your muscles thank you. Your brain calls it quitting.",
+    "reason": "12-23 Claude, owner-endorsed (B): Deload guilt, but pat."
    }
   ],
   "overused": [

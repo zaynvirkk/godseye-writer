@@ -45,7 +45,8 @@
      "If borrowing time charged compound interest, the desperate would age in hours.",
      "A world where you can hear a person's last thought by touching their belongings would make thrift stores a nightmare.",
      "If shadows could be arrested for their owner's crimes, alibis would require a cloudy day.",
-     "If memories could be borrowed, the elderly would rent out their childhoods."
+     "If memories could be borrowed, the elderly would rent out their childhoods.",
+     "If every goodbye took a memory, the elderly would forget how to leave."
     ]
    },
    "daylight dread": {
@@ -66,7 +67,8 @@
      "A bright kitchen at noon where the shadows all point toward you.",
      "Children's shadows detach from their feet at pickup. Parents pretend not to notice. 3:15pm.",
      "A sunny afternoon where you realize your shadow is holding something you aren't.",
-     "Window reflection shows the station burning. Outside, commuters read papers."
+     "Window reflection shows the station burning. Outside, commuters read papers.",
+     "A bright kitchen where the reflection in the toaster shows you're standing behind yourself."
     ]
    },
    "organic treason": {
@@ -98,6 +100,16 @@
     ],
     "liked": [
      "The porch light flickers when the house decides you're overdue."
+    ]
+   },
+   "Candle Confessionals": {
+    "what": "A post treats candle flames as lie detectors that gutter when someone in the room deceives themselves, then lands on the practical cost: the most honest person in the house stops lighting candles at dinner because the flame goes out every time they say they're fine.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [
+     "If candle flames guttered during self-deception, the 'happiest' homes would be the darkest on the street."
     ]
    }
   },
@@ -858,6 +870,42 @@
    {
     "text": "If death was a subscription, the poor would just be ghosts waiting for their accounts to clear.",
     "reason": "12-23 Claude, owner-endorsed (B): Dark, but 'waiting for accounts to clear' is mild."
+   },
+   {
+    "text": "If shadows pointed to your fear, psychiatrists would schedule sessions for high noon.",
+    "reason": "12-23 Claude, owner-endorsed (B): Clever, but you have to work out why noon."
+   },
+   {
+    "text": "999 call drops. The dispatcher hears how competent you were. It changes nothing.",
+    "reason": "12-23 Claude, owner-endorsed (C): Muddled: what changes nothing, and why does it matter?"
+   },
+   {
+    "text": "The empty supermarket at 3pm feels like the world ended.",
+    "reason": "12-23 Claude, owner-endorsed (B): Familiar liminal feeling; mild."
+   },
+   {
+    "text": "Black jeans stain the darkest where you pretend you haven't failed.",
+    "reason": "12-23 Claude, owner-endorsed (C): A metaphor you have to decode."
+   },
+   {
+    "text": "Neighbors don't sweep to clean. They sweep to ensure the debt stays on their side of the street.",
+    "reason": "12-23 Claude, owner-endorsed (C): Muddled: what debt? And the 'don't X. They Y' shape."
+   },
+   {
+    "text": "The phantom limb aches for the hand that held the knife. Your body mourns what your mind buried.",
+    "reason": "12-23 Claude, owner-endorsed (C): Muddled: whose knife? The second line explains it."
+   },
+   {
+    "text": "The checkout scanner beeps your remaining Tuesdays. The cashier still asks paper or plastic.",
+    "reason": "12-23 Claude, owner-endorsed (B): A good image, but 'Tuesdays' again."
+   },
+   {
+    "text": "The hallway mirror reflects your balance; the reflection demands a signature before dawn.",
+    "reason": "12-23 Claude, owner-endorsed (C): Muddled: what balance, what signature?"
+   },
+   {
+    "text": "A world where eye contact transfers memories would make the subway a minefield.",
+    "reason": "12-23 Claude, owner-endorsed (B): Fine premise, mild payoff."
    }
   ],
   "overused": [

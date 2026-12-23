@@ -29,7 +29,9 @@
      "DARPA hid ten red balloons across America; MIT found them all in nine hours by paying strangers to recruit strangers.",
      "The Eudaemons built a hidden computer to predict roulette spins, turning a casino's game of chance into a math problem.",
      "Rochefort's team broke JN-25 enough to know 'AF' was Midway; Nimitz trusted a cryptanalyst over his admirals, and the trap worked.",
-     "A 75-cent accounting error led an astronomer to hunt a KGB hacker across the early internet."
+     "A 75-cent accounting error led an astronomer to hunt a KGB hacker across the early internet.",
+     "The CIA bought Soviet titanium through fake companies to build the SR-71; Moscow sold the metal that would spy on them.",
+     "Lustig convinced scrap dealers the Eiffel Tower was being sold; he collected the check and vanished."
     ]
    },
    "masterminds": {
@@ -42,7 +44,8 @@
      "Feynman kept a notebook titled 'Things I Don't Know' and worked every problem from scratch, refusing to trust any answer he hadn't derived himself.",
      "Tesla built complete machines in his mind, ran them for weeks, checked wear on imaginary parts, only then touched copper and steel.",
      "Wiles worked in total secrecy for seven years, told only his wife, published Fermat as a moderate paper.",
-     "Perelman solved Poincaré in isolation, posted it free, then refused the million-dollar prize and vanished."
+     "Perelman solved Poincaré in isolation, posted it free, then refused the million-dollar prize and vanished.",
+     "Erdős believed God kept a 'Book' of the most elegant proofs; he spent his life hunting them."
     ]
    },
    "what nobody tells you about smart people": {
@@ -64,7 +67,8 @@
      0
     ],
     "liked": [
-     "Feynman mastered one obscure calculus trick from a used book and solved integrals that stumped PhDs."
+     "Feynman mastered one obscure calculus trick from a used book and solved integrals that stumped PhDs.",
+     "Thorp hid a computer in his shoe to beat roulette in 1961; the first wearable timed the ball with his toes."
     ]
    },
    "The Scruffy Ritual": {
@@ -85,7 +89,8 @@
     ],
     "liked": [
      "Mendeleev left gaps in his periodic table for elements that didn't exist; then they were found.",
-     "Rubin clocked stars orbiting too fast at galaxy edges; the data screamed dark matter but the field looked away for decades."
+     "Rubin clocked stars orbiting too fast at galaxy edges; the data screamed dark matter but the field looked away for decades.",
+     "Dan Shechtman found a crystal that couldn't exist; his lab chief handed him a textbook and told him to read it."
     ]
    },
    "The Contrary Fact Hunter": {
@@ -106,6 +111,16 @@
     ],
     "liked": [
      "Surgeons cut fatal errors by stealing the pre-flight checklist from pilots."
+    ]
+   },
+   "The Negative Constraint": {
+    "what": "One brilliant person's defining breakthrough came not from a new tool but from a rigid, self-imposed ban on a standard practice everyone else considered essential.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [
+     "Grothendieck rebuilt mathematics from the ground up, then refused the Crafoord Prize and walked into the Pyrenees."
     ]
    }
   },
@@ -570,6 +585,30 @@
    {
     "text": "Fermi solved impossible physics problems with back-of-the-envelope estimates, ignoring precise data to find the core truth.",
     "reason": "12-23 Claude, owner-endorsed (B): True, but abstract."
+   },
+   {
+    "text": "Kepler kept a private notebook logging only his errors; his life work was built on deleting those pages.",
+    "reason": "12-23 Claude, owner-endorsed (C): Invented: no such Kepler notebook."
+   },
+   {
+    "text": "Feynman kept a notebook titled 'Things I Don't Understand'; he added to it daily, especially when his own calculations felt too smooth.",
+    "reason": "12-23 Claude, owner-endorsed (B): The notebook is real; 'added to it daily' is invented."
+   },
+   {
+    "text": "Hospitals slashed surgical wait times by stealing the lean manufacturing system from Toyota factories.",
+    "reason": "12-23 Claude, owner-endorsed (B): True, but vague."
+   },
+   {
+    "text": "Ramanujan's notebooks held 3,900 results with zero proofs; he said the goddess dictated them.",
+    "reason": "12-23 Claude, owner-endorsed (B): Overstated: 'zero proofs'."
+   },
+   {
+    "text": "Leibniz studied silver coinage patterns to help Himmler distinguish genuine counterfeit currency.",
+    "reason": "12-23 Claude, owner-endorsed (C): False: Leibniz died two centuries before Himmler."
+   },
+   {
+    "text": "Both teams discovering dark energy spent a year trying to disprove their own data; the universe won.",
+    "reason": "12-23 Claude, owner-endorsed (B): Loosely true; the payoff is vague."
    }
   ],
   "overused": [

@@ -36,7 +36,8 @@
      "Forgetting a word and describing it instead is what native speakers do all day too.",
      "Spanish only sounds fast until the ear learns where one word ends and the next begins.",
      "A single, messy sentence a day builds more confidence than a perfect paragraph studied in silence.",
-     "They switch to English not because you're bad. They switch because you stopped moving."
+     "They switch to English not because you're bad. They switch because you stopped moving.",
+     "You spend ten seconds picking the right tense and the conversation has already moved on."
     ]
    },
    "the moment Spanish gets real": {
@@ -58,7 +59,8 @@
      "Translating 'biopsy' to your mother in Spanish is the only time fluency feels heavy.",
      "They laugh. You realize the joke was about your accent. You laugh too. That's the level.",
      "Reading a voice note is easy. Replying with one without pausing for twenty seconds is a different sport entirely.",
-     "Grandma talks for an hour. You understand every other word. It still feels like home."
+     "Grandma talks for an hour. You understand every other word. It still feels like home.",
+     "The teacher speaks fast. Your seven-year-old translates: 'she says you're doing great.' You cry. The kid shrugs."
     ]
    },
    "textbook Spanish vs the Spanish people speak": {
@@ -77,7 +79,8 @@
      "Latin America doesn't text. It sends two-minute voice notes you can't skim at 2x.",
      "Textbooks list hair terms. The barber just points. You nod, and it works.",
      "Native speakers don't use sentences; they use one long, breathless word that somehow contains an entire story.",
-     "Say \"estoy aprendiendo español\" and they hear \"speak English to me.\" The switch is instant."
+     "Say \"estoy aprendiendo español\" and they hear \"speak English to me.\" The switch is instant.",
+     "A phone call is worse than a face-to-face chat. You can't see their hands."
     ]
    },
    "speed-talk claim": {
@@ -88,7 +91,19 @@
     ],
     "liked": [
      "Five minutes of role‑play with a native equals three months of textbook study.",
-     "Reading Spanish is easy. Standing in a barber's chair while he talks is a panic attack."
+     "Reading Spanish is easy. Standing in a barber's chair while he talks is a panic attack.",
+     "A ten-minute first date in Spanish is a higher-stakes exam than any university test.",
+     "The moment you successfully lie in Spanish is the moment you actually speak it."
+    ]
+   },
+   "The Landing Day Gap": {
+    "what": "A flat comparison between the spreadsheet of phrases prepared for moving abroad and the three words actually needed in the first hour on the ground, starting from the relocation trigger, turning on the uselessness of 'perfect' prep, leaving dread mixed with dark humor, shared by anyone booking a one-way ticket.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [
+     "The spreadsheet for moving abroad is beautiful. The first hour on the ground is a series of panicked nods."
     ]
    }
   },
@@ -810,6 +825,30 @@
    {
     "text": "Knowing a thousand words means nothing when you are stuck on 'the' and 'a'.",
     "reason": "12-23 Claude, owner-endorsed (C): Learner grammar; a stranger doesn't get it."
+   },
+   {
+    "text": "The barber holds the scissors. You hold your breath. One nod saves the hair.",
+    "reason": "12-23 Claude, owner-endorsed (B): Last round's barber again, told in fragments."
+   },
+   {
+    "text": "Kids don't fear ugly Spanish. They just say it, and the world learns to listen.",
+    "reason": "12-23 Claude, owner-endorsed (C): A slogan, and the 'don't X. They Y' shape."
+   },
+   {
+    "text": "Texts give you time. Voice notes give you panic. Speak to the voice notes before you mute them.",
+    "reason": "12-23 Claude, owner-endorsed (B): Last round's voice-note panic, with advice tacked on."
+   },
+   {
+    "text": "Three minutes haggling at a market (regatear) beats a year of textbook dialogues.",
+    "reason": "12-23 Claude, owner-endorsed (C): A Spanish word, and the 'X beats a year of Y' template."
+   },
+   {
+    "text": "A native speaker's smile doesn't always mean they understood you.",
+    "reason": "12-23 Claude, owner-endorsed (B): True, but mild."
+   },
+   {
+    "text": "You're doing great in Spanish until the native speaker says 'Wow, your English is amazing.'",
+    "reason": "12-23 Claude, owner-endorsed (B): The joke takes a second read."
    }
   ],
   "overused": [

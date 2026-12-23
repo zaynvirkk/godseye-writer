@@ -53,7 +53,8 @@
      0
     ],
     "liked": [
-     "The founder left. Their equity didn't. Without a repurchase right, the company just gained a silent partner who never shows up."
+     "The founder left. Their equity didn't. Without a repurchase right, the company just gained a silent partner who never shows up.",
+     "Implementation fees look like revenue. When the customer churns after go-live, that revenue recurs once."
     ]
    },
    "how fortunes were really built": {
@@ -71,7 +72,8 @@
      0
     ],
     "liked": [
-     "A technical whitepaper is useless if the buyer's actual fear is looking incompetent to the board."
+     "A technical whitepaper is useless if the buyer's actual fear is looking incompetent to the board.",
+     "Procurement's KPI is savings off list. You anchored a \"discount\" that protects your margin."
     ]
    },
    "The Obligation Ledger": {
@@ -104,6 +106,16 @@
      0
     ],
     "liked": []
+   },
+   "Option Pool Refresh Mechanics": {
+    "what": "A post breaks down the exact math of a pre‑money option‑pool refresh that dilutes only founders while investors’ pro‑rata rights protect them, starting from the reader’s familiarity with “standard” refresh language — and finishes with the sharp click of seeing who really pays, a line they’ll quote in the next board meeting.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [
+     "You give up 2% so the company can hire. The investors keep their 10%. The founder pays for the growth they promised."
+    ]
    }
   },
   "taste": [
@@ -264,6 +276,42 @@
    {
     "text": "Publishing advances are recouped from royalties; creator platform 'advances' are recouped from future earnings; the creator owns neither audience nor IP.",
     "reason": "12-23 Claude, owner-endorsed (C): Too long and lost."
+   },
+   {
+    "text": "Influencer promo code used by loyalty members. You paid commission on your best customers. Holdout shows they'd have bought full price.",
+    "reason": "12-23 Claude, owner-endorsed (B): A real trap, but 'holdout' is jargon and the telegraph style is hard going."
+   },
+   {
+    "text": "You hit the target. The buyer's new recognition policy pushes sales into next year. You miss the window.",
+    "reason": "12-23 Claude, owner-endorsed (B): A real trick, but 'recognition policy' needs explaining."
+   },
+   {
+    "text": "Earnout metric: gross revenue. Buyer shifts to net revenue policy post-close. Target missed by 15%.",
+    "reason": "12-23 Claude, owner-endorsed (C): Same earnout point as E2."
+   },
+   {
+    "text": "Target's R&D credits offset buyer's tax for 20 years. Target's product shuts down month one; the credits stay.",
+    "reason": "12-23 Claude, owner-endorsed (C): Doubtful: acquired tax credits don't carry over like that."
+   },
+   {
+    "text": "The API is open. The integration is closed. The cost of switching is the cost of your own code.",
+    "reason": "12-23 Claude, owner-endorsed (B): A slogan about lock-in."
+   },
+   {
+    "text": "You pivot using an old customer list. The license restricts those leads to the original product you just abandoned.",
+    "reason": "12-23 Claude, owner-endorsed (C): Doubtful and odd."
+   },
+   {
+    "text": "Goldman sold mortgage bundles to clients while betting against them. They didn't just trade; they insured their own sales.",
+    "reason": "12-23 Claude, owner-endorsed (B): Real and named, but a scandal, not a masterstroke."
+   },
+   {
+    "text": "Incremental revenue covers the ad. It never covers the 3% merchant fee on that same sale.",
+    "reason": "12-23 Claude, owner-endorsed (C): Muddled: the merchant fee point doesn't follow."
+   },
+   {
+    "text": "The expected value is massive. The 1% failure case kills the company. You're betting the house on an average.",
+    "reason": "12-23 Claude, owner-endorsed (B): Well known: the average hides the ruin."
    }
   ],
   "overused": [
