@@ -38,7 +38,8 @@
      "A single, messy sentence a day builds more confidence than a perfect paragraph studied in silence.",
      "They switch to English not because you're bad. They switch because you stopped moving.",
      "You spend ten seconds picking the right tense and the conversation has already moved on.",
-     "The grocery checkout is the only oral exam where the cashier grades you by how fast the line moves."
+     "The grocery checkout is the only oral exam where the cashier grades you by how fast the line moves.",
+     "Grandma tells a long story at full speed and expects a real answer."
     ]
    },
    "the moment Spanish gets real": {
@@ -1064,6 +1065,41 @@
     "text": "The voice note is a simple 'sí' (yes). The mental preparation takes the entire morning.",
     "reason": "12-24 Claude, owner-endorsed (B): The voice-note theme again.",
     "angle": "The Voice Note Loop"
+   },
+   {
+    "text": "The spreadsheet is perfect. The first hour is just panicked nods.",
+    "reason": "12-24 Claude, owner-endorsed (B): Mild.",
+    "angle": "The Landing Day Gap"
+   },
+   {
+    "text": "You never translated a word inside the dream. The language simply arrived and stayed understood.",
+    "reason": "12-24 Claude, owner-endorsed (B): Mild.",
+    "angle": "The Spanish Dream You Didn't Translate"
+   },
+   {
+    "text": "You follow the story perfectly. The punchline hits. The three-second translation lag is a social eternity.",
+    "reason": "12-24 Claude, owner-endorsed (B): The joke-delay line again.",
+    "angle": "The Joke Delay"
+   },
+   {
+    "text": "The slow speed is just the intro. The real conversation is a blur.",
+    "reason": "12-24 Claude, owner-endorsed (B): The slow-down line again.",
+    "angle": "The 'Slow Down' Lie"
+   },
+   {
+    "text": "They switch to English to save you. The room goes quiet and you know exactly why.",
+    "reason": "12-24 Claude, owner-endorsed (B): Mild.",
+    "angle": "speed-talk claim"
+   },
+   {
+    "text": "Racing the subtitles to say the line first is the only way to know the reflex is working.",
+    "reason": "12-24 Claude, owner-endorsed (B): Mild.",
+    "angle": "The Invisible Homework"
+   },
+   {
+    "text": "The mirror conversation is flawless. The real one is not.",
+    "reason": "12-24 Claude, owner-endorsed (B): The flawless-in-your-head line again.",
+    "angle": "speed-talk claim"
    }
   ],
   "overused": [

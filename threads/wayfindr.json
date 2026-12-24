@@ -32,7 +32,8 @@
      "A 75-cent accounting error led an astronomer to hunt a KGB hacker across the early internet.",
      "The CIA bought Soviet titanium through fake companies to build the SR-71; Moscow sold the metal that would spy on them.",
      "Lustig convinced scrap dealers the Eiffel Tower was being sold; he collected the check and vanished.",
-     "Garcia created a fake spy network of non-existent agents; the Nazis paid him to feed them lies."
+     "Garcia created a fake spy network of non-existent agents; the Nazis paid him to feed them lies.",
+     "Archimedes built giant claws to lift Roman ships out of the water."
     ]
    },
    "masterminds": {
@@ -63,7 +64,8 @@
      "John Glenn refused to orbit until Katherine Johnson verified the computer by hand.",
      "Feynman cracked Los Alamos safes using default codes and numbers left in drawers; security hunted a spy, found curiosity.",
      "Fermi measured the first atomic blast by dropping paper scraps and watching them scatter.",
-     "Archimedes was killed while refusing to leave a geometry diagram in the sand."
+     "Archimedes was killed while refusing to leave a geometry diagram in the sand.",
+     "Kekulé dreamed of a snake swallowing its tail; he woke up and drew the ring structure of benzene."
     ]
    },
    "what intelligence really is": {
@@ -75,7 +77,8 @@
     "liked": [
      "Feynman mastered one obscure calculus trick from a used book and solved integrals that stumped PhDs.",
      "Thorp hid a computer in his shoe to beat roulette in 1961; the first wearable timed the ball with his toes.",
-     "Astronomers didn't find Neptune with a telescope; they calculated its gravity and told the telescope where to look."
+     "Astronomers didn't find Neptune with a telescope; they calculated its gravity and told the telescope where to look.",
+     "Margaret Hamilton wrote Apollo 11's code to prioritize critical tasks; the computer ignored a radar glitch to save the landing."
     ]
    },
    "The Scruffy Ritual": {
@@ -85,7 +88,9 @@
      0
     ],
     "liked": [
-     "Dalí slept with a key over a tin plate so the sound of it dropping would wake him at the peak of a dream."
+     "Dalí slept with a key over a tin plate so the sound of it dropping would wake him at the peak of a dream.",
+     "Sophie Germain mailed Gauss under a man's name; he praised her math before discovering she was a woman.",
+     "Tycho Brahe kept a pet elk that drank beer and fell down stairs at parties."
     ],
     "invented": true
    },
@@ -114,7 +119,8 @@
      "While others chased uranium, Curie kept the discarded impurities; the radium was in the trash.",
      "Stanislaw Ulam discovered the Monte Carlo method while playing solitaire; he stopped calculating and started simulating.",
      "Pasteur bent the necks of his flasks to trap dust; he proved the air was full of invisible killers.",
-     "Semmelweis tracked death rates to the autopsy room; he proved the surgeons' hands were the killers."
+     "Semmelweis tracked death rates to the autopsy room; he proved the surgeons' hands were the killers.",
+     "Galileo timed a swinging lamp against his pulse; he turned a church into a laboratory."
     ],
     "invented": true
    },
@@ -713,6 +719,16 @@
     "text": "Lovelace called mathematics poetical science; she saw music in the patterns before the machine was built.",
     "reason": "12-24 Claude, owner-endorsed (B): True, but soft.",
     "angle": "masterminds"
+   },
+   {
+    "text": "Marie Curie refused to patent radium, ignoring the question of wealth to keep the element free.",
+    "reason": "12-24 Claude, owner-endorsed (B): True, but clumsy.",
+    "angle": "The Question They Refused"
+   },
+   {
+    "text": "Rutherford discovered the atomic nucleus by firing particles at gold foil and watching a few bounce back.",
+    "reason": "12-24 Claude, owner-endorsed (B): True, but plain.",
+    "angle": "The Negative Constraint"
    }
   ],
   "overused": [

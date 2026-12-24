@@ -118,7 +118,9 @@
      0,
      0
     ],
-    "liked": []
+    "liked": [
+     "Rolls-Royce sells thrust by the flying hour instead of engines, so the customer pays only when the plane moves."
+    ]
    },
    "Option Pool Refresh Mechanics": {
     "what": "A post breaks down the exact math of a pre‑money option‑pool refresh that dilutes only founders while investors’ pro‑rata rights protect them, starting from the reader’s familiarity with “standard” refresh language — and finishes with the sharp click of seeing who really pays, a line they’ll quote in the next board meeting.",
@@ -476,6 +478,41 @@
     "text": "Recurring subscriptions bill regularly. Failed payments are not voluntary cancellations until you treat them that way.",
     "reason": "12-24 Claude, owner-endorsed (B): Clunky.",
     "angle": "The Procurement Moat"
+   },
+   {
+    "text": "The term sheet calls it shared. The math proves it is a founder's expense.",
+    "reason": "12-24 Claude, owner-endorsed (C): Jargon.",
+    "angle": "Option Pool Refresh Mechanics"
+   },
+   {
+    "text": "You discount the price but let them pay in 60 days. You're paying the customer to use you.",
+    "reason": "12-24 Claude, owner-endorsed (B): The paying-the-customer line again.",
+    "angle": "The Verbal Concession That Costs You"
+   },
+   {
+    "text": "You buy the competitor at 2x. You spend 4x building the bridge to make it useful.",
+    "reason": "12-24 Claude, owner-endorsed (B): Last round's acquisition-cost point again.",
+    "angle": "the clause that decides"
+   },
+   {
+    "text": "You out-feature the competitor. They out-paper you. The contract is signed before you even book the demo.",
+    "reason": "12-24 Claude, owner-endorsed (B): Abstract.",
+    "angle": "The Approval Matrix Before The Demo"
+   },
+   {
+    "text": "Users stay because the exit paperwork takes weeks. You are not retaining customers. You are taxing their patience.",
+    "reason": "12-24 Claude, owner-endorsed (B): A familiar point.",
+    "angle": "The Incrementality Trap"
+   },
+   {
+    "text": "Gates bundled the browser into the OS. He made the competitor's installation process a friction point.",
+    "reason": "12-24 Claude, owner-endorsed (B): True, but well known.",
+    "angle": "how fortunes were really built"
+   },
+   {
+    "text": "You allocate capital based on the founder's energy. You ignored the actual risk. You bought a personality.",
+    "reason": "12-24 Claude, owner-endorsed (C): Muddled.",
+    "angle": "The Incrementality Trap"
    }
   ],
   "overused": [

@@ -47,7 +47,8 @@
      "Pre-workout makes you feel invincible. The opening set reminds you that you're still weak.",
      "Racking the weight early feels smart until you spend the drive home knowing you had more.",
      "The feeling of being the strongest person in the room lasts until you change gyms.",
-     "Weighing the peanut butter. Licking the spoon. Logging the jar weight."
+     "Weighing the peanut butter. Licking the spoon. Logging the jar weight.",
+     "The confidence of a pump lasts until you hit the parking lot."
     ]
    },
    "gym moments everyone has had": {
@@ -81,7 +82,9 @@
      "Realizing mid-set the weight is wrong and deciding to just finish it.",
      "Spending the whole rest period convincing yourself the weight isn't actually that heavy.",
      "Walking out of the gym feeling like a pro. Then trying to put on a jacket.",
-     "The sudden urge to add a set because the pump is too good to leave."
+     "The sudden urge to add a set because the pump is too good to leave.",
+     "Telling yourself it's a quick session, then spending the warmup deciding on the first exercise.",
+     "Changing the pin to a weight that's too heavy, then deciding the lighter one was the goal."
     ]
    },
    "The Deload Guilt": {
@@ -155,7 +158,19 @@
      0
     ],
     "liked": [
-     "Towel on the bench. You wait. Then you realize you are the reason someone else waits."
+     "Towel on the bench. You wait. Then you realize you are the reason someone else waits.",
+     "You cursed the empty bench. Then you left your towel on the next one."
+    ],
+    "invented": true
+   },
+   "The Dumbbell Walk": {
+    "what": "Starts from carrying heavy dumbbells back to the rack after the last set, surprised to find that walk feels harder than the lift itself, turning an exact post-set moment into the real final boss.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [
+     "Finishing the set is easy. Walking the weights back to the rack is the part you can't fake."
     ],
     "invented": true
    }
@@ -724,6 +739,36 @@
    {
     "text": "The sudden fear that you've forgotten how to breathe during a heavy set.",
     "reason": "12-24 Claude, owner-endorsed (B): Real, but mild.",
+    "angle": "gym moments everyone has had"
+   },
+   {
+    "text": "Spotting a weight that scares you. Now you're just guarding the equipment.",
+    "reason": "12-24 Claude, owner-endorsed (C): Muddled.",
+    "angle": "The Spotter Contract"
+   },
+   {
+    "text": "Unlacing the shoes and suddenly remembering all the things you ignored to get here.",
+    "reason": "12-24 Claude, owner-endorsed (B): Mild.",
+    "angle": "The Shoe Switch"
+   },
+   {
+    "text": "Friend's bag on the bench. You wait. Then you realize you're just blocking the gym.",
+    "reason": "12-24 Claude, owner-endorsed (B): The bench line again.",
+    "angle": "The Bench Ghost"
+   },
+   {
+    "text": "Putting it overhead was easy. Bringing it back is the actual workout.",
+    "reason": "12-24 Claude, owner-endorsed (B): Same point as the dumbbell walk.",
+    "angle": "The Dumbbell Walk"
+   },
+   {
+    "text": "Asking where to put your hands. You're just picking the spot where you'll be useless.",
+    "reason": "12-24 Claude, owner-endorsed (C): Muddled.",
+    "angle": "The Spotter Contract"
+   },
+   {
+    "text": "The struggle of putting on socks after leg day is the real test of mobility.",
+    "reason": "12-24 Claude, owner-endorsed (B): Familiar.",
     "angle": "gym moments everyone has had"
    }
   ],

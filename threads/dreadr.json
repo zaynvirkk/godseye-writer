@@ -49,7 +49,9 @@
      "If every goodbye took a memory, the elderly would forget how to leave.",
      "If 3am bargains were legally binding, the courts would be full of people arguing with demons over the fine print.",
      "If sleep debt had a collector, they'd knock at 3am and take the dream you were just about to remember.",
-     "If dreams were broadcast on a public channel, the most wholesome people would be the first to be arrested."
+     "If dreams were broadcast on a public channel, the most wholesome people would be the first to be arrested.",
+     "If every lie left a mark on the skin, long marriages would look like road maps written in scars.",
+     "If you could hear the heartbeat of everyone thinking about you, the most loved people would never sleep."
     ]
    },
    "daylight dread": {
@@ -76,7 +78,9 @@
      "The toaster pops. The reflection in the chrome shows the kitchen on fire.",
      "Full sun, but every shadow points away from the light source. The geometry is wrong.",
      "A laundromat at 2pm where the dryers are spinning clothes for people who died years ago.",
-     "A sunny sidewalk where your shadow is reaching for a stranger's hand."
+     "A sunny sidewalk where your shadow is reaching for a stranger's hand.",
+     "A sunny sidewalk where your shadow is two steps ahead of you.",
+     "A bright kitchen where the fruit bruises in the shape of fingerprints."
     ]
    },
    "organic treason": {
@@ -147,6 +151,17 @@
     ],
     "liked": [
      "Your shadow sublets the space beneath your bed at 3am. The rent comes out of your sleep."
+    ],
+    "invented": true
+   },
+   "God Is Competent": {
+    "what": "Starts from religious fanaticism and betrayal, frames God as a meticulous project manager who never makes mistakes, reveals the follower’s suffering is simply on schedule, and gets shared by ex-religious readers who feel caught out by the calm logic of abandonment.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [
+     "God didn't forget you; you're just scheduled for a tragedy in three years."
     ],
     "invented": true
    }
@@ -1073,6 +1088,36 @@
    {
     "text": "If you could see the strings controlling people, you'd realize some are being pulled by things that aren't in the room.",
     "reason": "12-24 Claude, owner-endorsed (B): Vague.",
+    "angle": "what-if worlds"
+   },
+   {
+    "text": "Every unspoken sorry adds weight to the porcelain hands holding your childhood.",
+    "reason": "12-24 Claude, owner-endorsed (C): Muddled.",
+    "angle": "Doll Debt"
+   },
+   {
+    "text": "The panic when you lose your way in a crowd is a memory of a village burned.",
+    "reason": "12-24 Claude, owner-endorsed (B): The ancestral-memory idea again.",
+    "angle": "Ancestral Timeshare"
+   },
+   {
+    "text": "Doll debt is paid in footsteps, starting with the one behind your bed.",
+    "reason": "12-24 Claude, owner-endorsed (C): Muddled.",
+    "angle": "Doll Debt"
+   },
+   {
+    "text": "The house takes the guests first when the rent is overdue.",
+    "reason": "12-24 Claude, owner-endorsed (B): The late-rent house again.",
+    "angle": "Salt Line Inversion"
+   },
+   {
+    "text": "Your hand pulls back from the stove before the pain reaches the part of you that screams.",
+    "reason": "12-24 Claude, owner-endorsed (B): A reflex fact, not dread.",
+    "angle": "organic treason"
+   },
+   {
+    "text": "If you could trade a memory for a wish, the most powerful people would have no idea why they wanted the power.",
+    "reason": "12-24 Claude, owner-endorsed (C): Muddled.",
     "angle": "what-if worlds"
    }
   ],
