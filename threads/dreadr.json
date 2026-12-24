@@ -100,7 +100,8 @@
     "liked": [
      "If moths eat the wearer's memories, a hole in your sleeve is a Tuesday you'll never remember.",
      "Darning a hole stitches the memory back wrong. You'll recall a Tuesday that never happened."
-    ]
+    ],
+    "invented": true
    },
    "Salt Line Inversion": {
     "what": "The salt line across the threshold doesn't keep things out — it keeps you in until the house collects what it's owed, so sweeping the porch at noon feels like paying rent to a landlord you never signed a lease with.",
@@ -111,7 +112,8 @@
     "liked": [
      "The porch light flickers when the house decides you're overdue.",
      "The house takes a childhood memory for every month the rent is late."
-    ]
+    ],
+    "invented": true
    },
    "Candle Confessionals": {
     "what": "A post treats candle flames as lie detectors that gutter when someone in the room deceives themselves, then lands on the practical cost: the most honest person in the house stops lighting candles at dinner because the flame goes out every time they say they're fine.",
@@ -122,7 +124,8 @@
     "liked": [
      "If candle flames guttered during self-deception, the 'happiest' homes would be the darkest on the street.",
      "Funeral parlors would be pitch black if candles guttered every time someone said 'they're in a better place.'"
-    ]
+    ],
+    "invented": true
    },
    "Ancestral Timeshare": {
     "what": "A post states your body is a timeshare between you and every ancestor who survived worse: the panic attack at the grocery store is your great-grandmother's famine memory triggering, the flinch at raised voices is your grandfather's trench reflex, and you're just the current tenant paying rent in cortisol.",
@@ -133,7 +136,8 @@
     "liked": [
      "Night terrors at 3am are your great-grandmother's memory of soldiers breaking down the door.",
      "A sudden chill in a warm room is your grandmother remembering the fire going out."
-    ]
+    ],
+    "invented": true
    },
    "The Basement Deed": {
     "what": "A post claiming God is not in the basement but holds the lease to it, and every time you go down to fetch something you sign your name in dust you cannot see, so eventually the stairs stop leading back up and only lead to the counter where the rent is collected; it works because it names a dark serial premise and an ordinary place, surprises by making a basement a legal contract, and gets shared b",
@@ -143,7 +147,8 @@
     ],
     "liked": [
      "Your shadow sublets the space beneath your bed at 3am. The rent comes out of your sleep."
-    ]
+    ],
+    "invented": true
    }
   },
   "taste": [
@@ -842,187 +847,233 @@
    },
    {
     "text": "The black cat notarizes your 3am bargains. It only refuses the stamp when the cost is yours.",
-    "reason": "12-23 Claude, owner-endorsed (B): Good dark bargain, but 'notarizes' is a clumsy word."
+    "reason": "12-23 Claude, owner-endorsed (B): Good dark bargain, but 'notarizes' is a clumsy word.",
+    "angle": "The Empty Aisle"
    },
    {
     "text": "If Death transfers debt to the killer, the most indebted people would start paying assassins.",
-    "reason": "12-23 Claude, owner-endorsed (B): Clever, but the logic takes two reads."
+    "reason": "12-23 Claude, owner-endorsed (B): Clever, but the logic takes two reads.",
+    "angle": "Tarot as Law"
    },
    {
     "text": "New mirrors show your reflection blinking three seconds late. You stop using them, but you keep checking the glass just in case.",
-    "reason": "12-23 Claude, owner-endorsed (B): Last round's late-blinking reflection again, told longer."
+    "reason": "12-23 Claude, owner-endorsed (B): Last round's late-blinking reflection again, told longer.",
+    "angle": "Goth Survival Tactics"
    },
    {
     "text": "Strawberries in the punnet rot to mush while you're still holding them. 3pm, aisle four.",
-    "reason": "12-23 Claude, owner-endorsed (B): Creepy, but rot is a mild payoff for the setup."
+    "reason": "12-23 Claude, owner-endorsed (B): Creepy, but rot is a mild payoff for the setup.",
+    "angle": "daylight dread"
    },
    {
     "text": "Your blink hides your soul for a nanosecond. Something else uses those minutes.",
-    "reason": "12-23 Claude, owner-endorsed (C): Muddled: a nanosecond, then 'those minutes'."
+    "reason": "12-23 Claude, owner-endorsed (C): Muddled: a nanosecond, then 'those minutes'.",
+    "angle": "organic treason"
    },
    {
     "text": "A shadow purchases your first kiss memory; you pay with the Tuesday you felt pure.",
-    "reason": "12-23 Claude, owner-endorsed (C): Muddled: who buys what with which memory is unclear."
+    "reason": "12-23 Claude, owner-endorsed (C): Muddled: who buys what with which memory is unclear.",
+    "angle": "Bargain Ledger"
    },
    {
     "text": "Thrift store sweaters come pre-hollowed. Moths ate the stranger's Tuesday, now they're eating yours.",
-    "reason": "12-23 Claude, owner-endorsed (B): The third 'Tuesday' of the batch; the moth idea is wearing thin."
+    "reason": "12-23 Claude, owner-endorsed (B): The third 'Tuesday' of the batch; the moth idea is wearing thin.",
+    "angle": "Moths Eat Memories"
    },
    {
     "text": "If nightmares were rent, the rich would sleep soundly in the dark.",
-    "reason": "12-23 Claude, owner-endorsed (C): The turn doesn't follow: why would the rich sleep soundly?"
+    "reason": "12-23 Claude, owner-endorsed (C): The turn doesn't follow: why would the rich sleep soundly?",
+    "angle": "what-if worlds"
    },
    {
     "text": "If you could buy an extra hour of daylight, you'd see who follows you in the gaps.",
-    "reason": "12-23 Claude, owner-endorsed (C): Muddled: why would extra daylight show who follows you?"
+    "reason": "12-23 Claude, owner-endorsed (C): Muddled: why would extra daylight show who follows you?",
+    "angle": "daylight dread"
    },
    {
     "text": "If apologies knitted flesh, the most violent people would be surrounded by devotees begging to be broken.",
-    "reason": "12-23 Claude, owner-endorsed (C): Muddled: devotees begging to be broken doesn't follow."
+    "reason": "12-23 Claude, owner-endorsed (C): Muddled: devotees begging to be broken doesn't follow.",
+    "angle": "Forgiveness as Flesh Knitting"
    },
    {
     "text": "A moth hole in your cuff erases the Tuesday you first wore it.",
-    "reason": "12-23 Claude, owner-endorsed (B): Another moth-and-Tuesday post."
+    "reason": "12-23 Claude, owner-endorsed (B): Another moth-and-Tuesday post.",
+    "angle": "The Empty Aisle"
    },
    {
     "text": "If candles burned the time you had left with someone, the most desperate people would live in total darkness.",
-    "reason": "12-23 Claude, owner-endorsed (B): Dark, but 'live in total darkness' doesn't quite follow."
+    "reason": "12-23 Claude, owner-endorsed (B): Dark, but 'live in total darkness' doesn't quite follow.",
+    "angle": "Candle Countdown"
    },
    {
     "text": "Borrow time from your future and the high achievers wake up ancient by Tuesday.",
-    "reason": "12-23 Claude, owner-endorsed (B): A second 'Tuesday', and the borrowed-time idea from last round."
+    "reason": "12-23 Claude, owner-endorsed (B): A second 'Tuesday', and the borrowed-time idea from last round.",
+    "angle": "what-if worlds"
    },
    {
     "text": "The Hermit kills your phone at 9am. By 11 you recall a murder you didn't commit.",
-    "reason": "12-23 Claude, owner-endorsed (C): Lost: the Hermit card and the murder don't connect."
+    "reason": "12-23 Claude, owner-endorsed (C): Lost: the Hermit card and the murder don't connect.",
+    "angle": "Tarot as Local Law"
    },
    {
     "text": "The poor forget their children first because they can't afford new coats.",
-    "reason": "12-23 Claude, owner-endorsed (C): Muddled: why would the poor forget their children first?"
+    "reason": "12-23 Claude, owner-endorsed (C): Muddled: why would the poor forget their children first?",
+    "angle": "Moths Eat Memories"
    },
    {
     "text": "If death was a subscription, the poor would just be ghosts waiting for their accounts to clear.",
-    "reason": "12-23 Claude, owner-endorsed (B): Dark, but 'waiting for accounts to clear' is mild."
+    "reason": "12-23 Claude, owner-endorsed (B): Dark, but 'waiting for accounts to clear' is mild.",
+    "angle": "what-if worlds"
    },
    {
     "text": "If shadows pointed to your fear, psychiatrists would schedule sessions for high noon.",
-    "reason": "12-23 Claude, owner-endorsed (B): Clever, but you have to work out why noon."
+    "reason": "12-23 Claude, owner-endorsed (B): Clever, but you have to work out why noon.",
+    "angle": "what-if worlds"
    },
    {
     "text": "999 call drops. The dispatcher hears how competent you were. It changes nothing.",
-    "reason": "12-23 Claude, owner-endorsed (C): Muddled: what changes nothing, and why does it matter?"
+    "reason": "12-23 Claude, owner-endorsed (C): Muddled: what changes nothing, and why does it matter?",
+    "angle": "Competence Penalty"
    },
    {
     "text": "The empty supermarket at 3pm feels like the world ended.",
-    "reason": "12-23 Claude, owner-endorsed (B): Familiar liminal feeling; mild."
+    "reason": "12-23 Claude, owner-endorsed (B): Familiar liminal feeling; mild.",
+    "angle": "daylight dread"
    },
    {
     "text": "Black jeans stain the darkest where you pretend you haven't failed.",
-    "reason": "12-23 Claude, owner-endorsed (C): A metaphor you have to decode."
+    "reason": "12-23 Claude, owner-endorsed (C): A metaphor you have to decode.",
+    "angle": "daylight dread"
    },
    {
     "text": "Neighbors don't sweep to clean. They sweep to ensure the debt stays on their side of the street.",
-    "reason": "12-23 Claude, owner-endorsed (C): Muddled: what debt? And the 'don't X. They Y' shape."
+    "reason": "12-23 Claude, owner-endorsed (C): Muddled: what debt? And the 'don't X. They Y' shape.",
+    "angle": "Salt Line Inversion"
    },
    {
     "text": "The phantom limb aches for the hand that held the knife. Your body mourns what your mind buried.",
-    "reason": "12-23 Claude, owner-endorsed (C): Muddled: whose knife? The second line explains it."
+    "reason": "12-23 Claude, owner-endorsed (C): Muddled: whose knife? The second line explains it.",
+    "angle": "organic treason"
    },
    {
     "text": "The checkout scanner beeps your remaining Tuesdays. The cashier still asks paper or plastic.",
-    "reason": "12-23 Claude, owner-endorsed (B): A good image, but 'Tuesdays' again."
+    "reason": "12-23 Claude, owner-endorsed (B): A good image, but 'Tuesdays' again.",
+    "angle": "daylight dread"
    },
    {
     "text": "The hallway mirror reflects your balance; the reflection demands a signature before dawn.",
-    "reason": "12-23 Claude, owner-endorsed (C): Muddled: what balance, what signature?"
+    "reason": "12-23 Claude, owner-endorsed (C): Muddled: what balance, what signature?",
+    "angle": "Salt Line Inversion"
    },
    {
     "text": "A world where eye contact transfers memories would make the subway a minefield.",
-    "reason": "12-23 Claude, owner-endorsed (B): Fine premise, mild payoff."
+    "reason": "12-23 Claude, owner-endorsed (B): Fine premise, mild payoff.",
+    "angle": "what-if worlds"
    },
    {
     "text": "Doubt compounds at 400% APR; the first \"what if\" bankrupts the saint.",
-    "reason": "12-23 Claude, owner-endorsed (C): A metaphor you have to decode."
+    "reason": "12-23 Claude, owner-endorsed (C): A metaphor you have to decode.",
+    "angle": "Faith as Credit Score"
    },
    {
     "text": "If candle flames guttered during self-deception, an apology would just be a way to put out the lights.",
-    "reason": "12-23 Claude, owner-endorsed (C): Muddled: an apology putting out the lights doesn't follow."
+    "reason": "12-23 Claude, owner-endorsed (C): Muddled: an apology putting out the lights doesn't follow.",
+    "angle": "Candle Confessionals"
    },
    {
     "text": "The windows aren't for looking out; they're for the house to check your expiration date.",
-    "reason": "12-23 Claude, owner-endorsed (B): Creepy, but the 'aren't X; they're Y' shape."
+    "reason": "12-23 Claude, owner-endorsed (B): Creepy, but the 'aren't X; they're Y' shape.",
+    "angle": "Salt Line Inversion"
    },
    {
     "text": "If mirrors showed your physical age based on stress, Mondays would be terrifying.",
-    "reason": "12-23 Claude, owner-endorsed (B): A joke more than dread."
+    "reason": "12-23 Claude, owner-endorsed (B): A joke more than dread.",
+    "angle": "what-if worlds"
    },
    {
     "text": "Fingers remember the lock code even after the thinker erases the house.",
-    "reason": "12-23 Claude, owner-endorsed (C): Muddled: which thinker, which house?"
+    "reason": "12-23 Claude, owner-endorsed (C): Muddled: which thinker, which house?",
+    "angle": "organic treason"
    },
    {
     "text": "A hole in a funeral shroud erases the grief of the living.",
-    "reason": "12-23 Claude, owner-endorsed (C): Muddled: a hole erasing grief doesn't follow."
+    "reason": "12-23 Claude, owner-endorsed (C): Muddled: a hole erasing grief doesn't follow.",
+    "angle": "Moths Eat Memories"
    },
    {
     "text": "Daylight horror is worse because the shadows have nowhere to hide their teeth.",
-    "reason": "12-23 Claude, owner-endorsed (C): Muddled: shadows hiding teeth?"
+    "reason": "12-23 Claude, owner-endorsed (C): Muddled: shadows hiding teeth?",
+    "angle": "daylight dread"
    },
    {
     "text": "If candle flames died during self-deception, the 'perfect' couple would spend every anniversary dinner in total darkness.",
-    "reason": "12-23 Claude, owner-endorsed (B): A liked line reworded."
+    "reason": "12-23 Claude, owner-endorsed (B): A liked line reworded.",
+    "angle": "Candle Confessionals"
    },
    {
     "text": "If prayers came with itemized receipts, the 'thoughts and prayers' crowd would be bankrupt by Tuesday.",
-    "reason": "12-23 Claude, owner-endorsed (B): Satire more than dread, and 'Tuesday' again."
+    "reason": "12-23 Claude, owner-endorsed (B): Satire more than dread, and 'Tuesday' again.",
+    "angle": "what-if worlds"
    },
    {
     "text": "Death makes everything in the house rot, except for the things you stole.",
-    "reason": "12-23 Claude, owner-endorsed (C): Muddled: why would stolen things not rot?"
+    "reason": "12-23 Claude, owner-endorsed (C): Muddled: why would stolen things not rot?",
+    "angle": "Tarot Weather Forecast"
    },
    {
     "text": "Thrift stores are just piles of discarded Tuesdays, waiting for someone else to put on the hole in the back.",
-    "reason": "12-23 Claude, owner-endorsed (C): Muddled, and 'Tuesdays' again."
+    "reason": "12-23 Claude, owner-endorsed (C): Muddled, and 'Tuesdays' again.",
+    "angle": "Moths Eat Memories"
    },
    {
     "text": "The skin bristles at a touch the mind spent years pretending never happened.",
-    "reason": "12-23 Claude, owner-endorsed (B): Clear, but heavy rather than dread."
+    "reason": "12-23 Claude, owner-endorsed (B): Clear, but heavy rather than dread.",
+    "angle": "organic treason"
    },
    {
     "text": "That hesitation to trust a smile is the ancestral memory of a knife in the dark.",
-    "reason": "12-23 Claude, owner-endorsed (B): The ancestral-memory idea again."
+    "reason": "12-23 Claude, owner-endorsed (B): The ancestral-memory idea again.",
+    "angle": "Ancestral Timeshare"
    },
    {
     "text": "If every posed photo stole the memory of how the moment actually felt, influencers would be the only ones who never existed.",
-    "reason": "12-23 Claude, owner-endorsed (C): Muddled ending."
+    "reason": "12-23 Claude, owner-endorsed (C): Muddled ending.",
+    "angle": "what-if worlds"
    },
    {
     "text": "The shop sells black clothes because stains wash out. Evidence does not.",
-    "reason": "12-24 Claude, owner-endorsed (C): Muddled."
+    "reason": "12-24 Claude, owner-endorsed (C): Muddled.",
+    "angle": "The Lighting Deal"
    },
    {
     "text": "If shadows could be borrowed for one night, the first thing people would steal is an alibi.",
-    "reason": "12-24 Claude, owner-endorsed (B): Clever, but the logic is loose."
+    "reason": "12-24 Claude, owner-endorsed (B): Clever, but the logic is loose.",
+    "angle": "what-if worlds"
    },
    {
     "text": "In a library of unsolved disappearances, the late fee for your own book is the time you have left.",
-    "reason": "12-24 Claude, owner-endorsed (C): Muddled."
+    "reason": "12-24 Claude, owner-endorsed (C): Muddled.",
+    "angle": "The Thriller Library"
    },
    {
     "text": "The poor forget their children first.",
-    "reason": "12-24 Claude, owner-endorsed (C): Muddled, and turned down before."
+    "reason": "12-24 Claude, owner-endorsed (C): Muddled, and turned down before.",
+    "angle": "Moths Eat Memories"
    },
    {
     "text": "The bus window blinks before you do. It is getting faster.",
-    "reason": "12-24 Claude, owner-endorsed (B): The late-blinking reflection again."
+    "reason": "12-24 Claude, owner-endorsed (B): The late-blinking reflection again.",
+    "angle": "daylight dread"
    },
    {
     "text": "Your gums remember the temperature of the hand that broke your fingers before your mind accepts the apology.",
-    "reason": "12-24 Claude, owner-endorsed (C): Muddled."
+    "reason": "12-24 Claude, owner-endorsed (C): Muddled.",
+    "angle": "organic treason"
    },
    {
     "text": "If you could see the strings controlling people, you'd realize some are being pulled by things that aren't in the room.",
-    "reason": "12-24 Claude, owner-endorsed (B): Vague."
+    "reason": "12-24 Claude, owner-endorsed (B): Vague.",
+    "angle": "what-if worlds"
    }
   ],
   "overused": [

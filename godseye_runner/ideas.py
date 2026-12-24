@@ -68,6 +68,9 @@ PER_ANGLE = 3  # the most of a trial's drafts one angle or concept may fill
 LESSONS = 6  # lessons of what the project teaches (Empyr's course) handed to each pitch, a different six each time
 NEW_CONCEPTS = 6  # concepts a trial invents beyond the owner's angles (12-19: "come up with more concepts instead of repeating the same kind")
 CONCEPT_WRITERS = 2  # writers drafting each new concept
+SPENT = 0.4  # a concept GodsEye invented is no longer written in once (liked + 1) / (liked + turned down + 2) of its graded
+TURNED = 4  # posts falls below this, after at least this many turned down (12-24: Moths Eat Memories, The Procurement Moat
+# and three more took 5-7 of every 60 trial slots at 0-1 in 4 A; the owner's own angles are never dropped)
 PROVEN = 0.5  # an angle books live posts while (liked + 1) / (shown + 2) of the owner's marks on GodsEye's own posts in it is at least this
 WIKI = "https://en.wikipedia.org/w/api.php"
 AGENT = "godseye-writer/1.0 (https://github.com/zaynvirkk/godseye-writer)"
@@ -530,11 +533,11 @@ def ideas(kit: dict, avoid: list[str], ask, writers: list[str], lessons: list[st
     written in. Every draft comes back with its checks, score and verdict (kept first, best first), and how well the
     taste model predicts the owner."""
     model = taste(kit, ask)
+    live = [a for a in kit["ideas"]["angles"] if not spent(kit, a)]
     avoid = [*avoid, *(x.split("\n")[0] for x in liked(kit))]
     new = concepts(kit, ask, writers, explore, lessons, log) if explore else {}
     kit = {**kit, "ideas": {**kit["ideas"], "angles": {**kit["ideas"]["angles"], **new}}}
-    angles = list(kit["ideas"]["angles"])
-    calls = [(w, a) for a in only or angles if a not in new for w in writers]
+    calls = [(w, a) for a in only or live for w in writers]
     calls += [(writers[(i + j) % len(writers)], a) for i, a in enumerate(new) for j in range(min(CONCEPT_WRITERS, len(writers)))]
 
     def draft(k: int, call: tuple[str, str]) -> list[dict]:
@@ -573,6 +576,12 @@ def ideas(kit: dict, avoid: list[str], ask, writers: list[str], lessons: list[st
     return {"ideas": sorted(cards, key=lambda c: (rank[c["verdict"]], -c.get("score", -99))),
             "calibration": {"agree": model["agree"], "of": model["of"]} if model else None,
             "concepts": [{"name": n, "what": c["what"]} for n, c in new.items()]}
+
+
+def spent(kit: dict, name: str) -> bool:
+    a = kit["ideas"]["angles"][name]
+    turned = sum(r.get("angle") == name for r in kit["ideas"]["rejected"])
+    return bool(a.get("invented")) and turned >= TURNED and (len(a["liked"]) + 1) / (len(a["liked"]) + turned + 2) < SPENT
 
 
 def proven(angle: dict) -> bool:

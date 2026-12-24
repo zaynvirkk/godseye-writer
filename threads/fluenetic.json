@@ -109,7 +109,8 @@
     "liked": [
      "The spreadsheet for moving abroad is beautiful. The first hour on the ground is a series of panicked nods.",
      "You feel fluent for the whole eleven hour flight. You forget everything the moment the doors open."
-    ]
+    ],
+    "invented": true
    },
    "The Voice Note Loop": {
     "what": "Describes the visceral 12-minute cycle of typing, deleting, recording, panicking, and re-recording a 15-second voice note to a landlord or boss, capturing the dread that makes anyone who has held the phone to their chest stop and nod.",
@@ -119,7 +120,8 @@
     ],
     "liked": [
      "You analyze the Spanish for an hour after the call. You don't analyze it during it."
-    ]
+    ],
+    "invented": true
    },
    "The One-Way Door": {
     "what": "Paints the high-stakes moment with no retry — the ER intake, the police checkpoint, the school call about a sick child — where the spreadsheet burns and the only tool is the messy Spanish living in the body, leaving dread mixed with dark respect for the survivor.",
@@ -129,7 +131,8 @@
     ],
     "liked": [
      "The school calls about a sick child. The principal speaks fast. The textbook is a thousand miles away."
-    ]
+    ],
+    "invented": true
    },
    "The Invisible Homework": {
     "what": "Lists the unglamorous, unshareable reps that actually build the reflex — talking to the dog, narrating the commute, replaying a voice note until the throat knows the shape — validating the reader's 'weird' habits and making them feel seen, not sold to.",
@@ -141,7 +144,8 @@
      "Talking to a dog in Spanish is the only time a confused look doesn't feel like a failure.",
      "The cat ignores 'ven aquí' perfectly in both languages. Consistency is fluency.",
      "The ghost conversation you have while walking is the only place your Spanish is flawless."
-    ]
+    ],
+    "invented": true
    },
    "The 'No Sabo' Kid Reversal": {
     "what": "Begins with the reader's shame of being the adult who speaks worse than a toddler, then pivots to the toddler's actual superpower: zero fear of looking stupid, landing the truth that the child isn't better at Spanish—they're just willing to be wrong louder, which the reader sends to their perfectionist partner.",
@@ -151,7 +155,8 @@
     ],
     "liked": [
      "You hand the phone to your toddler. \"Habla con abuela.\" The toddler chats for twenty minutes. You studied for three years."
-    ]
+    ],
+    "invented": true
    },
    "The 'Slow Down' Lie": {
     "what": "Sets up the learner's gratitude when a native says 'I'll speak slower,' then reveals the brutal truth: they speak slower for three sentences then accelerate back to warp speed, leaving the reader feeling caught out by a universal betrayal they repost to warn the next newcomer.",
@@ -162,7 +167,8 @@
     "liked": [
      "A native speaker slows down for two sentences, then assumes you've suddenly become fluent.",
      "They slow down for the easy parts, then accelerate for the details that actually matter."
-    ]
+    ],
+    "invented": true
    },
    "The Follow-Up Wall": {
     "what": "Starts from a learner who understood the first sentence of a phone call and felt confident, surprises by revealing the second question—the one they didn't rehearse—makes the world go silent, leaves a feeling of being exposed mid-conversation, and gets shared because every reader has been stopped cold by a follow-up they didn't see coming.",
@@ -172,7 +178,8 @@
     ],
     "liked": [
      "You answer the phone in Spanish perfectly. The second sentence erases it all."
-    ]
+    ],
+    "invented": true
    },
    "The Joke Delay": {
     "what": "Starts from a learner following a Spanish conversation perfectly until the punchline lands, surprises by showing the three seconds it takes to translate the joke mean the room has already moved on, leaves a wince of being left behind socially, and gets commented on by readers who describe their own version of the missed laugh.",
@@ -182,7 +189,8 @@
     ],
     "liked": [
      "The Spanish punchline lands and the room erupts. You finish translating it just as the conversation moves on."
-    ]
+    ],
+    "invented": true
    }
   },
   "taste": [
@@ -822,7 +830,8 @@
    },
    {
     "text": "Explaining a breakup in Spanish for ten minutes outweighs a semester of grammar drills.",
-    "reason": "12-23 Claude, owner-endorsed (B): True, but another 'X beats a semester of Y'."
+    "reason": "12-23 Claude, owner-endorsed (B): True, but another 'X beats a semester of Y'.",
+    "angle": "speed-talk claim"
    },
    {
     "text": "You don't need a teacher to tell you you're wrong. A confused look does it faster.",
@@ -838,179 +847,223 @@
    },
    {
     "text": "Natives don't slow down for you. They just wait in comfortable silence.",
-    "reason": "12-23 Claude, owner-endorsed (B): Half true; 'comfortable silence' is not what most learners meet."
+    "reason": "12-23 Claude, owner-endorsed (B): Half true; 'comfortable silence' is not what most learners meet.",
+    "angle": "textbook Spanish vs the Spanish people speak"
    },
    {
     "text": "Perfect silence teaches nothing. Wrong, loud, and fast teaches you how to sound like a human.",
-    "reason": "12-23 Claude, owner-endorsed (C): A slogan, not a moment."
+    "reason": "12-23 Claude, owner-endorsed (C): A slogan, not a moment.",
+    "angle": "The Kid Mirror"
    },
    {
     "text": "The silence between your perfect sentences is louder than the accent in your messy ones.",
-    "reason": "12-23 Claude, owner-endorsed (B): The batch's third line about silence."
+    "reason": "12-23 Claude, owner-endorsed (B): The batch's third line about silence.",
+    "angle": "how speaking is really learned"
    },
    {
     "text": "Five minutes of '¿qué?' and 'más despacio' beats six months of 'sí, sí, claro que sí.'",
-    "reason": "12-23 Claude, owner-endorsed (C): Spanish phrases a stranger can't read, and another 'X beats months of study'."
+    "reason": "12-23 Claude, owner-endorsed (C): Spanish phrases a stranger can't read, and another 'X beats months of study'.",
+    "angle": "The 'No' That Opened Doors"
    },
    {
     "text": "Understanding the neighbor's phone argument about the dog proves the ear works even when the mouth is silent.",
-    "reason": "12-23 Claude, owner-endorsed (B): True, but mild."
+    "reason": "12-23 Claude, owner-endorsed (B): True, but mild.",
+    "angle": "The Eavesdrop Win"
    },
    {
     "text": "Five minutes trying to flirt in Spanish outweighs three months of study.",
-    "reason": "12-23 Claude, owner-endorsed (B): Funny premise, but the same 'minutes beat months' point as F4."
+    "reason": "12-23 Claude, owner-endorsed (B): Funny premise, but the same 'minutes beat months' point as F4.",
+    "angle": "speed-talk claim"
    },
    {
     "text": "The first Spanish dream you don't translate is the only fluency certificate that counts.",
-    "reason": "12-23 Claude, owner-endorsed (B): A nice idea, but 'fluency certificate' is a stock line."
+    "reason": "12-23 Claude, owner-endorsed (B): A nice idea, but 'fluency certificate' is a stock line.",
+    "angle": "speed-talk claim"
    },
    {
     "text": "You don't learn Spanish to speak it. You speak it to learn it.",
-    "reason": "12-23 Claude, owner-endorsed (C): A slogan."
+    "reason": "12-23 Claude, owner-endorsed (C): A slogan.",
+    "angle": "how speaking is really learned"
    },
    {
     "text": "Listening to a three-minute voice note on repeat feels like studying. Replying is the real work.",
-    "reason": "12-23 Claude, owner-endorsed (B): True, but mild."
+    "reason": "12-23 Claude, owner-endorsed (B): True, but mild.",
+    "angle": "the moment Spanish gets real"
    },
    {
     "text": "Translated Spanish reaches the screen. The voice note reaches the chest.",
-    "reason": "12-23 Claude, owner-endorsed (C): Sounds deep, says little."
+    "reason": "12-23 Claude, owner-endorsed (C): Sounds deep, says little.",
+    "angle": "The Midnight Text"
    },
    {
     "text": "A Spanish-only rule in a car with no radio is the fastest way to find the words.",
-    "reason": "12-23 Claude, owner-endorsed (B): A tip, not a moment."
+    "reason": "12-23 Claude, owner-endorsed (B): A tip, not a moment.",
+    "angle": "The ‘No English’ Rule"
    },
    {
     "text": "You stop translating the joke. You just laugh. The language finally lives in you.",
-    "reason": "12-23 Claude, owner-endorsed (B): Sweet, but 'the language lives in you' is a poster ending."
+    "reason": "12-23 Claude, owner-endorsed (B): Sweet, but 'the language lives in you' is a poster ending.",
+    "angle": "how speaking is really learned"
    },
    {
     "text": "Understanding a Spanish joke is easy. Saying the punchline before the room laughs is the hard part.",
-    "reason": "12-23 Claude, owner-endorsed (B): Real, but the turn is muddled."
+    "reason": "12-23 Claude, owner-endorsed (B): Real, but the turn is muddled.",
+    "angle": "the moment Spanish gets real"
    },
    {
     "text": "The brain knows the word. The tongue is just too lazy to say it yet.",
-    "reason": "12-23 Claude, owner-endorsed (C): Same point as F10."
+    "reason": "12-23 Claude, owner-endorsed (C): Same point as F10.",
+    "angle": "how speaking is really learned"
    },
    {
     "text": "Your brain knows the Spanish word. Your tongue just hasn't met it yet.",
-    "reason": "12-23 Claude, owner-endorsed (C): Same point as F9."
+    "reason": "12-23 Claude, owner-endorsed (C): Same point as F9.",
+    "angle": "the moment Spanish gets real"
    },
    {
     "text": "Textbooks drill \"no entiendo.\" Natives just say \"¿qué?\" and the conversation keeps moving.",
-    "reason": "12-23 Claude, owner-endorsed (C): Spanish phrases a stranger can't read."
+    "reason": "12-23 Claude, owner-endorsed (C): Spanish phrases a stranger can't read.",
+    "angle": "textbook Spanish vs the Spanish people speak"
    },
    {
     "text": "Knowing a thousand words means nothing when you are stuck on 'the' and 'a'.",
-    "reason": "12-23 Claude, owner-endorsed (C): Learner grammar; a stranger doesn't get it."
+    "reason": "12-23 Claude, owner-endorsed (C): Learner grammar; a stranger doesn't get it.",
+    "angle": "how speaking is really learned"
    },
    {
     "text": "The barber holds the scissors. You hold your breath. One nod saves the hair.",
-    "reason": "12-23 Claude, owner-endorsed (B): Last round's barber again, told in fragments."
+    "reason": "12-23 Claude, owner-endorsed (B): Last round's barber again, told in fragments.",
+    "angle": "textbook Spanish vs the Spanish people speak"
    },
    {
     "text": "Kids don't fear ugly Spanish. They just say it, and the world learns to listen.",
-    "reason": "12-23 Claude, owner-endorsed (C): A slogan, and the 'don't X. They Y' shape."
+    "reason": "12-23 Claude, owner-endorsed (C): A slogan, and the 'don't X. They Y' shape.",
+    "angle": "The Ugly Noise Theory"
    },
    {
     "text": "Texts give you time. Voice notes give you panic. Speak to the voice notes before you mute them.",
-    "reason": "12-23 Claude, owner-endorsed (B): Last round's voice-note panic, with advice tacked on."
+    "reason": "12-23 Claude, owner-endorsed (B): Last round's voice-note panic, with advice tacked on.",
+    "angle": "how speaking is really learned"
    },
    {
     "text": "Three minutes haggling at a market (regatear) beats a year of textbook dialogues.",
-    "reason": "12-23 Claude, owner-endorsed (C): A Spanish word, and the 'X beats a year of Y' template."
+    "reason": "12-23 Claude, owner-endorsed (C): A Spanish word, and the 'X beats a year of Y' template.",
+    "angle": "speed-talk claim"
    },
    {
     "text": "A native speaker's smile doesn't always mean they understood you.",
-    "reason": "12-23 Claude, owner-endorsed (B): True, but mild."
+    "reason": "12-23 Claude, owner-endorsed (B): True, but mild.",
+    "angle": "how speaking is really learned"
    },
    {
     "text": "You're doing great in Spanish until the native speaker says 'Wow, your English is amazing.'",
-    "reason": "12-23 Claude, owner-endorsed (B): The joke takes a second read."
+    "reason": "12-23 Claude, owner-endorsed (B): The joke takes a second read.",
+    "angle": "textbook Spanish vs the Spanish people speak"
    },
    {
     "text": "Spanish isn't fast. You're just pausing in places they don't.",
-    "reason": "12-23 Claude, owner-endorsed (B): An 'isn't X' turn that half lands."
+    "reason": "12-23 Claude, owner-endorsed (B): An 'isn't X' turn that half lands.",
+    "angle": "how speaking is really learned"
    },
    {
     "text": "Practicing in the mirror forces the face to make shapes English never asked for.",
-    "reason": "12-23 Claude, owner-endorsed (B): Mild."
+    "reason": "12-23 Claude, owner-endorsed (B): Mild.",
+    "angle": "The Invisible Homework"
    },
    {
     "text": "When they talk down to you, it's not condescision. It's them trying to bridge the gap.",
-    "reason": "12-23 Claude, owner-endorsed (C): A typo, and the 'not X. It's Y' shape."
+    "reason": "12-23 Claude, owner-endorsed (C): A typo, and the 'not X. It's Y' shape.",
+    "angle": "Ugly Spanish Works"
    },
    {
     "text": "Reading the message is easy. Pressing record while the other person talks is a different sport.",
-    "reason": "12-23 Claude, owner-endorsed (C): Muddled: pressing record while they talk?"
+    "reason": "12-23 Claude, owner-endorsed (C): Muddled: pressing record while they talk?",
+    "angle": "the moment Spanish gets real"
    },
    {
     "text": "A thirty-second taxi ride in Spanish is more intense than a university final.",
-    "reason": "12-23 Claude, owner-endorsed (B): The first-date line again, as a taxi."
+    "reason": "12-23 Claude, owner-endorsed (B): The first-date line again, as a taxi.",
+    "angle": "speed-talk claim"
    },
    {
     "text": "When a native switches to English, it isn't kindness. It's mercy. And you need both.",
-    "reason": "12-23 Claude, owner-endorsed (C): A slogan."
+    "reason": "12-23 Claude, owner-endorsed (C): A slogan.",
+    "angle": "speed-talk claim"
    },
    {
     "text": "Spanish leaves your mouth before English forms in your head. The lag is gone.",
-    "reason": "12-23 Claude, owner-endorsed (B): Mild."
+    "reason": "12-23 Claude, owner-endorsed (B): Mild.",
+    "angle": "how speaking is really learned"
    },
    {
     "text": "The first broken sentence that works feels like a superpower; the perfect one feels like homework.",
-    "reason": "12-23 Claude, owner-endorsed (B): Decent, but pat."
+    "reason": "12-23 Claude, owner-endorsed (B): Decent, but pat.",
+    "angle": "Ugly Spanish Works"
    },
    {
     "text": "Reading the voice note takes ten seconds. Replying without a twenty-second pause takes courage.",
-    "reason": "12-23 Claude, owner-endorsed (B): The voice-note theme again."
+    "reason": "12-23 Claude, owner-endorsed (B): The voice-note theme again.",
+    "angle": "The Invisible Homework"
    },
    {
     "text": "Two minutes at customs in Spanish does the work of six months of classroom role-plays.",
-    "reason": "12-23 Claude, owner-endorsed (C): The 'X minutes beat Y months' template again."
+    "reason": "12-23 Claude, owner-endorsed (C): The 'X minutes beat Y months' template again.",
+    "angle": "speed-talk claim"
    },
    {
     "text": "Leaving the Spanish radio on is just wallpaper until the news anchor mentions a city you recognize.",
-    "reason": "12-23 Claude, owner-endorsed (B): Real, but mild."
+    "reason": "12-23 Claude, owner-endorsed (B): Real, but mild.",
+    "angle": "The Background Noise Threshold"
    },
    {
     "text": "Grandma tells a story at double speed. You catch the ending. That is the exam.",
-    "reason": "12-23 Claude, owner-endorsed (B): Real, but mild."
+    "reason": "12-23 Claude, owner-endorsed (B): Real, but mild.",
+    "angle": "The Invisible Homework"
    },
    {
     "text": "Describing a cold is easy. Explaining a strange rash is the real work.",
-    "reason": "12-23 Claude, owner-endorsed (B): A half-landed joke."
+    "reason": "12-23 Claude, owner-endorsed (B): A half-landed joke.",
+    "angle": "the moment Spanish gets real"
    },
    {
     "text": "You understand everything they say. Then they ask you a question and the world goes silent.",
-    "reason": "12-23 Claude, owner-endorsed (B): A familiar point."
+    "reason": "12-23 Claude, owner-endorsed (B): A familiar point.",
+    "angle": "how speaking is really learned"
    },
    {
     "text": "Forgetting the English word for a second is the only real breakthrough.",
-    "reason": "12-23 Claude, owner-endorsed (B): Familiar."
+    "reason": "12-23 Claude, owner-endorsed (B): Familiar.",
+    "angle": "speed-talk claim"
    },
    {
     "text": "The toddler interrupts at full speed. The native slows down for you, then ignores you.",
-    "reason": "12-24 Claude, owner-endorsed (C): Muddled."
+    "reason": "12-24 Claude, owner-endorsed (C): Muddled.",
+    "angle": "The 'Slow Down' Lie"
    },
    {
     "text": "The moment they switch to English is the moment you realize you were understood.",
-    "reason": "12-24 Claude, owner-endorsed (C): Muddled."
+    "reason": "12-24 Claude, owner-endorsed (C): Muddled.",
+    "angle": "The Voice Note Loop"
    },
    {
     "text": "Reading a menu aloud to an empty room is the only time the accent can't be judged.",
-    "reason": "12-24 Claude, owner-endorsed (B): Mild."
+    "reason": "12-24 Claude, owner-endorsed (B): Mild.",
+    "angle": "The Invisible Homework"
    },
    {
     "text": "The school call is in Spanish. You say enough. The child gets picked up.",
-    "reason": "12-24 Claude, owner-endorsed (B): The school call again."
+    "reason": "12-24 Claude, owner-endorsed (B): The school call again.",
+    "angle": "The Emergency Room Intake"
    },
    {
     "text": "The police officer speaks fast at the checkpoint. Your passport is ready but your Spanish is not.",
-    "reason": "12-24 Claude, owner-endorsed (B): Stakes again, mild."
+    "reason": "12-24 Claude, owner-endorsed (B): Stakes again, mild.",
+    "angle": "The One-Way Door"
    },
    {
     "text": "The voice note is a simple 'sí' (yes). The mental preparation takes the entire morning.",
-    "reason": "12-24 Claude, owner-endorsed (B): The voice-note theme again."
+    "reason": "12-24 Claude, owner-endorsed (B): The voice-note theme again.",
+    "angle": "The Voice Note Loop"
    }
   ],
   "overused": [

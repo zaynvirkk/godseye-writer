@@ -81,7 +81,8 @@
     "liked": [
      "A technical whitepaper is useless if the buyer's actual fear is looking incompetent to the board.",
      "Procurement's KPI is savings off list. You anchored a \"discount\" that protects your margin."
-    ]
+    ],
+    "invented": true
    },
    "The Obligation Ledger": {
     "what": "The private register a sharp operator keeps of every verbal promise, email commitment, and handshake deal — dated, owned, and tracked — because the only leverage that survives a dispute is the paper trail you built before you needed it.",
@@ -92,7 +93,8 @@
     "liked": [
      "Treating a concession as a discount instead of a trade is how you pay for the privilege of doing the deal.",
      "You drop price 20% to win the deal. You raise it 20% at renewal. You are still 4% below start."
-    ]
+    ],
+    "invented": true
    },
    "The Incrementality Trap": {
     "what": "The channel reporting a 5:1 ROAS that the operator kills anyway because holdout tests prove 80% of those conversions were organic demand the brand already owned, turning 'marketing spend' into 'margin destruction' overnight.",
@@ -107,7 +109,8 @@
      "The affiliate coupon site ranks for your brand. You pay commission on sales your SEO already earned.",
      "The loyalty discount targets your highest churn-resistant users. You subsidize the sale that required no incentive to close.",
      "Change attribution model. Incremental revenue doubles overnight. Same spend, new math, bonus paid."
-    ]
+    ],
+    "invented": true
    },
    "the masterstroke": {
     "what": "One real, named move a famous dealmaker, investor or company made, on the record and checkable on Wikipedia, and why it was ten moves ahead: what they saw that everyone around them missed. Told in plain words, as the story of the move, never as a rule.",
@@ -125,7 +128,8 @@
     ],
     "liked": [
      "You give up 2% so the company can hire. The investors keep their 10%. The founder pays for the growth they promised."
-    ]
+    ],
+    "invented": true
    },
    "The Consent Map": {
     "what": "A post draws the hidden dependency chain—third-party IP licenses, government permits, key-customer change-of-control clauses, open-source copyleft—that lets a single counterparty veto the whole transaction or extract a toll after the LOI expires.",
@@ -136,7 +140,8 @@
     "liked": [
      "You buy the user list. The privacy policy forbids transfer. The data is legally useless.",
      "Your app scales. The third-party API switches to per-call pricing. Your growth now costs more than it earns."
-    ]
+    ],
+    "invented": true
    }
   },
   "taste": [
@@ -200,11 +205,13 @@
    },
    {
     "text": "Your $1B valuation pays founders zero when the 2x liquidation preference clears first at a $500M exit.",
-    "reason": "12-23 Claude, owner-endorsed (B): Right idea, but the preference is on money raised, not valuation; as written it implies the 2x applies to $1B."
+    "reason": "12-23 Claude, owner-endorsed (B): Right idea, but the preference is on money raised, not valuation; as written it implies the 2x applies to $1B.",
+    "angle": "the move ten steps ahead"
    },
    {
     "text": "The IPO bell is theater; the deal only closes when the cash in the bank matches the ownership records.",
-    "reason": "12-23 Claude, owner-endorsed (C): Vague: the 'cash matches the records' turn says nothing a reader can use."
+    "reason": "12-23 Claude, owner-endorsed (C): Vague: the 'cash matches the records' turn says nothing a reader can use.",
+    "angle": "the masterstroke"
    },
    {
     "text": "Your IP clause and their IP clause cancel; statute says the engineer owns it.",
@@ -212,211 +219,263 @@
    },
    {
     "text": "Your lawyer calls it standard participation with a cap. The waterfall calls it: Series A gets paid twice, founders get diluted twice.",
-    "reason": "12-23 Claude, owner-endorsed (B): True and sharp, but 'participation with a cap' then 'paid twice' contradicts itself a little."
+    "reason": "12-23 Claude, owner-endorsed (B): True and sharp, but 'participation with a cap' then 'paid twice' contradicts itself a little.",
+    "angle": "the move ten steps ahead"
    },
    {
     "text": "Treating a debt-like item as part of the price is how you pay for the company's old mistakes.",
-    "reason": "12-23 Claude, owner-endorsed (B): True, but 'debt-like item' is jargon a first-jobber won't follow."
+    "reason": "12-23 Claude, owner-endorsed (B): True, but 'debt-like item' is jargon a first-jobber won't follow.",
+    "angle": "how fortunes were really built"
    },
    {
     "text": "Purchase accounting writes up assets. The add-back removes the depreciation. EBITDA grows without a single new customer.",
-    "reason": "12-23 Claude, owner-endorsed (C): Lost: purchase accounting, write-ups and add-backs, unexplained."
+    "reason": "12-23 Claude, owner-endorsed (C): Lost: purchase accounting, write-ups and add-backs, unexplained.",
+    "angle": "The Rollup EBITDA Factory"
    },
    {
     "text": "You track impressions to prove interest, but the buyer tracks the cost to payment to prove the business is dead.",
-    "reason": "12-23 Claude, owner-endorsed (C): Muddled: impressions, cost to payment and a dead business don't connect."
+    "reason": "12-23 Claude, owner-endorsed (C): Muddled: impressions, cost to payment and a dead business don't connect.",
+    "angle": "the clause that decides"
    },
    {
     "text": "The earnout accelerates the remaining target the moment revenue hits 90%, then the buyer’s accounting change wipes out the rest.",
-    "reason": "12-23 Claude, owner-endorsed (C): Muddled: acceleration at 90% then a wipe-out; hard to follow."
+    "reason": "12-23 Claude, owner-endorsed (C): Muddled: acceleration at 90% then a wipe-out; hard to follow.",
+    "angle": "The Earnout Architecture"
    },
    {
     "text": "The buyer pays for the tax shield; the seller cashes out the pre-IPO equity. One gamble, two winners.",
-    "reason": "12-23 Claude, owner-endorsed (C): Lost: tax shield, pre-IPO equity, and who gambles on what."
+    "reason": "12-23 Claude, owner-endorsed (C): Lost: tax shield, pre-IPO equity, and who gambles on what.",
+    "angle": "The Tax Asset Machine"
    },
    {
     "text": "The option pool refresh dilutes the founders. The investors approved it. Their pro-rata rights mean they don't dilute. Only founders do.",
-    "reason": "12-23 Claude, owner-endorsed (C): Wrong reason: the pool refresh hurts founders because it is priced into the pre-money, not because of pro-rata rights."
+    "reason": "12-23 Claude, owner-endorsed (C): Wrong reason: the pool refresh hurts founders because it is priced into the pre-money, not because of pro-rata rights.",
+    "angle": "the move ten steps ahead"
    },
    {
     "text": "The inventory peg includes dead stock the buyer writes off on day one to lower the final price.",
-    "reason": "12-23 Claude, owner-endorsed (B): A real trick, but 'inventory peg' needs explaining."
+    "reason": "12-23 Claude, owner-endorsed (B): A real trick, but 'inventory peg' needs explaining.",
+    "angle": "the move ten steps ahead"
    },
    {
     "text": "Buying the whole company instead of the smallest legal deal is how you overpay for assets you don't need.",
-    "reason": "12-23 Claude, owner-endorsed (B): True but vague: which deal, which assets."
+    "reason": "12-23 Claude, owner-endorsed (B): True but vague: which deal, which assets.",
+    "angle": "The Obligation Ledger"
    },
    {
     "text": "Cash reserves constrain the move before profitability does. The spreadsheet shows profit. The bank account shows the wall.",
-    "reason": "12-23 Claude, owner-endorsed (B): True, but cash-flow-beats-profit is well known."
+    "reason": "12-23 Claude, owner-endorsed (B): True, but cash-flow-beats-profit is well known.",
+    "angle": "the move ten steps ahead"
    },
    {
     "text": "The earnout metric you shook hands on gets redefined by the buyer's new accounting policy.",
-    "reason": "12-23 Claude, owner-endorsed (B): Last round's earnout point again."
+    "reason": "12-23 Claude, owner-endorsed (B): Last round's earnout point again.",
+    "angle": "The Obligation Ledger"
    },
    {
     "text": "Matching a giant's features is a race to the bottom. Owning the add-on is a monopoly on their users.",
-    "reason": "12-23 Claude, owner-endorsed (B): True, but 'owning the add-on' needs an example."
+    "reason": "12-23 Claude, owner-endorsed (B): True, but 'owning the add-on' needs an example.",
+    "angle": "the move ten steps ahead"
    },
    {
     "text": "You strip your brand. They put theirs on. They switch vendors. You own a product with no customer.",
-    "reason": "12-23 Claude, owner-endorsed (C): Muddled: who strips which brand?"
+    "reason": "12-23 Claude, owner-endorsed (C): Muddled: who strips which brand?",
+    "angle": "The Asset That Depreciates to Zero"
    },
    {
     "text": "Equal equity isn't fairness. It's a truce signed by people too afraid to name the boss.",
-    "reason": "12-23 Claude, owner-endorsed (B): Sharp, but the 'isn't X. It's Y' shape again."
+    "reason": "12-23 Claude, owner-endorsed (B): Sharp, but the 'isn't X. It's Y' shape again.",
+    "angle": "The Procurement Moat"
    },
    {
     "text": "Platform revenue share where platform changes fee structure quarterly. Your margin is their variable.",
-    "reason": "12-23 Claude, owner-endorsed (C): A fragment that never lands."
+    "reason": "12-23 Claude, owner-endorsed (C): A fragment that never lands.",
+    "angle": "The Revenue That Isn't Yours"
    },
    {
     "text": "The deal looks perfect. You test the one assumption that makes it fail. Now you know why it's so cheap.",
-    "reason": "12-23 Claude, owner-endorsed (B): True, but basic diligence advice."
+    "reason": "12-23 Claude, owner-endorsed (B): True, but basic diligence advice.",
+    "angle": "how fortunes were really built"
    },
    {
     "text": "Paid social targets your organic followers. Reach drops. The algorithm learns to charge you for audience you already owned.",
-    "reason": "12-23 Claude, owner-endorsed (C): Doubtful: paid social doesn't lower organic reach that way."
+    "reason": "12-23 Claude, owner-endorsed (C): Doubtful: paid social doesn't lower organic reach that way.",
+    "angle": "The Incrementality Trap"
    },
    {
     "text": "A gold partner badge is a subscription. Real reach is a list of customers they actually serve.",
-    "reason": "12-23 Claude, owner-endorsed (B): True, but mild."
+    "reason": "12-23 Claude, owner-endorsed (B): True, but mild.",
+    "angle": "The Obligation Ledger"
    },
    {
     "text": "Reimbursing a partner's unapproved spend without adjusting equity is just a gift of ownership.",
-    "reason": "12-23 Claude, owner-endorsed (C): Lost: unapproved spend, equity adjustment, gift of ownership."
+    "reason": "12-23 Claude, owner-endorsed (C): Lost: unapproved spend, equity adjustment, gift of ownership.",
+    "angle": "the clause that decides"
    },
    {
     "text": "The partner revenue is growing. The lack of an exit plan makes the end a bloodbath.",
-    "reason": "12-23 Claude, owner-endorsed (C): Vague: which partner, which exit."
+    "reason": "12-23 Claude, owner-endorsed (C): Vague: which partner, which exit.",
+    "angle": "what the number hides"
    },
    {
     "text": "Brand control means nothing when the maker can switch your supply chain in one call.",
-    "reason": "12-23 Claude, owner-endorsed (B): True, but abstract."
+    "reason": "12-23 Claude, owner-endorsed (B): True, but abstract.",
+    "angle": "the move ten steps ahead"
    },
    {
     "text": "Publishing advances are recouped from royalties; creator platform 'advances' are recouped from future earnings; the creator owns neither audience nor IP.",
-    "reason": "12-23 Claude, owner-endorsed (C): Too long and lost."
+    "reason": "12-23 Claude, owner-endorsed (C): Too long and lost.",
+    "angle": "how fortunes were really built"
    },
    {
     "text": "Influencer promo code used by loyalty members. You paid commission on your best customers. Holdout shows they'd have bought full price.",
-    "reason": "12-23 Claude, owner-endorsed (B): A real trap, but 'holdout' is jargon and the telegraph style is hard going."
+    "reason": "12-23 Claude, owner-endorsed (B): A real trap, but 'holdout' is jargon and the telegraph style is hard going.",
+    "angle": "The Incrementality Trap"
    },
    {
     "text": "You hit the target. The buyer's new recognition policy pushes sales into next year. You miss the window.",
-    "reason": "12-23 Claude, owner-endorsed (B): A real trick, but 'recognition policy' needs explaining."
+    "reason": "12-23 Claude, owner-endorsed (B): A real trick, but 'recognition policy' needs explaining.",
+    "angle": "The Earnout Redefinition"
    },
    {
     "text": "Earnout metric: gross revenue. Buyer shifts to net revenue policy post-close. Target missed by 15%.",
-    "reason": "12-23 Claude, owner-endorsed (C): Same earnout point as E2."
+    "reason": "12-23 Claude, owner-endorsed (C): Same earnout point as E2.",
+    "angle": "the move ten steps ahead"
    },
    {
     "text": "Target's R&D credits offset buyer's tax for 20 years. Target's product shuts down month one; the credits stay.",
-    "reason": "12-23 Claude, owner-endorsed (C): Doubtful: acquired tax credits don't carry over like that."
+    "reason": "12-23 Claude, owner-endorsed (C): Doubtful: acquired tax credits don't carry over like that.",
+    "angle": "Tax Shield Capture"
    },
    {
     "text": "The API is open. The integration is closed. The cost of switching is the cost of your own code.",
-    "reason": "12-23 Claude, owner-endorsed (B): A slogan about lock-in."
+    "reason": "12-23 Claude, owner-endorsed (B): A slogan about lock-in.",
+    "angle": "what the number hides"
    },
    {
     "text": "You pivot using an old customer list. The license restricts those leads to the original product you just abandoned.",
-    "reason": "12-23 Claude, owner-endorsed (C): Doubtful and odd."
+    "reason": "12-23 Claude, owner-endorsed (C): Doubtful and odd.",
+    "angle": "the clause that decides"
    },
    {
     "text": "Goldman sold mortgage bundles to clients while betting against them. They didn't just trade; they insured their own sales.",
-    "reason": "12-23 Claude, owner-endorsed (B): Real and named, but a scandal, not a masterstroke."
+    "reason": "12-23 Claude, owner-endorsed (B): Real and named, but a scandal, not a masterstroke.",
+    "angle": "the masterstroke"
    },
    {
     "text": "Incremental revenue covers the ad. It never covers the 3% merchant fee on that same sale.",
-    "reason": "12-23 Claude, owner-endorsed (C): Muddled: the merchant fee point doesn't follow."
+    "reason": "12-23 Claude, owner-endorsed (C): Muddled: the merchant fee point doesn't follow.",
+    "angle": "The Incrementality Trap"
    },
    {
     "text": "The expected value is massive. The 1% failure case kills the company. You're betting the house on an average.",
-    "reason": "12-23 Claude, owner-endorsed (B): Well known: the average hides the ruin."
+    "reason": "12-23 Claude, owner-endorsed (B): Well known: the average hides the ruin.",
+    "angle": "what the number hides"
    },
    {
     "text": "Procurement saves off list. You discount the margin. The winner is the cheapest excuse to sign.",
-    "reason": "12-23 Claude, owner-endorsed (C): Muddled: who wins what?"
+    "reason": "12-23 Claude, owner-endorsed (C): Muddled: who wins what?",
+    "angle": "The Procurement Moat"
    },
    {
     "text": "You buy the competitor for a low multiple. You spend three years building the integration the seller didn't.",
-    "reason": "12-23 Claude, owner-endorsed (B): Known: integration costs."
+    "reason": "12-23 Claude, owner-endorsed (B): Known: integration costs.",
+    "angle": "the move ten steps ahead"
    },
    {
     "text": "You optimize for this month's growth. The exit requires a specific patent. You just sold it to fund the growth.",
-    "reason": "12-23 Claude, owner-endorsed (C): Contrived: selling the patent the exit needs."
+    "reason": "12-23 Claude, owner-endorsed (C): Contrived: selling the patent the exit needs.",
+    "angle": "The Obligation Ledger"
    },
    {
     "text": "The business is cheap. You buy it because it's a deal. You just bought a detour from your actual goal.",
-    "reason": "12-23 Claude, owner-endorsed (C): Vague."
+    "reason": "12-23 Claude, owner-endorsed (C): Vague.",
+    "angle": "The Incrementality Trap"
    },
    {
     "text": "You pay suppliers on delivery. Customers pay on acceptance. The gap is your working capital to fund.",
-    "reason": "12-23 Claude, owner-endorsed (B): True, but basic working capital."
+    "reason": "12-23 Claude, owner-endorsed (B): True, but basic working capital.",
+    "angle": "The Procurement Moat"
    },
    {
     "text": "The model predicts a spike. The policy ignores it. The cash reserve survives the miss.",
-    "reason": "12-23 Claude, owner-endorsed (C): Muddled."
+    "reason": "12-23 Claude, owner-endorsed (C): Muddled.",
+    "angle": "The Obligation Ledger"
    },
    {
     "text": "Competitors bid your brand. You bid higher to defend. The holdout shows they convert at 2%. You're funding their market research.",
-    "reason": "12-23 Claude, owner-endorsed (C): Muddled: who funds whose research?"
+    "reason": "12-23 Claude, owner-endorsed (C): Muddled: who funds whose research?",
+    "angle": "The Incrementality Trap"
    },
    {
     "text": "You automate the refund bug. The bot files $2M in duplicate chargebacks before you catch it. The processor shuts you down.",
-    "reason": "12-23 Claude, owner-endorsed (C): Contrived."
+    "reason": "12-23 Claude, owner-endorsed (C): Contrived.",
+    "angle": "the move ten steps ahead"
    },
    {
     "text": "One person creates the payee and releases the payment. You aren't scaling; you're gambling.",
-    "reason": "12-23 Claude, owner-endorsed (B): True, but abstract."
+    "reason": "12-23 Claude, owner-endorsed (B): True, but abstract.",
+    "angle": "The Procurement Moat"
    },
    {
     "text": "A major customer leaves. Revenue drops 30%, but costs only drop 5%. The margin gap eats your cash.",
-    "reason": "12-23 Claude, owner-endorsed (B): Basic operating leverage."
+    "reason": "12-23 Claude, owner-endorsed (B): Basic operating leverage.",
+    "angle": "what the number hides"
    },
    {
     "text": "You pay for impressions on followers who would have seen the post for free. The algorithm calls it incremental.",
-    "reason": "12-23 Claude, owner-endorsed (B): True, but mild."
+    "reason": "12-23 Claude, owner-endorsed (B): True, but mild.",
+    "angle": "The Incrementality Trap"
    },
    {
     "text": "The pilot succeeds. Production needs a change advisory board that meets monthly. You didn't ask. The rollout waits six months.",
-    "reason": "12-23 Claude, owner-endorsed (B): Real, but 'change advisory board' is jargon."
+    "reason": "12-23 Claude, owner-endorsed (B): Real, but 'change advisory board' is jargon.",
+    "angle": "The Procurement Moat"
    },
    {
     "text": "You stack the discounts. The versioned ledger is missing. You're paying the customer to take your product.",
-    "reason": "12-24 Claude, owner-endorsed (C): Jargon: a versioned ledger."
+    "reason": "12-24 Claude, owner-endorsed (C): Jargon: a versioned ledger.",
+    "angle": "The Incrementality Trap"
    },
    {
     "text": "You shake on gross revenue. Buyer switches to net revenue, deducting all promotional discounts. The check vanishes.",
-    "reason": "12-24 Claude, owner-endorsed (B): The earnout point again."
+    "reason": "12-24 Claude, owner-endorsed (B): The earnout point again.",
+    "angle": "The Earnout Redefinition"
    },
    {
     "text": "You sign a 'standard' personal guarantee. The company goes under, but the debt stays attached to your name.",
-    "reason": "12-24 Claude, owner-endorsed (B): Well known."
+    "reason": "12-24 Claude, owner-endorsed (B): Well known.",
+    "angle": "The Personal Guarantee"
    },
    {
     "text": "You give a 'pilot price' to a friend. You didn't define the scope. Every enterprise client now demands that rate.",
-    "reason": "12-24 Claude, owner-endorsed (C): Muddled."
+    "reason": "12-24 Claude, owner-endorsed (C): Muddled.",
+    "angle": "The Obligation Ledger"
    },
    {
     "text": "You subtract committed stock from your total twice. You stop selling a product that is sitting in the warehouse.",
-    "reason": "12-24 Claude, owner-endorsed (C): Muddled."
+    "reason": "12-24 Claude, owner-endorsed (C): Muddled.",
+    "angle": "The Procurement Moat"
    },
    {
     "text": "Amazon sells the diaper below cost. The subscription data they capture is worth more than the margin.",
-    "reason": "12-24 Claude, owner-endorsed (B): Half right: Amazon priced diapers low to squeeze Diapers.com, then bought it."
+    "reason": "12-24 Claude, owner-endorsed (B): Half right: Amazon priced diapers low to squeeze Diapers.com, then bought it.",
+    "angle": "the masterstroke"
    },
    {
     "text": "Apple's 30% isn't a fee. It's a toll on the entire app economy. You pay them to exist on their map.",
-    "reason": "12-24 Claude, owner-endorsed (B): The 'isn't X. It's Y' shape."
+    "reason": "12-24 Claude, owner-endorsed (B): The 'isn't X. It's Y' shape.",
+    "angle": "how fortunes were really built"
    },
    {
     "text": "The distributor demands a 40% margin. You cut your wholesale price to meet their target. You funded their profit.",
-    "reason": "12-24 Claude, owner-endorsed (B): True, but mild."
+    "reason": "12-24 Claude, owner-endorsed (B): True, but mild.",
+    "angle": "what the number hides"
    },
    {
     "text": "Recurring subscriptions bill regularly. Failed payments are not voluntary cancellations until you treat them that way.",
-    "reason": "12-24 Claude, owner-endorsed (B): Clunky."
+    "reason": "12-24 Claude, owner-endorsed (B): Clunky.",
+    "angle": "The Procurement Moat"
    }
   ],
   "overused": [

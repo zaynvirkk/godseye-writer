@@ -98,7 +98,8 @@
      "Lifting light all week makes the first heavy set feel like an interrogation.",
      "Lifting light in a crowded gym feels like you're undercover.",
      "Leaving the gym without a pump feels like you forgot something at home."
-    ]
+    ],
+    "invented": true
    },
    "The Life-Leak Warmup": {
     "what": "Names the session where the bar feels 20kg heavier on the first warmup set because sleep, stress, or a fight leaked in, turning the planned working weight into a mystery until the last second.",
@@ -109,7 +110,8 @@
     "liked": [
      "A fight before the gym makes the warmup feel impossible, then the heavy set moves out of spite.",
      "The bad news hits during the first set. The heavy weight moves just to stop the thinking."
-    ]
+    ],
+    "invented": true
    },
    "The Form Check Gap": {
     "what": "Contrasts how a heavy set feels smooth and controlled in the moment with the shaky, ugly reality revealed watching the video back later, landing on the gap between internal perception and external proof.",
@@ -119,7 +121,8 @@
     ],
     "liked": [
      "Felt like a highlight reel. The recording shows a disaster."
-    ]
+    ],
+    "invented": true
    },
    "The Pre-Workout Window": {
     "what": "Captures the specific panic of the 20-minute countdown after scooping pre-workout: the rush to start before the tingles fade, the dread of it hitting mid-warmup, and the crash if the session gets delayed.",
@@ -131,7 +134,8 @@
      "When the pre-workout wears off mid-session, you find out how tired you actually were.",
      "The first sign of the pre-workout is the ego deciding to add weight.",
      "The pre-workout hits and suddenly the rest period is the hardest part."
-    ]
+    ],
+    "invented": true
    },
    "The Spotter Contract": {
     "what": "A post about the unspoken panic when a stranger asks for a spot on a weight you cannot row, forcing you to negotiate hand position and prayer instead of safety.",
@@ -141,7 +145,8 @@
     ],
     "liked": [
      "Spotting a weight you can't move. Now you're just a very stressed spectator."
-    ]
+    ],
+    "invented": true
    },
    "The Bench Ghost": {
     "what": "Starts from walking up to a bench with a towel on it and no person in sight; the surprise is that you wait out a full rest timer for a stranger who vanished, then realize you have become the towel yourself for the next person, making readers laugh at the cycle and send it to the friend who always saves benches.",
@@ -151,7 +156,8 @@
     ],
     "liked": [
      "Towel on the bench. You wait. Then you realize you are the reason someone else waits."
-    ]
+    ],
+    "invented": true
    }
   },
   "taste": [
@@ -505,7 +511,8 @@
    },
    {
     "text": "The only PR you can't fake is the weight of the gym hamper.",
-    "reason": "12-23 Claude, owner-endorsed (C): A laundry joke that doesn't land."
+    "reason": "12-23 Claude, owner-endorsed (C): A laundry joke that doesn't land.",
+    "angle": "blunt truths with a turn"
    },
    {
     "text": "A rest day feels earned. A rest week feels like the beginning of the end.",
@@ -521,163 +528,203 @@
    },
    {
     "text": "A good set doesn't feel like a victory. It feels like a relief.",
-    "reason": "12-23 Claude, owner-endorsed (B): True, but a poster line."
+    "reason": "12-23 Claude, owner-endorsed (B): True, but a poster line.",
+    "angle": "blunt truths with a turn"
    },
    {
     "text": "The app asks how it felt after the set almost pinned you.",
-    "reason": "12-23 Claude, owner-endorsed (C): About an app, and not quite a moment."
+    "reason": "12-23 Claude, owner-endorsed (C): About an app, and not quite a moment.",
+    "angle": "The PR Aftermath"
    },
    {
     "text": "The scroll down the workout list is faster than the decision to avoid it.",
-    "reason": "12-23 Claude, owner-endorsed (C): Lost: what scroll, what decision?"
+    "reason": "12-23 Claude, owner-endorsed (C): Lost: what scroll, what decision?",
+    "angle": "The Forgotten Lift"
    },
    {
     "text": "Spending way too long calculating if a piece of toast fits. The craving wins.",
-    "reason": "12-23 Claude, owner-endorsed (B): Real, but mild."
+    "reason": "12-23 Claude, owner-endorsed (B): Real, but mild.",
+    "angle": "The Macro Tetris"
    },
    {
     "text": "Trusting the program to add weight back next week is harder than the heavy set itself.",
-    "reason": "12-23 Claude, owner-endorsed (B): True, but abstract."
+    "reason": "12-23 Claude, owner-endorsed (B): True, but abstract.",
+    "angle": "The Deload Guilt"
    },
    {
     "text": "The first day at a new gym is just a search for the best mirror.",
-    "reason": "12-23 Claude, owner-endorsed (C): A mirror cliché, and not true for most."
+    "reason": "12-23 Claude, owner-endorsed (C): A mirror cliché, and not true for most.",
+    "angle": "blunt truths with a turn"
    },
    {
     "text": "Last week's PR feels like a dream you're not sure you had.",
-    "reason": "12-23 Claude, owner-endorsed (B): Nice, but soft."
+    "reason": "12-23 Claude, owner-endorsed (B): Nice, but soft.",
+    "angle": "The Deload Guilt"
    },
    {
     "text": "You finally have the range of motion back. You just don't have the strength to use it.",
-    "reason": "12-23 Claude, owner-endorsed (B): True for anyone back from injury, but flat."
+    "reason": "12-23 Claude, owner-endorsed (B): True for anyone back from injury, but flat.",
+    "angle": "The Comeback Paradox"
    },
    {
     "text": "The itch starts on the first rep. Your brain is now stronger than your tendons.",
-    "reason": "12-23 Claude, owner-endorsed (C): Lost: what itch, and why tendons?"
+    "reason": "12-23 Claude, owner-endorsed (C): Lost: what itch, and why tendons?",
+    "angle": "The Pre-Workout Commitment"
    },
    {
     "text": "\"Just the bar.\" Your shoulder remembers the injury you forgot to mention.",
-    "reason": "12-23 Claude, owner-endorsed (B): Real, but the quote opening is clumsy."
+    "reason": "12-23 Claude, owner-endorsed (B): Real, but the quote opening is clumsy.",
+    "angle": "The Warmup Whisper"
    },
    {
     "text": "Having too much energy during a set is the most stressful part of a deload.",
-    "reason": "12-23 Claude, owner-endorsed (C): 'Deload' is a term a beginner won't know, and it repeats R12."
+    "reason": "12-23 Claude, owner-endorsed (C): 'Deload' is a term a beginner won't know, and it repeats R12.",
+    "angle": "The Deload Guilt"
    },
    {
     "text": "Forgot the belt. Hit the PR anyway. The belt was never the reason it moved.",
-    "reason": "12-23 Claude, owner-endorsed (B): About equipment; the criteria say no belts."
+    "reason": "12-23 Claude, owner-endorsed (B): About equipment; the criteria say no belts.",
+    "angle": "blunt truths with a turn"
    },
    {
     "text": "Walking into the gym for a deload feels like pretending to work.",
-    "reason": "12-23 Claude, owner-endorsed (B): Same deload point as R9."
+    "reason": "12-23 Claude, owner-endorsed (B): Same deload point as R9.",
+    "angle": "The Deload Guilt"
    },
    {
     "text": "Warm-ups that feel easy are the first sign the body is healing.",
-    "reason": "12-23 Claude, owner-endorsed (B): A lesson, not a moment."
+    "reason": "12-23 Claude, owner-endorsed (B): A lesson, not a moment.",
+    "angle": "The Deload Guilt"
    },
    {
     "text": "Skipping the warm-up to save time is borrowing energy from the injury.",
-    "reason": "12-23 Claude, owner-endorsed (C): A slogan."
+    "reason": "12-23 Claude, owner-endorsed (C): A slogan.",
+    "angle": "The Pain Negotiation"
    },
    {
     "text": "Half-reps make you feel strong. Full depth tells you what you can actually lift.",
-    "reason": "12-23 Claude, owner-endorsed (B): Known and preachy."
+    "reason": "12-23 Claude, owner-endorsed (B): Known and preachy.",
+    "angle": "blunt truths with a turn"
    },
    {
     "text": "The panic when the weight starts moving slower than the person watching you.",
-    "reason": "12-23 Claude, owner-endorsed (C): Muddled: slower than the person watching you?"
+    "reason": "12-23 Claude, owner-endorsed (C): Muddled: slower than the person watching you?",
+    "angle": "gym moments everyone has had"
    },
    {
     "text": "Your muscles thank you. Your brain calls it quitting.",
-    "reason": "12-23 Claude, owner-endorsed (B): Deload guilt, but pat."
+    "reason": "12-23 Claude, owner-endorsed (B): Deload guilt, but pat.",
+    "angle": "The Deload Guilt"
    },
    {
     "text": "Thinking about a song. The body hits the rhythm and forgets the weight.",
-    "reason": "12-23 Claude, owner-endorsed (B): A fragment; the point is blurry."
+    "reason": "12-23 Claude, owner-endorsed (B): A fragment; the point is blurry.",
+    "angle": "The Ghost Set"
    },
    {
     "text": "The set felt powerful. The recording shows a limp.",
-    "reason": "12-23 Claude, owner-endorsed (B): A liked line reworded."
+    "reason": "12-23 Claude, owner-endorsed (B): A liked line reworded.",
+    "angle": "The Form Check Gap"
    },
    {
     "text": "The urge to add weight because it's too easy is the only thing that feels heavy.",
-    "reason": "12-23 Claude, owner-endorsed (C): Muddled."
+    "reason": "12-23 Claude, owner-endorsed (C): Muddled.",
+    "angle": "The Deload Guilt"
    },
    {
     "text": "The perfect song for a heavy set is just a way to delay failure.",
-    "reason": "12-23 Claude, owner-endorsed (C): Flat."
+    "reason": "12-23 Claude, owner-endorsed (C): Flat.",
+    "angle": "blunt truths with a turn"
    },
    {
     "text": "Feel strong for ten minutes. Then the body remembers it's still tired.",
-    "reason": "12-23 Claude, owner-endorsed (B): The pre-workout line again."
+    "reason": "12-23 Claude, owner-endorsed (B): The pre-workout line again.",
+    "angle": "The Pre-Workout Window"
    },
    {
     "text": "The first rep of the avoided set is the heaviest part of the day.",
-    "reason": "12-23 Claude, owner-endorsed (B): Decent, but mild."
+    "reason": "12-23 Claude, owner-endorsed (B): Decent, but mild.",
+    "angle": "blunt truths with a turn"
    },
    {
     "text": "Work stress makes the warmup feel impossible. The heavy set moves because the anger is finally useful.",
-    "reason": "12-23 Claude, owner-endorsed (C): Same point as R7, and a liked line reworded."
+    "reason": "12-23 Claude, owner-endorsed (C): Same point as R7, and a liked line reworded.",
+    "angle": "The Life-Leak Warmup"
    },
    {
     "text": "When the pre-workout fades mid-set, the weight suddenly remembers how heavy it is.",
-    "reason": "12-23 Claude, owner-endorsed (B): A liked line reworded."
+    "reason": "12-23 Claude, owner-endorsed (B): A liked line reworded.",
+    "angle": "The Pre-Workout Window"
    },
    {
     "text": "Brain fog through the warmup. Body hits the working weight before you notice.",
-    "reason": "12-23 Claude, owner-endorsed (C): Muddled."
+    "reason": "12-23 Claude, owner-endorsed (C): Muddled.",
+    "angle": "The Life-Leak Warmup"
    },
    {
     "text": "Waking up and smelling the gym. The sleep was better than the shower.",
-    "reason": "12-23 Claude, owner-endorsed (C): Muddled."
+    "reason": "12-23 Claude, owner-endorsed (C): Muddled.",
+    "angle": "The Hygiene Compromise"
    },
    {
     "text": "The session that changes everything looks exactly like the one you almost skipped.",
-    "reason": "12-23 Claude, owner-endorsed (B): A poster line, though a good one."
+    "reason": "12-23 Claude, owner-endorsed (B): A poster line, though a good one.",
+    "angle": "blunt truths with a turn"
    },
    {
     "text": "Felt like power. The recording shows a spasm.",
-    "reason": "12-23 Claude, owner-endorsed (C): The recording line a third time."
+    "reason": "12-23 Claude, owner-endorsed (C): The recording line a third time.",
+    "angle": "The Pre-Workout Window"
    },
    {
     "text": "A public embarrassment makes the warmup feel heavy. The heavy set moves to delete the memory.",
-    "reason": "12-23 Claude, owner-endorsed (B): The stress-into-the-heavy-set point again."
+    "reason": "12-23 Claude, owner-endorsed (B): The stress-into-the-heavy-set point again.",
+    "angle": "The Life-Leak Warmup"
    },
    {
     "text": "A failed exam makes the warmup feel heavy. The top set moves because the grade is already gone.",
-    "reason": "12-23 Claude, owner-endorsed (C): Same point as R8."
+    "reason": "12-23 Claude, owner-endorsed (C): Same point as R8.",
+    "angle": "The Life-Leak Warmup"
    },
    {
     "text": "Lifting light makes you feel like a guest in your own workout.",
-    "reason": "12-24 Claude, owner-endorsed (B): The undercover line again."
+    "reason": "12-24 Claude, owner-endorsed (B): The undercover line again.",
+    "angle": "The Deload Guilt"
    },
    {
     "text": "Racking the weight early just to spin the collars again, then wondering if the set even counted.",
-    "reason": "12-24 Claude, owner-endorsed (C): Muddled."
+    "reason": "12-24 Claude, owner-endorsed (C): Muddled.",
+    "angle": "The Collar War"
    },
    {
     "text": "The \"I got you\" is just a way to avoid asking what the weight is.",
-    "reason": "12-24 Claude, owner-endorsed (C): Muddled."
+    "reason": "12-24 Claude, owner-endorsed (C): Muddled.",
+    "angle": "The Spotter Contract"
    },
    {
     "text": "Taking the lifting shoes off feels like admitting the day is actually over.",
-    "reason": "12-24 Claude, owner-endorsed (B): Real, but mild."
+    "reason": "12-24 Claude, owner-endorsed (B): Real, but mild.",
+    "angle": "The Exit Rep"
    },
    {
     "text": "Adding weight to feel strong. The rep looks like a question.",
-    "reason": "12-24 Claude, owner-endorsed (B): Clever, but abstract."
+    "reason": "12-24 Claude, owner-endorsed (B): Clever, but abstract.",
+    "angle": "blunt truths with a turn"
    },
    {
     "text": "Treating the first set like a throwaway. Now the working set feels like a mistake.",
-    "reason": "12-24 Claude, owner-endorsed (C): Muddled."
+    "reason": "12-24 Claude, owner-endorsed (C): Muddled.",
+    "angle": "The Warm-Up That Counted"
    },
    {
     "text": "The warm-up set that felt heavier than the top set is just you negotiating with yourself.",
-    "reason": "12-24 Claude, owner-endorsed (B): Abstract."
+    "reason": "12-24 Claude, owner-endorsed (B): Abstract.",
+    "angle": "blunt truths with a turn"
    },
    {
     "text": "The sudden fear that you've forgotten how to breathe during a heavy set.",
-    "reason": "12-24 Claude, owner-endorsed (B): Real, but mild."
+    "reason": "12-24 Claude, owner-endorsed (B): Real, but mild.",
+    "angle": "gym moments everyone has had"
    }
   ],
   "overused": [

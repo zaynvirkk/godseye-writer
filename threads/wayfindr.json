@@ -86,7 +86,8 @@
     ],
     "liked": [
      "Dalí slept with a key over a tin plate so the sound of it dropping would wake him at the peak of a dream."
-    ]
+    ],
+    "invented": true
    },
    "The Asymmetric Time Bet": {
     "what": "A story of a mind spending years on a 'dead end'—barnacles, alchemy, knot theory, a failed diode—that everyone mocked, which turned out to be the only path to the breakthrough, the payoff landing at the end.",
@@ -99,7 +100,8 @@
      "Rubin clocked stars orbiting too fast at galaxy edges; the data screamed dark matter but the field looked away for decades.",
      "Dan Shechtman found a crystal that couldn't exist; his lab chief handed him a textbook and told him to read it.",
      "Wiles worked on Fermat's Last Theorem in total secrecy for seven years; colleagues assumed his career had stalled."
-    ]
+    ],
+    "invented": true
    },
    "The Contrary Fact Hunter": {
     "what": "A post about the private, daily rule a famous scientist enforced on themselves: the instant a fact contradicted their cherished theory, they wrote it down and prioritized it, treating their own confirmation bias as the enemy.",
@@ -113,7 +115,8 @@
      "Stanislaw Ulam discovered the Monte Carlo method while playing solitaire; he stopped calculating and started simulating.",
      "Pasteur bent the necks of his flasks to trap dust; he proved the air was full of invisible killers.",
      "Semmelweis tracked death rates to the autopsy room; he proved the surgeons' hands were the killers."
-    ]
+    ],
+    "invented": true
    },
    "The Cross-Domain Heist": {
     "what": "A post about a specific crisis where a thinker lifted a structural solution from a wildly unrelated field—biology for engineering, music for code, war for peace—and solved it in hours after years of stagnation.",
@@ -124,7 +127,8 @@
     "liked": [
      "Surgeons cut fatal errors by stealing the pre-flight checklist from pilots.",
      "The Shinkansen's sonic boom vanished when engineers reshaped the nose to match a kingfisher's beak; the bird solved the tunnel pressure wave."
-    ]
+    ],
+    "invented": true
    },
    "The Negative Constraint": {
     "what": "One brilliant person's defining breakthrough came not from a new tool but from a rigid, self-imposed ban on a standard practice everyone else considered essential.",
@@ -134,7 +138,8 @@
     ],
     "liked": [
      "Grothendieck rebuilt mathematics from the ground up, then refused the Crafoord Prize and walked into the Pyrenees."
-    ]
+    ],
+    "invented": true
    },
    "The Checkmate Pause": {
     "what": "A true story of a grandmaster who saw the winning move instantly but waited minutes to play it, revealing the psychological trap he was setting instead of the board position; starts from the reader's own urge to rush when they know they are right, lands with awe, and gets shared because it describes the patience they wish they had.",
@@ -144,7 +149,8 @@
     ],
     "liked": [
      "Goodall watched a chimpanzee strip twigs to fish termites from mounds, forcing science to redraw the line between human and animal."
-    ]
+    ],
+    "invented": true
    }
   },
   "taste": [
@@ -555,127 +561,158 @@
    },
    {
     "text": "Arkhipov was the only officer on B-59 who refused to fire the nuclear torpedo. Two captains agreed. He said no.",
-    "reason": "12-23 Claude, owner-endorsed (B): True and gripping, but the captain and the political officer agreed, not 'two captains'."
+    "reason": "12-23 Claude, owner-endorsed (B): True and gripping, but the captain and the political officer agreed, not 'two captains'.",
+    "angle": "The Asymmetric Time Bet"
    },
    {
     "text": "Newton proved gravity with geometry he'd already made obsolete with calculus.",
-    "reason": "12-23 Claude, owner-endorsed (B): True, but a stranger needs to know why Newton chose geometry."
+    "reason": "12-23 Claude, owner-endorsed (B): True, but a stranger needs to know why Newton chose geometry.",
+    "angle": "The Asymmetric Time Bet"
    },
    {
     "text": "The Incas recorded census data using knotted strings, turning tactile geometry into a database for a civilization without a written alphabet.",
-    "reason": "12-23 Claude, owner-endorsed (B): True, but a museum fact, not a mind outthinking anyone."
+    "reason": "12-23 Claude, owner-endorsed (B): True, but a museum fact, not a mind outthinking anyone.",
+    "angle": "The Analog Offload"
    },
    {
     "text": "Bardeen putted on his office carpet between theories, the pendulum stroke calibrating the rhythm of paired electrons.",
-    "reason": "12-23 Claude, owner-endorsed (C): Couldn't confirm; reads as embellished."
+    "reason": "12-23 Claude, owner-endorsed (C): Couldn't confirm; reads as embellished.",
+    "angle": "The Asymmetric Time Bet"
    },
    {
     "text": "Shannon rode a unicycle while juggling, built a maze-solving mouse, treated information theory as a hobby.",
-    "reason": "12-23 Claude, owner-endorsed (B): True, but the same Shannon point as Q10."
+    "reason": "12-23 Claude, owner-endorsed (B): True, but the same Shannon point as Q10.",
+    "angle": "masterminds"
    },
    {
     "text": "Von Neumann could multiply eight-digit numbers instantly but insisted he had no mathematical intuition, only technique.",
-    "reason": "12-23 Claude, owner-endorsed (C): Doubtful quote; von Neumann was famous for intuition."
+    "reason": "12-23 Claude, owner-endorsed (C): Doubtful quote; von Neumann was famous for intuition.",
+    "angle": "The Asymmetric Time Bet"
    },
    {
     "text": "Ada Lovelace wrote the first computer program in 1843, decades before the first machine existed.",
-    "reason": "12-23 Claude, owner-endorsed (B): Well known, and 'first program' is disputed."
+    "reason": "12-23 Claude, owner-endorsed (B): Well known, and 'first program' is disputed.",
+    "angle": "outthinking stories"
    },
    {
     "text": "Shannon founded information theory, then juggled on a unicycle to think.",
-    "reason": "12-23 Claude, owner-endorsed (C): Same Shannon point as Q7."
+    "reason": "12-23 Claude, owner-endorsed (C): Same Shannon point as Q7.",
+    "angle": "The Asymmetric Time Bet"
    },
    {
     "text": "Berners-Lee gave the Web away royalty-free so CERN couldn't control it; the bureaucracy lost, the world won.",
-    "reason": "12-23 Claude, owner-endorsed (B): Royalty-free is true, but 'so CERN couldn't control it' isn't the record."
+    "reason": "12-23 Claude, owner-endorsed (B): Royalty-free is true, but 'so CERN couldn't control it' isn't the record.",
+    "angle": "The Bureaucratic Hack"
    },
    {
     "text": "Jim Simons used hidden data patterns to predict stocks; he built the world's most profitable fund.",
-    "reason": "12-23 Claude, owner-endorsed (B): True, but vague: what patterns?"
+    "reason": "12-23 Claude, owner-endorsed (B): True, but vague: what patterns?",
+    "angle": "outthinking stories"
    },
    {
     "text": "Stanley Prusiner claimed proteins could infect without DNA; the field laughed until mad cow disease proved him right.",
-    "reason": "12-23 Claude, owner-endorsed (C): Same Prusiner story as Q4."
+    "reason": "12-23 Claude, owner-endorsed (C): Same Prusiner story as Q4.",
+    "angle": "The Asymmetric Time Bet"
    },
    {
     "text": "Ramanujan bypassed formal proofs to discover patterns that took mathematicians decades to verify.",
-    "reason": "12-23 Claude, owner-endorsed (B): True, but abstract."
+    "reason": "12-23 Claude, owner-endorsed (B): True, but abstract.",
+    "angle": "The Artificial Constraint"
    },
    {
     "text": "Feynman cracked Los Alamos safes trying defaults like 27-18-27 and reading combos off drawers. Security hunted a master spy; it was just curiosity.",
-    "reason": "12-23 Claude, owner-endorsed (C): Same Feynman story as Q1."
+    "reason": "12-23 Claude, owner-endorsed (C): Same Feynman story as Q1.",
+    "angle": "what nobody tells you about smart people"
    },
    {
     "text": "Fermi solved impossible physics problems with back-of-the-envelope estimates, ignoring precise data to find the core truth.",
-    "reason": "12-23 Claude, owner-endorsed (B): True, but abstract."
+    "reason": "12-23 Claude, owner-endorsed (B): True, but abstract.",
+    "angle": "masterminds"
    },
    {
     "text": "Kepler kept a private notebook logging only his errors; his life work was built on deleting those pages.",
-    "reason": "12-23 Claude, owner-endorsed (C): Invented: no such Kepler notebook."
+    "reason": "12-23 Claude, owner-endorsed (C): Invented: no such Kepler notebook.",
+    "angle": "The Private Anomaly Log"
    },
    {
     "text": "Feynman kept a notebook titled 'Things I Don't Understand'; he added to it daily, especially when his own calculations felt too smooth.",
-    "reason": "12-23 Claude, owner-endorsed (B): The notebook is real; 'added to it daily' is invented."
+    "reason": "12-23 Claude, owner-endorsed (B): The notebook is real; 'added to it daily' is invented.",
+    "angle": "The Contrary Fact Hunter"
    },
    {
     "text": "Hospitals slashed surgical wait times by stealing the lean manufacturing system from Toyota factories.",
-    "reason": "12-23 Claude, owner-endorsed (B): True, but vague."
+    "reason": "12-23 Claude, owner-endorsed (B): True, but vague.",
+    "angle": "The Cross-Domain Heist"
    },
    {
     "text": "Ramanujan's notebooks held 3,900 results with zero proofs; he said the goddess dictated them.",
-    "reason": "12-23 Claude, owner-endorsed (B): Overstated: 'zero proofs'."
+    "reason": "12-23 Claude, owner-endorsed (B): Overstated: 'zero proofs'.",
+    "angle": "what nobody tells you about smart people"
    },
    {
     "text": "Leibniz studied silver coinage patterns to help Himmler distinguish genuine counterfeit currency.",
-    "reason": "12-23 Claude, owner-endorsed (C): False: Leibniz died two centuries before Himmler."
+    "reason": "12-23 Claude, owner-endorsed (C): False: Leibniz died two centuries before Himmler.",
+    "angle": "The Scruffy Ritual"
    },
    {
     "text": "Both teams discovering dark energy spent a year trying to disprove their own data; the universe won.",
-    "reason": "12-23 Claude, owner-endorsed (B): Loosely true; the payoff is vague."
+    "reason": "12-23 Claude, owner-endorsed (B): Loosely true; the payoff is vague.",
+    "angle": "The Contrary Fact Hunter"
    },
    {
     "text": "Cliff Stoll caught a Soviet spy by investigating a 75-cent accounting error that should not have existed.",
-    "reason": "12-23 Claude, owner-endorsed (B): A liked story told again."
+    "reason": "12-23 Claude, owner-endorsed (B): A liked story told again.",
+    "angle": "what nobody tells you about smart people"
    },
    {
     "text": "Harry Beck ignored geography and used a grid to offload the map, treating the city as a circuit.",
-    "reason": "12-23 Claude, owner-endorsed (B): True, but 'offload' is jargon."
+    "reason": "12-23 Claude, owner-endorsed (B): True, but 'offload' is jargon.",
+    "angle": "The Physical Offload"
    },
    {
     "text": "Linus Torvalds built Linux out of sheer pride, not a plan.",
-    "reason": "12-23 Claude, owner-endorsed (C): Not the record: Torvalds called it a hobby."
+    "reason": "12-23 Claude, owner-endorsed (C): Not the record: Torvalds called it a hobby.",
+    "angle": "The Scruffy Ritual"
    },
    {
     "text": "Perelman solved Poincare, declined the Fields Medal, and lives in seclusion in St. Petersburg.",
-    "reason": "12-23 Claude, owner-endorsed (B): True, but the rewrite lost the turn."
+    "reason": "12-23 Claude, owner-endorsed (B): True, but the rewrite lost the turn.",
+    "angle": "what nobody tells you about smart people"
    },
    {
     "text": "Blindfold chess was banned in the USSR in 1930 as a health hazard, though it can increase playing strength.",
-    "reason": "12-23 Claude, owner-endorsed (B): True and odd, but clumsy."
+    "reason": "12-23 Claude, owner-endorsed (B): True and odd, but clumsy.",
+    "angle": "The Banned Tool"
    },
    {
     "text": "Astronomers found the first pulsar because they thought their telescope was picking up a signal from aliens.",
-    "reason": "12-23 Claude, owner-endorsed (B): Overstated: they named it LGM-1 as a joke."
+    "reason": "12-23 Claude, owner-endorsed (B): Overstated: they named it LGM-1 as a joke.",
+    "angle": "what intelligence really is"
    },
    {
     "text": "Darwin spent eight years classifying barnacles while peers waited for his 'big theory'; the crustaceans provided the proof.",
-    "reason": "12-23 Claude, owner-endorsed (B): True, but the payoff is vague."
+    "reason": "12-23 Claude, owner-endorsed (B): True, but the payoff is vague.",
+    "angle": "The Decades-Long Dead End"
    },
    {
     "text": "Da Vinci banned the hard line, blurring edges to capture how the eye actually sees.",
-    "reason": "12-23 Claude, owner-endorsed (B): True, but plain."
+    "reason": "12-23 Claude, owner-endorsed (B): True, but plain.",
+    "angle": "The Negative Constraint"
    },
    {
     "text": "Le Verrier found Neptune using only math; he told an astronomer exactly where to look.",
-    "reason": "12-23 Claude, owner-endorsed (B): Neptune again, from last round."
+    "reason": "12-23 Claude, owner-endorsed (B): Neptune again, from last round.",
+    "angle": "The Asymmetric Time Bet"
    },
    {
     "text": "Alan Turing chained his mug to the radiator so the fear of theft couldn't interrupt his logic.",
-    "reason": "12-23 Claude, owner-endorsed (B): The chained mug is true; the motive is invented."
+    "reason": "12-23 Claude, owner-endorsed (B): The chained mug is true; the motive is invented.",
+    "angle": "The Scruffy Ritual"
    },
    {
     "text": "Lovelace called mathematics poetical science; she saw music in the patterns before the machine was built.",
-    "reason": "12-24 Claude, owner-endorsed (B): True, but soft."
+    "reason": "12-24 Claude, owner-endorsed (B): True, but soft.",
+    "angle": "masterminds"
    }
   ],
   "overused": [
