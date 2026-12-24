@@ -77,8 +77,9 @@ class Client:
     def complete(self, job: dict, result: dict) -> None:
         self.post("/runner/complete", {"job_id": job["id"], "epoch": job["epoch"], "result": result})
 
-    def fail(self, job: dict, error: str, retryable: bool) -> None:
-        self.post("/runner/fail", {"job_id": job["id"], "epoch": job["epoch"], "error": error[:1000], "retryable": retryable})
+    def fail(self, job: dict, error: str, retryable: bool) -> bool:
+        """True when the job is given up on: a bad payload, or its last try."""
+        return bool(self.post("/runner/fail", {"job_id": job["id"], "epoch": job["epoch"], "error": error[:1000], "retryable": retryable}).get("given_up"))
 
     def credential(self, job: dict, provider: str, exclude: list[str] | None = None, amount: int = 1) -> dict:
         """A pool key reserved for this job (never one of `exclude`'s accounts; `amount` neurons on Cloudflare), or
@@ -130,7 +131,7 @@ def scrub(event: dict, _hint: dict) -> dict:
 
 
 def report(kind: str, error: Exception) -> None:
-    """A failed job becomes an issue in GodsEye's Sentry project, one per job kind and failure site."""
+    """A job given up on becomes an issue in GodsEye's Sentry project, one per job kind and failure site."""
     with sentry_sdk.new_scope() as scope:
         scope.set_tag("kind", kind)
         scope.fingerprint = ["{{ default }}", kind]
@@ -159,14 +160,10 @@ def run_job(client: "Client", job: dict, work: Callable[[threading.Event], dict]
         return "done"
     except (LeaseLost, InterruptedError):
         return "lease_lost"
-    except BadJob as e:
-        report(job["kind"], e)
-        client.fail(job, str(e), retryable=False)
-        return "failed"
-    except Exception as e:  # engine crash, upload error, every writer gone: worth another try
-        report(job["kind"], e)
+    except Exception as e:  # a bad payload stays bad; an engine crash, a busy model or a dropped connection is worth another try
         try:
-            client.fail(job, str(e), retryable=True)
+            if client.fail(job, str(e), retryable=not isinstance(e, BadJob)):
+                report(job["kind"], e)
         except LeaseLost:
             return "lease_lost"
         return "failed"
