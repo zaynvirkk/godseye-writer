@@ -127,7 +127,8 @@
     ],
     "liked": [
      "If candle flames guttered during self-deception, the 'happiest' homes would be the darkest on the street.",
-     "Funeral parlors would be pitch black if candles guttered every time someone said 'they're in a better place.'"
+     "Funeral parlors would be pitch black if candles guttered every time someone said 'they're in a better place.'",
+     "The couple who claim they never fight eat every meal by candlelight that never flickers."
     ],
     "invented": true
    },
@@ -161,7 +162,19 @@
      0
     ],
     "liked": [
-     "God didn't forget you; you're just scheduled for a tragedy in three years."
+     "God didn't forget you; you're just scheduled for a tragedy in three years.",
+     "Every prayer receives a receipt. None of them are refundable."
+    ],
+    "invented": true
+   },
+   "One Murder": {
+    "what": "Starts from everyone getting one legal murder, observes that the politest people are the ones saving theirs, and ends with the reader realizing they already know who they would spend it on.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [
+     "One legal murder per person. The neighbor who waves every morning has already picked their house."
     ],
     "invented": true
    }
@@ -1119,6 +1132,41 @@
     "text": "If you could trade a memory for a wish, the most powerful people would have no idea why they wanted the power.",
     "reason": "12-24 Claude, owner-endorsed (C): Muddled.",
     "angle": "what-if worlds"
+   },
+   {
+    "text": "The flinch at raised voices is your grandfather's trench reflex, and you are the current tenant paying rent in cortisol.",
+    "reason": "12-24 Claude, owner-endorsed (C): Jargon, and the ancestral idea again.",
+    "angle": "Ancestral Timeshare"
+   },
+   {
+    "text": "The hair stands up before the mind sees the thing watching from the dark.",
+    "reason": "12-24 Claude, owner-endorsed (B): Familiar.",
+    "angle": "organic treason"
+   },
+   {
+    "text": "Pull a card for fun and the deck assigns a debt due by Tuesday. The Tower appears while you are still shuffling.",
+    "reason": "12-24 Claude, owner-endorsed (C): Muddled, and 'Tuesday' again.",
+    "angle": "Tarot Owed"
+   },
+   {
+    "text": "Turning the key is a signature on a lease that only ends when the lock forgets you.",
+    "reason": "12-24 Claude, owner-endorsed (C): Muddled.",
+    "angle": "The Basement Deed"
+   },
+   {
+    "text": "The fingers forget the lock code while the mind still believes it knows it.",
+    "reason": "12-24 Claude, owner-endorsed (B): Mild.",
+    "angle": "organic treason"
+   },
+   {
+    "text": "God's roadmap has your breakdown listed under deliverables.",
+    "reason": "12-24 Claude, owner-endorsed (B): The corporate-God joke again.",
+    "angle": "God Is Competent"
+   },
+   {
+    "text": "The room spins before the body admits it is drowning.",
+    "reason": "12-24 Claude, owner-endorsed (C): Muddled.",
+    "angle": "organic treason"
    }
   ],
   "overused": [

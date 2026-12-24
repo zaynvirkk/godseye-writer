@@ -48,7 +48,8 @@
      "Racking the weight early feels smart until you spend the drive home knowing you had more.",
      "The feeling of being the strongest person in the room lasts until you change gyms.",
      "Weighing the peanut butter. Licking the spoon. Logging the jar weight.",
-     "The confidence of a pump lasts until you hit the parking lot."
+     "The confidence of a pump lasts until you hit the parking lot.",
+     "The rest timer ends. The phone is still in the hand."
     ]
    },
    "gym moments everyone has had": {
@@ -770,6 +771,21 @@
     "text": "The struggle of putting on socks after leg day is the real test of mobility.",
     "reason": "12-24 Claude, owner-endorsed (B): Familiar.",
     "angle": "gym moments everyone has had"
+   },
+   {
+    "text": "Same bench. Same hour. Different names.",
+    "reason": "12-24 Claude, owner-endorsed (B): Vague.",
+    "angle": "blunt truths with a turn"
+   },
+   {
+    "text": "You stop watching the bar. You start watching their face for the moment they need you.",
+    "reason": "12-24 Claude, owner-endorsed (B): Mild.",
+    "angle": "The Spotter Contract"
+   },
+   {
+    "text": "Getting it up was simple. Bringing it down without dropping it was not.",
+    "reason": "12-24 Claude, owner-endorsed (B): The dumbbell-walk point again.",
+    "angle": "blunt truths with a turn"
    }
   ],
   "overused": [

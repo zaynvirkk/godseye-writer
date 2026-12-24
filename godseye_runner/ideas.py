@@ -77,8 +77,9 @@ PROVEN = 0.5  # an angle books live posts while (liked + 1) / (shown + 2) of the
 WIKI = "https://en.wikipedia.org/w/api.php"
 AGENT = "godseye-writer/1.0 (https://github.com/zaynvirkk/godseye-writer)"
 ARTICLES = 2  # Wikipedia articles read for a post's named facts, and for each name in it when its search finds none
-READS = 3  # readings the editor makes, each of the next best unread drafts, until a batch has its posts (12-23: the lineup
-# filled with drafts the editor never read and with drafts it cut)
+READS = 10  # readings the editor makes, each of the next best unread drafts, until a batch has its posts or EDIT_BY (12-23:
+# the lineup filled with drafts the editor never read and with drafts it cut; 12-24: three readings filled 2-4 of 12
+# slots in 13-40 minutes of the 160)
 PASSAGES = 4  # their passages sharing most words with the post, handed to the proof
 DRAFT_BY = 80 * 60  # seconds into a job after which no pitch starts again: the drafts written so far go to the editor
 EDIT_BY = 160 * 60  # seconds into a job after which the editor starts no new reading and the job ends with what passed (12-23:

@@ -729,6 +729,16 @@
     "text": "Rutherford discovered the atomic nucleus by firing particles at gold foil and watching a few bounce back.",
     "reason": "12-24 Claude, owner-endorsed (B): True, but plain.",
     "angle": "The Negative Constraint"
+   },
+   {
+    "text": "Mathematicians sometimes wake with complete proofs, having solved the problem while dreaming.",
+    "reason": "12-24 Claude, owner-endorsed (C): Vague, and no one named.",
+    "angle": "what intelligence really is"
+   },
+   {
+    "text": "A negotiator wrote the contract terms she feared most, then offered them first; her opponent accepted, unaware she had drafted the trap herself.",
+    "reason": "12-24 Claude, owner-endorsed (C): An invented story with no one named.",
+    "angle": "The Mirror Method"
    }
   ],
   "overused": [

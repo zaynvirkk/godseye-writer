@@ -144,7 +144,8 @@
     "liked": [
      "Talking to a dog in Spanish is the only time a confused look doesn't feel like a failure.",
      "The cat ignores 'ven aquí' perfectly in both languages. Consistency is fluency.",
-     "The ghost conversation you have while walking is the only place your Spanish is flawless."
+     "The ghost conversation you have while walking is the only place your Spanish is flawless.",
+     "The phone rings in Spanish and the mouth forgets every word the face already knows."
     ],
     "invented": true
    },
@@ -1100,6 +1101,21 @@
     "text": "The mirror conversation is flawless. The real one is not.",
     "reason": "12-24 Claude, owner-endorsed (B): The flawless-in-your-head line again.",
     "angle": "speed-talk claim"
+   },
+   {
+    "text": "They switch to English halfway through your sentence. You know exactly why.",
+    "reason": "12-24 Claude, owner-endorsed (B): The switch-to-English line again.",
+    "angle": "the moment Spanish gets real"
+   },
+   {
+    "text": "They slow down for the question, then speed up for the answer they expect.",
+    "reason": "12-24 Claude, owner-endorsed (B): Last round's slow-then-fast line again.",
+    "angle": "The 'Slow Down' Lie"
+   },
+   {
+    "text": "Natives tell jokes at full speed. Your brain needs subtitles and time.",
+    "reason": "12-24 Claude, owner-endorsed (B): Mild.",
+    "angle": "The Joke Delay"
    }
   ],
   "overused": [

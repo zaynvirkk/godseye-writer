@@ -35,7 +35,9 @@
      "The anti-dilution ratchet triggers on a down round led by the same investors who hold the ratchet.",
      "The earnout defines EBITDA using buyer's post-close accounting policies, so the target they agreed to hit no longer exists.",
      "You buy a competitor because it's cheap. The price reflects the top customer leaving on day one.",
-     "Platform takes 15%. Mandatory fulfillment adds 12%. Advertising 'required for visibility' adds 18%. Your margin was 20%."
+     "Platform takes 15%. Mandatory fulfillment adds 12%. Advertising 'required for visibility' adds 18%. Your margin was 20%.",
+     "The most-favoured-nation clause turns your best discount into the floor for every future deal.",
+     "You buy the company. The top customer's change-of-control clause lets them leave on day one."
     ]
    },
    "what the number hides": {
@@ -49,7 +51,8 @@
      "Pilot succeeds. Rollout costs 3x pilot. Cash covers one. You own a working prototype you can't afford to build.",
      "Revenue share on 'net revenue.' Platform deducts payment processing, fraud fees, chargebacks, refunds. Your share shrinks 18% before you see a dollar.",
      "Your top supplier vanishes. You activate the backup. The price is the same, but the payment terms drain your cash.",
-     "You buy a company to save 20% on costs. You spend 30% on a new management layer to run it."
+     "You buy a company to save 20% on costs. You spend 30% on a new management layer to run it.",
+     "Cost-plus means the supplier earns more when costs rise. You paid them to waste your money."
     ]
    },
    "The Procurement Moat": {
@@ -88,7 +91,8 @@
      "If ad spend doubles and sales double, you bought revenue. If sales stay flat, you bought nothing.",
      "The affiliate coupon site ranks for your brand. You pay commission on sales your SEO already earned.",
      "The loyalty discount targets your highest churn-resistant users. You subsidize the sale that required no incentive to close.",
-     "Change attribution model. Incremental revenue doubles overnight. Same spend, new math, bonus paid."
+     "Change attribution model. Incremental revenue doubles overnight. Same spend, new math, bonus paid.",
+     "The coupon site bids your brand terms. You pay for clicks your search results already owned."
     ],
     "invented": true
    },
@@ -111,7 +115,9 @@
     ],
     "liked": [
      "You buy the user list. The privacy policy forbids transfer. The data is legally useless.",
-     "Your app scales. The third-party API switches to per-call pricing. Your growth now costs more than it earns."
+     "Your app scales. The third-party API switches to per-call pricing. Your growth now costs more than it earns.",
+     "You build on their marketplace. Their terms let them suspend you without cause. Your customer list is now their lead list.",
+     "Your cofounder holds a board veto on any sale. You run the company. They decide if you ever exit."
     ],
     "invented": true
    }
@@ -483,6 +489,36 @@
     "text": "You allocate capital based on the founder's energy. You ignored the actual risk. You bought a personality.",
     "reason": "12-24 Claude, owner-endorsed (C): Muddled.",
     "angle": "The Incrementality Trap"
+   },
+   {
+    "text": "The NDA protects secrecy, not usage. They hand over customer data they are not allowed to commercialize.",
+    "reason": "12-24 Claude, owner-endorsed (C): Muddled.",
+    "angle": "The Permission the Buyer Already Owned"
+   },
+   {
+    "text": "You shake on gross revenue. Post-close, net revenue deducts every discount. The target disappears.",
+    "reason": "12-24 Claude, owner-endorsed (B): The earnout point again.",
+    "angle": "the clause that decides"
+   },
+   {
+    "text": "The primary supplier fails. The backup charges the same price but demands payment upfront. The line stops moving.",
+    "reason": "12-24 Claude, owner-endorsed (B): The backup-supplier point again.",
+    "angle": "The Revenues That Never Arrive"
+   },
+   {
+    "text": "Switching costs are high. The contract is a toll on staying, not proof the product is essential.",
+    "reason": "12-24 Claude, owner-endorsed (C): Abstract.",
+    "angle": "The Incrementality Trap"
+   },
+   {
+    "text": "The turnaround specialist gets paid from the recovery. The seller’s bonus is tied to the same profit.",
+    "reason": "12-24 Claude, owner-endorsed (C): Muddled.",
+    "angle": "what the number hides"
+   },
+   {
+    "text": "You buy the platform. A third-party IP license forbids change of control. The acquirer walks at the signing table.",
+    "reason": "12-24 Claude, owner-endorsed (B): Same point as the change-of-control customer, less clear.",
+    "angle": "The Consent Map"
    }
   ],
   "overused": [
