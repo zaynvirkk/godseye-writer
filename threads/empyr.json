@@ -48,7 +48,8 @@
      "Revenue share sounds fair until 'revenue' excludes returns, discounts, platform fees, and the vendor's own costs.",
      "Pilot succeeds. Rollout costs 3x pilot. Cash covers one. You own a working prototype you can't afford to build.",
      "Revenue share on 'net revenue.' Platform deducts payment processing, fraud fees, chargebacks, refunds. Your share shrinks 18% before you see a dollar.",
-     "Your top supplier vanishes. You activate the backup. The price is the same, but the payment terms drain your cash."
+     "Your top supplier vanishes. You activate the backup. The price is the same, but the payment terms drain your cash.",
+     "You buy a company to save 20% on costs. You spend 30% on a new management layer to run it."
     ]
    },
    "the move ten steps ahead": {
@@ -59,7 +60,8 @@
     ],
     "liked": [
      "The founder left. Their equity didn't. Without a repurchase right, the company just gained a silent partner who never shows up.",
-     "Implementation fees look like revenue. When the customer churns after go-live, that revenue recurs once."
+     "Implementation fees look like revenue. When the customer churns after go-live, that revenue recurs once.",
+     "The parent charges a management fee to every subsidiary. Consolidated profit stays flat while cash leaves the operating company."
     ]
    },
    "how fortunes were really built": {
@@ -132,7 +134,8 @@
      0
     ],
     "liked": [
-     "You buy the user list. The privacy policy forbids transfer. The data is legally useless."
+     "You buy the user list. The privacy policy forbids transfer. The data is legally useless.",
+     "Your app scales. The third-party API switches to per-call pricing. Your growth now costs more than it earns."
     ]
    }
   },
@@ -378,6 +381,42 @@
    {
     "text": "The pilot succeeds. Production needs a change advisory board that meets monthly. You didn't ask. The rollout waits six months.",
     "reason": "12-23 Claude, owner-endorsed (B): Real, but 'change advisory board' is jargon."
+   },
+   {
+    "text": "You stack the discounts. The versioned ledger is missing. You're paying the customer to take your product.",
+    "reason": "12-24 Claude, owner-endorsed (C): Jargon: a versioned ledger."
+   },
+   {
+    "text": "You shake on gross revenue. Buyer switches to net revenue, deducting all promotional discounts. The check vanishes.",
+    "reason": "12-24 Claude, owner-endorsed (B): The earnout point again."
+   },
+   {
+    "text": "You sign a 'standard' personal guarantee. The company goes under, but the debt stays attached to your name.",
+    "reason": "12-24 Claude, owner-endorsed (B): Well known."
+   },
+   {
+    "text": "You give a 'pilot price' to a friend. You didn't define the scope. Every enterprise client now demands that rate.",
+    "reason": "12-24 Claude, owner-endorsed (C): Muddled."
+   },
+   {
+    "text": "You subtract committed stock from your total twice. You stop selling a product that is sitting in the warehouse.",
+    "reason": "12-24 Claude, owner-endorsed (C): Muddled."
+   },
+   {
+    "text": "Amazon sells the diaper below cost. The subscription data they capture is worth more than the margin.",
+    "reason": "12-24 Claude, owner-endorsed (B): Half right: Amazon priced diapers low to squeeze Diapers.com, then bought it."
+   },
+   {
+    "text": "Apple's 30% isn't a fee. It's a toll on the entire app economy. You pay them to exist on their map.",
+    "reason": "12-24 Claude, owner-endorsed (B): The 'isn't X. It's Y' shape."
+   },
+   {
+    "text": "The distributor demands a 40% margin. You cut your wholesale price to meet their target. You funded their profit.",
+    "reason": "12-24 Claude, owner-endorsed (B): True, but mild."
+   },
+   {
+    "text": "Recurring subscriptions bill regularly. Failed payments are not voluntary cancellations until you treat them that way.",
+    "reason": "12-24 Claude, owner-endorsed (B): Clunky."
    }
   ],
   "overused": [

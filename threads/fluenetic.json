@@ -61,7 +61,9 @@
      "They laugh. You realize the joke was about your accent. You laugh too. That's the level.",
      "Reading a voice note is easy. Replying with one without pausing for twenty seconds is a different sport entirely.",
      "Grandma talks for an hour. You understand every other word. It still feels like home.",
-     "The teacher speaks fast. Your seven-year-old translates: 'she says you're doing great.' You cry. The kid shrugs."
+     "The teacher speaks fast. Your seven-year-old translates: 'she says you're doing great.' You cry. The kid shrugs.",
+     "The interview is fine. The small talk in the lobby is where you actually panic.",
+     "Overhearing the neighbor's drama about the fence is the only listening exam that matters."
     ]
    },
    "textbook Spanish vs the Spanish people speak": {
@@ -137,7 +139,8 @@
     ],
     "liked": [
      "Talking to a dog in Spanish is the only time a confused look doesn't feel like a failure.",
-     "The cat ignores 'ven aquí' perfectly in both languages. Consistency is fluency."
+     "The cat ignores 'ven aquí' perfectly in both languages. Consistency is fluency.",
+     "The ghost conversation you have while walking is the only place your Spanish is flawless."
     ]
    },
    "The 'No Sabo' Kid Reversal": {
@@ -157,7 +160,28 @@
      0
     ],
     "liked": [
-     "A native speaker slows down for two sentences, then assumes you've suddenly become fluent."
+     "A native speaker slows down for two sentences, then assumes you've suddenly become fluent.",
+     "They slow down for the easy parts, then accelerate for the details that actually matter."
+    ]
+   },
+   "The Follow-Up Wall": {
+    "what": "Starts from a learner who understood the first sentence of a phone call and felt confident, surprises by revealing the second question—the one they didn't rehearse—makes the world go silent, leaves a feeling of being exposed mid-conversation, and gets shared because every reader has been stopped cold by a follow-up they didn't see coming.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [
+     "You answer the phone in Spanish perfectly. The second sentence erases it all."
+    ]
+   },
+   "The Joke Delay": {
+    "what": "Starts from a learner following a Spanish conversation perfectly until the punchline lands, surprises by showing the three seconds it takes to translate the joke mean the room has already moved on, leaves a wince of being left behind socially, and gets commented on by readers who describe their own version of the missed laugh.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [
+     "The Spanish punchline lands and the room erupts. You finish translating it just as the conversation moves on."
     ]
    }
   },
@@ -963,6 +987,30 @@
    {
     "text": "Forgetting the English word for a second is the only real breakthrough.",
     "reason": "12-23 Claude, owner-endorsed (B): Familiar."
+   },
+   {
+    "text": "The toddler interrupts at full speed. The native slows down for you, then ignores you.",
+    "reason": "12-24 Claude, owner-endorsed (C): Muddled."
+   },
+   {
+    "text": "The moment they switch to English is the moment you realize you were understood.",
+    "reason": "12-24 Claude, owner-endorsed (C): Muddled."
+   },
+   {
+    "text": "Reading a menu aloud to an empty room is the only time the accent can't be judged.",
+    "reason": "12-24 Claude, owner-endorsed (B): Mild."
+   },
+   {
+    "text": "The school call is in Spanish. You say enough. The child gets picked up.",
+    "reason": "12-24 Claude, owner-endorsed (B): The school call again."
+   },
+   {
+    "text": "The police officer speaks fast at the checkpoint. Your passport is ready but your Spanish is not.",
+    "reason": "12-24 Claude, owner-endorsed (B): Stakes again, mild."
+   },
+   {
+    "text": "The voice note is a simple 'sí' (yes). The mental preparation takes the entire morning.",
+    "reason": "12-24 Claude, owner-endorsed (B): The voice-note theme again."
    }
   ],
   "overused": [

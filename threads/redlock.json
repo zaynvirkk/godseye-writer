@@ -79,7 +79,9 @@
      "Picking up the dumbbells and suddenly remembering why you usually use the lighter ones.",
      "Doing a whole set before realizing it's the exercise you planned to skip.",
      "Realizing mid-set the weight is wrong and deciding to just finish it.",
-     "Spending the whole rest period convincing yourself the weight isn't actually that heavy."
+     "Spending the whole rest period convincing yourself the weight isn't actually that heavy.",
+     "Walking out of the gym feeling like a pro. Then trying to put on a jacket.",
+     "The sudden urge to add a set because the pump is too good to leave."
     ]
    },
    "The Deload Guilt": {
@@ -127,7 +129,8 @@
     ],
     "liked": [
      "When the pre-workout wears off mid-session, you find out how tired you actually were.",
-     "The first sign of the pre-workout is the ego deciding to add weight."
+     "The first sign of the pre-workout is the ego deciding to add weight.",
+     "The pre-workout hits and suddenly the rest period is the hardest part."
     ]
    },
    "The Spotter Contract": {
@@ -138,6 +141,16 @@
     ],
     "liked": [
      "Spotting a weight you can't move. Now you're just a very stressed spectator."
+    ]
+   },
+   "The Bench Ghost": {
+    "what": "Starts from walking up to a bench with a towel on it and no person in sight; the surprise is that you wait out a full rest timer for a stranger who vanished, then realize you have become the towel yourself for the next person, making readers laugh at the cycle and send it to the friend who always saves benches.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [
+     "Towel on the bench. You wait. Then you realize you are the reason someone else waits."
     ]
    }
   },
@@ -633,6 +646,38 @@
    {
     "text": "A failed exam makes the warmup feel heavy. The top set moves because the grade is already gone.",
     "reason": "12-23 Claude, owner-endorsed (C): Same point as R8."
+   },
+   {
+    "text": "Lifting light makes you feel like a guest in your own workout.",
+    "reason": "12-24 Claude, owner-endorsed (B): The undercover line again."
+   },
+   {
+    "text": "Racking the weight early just to spin the collars again, then wondering if the set even counted.",
+    "reason": "12-24 Claude, owner-endorsed (C): Muddled."
+   },
+   {
+    "text": "The \"I got you\" is just a way to avoid asking what the weight is.",
+    "reason": "12-24 Claude, owner-endorsed (C): Muddled."
+   },
+   {
+    "text": "Taking the lifting shoes off feels like admitting the day is actually over.",
+    "reason": "12-24 Claude, owner-endorsed (B): Real, but mild."
+   },
+   {
+    "text": "Adding weight to feel strong. The rep looks like a question.",
+    "reason": "12-24 Claude, owner-endorsed (B): Clever, but abstract."
+   },
+   {
+    "text": "Treating the first set like a throwaway. Now the working set feels like a mistake.",
+    "reason": "12-24 Claude, owner-endorsed (C): Muddled."
+   },
+   {
+    "text": "The warm-up set that felt heavier than the top set is just you negotiating with yourself.",
+    "reason": "12-24 Claude, owner-endorsed (B): Abstract."
+   },
+   {
+    "text": "The sudden fear that you've forgotten how to breathe during a heavy set.",
+    "reason": "12-24 Claude, owner-endorsed (B): Real, but mild."
    }
   ],
   "overused": [

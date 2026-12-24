@@ -48,7 +48,8 @@
      "If memories could be borrowed, the elderly would rent out their childhoods.",
      "If every goodbye took a memory, the elderly would forget how to leave.",
      "If 3am bargains were legally binding, the courts would be full of people arguing with demons over the fine print.",
-     "If sleep debt had a collector, they'd knock at 3am and take the dream you were just about to remember."
+     "If sleep debt had a collector, they'd knock at 3am and take the dream you were just about to remember.",
+     "If dreams were broadcast on a public channel, the most wholesome people would be the first to be arrested."
     ]
    },
    "daylight dread": {
@@ -74,7 +75,8 @@
      "Your reflection blinks one second after you do. The delay is growing.",
      "The toaster pops. The reflection in the chrome shows the kitchen on fire.",
      "Full sun, but every shadow points away from the light source. The geometry is wrong.",
-     "A laundromat at 2pm where the dryers are spinning clothes for people who died years ago."
+     "A laundromat at 2pm where the dryers are spinning clothes for people who died years ago.",
+     "A sunny sidewalk where your shadow is reaching for a stranger's hand."
     ]
    },
    "organic treason": {
@@ -85,7 +87,8 @@
     ],
     "liked": [
      "The pupils dilate the same way for the person you love and the thing that is about to kill you.",
-     "Your fingers instinctively catch the falling knife your mind would rather let hit the floor."
+     "Your fingers instinctively catch the falling knife your mind would rather let hit the floor.",
+     "The blink lasts just long enough for something to step closer without being seen."
     ]
    },
    "Moths Eat Memories": {
@@ -106,7 +109,8 @@
      0
     ],
     "liked": [
-     "The porch light flickers when the house decides you're overdue."
+     "The porch light flickers when the house decides you're overdue.",
+     "The house takes a childhood memory for every month the rent is late."
     ]
    },
    "Candle Confessionals": {
@@ -129,6 +133,16 @@
     "liked": [
      "Night terrors at 3am are your great-grandmother's memory of soldiers breaking down the door.",
      "A sudden chill in a warm room is your grandmother remembering the fire going out."
+    ]
+   },
+   "The Basement Deed": {
+    "what": "A post claiming God is not in the basement but holds the lease to it, and every time you go down to fetch something you sign your name in dust you cannot see, so eventually the stairs stop leading back up and only lead to the counter where the rent is collected; it works because it names a dark serial premise and an ordinary place, surprises by making a basement a legal contract, and gets shared b",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [
+     "Your shadow sublets the space beneath your bed at 3am. The rent comes out of your sleep."
     ]
    }
   },
@@ -981,6 +995,34 @@
    {
     "text": "If every posed photo stole the memory of how the moment actually felt, influencers would be the only ones who never existed.",
     "reason": "12-23 Claude, owner-endorsed (C): Muddled ending."
+   },
+   {
+    "text": "The shop sells black clothes because stains wash out. Evidence does not.",
+    "reason": "12-24 Claude, owner-endorsed (C): Muddled."
+   },
+   {
+    "text": "If shadows could be borrowed for one night, the first thing people would steal is an alibi.",
+    "reason": "12-24 Claude, owner-endorsed (B): Clever, but the logic is loose."
+   },
+   {
+    "text": "In a library of unsolved disappearances, the late fee for your own book is the time you have left.",
+    "reason": "12-24 Claude, owner-endorsed (C): Muddled."
+   },
+   {
+    "text": "The poor forget their children first.",
+    "reason": "12-24 Claude, owner-endorsed (C): Muddled, and turned down before."
+   },
+   {
+    "text": "The bus window blinks before you do. It is getting faster.",
+    "reason": "12-24 Claude, owner-endorsed (B): The late-blinking reflection again."
+   },
+   {
+    "text": "Your gums remember the temperature of the hand that broke your fingers before your mind accepts the apology.",
+    "reason": "12-24 Claude, owner-endorsed (C): Muddled."
+   },
+   {
+    "text": "If you could see the strings controlling people, you'd realize some are being pulled by things that aren't in the room.",
+    "reason": "12-24 Claude, owner-endorsed (B): Vague."
    }
   ],
   "overused": [

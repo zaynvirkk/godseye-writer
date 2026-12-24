@@ -31,7 +31,8 @@
      "Rochefort's team broke JN-25 enough to know 'AF' was Midway; Nimitz trusted a cryptanalyst over his admirals, and the trap worked.",
      "A 75-cent accounting error led an astronomer to hunt a KGB hacker across the early internet.",
      "The CIA bought Soviet titanium through fake companies to build the SR-71; Moscow sold the metal that would spy on them.",
-     "Lustig convinced scrap dealers the Eiffel Tower was being sold; he collected the check and vanished."
+     "Lustig convinced scrap dealers the Eiffel Tower was being sold; he collected the check and vanished.",
+     "Garcia created a fake spy network of non-existent agents; the Nazis paid him to feed them lies."
     ]
    },
    "masterminds": {
@@ -47,7 +48,8 @@
      "Perelman solved Poincaré in isolation, posted it free, then refused the million-dollar prize and vanished.",
      "Erdős believed God kept a 'Book' of the most elegant proofs; he spent his life hunting them.",
      "Johnson hand-calculated the re-entry coordinates the mainframe missed; Glenn flew her numbers.",
-     "Mendeleev played chemical solitaire, writing elements on cards and rearranging them until the hidden pattern emerged."
+     "Mendeleev played chemical solitaire, writing elements on cards and rearranging them until the hidden pattern emerged.",
+     "Tesla fell in love with a white pigeon."
     ]
    },
    "what nobody tells you about smart people": {
@@ -60,7 +62,8 @@
      "High numeracy makes people better at twisting data to fit their tribe.",
      "John Glenn refused to orbit until Katherine Johnson verified the computer by hand.",
      "Feynman cracked Los Alamos safes using default codes and numbers left in drawers; security hunted a spy, found curiosity.",
-     "Fermi measured the first atomic blast by dropping paper scraps and watching them scatter."
+     "Fermi measured the first atomic blast by dropping paper scraps and watching them scatter.",
+     "Archimedes was killed while refusing to leave a geometry diagram in the sand."
     ]
    },
    "what intelligence really is": {
@@ -108,7 +111,8 @@
      "Prusiner chased an infectious agent with no DNA; colleagues called it heresy, the data called it prions.",
      "While others chased uranium, Curie kept the discarded impurities; the radium was in the trash.",
      "Stanislaw Ulam discovered the Monte Carlo method while playing solitaire; he stopped calculating and started simulating.",
-     "Pasteur bent the necks of his flasks to trap dust; he proved the air was full of invisible killers."
+     "Pasteur bent the necks of his flasks to trap dust; he proved the air was full of invisible killers.",
+     "Semmelweis tracked death rates to the autopsy room; he proved the surgeons' hands were the killers."
     ]
    },
    "The Cross-Domain Heist": {
@@ -130,6 +134,16 @@
     ],
     "liked": [
      "Grothendieck rebuilt mathematics from the ground up, then refused the Crafoord Prize and walked into the Pyrenees."
+    ]
+   },
+   "The Checkmate Pause": {
+    "what": "A true story of a grandmaster who saw the winning move instantly but waited minutes to play it, revealing the psychological trap he was setting instead of the board position; starts from the reader's own urge to rush when they know they are right, lands with awe, and gets shared because it describes the patience they wish they had.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [
+     "Goodall watched a chimpanzee strip twigs to fish termites from mounds, forcing science to redraw the line between human and animal."
     ]
    }
   },
@@ -658,6 +672,10 @@
    {
     "text": "Alan Turing chained his mug to the radiator so the fear of theft couldn't interrupt his logic.",
     "reason": "12-23 Claude, owner-endorsed (B): The chained mug is true; the motive is invented."
+   },
+   {
+    "text": "Lovelace called mathematics poetical science; she saw music in the patterns before the machine was built.",
+    "reason": "12-24 Claude, owner-endorsed (B): True, but soft."
    }
   ],
   "overused": [
