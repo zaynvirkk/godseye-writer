@@ -46,7 +46,9 @@ TRIAL_IDEAS = "trial.ideas"
 # 12-22: Kimi left (no answer in 2,000 calls since 12-19); Nemotron Ultra moved to NVIDIA, which answered in 3 s while
 # Requesty takes two calls at once. Tried and not added: Inkling 2 Small (14 minutes for one pitch), GLM 5.3, MiniMax and
 # Step 5 on NVIDIA (silent), and on Workers AI GLM 5.3 and DeepSeek V4.1 (not on the free plan) and GPT-OSS (dropped 12-19).
-WRITERS = ["nim:nvidia/nemotron-3-ultra-550b-a55b:instant", "gemini:gemini-4-hydrogen", "requesty:google/gemma-4-31b-it", "groq:qwen/qwen3.8-27b",
+# 12-24: NVIDIA answered "function not found" for Nemotron Ultra on every key most of a night, and work queued behind
+# Requesty's two slots for 3.7 hours; Nemotron 3.5 Super, on its own NVIDIA function, answered in a second.
+WRITERS = ["nim:nvidia/nemotron-3-ultra-550b-a55b:instant", "nim:nvidia/nemotron-3.5-super-vl-120b-a12b:instant", "gemini:gemini-4-hydrogen", "requesty:google/gemma-4-31b-it", "groq:qwen/qwen3.8-27b",
            "gemini:gemini-3.8-flash"]  # the punch-up goes to the first that answers
 # The editor's readings go to the strongest reader first (12-23: with Nemotron reading, muddled lines, unexplained
 # jargon and two posts about Shannon's unicycle passed).
@@ -788,10 +790,10 @@ def edit(ask, writers: list[str], cards: list[dict], log=print, look=evidence, b
     b = len(before)
     everything = [*before, *cards]
     prompt = reader_prompt(everything, kit)
-    with ThreadPoolExecutor(3) as ex:  # the second stranger starts two models along, so the two read on different models
+    with ThreadPoolExecutor(3) as ex:  # the second stranger starts halfway down the list, so the two read on different models
         facts = ex.submit(reading, ask, writers, facts_prompt(cards), len(cards), ("true", "false", "unsure"), log, "fact-checker")
         reader = ex.submit(reading, ask, writers, prompt, b + len(cards), ("clear", "lost", "flat"), log, "reader", "point")
-        second = ex.submit(reading, ask, writers[min(2, len(writers) - 1):] + writers[:min(2, len(writers) - 1)], prompt, b + len(cards), ("clear", "lost", "flat"), log, "second reader", "point")
+        second = ex.submit(reading, ask, writers[len(writers) // 2:] + writers[:len(writers) // 2], prompt, b + len(cards), ("clear", "lost", "flat"), log, "second reader", "point")
         (fw, f), (rw, r), (rw2, r2) = facts.result(), reader.result(), second.result()
     r = {i: r[i + b] for i in range(1, len(cards) + 1)}
     r2 = {i: r2[i + b] for i in range(1, len(cards) + 1)}
