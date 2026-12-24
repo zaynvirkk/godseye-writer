@@ -52,26 +52,6 @@
      "You buy a company to save 20% on costs. You spend 30% on a new management layer to run it."
     ]
    },
-   "the move ten steps ahead": {
-    "what": "A move that looks wrong or pointless today and wins several steps later: taking the lower price for better terms, buying the boring asset, owning the channel, giving away what leads to what pays.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [
-     "The founder left. Their equity didn't. Without a repurchase right, the company just gained a silent partner who never shows up.",
-     "Implementation fees look like revenue. When the customer churns after go-live, that revenue recurs once.",
-     "The parent charges a management fee to every subsidiary. Consolidated profit stays flat while cash leaves the operating company."
-    ]
-   },
-   "how fortunes were really built": {
-    "what": "A real, named fortune, company or deal, on the record and checkable on Wikipedia, through the little-known structure that made it, told as what happened in plain words; never the part everyone already knows.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": []
-   },
    "The Procurement Moat": {
     "what": "The competitor who wins the enterprise deal isn't the one with the best demo but the one who mapped the buyer's three-layer approval matrix, pre-filled the security questionnaire, and got the MSA redlined before the champion even asked for a pilot.",
     "marks": [
@@ -111,16 +91,6 @@
      "Change attribution model. Incremental revenue doubles overnight. Same spend, new math, bonus paid."
     ],
     "invented": true
-   },
-   "the masterstroke": {
-    "what": "One real, named move a famous dealmaker, investor or company made, on the record and checkable on Wikipedia, and why it was ten moves ahead: what they saw that everyone around them missed. Told in plain words, as the story of the move, never as a rule.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [
-     "Rolls-Royce sells thrust by the flying hour instead of engines, so the customer pays only when the plane moves."
-    ]
    },
    "Option Pool Refresh Mechanics": {
     "what": "A post breaks down the exact math of a pre‑money option‑pool refresh that dilutes only founders while investors’ pro‑rata rights protect them, starting from the reader’s familiarity with “standard” refresh language — and finishes with the sharp click of seeing who really pays, a line they’ll quote in the next board meeting.",
@@ -542,7 +512,10 @@
    "the leverage axiom",
    "the pre-meeting",
    "the silent counter",
-   "translation layer"
+   "translation layer",
+   "the move ten steps ahead",
+   "how fortunes were really built",
+   "the masterstroke"
   ]
  },
  "lists": false

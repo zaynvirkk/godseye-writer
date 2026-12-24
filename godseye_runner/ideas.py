@@ -48,11 +48,12 @@ TRIAL_IDEAS = "trial.ideas"
 # Step 5 on NVIDIA (silent), and on Workers AI GLM 5.3 and DeepSeek V4.1 (not on the free plan) and GPT-OSS (dropped 12-19).
 # 12-24: NVIDIA answered "function not found" for Nemotron Ultra on every key most of a night, and work queued behind
 # Requesty's two slots for 3.7 hours; Nemotron 3.5 Super, on its own NVIDIA function, answered in a second.
-WRITERS = ["nim:nvidia/nemotron-3-ultra-550b-a55b:instant", "nim:nvidia/nemotron-3.5-super-vl-120b-a12b:instant", "gemini:gemini-4-hydrogen", "requesty:google/gemma-4-31b-it", "groq:qwen/qwen3.8-27b",
-           "gemini:gemini-3.8-flash"]  # the punch-up goes to the first that answers
+# 12-24: no Gemini (the owner): its per-day allowance goes to the reels, which trials had left waiting since the reset.
+WRITERS = ["nim:nvidia/nemotron-3-ultra-550b-a55b:instant", "nim:nvidia/nemotron-3.5-super-vl-120b-a12b:instant", "requesty:google/gemma-4-31b-it",
+           "groq:qwen/qwen3.8-27b"]  # the punch-up goes to the first that answers
 # The editor's readings go to the strongest reader first (12-23: with Nemotron reading, muddled lines, unexplained
-# jargon and two posts about Shannon's unicycle passed).
-EDITORS = ["gemini:gemini-4-hydrogen", *(w for w in WRITERS if w != "gemini:gemini-4-hydrogen")]
+# jargon and two posts about Shannon's unicycle passed; given the account's bar, Gemma caught most of Claude's C's).
+EDITORS = ["requesty:google/gemma-4-31b-it", *(w for w in WRITERS if w != "requesty:google/gemma-4-31b-it")]
 # 12-22: NVIDIA's Nemotron embedder (71% of the owner's pairs ordered right) was down two days and failed every trial;
 # of the hosted ones bge-small on Workers AI orders 67% (Gemini's 68% would share the writers' Google quota, the other
 # five Workers AI models 65-66%). It runs on the pool's Cloudflare accounts, apart from every writer's quota.
