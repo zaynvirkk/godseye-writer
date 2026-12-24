@@ -6,7 +6,7 @@ model opinion stands in for the owner. Two things do predict the owner: a taste 
 pairs right over the 25 rounds of marks, each predicted from the rounds before it), and an angle's own record (marks on
 GodsEye's posts in it: angles passing PROVEN got 11 of their next 16 posts liked, the others 2 of 23):
 
-1. Pitch: each writer drafts in each of the owner's angles, the best of twenty subjects, from that angle's kept lines
+1. Pitch: two writers in turn (`PITCHERS`) draft in each of the owner's angles, until `DRAFT_BY`, the best of twenty subjects, from that angle's kept lines
    and the owner's reasons for what they turned down.
 2. Check: code cuts what breaks a rule (length past the owner's longest, I/me, asks, links, repeats, banned words).
 3. Taste: every kept and rejected line of the owner is embedded (Cloudflare Workers AI embedding, cached) and a ridge model learns
@@ -68,7 +68,8 @@ ECHO = 2  # the most of a batch's posts one distinctive word may appear in (12-2
 PER_ANGLE = 3  # the most of a trial's drafts one angle or concept may fill
 LESSONS = 6  # lessons of what the project teaches (Empyr's course) handed to each pitch, a different six each time
 NEW_CONCEPTS = 6  # concepts a trial invents beyond the owner's angles (12-19: "come up with more concepts instead of repeating the same kind")
-CONCEPT_WRITERS = 2  # writers drafting each new concept
+PITCHERS = 2  # writers drafting each angle and each new concept, taking the writers in turn (12-24: with every writer on
+# every angle, 260-490 drafts a project took the whole job on the two writers left free and the editor read none)
 SPENT = 0.4  # a concept GodsEye invented is no longer written in once (liked + 1) / (liked + turned down + 2) of its graded
 TURNED = 4  # posts falls below this, after at least this many turned down (12-24: Moths Eat Memories, The Procurement Moat
 # and three more took 5-7 of every 60 trial slots at 0-1 in 4 A; the owner's own angles are never dropped)
@@ -79,6 +80,7 @@ ARTICLES = 2  # Wikipedia articles read for a post's named facts, and for each n
 READS = 3  # readings the editor makes, each of the next best unread drafts, until a batch has its posts (12-23: the lineup
 # filled with drafts the editor never read and with drafts it cut)
 PASSAGES = 4  # their passages sharing most words with the post, handed to the proof
+DRAFT_BY = 80 * 60  # seconds into a job after which no pitch starts again: the drafts written so far go to the editor
 EDIT_BY = 160 * 60  # seconds into a job after which the editor starts no new reading and the job ends with what passed (12-23:
 # five trials ran past the writer's 150 minutes and every post was lost)
 BAR = 12  # the owner's newest rejected lines, with their reasons, the stranger is shown as the account's bar
@@ -318,7 +320,7 @@ Propose {2 * n} new concepts, strongest first, that this audience would stop scr
 {{"name": "a short name", "what": "one sentence: what a post in this concept does, what it starts from in these readers' lives, where the surprise comes from, the feeling it leaves and why they pass it on"}}"""
 
 
-def first(ask, order: list[str], prompt: str, parse, log=print, what: str = "writer") -> tuple[str, list]:
+def first(ask, order: list[str], prompt: str, parse, log=print, what: str = "writer", until: float = float("inf")) -> tuple[str, list]:
     """The first writer in `order` whose answer parses to something. A busy or failing writer hands the work on to the
     next at once (12-19: NVIDIA said busy all morning while Gemini, Groq and Requesty sat free). When none answers and any
     was only busy, the work waits its turn and goes round again (12-19: with Gemini resting, 123 pitches gave up after two
@@ -326,6 +328,8 @@ def first(ask, order: list[str], prompt: str, parse, log=print, what: str = "wri
     the work queues for the first such writer's next free slot instead of going round again (12-22)."""
     last: Exception | None = None
     for round_ in range(TURNS_WAITED):
+        if time.monotonic() > until:
+            raise RuntimeError(f"out of time: {str(last)[:200]}")
         busy, full = False, []
         for w in order:
             try:
@@ -528,24 +532,23 @@ def checked(kit: dict, drafted: list[dict], avoid: list[str], seen: list[str]) -
 
 
 def ideas(kit: dict, avoid: list[str], ask, writers: list[str], lessons: list[str], seed: int = 0, lately=(), log=print,
-          explore: int = 0, only: list[str] | None = None) -> dict:
+          explore: int = 0, only: list[str] | None = None, until: float = float("inf")) -> dict:
     """Pitch, check, score on the owner's taste, punch up the drafts just under the bar, score again. With `explore`, a
     trial also invents that many new concepts and pitches them. With `only`, just those of the owner's angles are
     written in. Every draft comes back with its checks, score and verdict (kept first, best first), and how well the
-    taste model predicts the owner."""
+    taste model predicts the owner. No pitch starts again after `until`."""
     model = taste(kit, ask)
     live = [a for a in kit["ideas"]["angles"] if not spent(kit, a)]
     avoid = [*avoid, *(x.split("\n")[0] for x in liked(kit))]
     new = concepts(kit, ask, writers, explore, lessons, log) if explore else {}
     kit = {**kit, "ideas": {**kit["ideas"], "angles": {**kit["ideas"]["angles"], **new}}}
-    calls = [(w, a) for a in only or live for w in writers]
-    calls += [(writers[(i + j) % len(writers)], a) for i, a in enumerate(new) for j in range(min(CONCEPT_WRITERS, len(writers)))]
+    calls = [(writers[(i + j) % len(writers)], a) for i, a in enumerate([*(only or live), *new]) for j in range(min(PITCHERS, len(writers)))]
 
     def draft(k: int, call: tuple[str, str]) -> list[dict]:
         w, a = call
         order = writers[writers.index(w):] + writers[:writers.index(w)]  # its own writer first, then whoever is free
         try:
-            w, got = first(ask, order, write_prompt(kit, a, avoid, list(lately), PER_CALL, lessons_for(lessons, k)), drafts_in, log)
+            w, got = first(ask, order, write_prompt(kit, a, avoid, list(lately), PER_CALL, lessons_for(lessons, k)), drafts_in, log, until=until)
             return [{**c, "id": f"{M.lab(w)}{writers.index(w)}_{k}_{i}", "angle": a, "writer": w, **({"new": True} if a in new else {})}
                     for i, c in enumerate(got)]
         except Exception as e:
@@ -900,7 +903,7 @@ def make_threads(client, job: dict, log=print) -> dict:
     def run(ask) -> dict:
         start = time.monotonic()
         got = ideas(kit, [str(a) for a in brief["avoid"]], ask, WRITERS, [str(x) for x in p["lessons"]], seed=int(time.time()),
-                    lately=[*brief.get("asks", []), *brief.get("notes", [])], log=log, only=list(angles))
+                    lately=[*brief.get("asks", []), *brief.get("notes", [])], log=log, only=list(angles), until=start + DRAFT_BY)
         log(f"{p['project']}: {len(got['ideas'])} drafts in {round(time.monotonic() - start)}s")
         count, about = int(brief["count"]), subject(kit)
         posts = [{"id": c["id"], "text": text(c), "pattern": c["angle"], "writer": c["writer"], "score": c["score"]}
@@ -921,7 +924,7 @@ def make_ideas(client, job: dict, log=print) -> dict:
     def run(ask) -> dict:
         start = time.monotonic()
         got = ideas(kit, [str(a) for a in p.get("avoid", [])], ask, WRITERS, [str(x) for x in p["lessons"]], seed=int(time.time()), log=log,
-                    explore=NEW_CONCEPTS)
+                    explore=NEW_CONCEPTS, until=start + DRAFT_BY)
         log(f"{p['project']}: {len(got['ideas'])} drafts in {round(time.monotonic() - start)}s")
         # the owner marks these, and every mark trains the model; the editor reads twice as many of the owner's angles as
         # there are empty slots and as many new concepts, so what it cuts is replaced by the next best
