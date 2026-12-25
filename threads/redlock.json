@@ -52,7 +52,8 @@
      "The rest timer ends. The phone is still in the hand.",
      "Weighing the chicken. Forgetting to weigh the oil.",
      "A set that felt like a PR. The log showing it was last month's weight.",
-     "The grunt was accidental. The embarrassment is permanent."
+     "The grunt was accidental. The embarrassment is permanent.",
+     "Correcting the form in the mirror. The weight suddenly feels heavier."
     ]
    },
    "gym moments everyone has had": {
@@ -93,7 +94,9 @@
      "Trying a new exercise and realizing the tutorial you watched was for a different machine.",
      "The confidence of a new fit lasts until the first rep doesn't move.",
      "The sudden realization that you've been holding your breath for the entire set.",
-     "Wearing a pump cover to look mysterious, then taking it off and still being small."
+     "Wearing a pump cover to look mysterious, then taking it off and still being small.",
+     "The sudden realization that the stranger spotting you has no idea what they're doing.",
+     "The pump feels massive until you walk into a room with overhead lighting."
     ]
    },
    "The Deload Guilt": {
@@ -132,7 +135,8 @@
      0
     ],
     "liked": [
-     "Felt like a highlight reel. The recording shows a disaster."
+     "Felt like a highlight reel. The recording shows a disaster.",
+     "Felt like a machine. The playback shows a malfunction."
     ],
     "invented": true
    },
@@ -192,7 +196,8 @@
      0
     ],
     "liked": [
-     "Waiting through a full workout for a ghost to finish their set."
+     "Waiting through a full workout for a ghost to finish their set.",
+     "The polite wait for a ghost. Then noticing the bottle is empty and warm."
     ],
     "invented": true
    },
@@ -1095,6 +1100,36 @@
     "text": "The weight moves. The rest starts. The memory of the effort vanishes instantly.",
     "reason": "12-25 Claude, owner-endorsed (B): Muddled.",
     "angle": "The Memory Gap"
+   },
+   {
+    "text": "The pre-workout hits. Now the gym’s front door feels like a finish line.",
+    "reason": "12-25 Claude, owner-endorsed (B): Muddled.",
+    "angle": "The Pre-Workout Window"
+   },
+   {
+    "text": "The peace of an empty gym. Until your breathing sounds like a panic attack.",
+    "reason": "12-25 Claude, owner-endorsed (B): The empty-gym noise joke again.",
+    "angle": "The Empty Gym Anxiety"
+   },
+   {
+    "text": "The grip was slipping. A stranger stopped to watch. The bar feels locked in.",
+    "reason": "12-25 Claude, owner-endorsed (B): The weight-moves-when-watched point again.",
+    "angle": "The Performance Lift"
+   },
+   {
+    "text": "Didn't hit the bottom. Then called it protecting the joint.",
+    "reason": "12-25 Claude, owner-endorsed (B): The ego excuse again: called it protecting the joint.",
+    "angle": "The Ego Negotiation"
+   },
+   {
+    "text": "The weight hasn't moved in a month. The effort has doubled.",
+    "reason": "12-25 Claude, owner-endorsed (B): Mild.",
+    "angle": "blunt truths with a turn"
+   },
+   {
+    "text": "The sudden realization that you've been staring at the same spot on the wall for the whole set.",
+    "reason": "12-25 Claude, owner-endorsed (B): Mild.",
+    "angle": "gym moments everyone has had"
    }
   ],
   "overused": [

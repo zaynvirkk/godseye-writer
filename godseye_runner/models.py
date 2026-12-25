@@ -208,8 +208,8 @@ def _chat(provider: str):
             text = e.read().decode(errors="replace")
             if e.code == 429 and re.search(r"per day|per-day|daily|requests per day|\bRPD\b|\bTPD\b|monthly|per month", text, re.I):
                 raise Spent(f"{provider} {model}: quota") from e
-            if e.code in (429, 500, 502, 503, 504):
-                raise Busy(f"{provider} {model}: {e.code}") from e
+            if e.code in (429, 500, 502, 503, 504):  # what it said goes along (12-25: Requesty refused Gemma for three hours, unread)
+                raise Busy(f"{provider} {model}: {e.code} {' '.join(text.split())[:160]}") from e
             raise RuntimeError(f"{provider} {model}: {e.code} {text[:200]}") from e
         return (d["choices"][0].get("message") or {}).get("content") or ""
     return call
