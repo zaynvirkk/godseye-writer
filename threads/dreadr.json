@@ -52,7 +52,9 @@
      "If dreams were broadcast on a public channel, the most wholesome people would be the first to be arrested.",
      "If every lie left a mark on the skin, long marriages would look like road maps written in scars.",
      "If you could hear the heartbeat of everyone thinking about you, the most loved people would never sleep.",
-     "If nightmares could be harvested as fuel, the most traumatized people would power the city."
+     "If nightmares could be harvested as fuel, the most traumatized people would power the city.",
+     "A world where you can rent out your body while you sleep would make the morning mirror a crime scene.",
+     "If touching an object played its most traumatic memory, engagement rings would be the most expensive risk."
     ]
    },
    "daylight dread": {
@@ -82,7 +84,9 @@
      "A sunny sidewalk where your shadow is reaching for a stranger's hand.",
      "A sunny sidewalk where your shadow is two steps ahead of you.",
      "A bright kitchen where the fruit bruises in the shape of fingerprints.",
-     "A sunny picnic where the ants are carrying away pieces of your shadow."
+     "A sunny picnic where the ants are carrying away pieces of your shadow.",
+     "A bright pharmacy where the pharmacist hands you a pill for a grief you haven't felt yet.",
+     "A sunny walk where every dog you pass growls at your reflection in the shop windows."
     ]
    },
    "organic treason": {
@@ -145,7 +149,8 @@
     "liked": [
      "Night terrors at 3am are your great-grandmother's memory of soldiers breaking down the door.",
      "A sudden chill in a warm room is your grandmother remembering the fire going out.",
-     "The mirror holds your gaze a second longer than you do. It is deciding if you are still the tenant."
+     "The mirror holds your gaze a second longer than you do. It is deciding if you are still the tenant.",
+     "That sudden distrust of a kind stranger is an ancestor remembering the bait."
     ],
     "invented": true
    },
@@ -1258,6 +1263,41 @@
     "text": "One legal murder per citizen would mean drivers never honk.",
     "reason": "12-25 Claude, owner-endorsed (B): The one-legal-murder drivers joke again.",
     "angle": "what-if worlds"
+   },
+   {
+    "text": "Trade the taste of wine for a charm against the blind; the blind can now see exactly where you are.",
+    "reason": "12-25 Claude, owner-endorsed (C): Muddled.",
+    "angle": "Witchy Bargain Shape"
+   },
+   {
+    "text": "Tarot receipts that charge memories; the Tower costs the memory of the only place you ever felt safe.",
+    "reason": "12-25 Claude, owner-endorsed (B): The receipts idea again.",
+    "angle": "Tarot Receipts"
+   },
+   {
+    "text": "The police take your dreams first at the station, before they read you your rights.",
+    "reason": "12-25 Claude, owner-endorsed (B): Odd, no dread.",
+    "angle": "The Basement Deed"
+   },
+   {
+    "text": "Tears rise for grief and relief without knowing which one you feel.",
+    "reason": "12-25 Claude, owner-endorsed (B): Mild.",
+    "angle": "Body Traitor"
+   },
+   {
+    "text": "One legal murder per person. You aren't forgiving them; you're just deciding if they're worth the only shot you get.",
+    "reason": "12-25 Claude, owner-endorsed (B): The one-legal-murder premise again.",
+    "angle": "One Murder"
+   },
+   {
+    "text": "The all-black wardrobe is for interviews because mourning clothes signal you've already buried the version of you that had hope.",
+    "reason": "12-25 Claude, owner-endorsed (C): Overwritten and muddled.",
+    "angle": "The Black Wardrobe Rule"
+   },
+   {
+    "text": "Your voice tells the joke before your mind decides it is funny.",
+    "reason": "12-25 Claude, owner-endorsed (B): The body-before-the-mind point again.",
+    "angle": "organic treason"
    }
   ],
   "overused": [

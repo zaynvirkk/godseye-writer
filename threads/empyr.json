@@ -38,7 +38,8 @@
      "Platform takes 15%. Mandatory fulfillment adds 12%. Advertising 'required for visibility' adds 18%. Your margin was 20%.",
      "The most-favoured-nation clause turns your best discount into the floor for every future deal.",
      "You buy the company. The top customer's change-of-control clause lets them leave on day one.",
-     "The company files for bankruptcy. The guarantee stays on your name."
+     "The company files for bankruptcy. The guarantee stays on your name.",
+     "You buy the division. The license is corporate. The vendor kills your access on day one."
     ]
    },
    "what the number hides": {
@@ -121,7 +122,9 @@
      "You build on their marketplace. Their terms let them suspend you without cause. Your customer list is now their lead list.",
      "Your cofounder holds a board veto on any sale. You run the company. They decide if you ever exit.",
      "The reseller owns the customer relationship. One phone call to a competitor kills your revenue.",
-     "The supplier patents the process you outsourced. You now pay them a royalty to exist."
+     "The supplier patents the process you outsourced. You now pay them a royalty to exist.",
+     "You buy the company. The trademark is in the founder's personal name. He wants a second payout.",
+     "You build on a 'free' framework. The license changes for companies over $5M. Success is now a tax."
     ],
     "invented": true
    },
@@ -189,6 +192,17 @@
     ],
     "liked": [
      "The pilot was requested, but the decision sat with security, legal, and finance. The winner had already answered all three."
+    ],
+    "invented": true
+   },
+   "The Reference Price": {
+    "what": "Starts from the buyer who thinks 'market rate' is a fact they can verify online, then reveals that the seller's first quote is not an offer but an anchor that makes every later concession feel like a win while the final price stays above what the buyer would have paid had they named the first number; leaves the feeling of being outplayed before the negotiation starts, and gets sent to anyone about",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [
+     "The vendor quotes the premium tier first. Your negotiated discount still leaves you above the price you would have named."
     ],
     "invented": true
    }
@@ -635,6 +649,46 @@
     "text": "You match the buyer's rules, then they change the scoring weights. Your bid is now last.",
     "reason": "12-25 Claude, owner-endorsed (B): Mild.",
     "angle": "The Consent Map"
+   },
+   {
+    "text": "The security questionnaire is finished before the pilot is requested. The deal is already won.",
+    "reason": "12-25 Claude, owner-endorsed (B): The approval-matrix point again, from last round.",
+    "angle": "The Approval Matrix"
+   },
+   {
+    "text": "The first $50k hits the account. You spend it on a new office. You forgot the delivery cost.",
+    "reason": "12-25 Claude, owner-endorsed (C): Muddled.",
+    "angle": "The Comfortable Baseline"
+   },
+   {
+    "text": "You fund three independent bets. One regulation kills all three. Your diversification was a mirage.",
+    "reason": "12-25 Claude, owner-endorsed (B): Familiar.",
+    "angle": "what the number hides"
+   },
+   {
+    "text": "You sell the result in the portfolio. The client learns it was one lucky job. You sold a fluke.",
+    "reason": "12-25 Claude, owner-endorsed (C): Muddled.",
+    "angle": "The Definition Swap"
+   },
+   {
+    "text": "You pay the reservation fee to hold the slot. The buyer's funding fails. You own the empty window.",
+    "reason": "12-25 Claude, owner-endorsed (C): Muddled.",
+    "angle": "The Audit Trigger"
+   },
+   {
+    "text": "You bundle separate suppliers into one solution. The parts don't fit. You own the failure.",
+    "reason": "12-25 Claude, owner-endorsed (B): Mild.",
+    "angle": "The Approval Matrix"
+   },
+   {
+    "text": "You charge a premium for the result. You fail three times. You blame your talent instead of the practice loop.",
+    "reason": "12-25 Claude, owner-endorsed (C): Muddled.",
+    "angle": "The Comfortable Baseline"
+   },
+   {
+    "text": "You count the rebate and the processing fee as two savings. The math overlaps. You just lost your margin.",
+    "reason": "12-25 Claude, owner-endorsed (C): Muddled.",
+    "angle": "The Audit Trigger"
    }
   ],
   "overused": [

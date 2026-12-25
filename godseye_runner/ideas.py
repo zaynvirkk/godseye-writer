@@ -698,7 +698,8 @@ def facts_prompt(cards: list[dict]) -> str:
 Read every claim word for word: who did what to whom, which way round, in which work, how many. For each post decide:
 - "true": every claim of fact in it is right, or it is plainly a joke, a what-if or an opinion.
 - "false": a claim in it is wrong, or it states a guess about a real person's or company's motive as fact. Say what is right.
-- "unsure": it states a specific fact (a person, company, deal, date, number, plot or event) you can't confirm.
+- "unsure": it states a specific fact (a person, company, deal, date, number, plot or event) you can't confirm, or tells a
+  real event as true without naming who or where it was (12-25: "the twin applied for a passport in his brother's name").
 Then, for a post you call true that names a real person, company, event, study, law, place or number, give the words to
 search Wikipedia for to prove it; leave it empty for a joke, a what-if, an opinion or an everyday moment.
 Return only a JSON array with one object per post, in order:

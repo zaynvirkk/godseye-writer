@@ -49,7 +49,10 @@
      "The feeling of being the strongest person in the room lasts until you change gyms.",
      "Weighing the peanut butter. Licking the spoon. Logging the jar weight.",
      "The confidence of a pump lasts until you hit the parking lot.",
-     "The rest timer ends. The phone is still in the hand."
+     "The rest timer ends. The phone is still in the hand.",
+     "Weighing the chicken. Forgetting to weigh the oil.",
+     "A set that felt like a PR. The log showing it was last month's weight.",
+     "The grunt was accidental. The embarrassment is permanent."
     ]
    },
    "gym moments everyone has had": {
@@ -88,7 +91,9 @@
      "Changing the pin to a weight that's too heavy, then deciding the lighter one was the goal.",
      "Moving the hardest exercise to the end of the session, then deciding it was optional.",
      "Trying a new exercise and realizing the tutorial you watched was for a different machine.",
-     "The confidence of a new fit lasts until the first rep doesn't move."
+     "The confidence of a new fit lasts until the first rep doesn't move.",
+     "The sudden realization that you've been holding your breath for the entire set.",
+     "Wearing a pump cover to look mysterious, then taking it off and still being small."
     ]
    },
    "The Deload Guilt": {
@@ -199,6 +204,28 @@
     ],
     "liked": [
      "The rack is full. Your arms are empty. You keep the weights another set."
+    ],
+    "invented": true
+   },
+   "The Wrong Weight Shock": {
+    "what": "Starts from the assumption that the weight is correct, with the surprise being the split-second realization mid-lift that it is far heavier than expected, triggering a memory of physical shock.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [
+     "Grabbing the handles and pulling. The split second you realize the pin is in the wrong hole."
+    ],
+    "invented": true
+   },
+   "The Ego Negotiation": {
+    "what": "Starts from a shaky, ugly rep, with the surprise being the internal logic used to convince yourself it still counted as a win, leaving the reader caught in their own mental gymnastics.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [
+     "You racked early. Then called it a strategic stop."
     ],
     "invented": true
    }
@@ -898,6 +925,31 @@
     "text": "Leaving a towel on the bench is a hostage negotiation. The rest timer counts down while you pretend to leave.",
     "reason": "12-25 Claude, owner-endorsed (B): Muddled.",
     "angle": "gym moments everyone has had"
+   },
+   {
+    "text": "Picking a weight that looks easy, then the first rep proves you were lying.",
+    "reason": "12-25 Claude, owner-endorsed (B): The first-rep-proves-you-wrong point again.",
+    "angle": "gym moments everyone has had"
+   },
+   {
+    "text": "Full pro gear in the mirror. Then forgetting which side to start on.",
+    "reason": "12-25 Claude, owner-endorsed (B): Muddled.",
+    "angle": "The Outfit Paradox"
+   },
+   {
+    "text": "You can't rerack. Now you're just standing there hoping the owner comes back.",
+    "reason": "12-25 Claude, owner-endorsed (B): The rerack point again.",
+    "angle": "The Rerack Standoff"
+   },
+   {
+    "text": "Unracked too fast. The weight had opinions before the first rep.",
+    "reason": "12-25 Claude, owner-endorsed (B): Mild.",
+    "angle": "The First Rep Panic"
+   },
+   {
+    "text": "Sitting on the machine backwards. Then the athlete fit looks right.",
+    "reason": "12-25 Claude, owner-endorsed (C): Muddled.",
+    "angle": "The Social Dance"
    }
   ],
   "overused": [

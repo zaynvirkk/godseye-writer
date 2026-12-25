@@ -41,7 +41,9 @@
      "The grocery checkout is the only oral exam where the cashier grades you by how fast the line moves.",
      "Grandma tells a long story at full speed and expects a real answer.",
      "The text is easy to write. The voice note is easy to record. Sending it is impossible.",
-     "The moment they don't ask you to repeat yourself is when you actually start speaking."
+     "The moment they don't ask you to repeat yourself is when you actually start speaking.",
+     "Speaking Spanish is easy until the person you're talking to is actually listening.",
+     "Confidence in Spanish is just the ability to be wrong at full speed."
     ]
    },
    "the moment Spanish gets real": {
@@ -102,7 +104,9 @@
      "Five minutes of role‑play with a native equals three months of textbook study.",
      "Reading Spanish is easy. Standing in a barber's chair while he talks is a panic attack.",
      "A ten-minute first date in Spanish is a higher-stakes exam than any university test.",
-     "The moment you successfully lie in Spanish is the moment you actually speak it."
+     "The moment you successfully lie in Spanish is the moment you actually speak it.",
+     "Telling a native speaker they are wrong is the ultimate fluency peak.",
+     "A three-minute fight with a partner equals a semester of grammar."
     ]
    },
    "The Landing Day Gap": {
@@ -125,7 +129,8 @@
      0
     ],
     "liked": [
-     "You analyze the Spanish for an hour after the call. You don't analyze it during it."
+     "You analyze the Spanish for an hour after the call. You don't analyze it during it.",
+     "The voice note says only sí. The mental preparation takes the entire morning."
     ],
     "invented": true
    },
@@ -209,6 +214,17 @@
     ],
     "liked": [
      "Understanding every word is easy until they ask a question and the world goes quiet."
+    ],
+    "invented": true
+   },
+   "The Library Line": {
+    "what": "Starts from textbook Spanish teaching '¿dónde está la biblioteca?' like the library is the first stop after landing, surprises by revealing the actual first phrase learners need instead, leaving wince-inducing recognition that gets shared by anyone who has felt coursework was useless.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [
+     "No one lands in Madrid and asks where the library is. Everyone needs the bathroom within the hour."
     ],
     "invented": true
    }
@@ -1214,6 +1230,31 @@
     "text": "Your Spanish is perfect in Madrid. In Bogotá, you sound like a tourist who just landed with a guidebook.",
     "reason": "12-25 Claude, owner-endorsed (B): Not true as said: Spain's Spanish doesn't sound like a tourist's in Bogotá.",
     "angle": "the moment Spanish gets real"
+   },
+   {
+    "text": "Talking to the vacuum in Spanish is the only time the noise covers the mistakes.",
+    "reason": "12-25 Claude, owner-endorsed (B): Mild.",
+    "angle": "The Dog Rehearsal"
+   },
+   {
+    "text": "A native speaker laughs at your word choice, keeps talking like you understood, and you do.",
+    "reason": "12-25 Claude, owner-endorsed (B): The ending doesn't follow.",
+    "angle": "The Broken Sentence"
+   },
+   {
+    "text": "You stumble through the words and they just answer. The freeze is finally over.",
+    "reason": "12-25 Claude, owner-endorsed (B): Mild.",
+    "angle": "The Broken Sentence"
+   },
+   {
+    "text": "Cursing in Spanish is the only time the accent sounds natural.",
+    "reason": "12-25 Claude, owner-endorsed (B): Familiar.",
+    "angle": "speed-talk claim"
+   },
+   {
+    "text": "A child stops you mid-sentence to correct one word, then asks you to keep going.",
+    "reason": "12-25 Claude, owner-endorsed (B): Mild.",
+    "angle": "The Broken Sentence"
    }
   ],
   "overused": [

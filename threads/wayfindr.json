@@ -52,7 +52,8 @@
      "Johnson hand-calculated the re-entry coordinates the mainframe missed; Glenn flew her numbers.",
      "Mendeleev played chemical solitaire, writing elements on cards and rearranging them until the hidden pattern emerged.",
      "Tesla fell in love with a white pigeon.",
-     "When told 1729 was a dull number, Ramanujan instantly saw it as the smallest sum of two cubes in two different ways."
+     "When told 1729 was a dull number, Ramanujan instantly saw it as the smallest sum of two cubes in two different ways.",
+     "Gauss predicted the location of a lost asteroid using only three observations and a new way to average errors."
     ]
    },
    "what nobody tells you about smart people": {
@@ -128,7 +129,8 @@
      "Pasteur bent the necks of his flasks to trap dust; he proved the air was full of invisible killers.",
      "Semmelweis tracked death rates to the autopsy room; he proved the surgeons' hands were the killers.",
      "Galileo timed a swinging lamp against his pulse; he turned a church into a laboratory.",
-     "Leavitt was hired to catalog stars; she found the yardstick for the universe."
+     "Leavitt was hired to catalog stars; she found the yardstick for the universe.",
+     "Kirchhoff watched flames through a prism; he found the elements hidden in the light."
     ],
     "invented": true
    },
@@ -163,7 +165,8 @@
     ],
     "liked": [
      "Goodall watched a chimpanzee strip twigs to fish termites from mounds, forcing science to redraw the line between human and animal.",
-     "Turing's Bombe did not test every Enigma setting; it exploited one repeated flaw to collapse the search."
+     "Turing's Bombe did not test every Enigma setting; it exploited one repeated flaw to collapse the search.",
+     "Harry Beck ignored geography and used a grid to treat the London Underground as a circuit diagram."
     ],
     "invented": true
    },
@@ -175,7 +178,8 @@
     ],
     "liked": [
      "Harry Markopolos spent years warning the SEC about Madoff's 'impossible' returns; the regulators ignored him until the crash.",
-     "Stanislav Petrov saw a nuclear strike on his radar; he bet his life the computer was wrong."
+     "Stanislav Petrov saw a nuclear strike on his radar; he bet his life the computer was wrong.",
+     "Hannibal let his center line collapse on purpose; he trapped the Romans in their own advance."
     ],
     "invented": true
    }
@@ -795,6 +799,46 @@
     "text": "Chamberlain invented the method of multiple working hypotheses; he forced himself to disprove his favorite theory.",
     "reason": "12-25 Claude, owner-endorsed (B): Lost on a stranger: who Chamberlain was.",
     "angle": "The Contrary Fact Hunter"
+   },
+   {
+    "text": "The twin applied for a passport in his brother's name; both photos were accepted.",
+    "reason": "12-25 Claude, owner-endorsed (C): No one named; reads invented.",
+    "angle": "The Paperwork Lockpick"
+   },
+   {
+    "text": "Armstrong and Aldrin used part of a pen to push in the circuit breaker after breaking the ignition switch for the ascent engine.",
+    "reason": "12-25 Claude, owner-endorsed (B): True but long and technical.",
+    "angle": "The Negative Constraint"
+   },
+   {
+    "text": "Archimedes likely used a hydrostatic balance rather than submerging the golden crown to find its volume, density, and purity.",
+    "reason": "12-25 Claude, owner-endorsed (C): Muddled and hedged.",
+    "angle": "The Cross-Domain Heist"
+   },
+   {
+    "text": "Bolyai invented a new geometry; his father told him to abandon it and leave it to die.",
+    "reason": "12-25 Claude, owner-endorsed (B): Told loosely.",
+    "angle": "what intelligence really is"
+   },
+   {
+    "text": "Galton researched the power of prayer and concluded it had none; he also helped start scientific meteorology.",
+    "reason": "12-25 Claude, owner-endorsed (B): Two facts that don't make one story.",
+    "angle": "what nobody tells you about smart people"
+   },
+   {
+    "text": "Lilly floated in dark salt water; he found the mind invents worlds when senses go quiet.",
+    "reason": "12-25 Claude, owner-endorsed (B): Lost on a stranger: who Lilly was.",
+    "angle": "The Contrary Fact Hunter"
+   },
+   {
+    "text": "Hemingway used the theory of omission to let the reader fill the gaps with their feelings.",
+    "reason": "12-25 Claude, owner-endorsed (B): Familiar.",
+    "angle": "The Negative Constraint"
+   },
+   {
+    "text": "The diplomat left one chair empty at the talks; the other side kept arguing with the person who was not there.",
+    "reason": "12-25 Claude, owner-endorsed (C): No one named; reads invented.",
+    "angle": "The Checkmate Pause"
    }
   ],
   "overused": [
