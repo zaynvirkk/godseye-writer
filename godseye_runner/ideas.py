@@ -9,7 +9,7 @@ GodsEye's posts in it: angles passing PROVEN got 11 of their next 16 posts liked
 1. Pitch: two writers in turn (`PITCHERS`) draft in each of the owner's angles, until `DRAFT_BY`, the best of twenty subjects, from that angle's kept lines
    and the owner's reasons for what they turned down.
 2. Check: code cuts what breaks a rule (length past the owner's longest, I/me, asks, links, repeats, banned words).
-3. Taste: every kept and rejected line of the owner is embedded (Cloudflare Workers AI embedding, cached) and a ridge model learns
+3. Taste: every kept and rejected line of the owner is embedded (bge-small on GodsEye's own Workers AI, cached) and a ridge model learns
    which side a line falls on. A draft is kept when it scores at least what three in four of the owner's kept lines do.
 4. Punch-up: the best writer rewrites the drafts just under the bar, and they are scored again.
 5. Edit: the finalists are read twice, by a fact-checker and by a stranger who sorts them by point and says what each
@@ -56,10 +56,11 @@ WRITERS = ["nim:nvidia/nemotron-3-ultra-550b-a55b:instant", "nim:nvidia/nemotron
 EDITORS = ["requesty:google/gemma-4-31b-it", *(w for w in WRITERS if w != "requesty:google/gemma-4-31b-it")]
 # 12-22: NVIDIA's Nemotron embedder (71% of the owner's pairs ordered right) was down two days and failed every trial;
 # of the hosted ones bge-small on Workers AI orders 67% (Gemini's 68% would share the writers' Google quota, the other
-# five Workers AI models 65-66%). It runs on the pool's Cloudflare accounts, apart from every writer's quota.
-EMBEDDER = "cloudflare:baai/bge-small-en-v1.5"
+# five Workers AI models 65-66%). 12-25: it runs on GodsEye's own account (POST /runner/embed): the reels had spent
+# every pool Cloudflare account two days running, and each refusal failed a trial over an embedder that needs ~50 neurons.
+EMBEDDER = "@cf/baai/bge-small-en-v1.5"
 EMBED_BATCH = 50
-CACHE = Path.home() / ".cache" / "godseye" / "embeddings.json"
+CACHE = Path.home() / ".cache" / "godseye" / "vectors.json"
 RIDGE = 1.0
 PER_CALL = 8  # drafts a writer returns for one angle
 PUNCH = 8  # drafts just under the bar that the first writer to answer rewrites
@@ -468,7 +469,7 @@ def vectors(ask, texts: list[str]) -> np.ndarray:
     missing = list(dict.fromkeys(t for t in texts if key(t) not in cache))
     for i in range(0, len(missing), EMBED_BATCH):
         part = missing[i:i + EMBED_BATCH]
-        cache.update({key(t): v for t, v in zip(part, ask.embed(EMBEDDER, part))})
+        cache.update({key(t): v for t, v in zip(part, ask.embed(part))})
     if missing:
         with _cache_lock:
             CACHE.parent.mkdir(parents=True, exist_ok=True)
@@ -890,7 +891,7 @@ def vetted(ask, writers: list[str], cards: list[dict], n: int, batch, show, log=
 
 
 def models() -> list[str]:
-    return list(dict.fromkeys([*WRITERS, EMBEDDER]))
+    return list(WRITERS)
 
 
 def make_threads(client, job: dict, log=print) -> dict:

@@ -91,6 +91,13 @@ class Client:
                 return json.loads(e.read() or b"{}")
             raise
 
+    def embed(self, job: dict, texts: list[str]) -> list[list[float]]:
+        """Vectors from GodsEye's own embedder (Workers AI on its own account), one per text."""
+        try:
+            return self.post("/runner/embed", {"job_id": job["id"], "epoch": job["epoch"], "texts": texts})["data"]
+        except urllib.error.HTTPError as e:
+            raise RuntimeError(f"embedder: {e.code} {e.read().decode(errors='replace')[:200]}") from e
+
     def settle(self, job: dict, ledger_id: int, outcome: str, models_out: list[str] = ()) -> None:
         out = {"models_out": list(models_out)} if models_out else {}
         self.post("/runner/credential/settle", {"job_id": job["id"], "ledger_id": ledger_id, "outcome": outcome, **out})

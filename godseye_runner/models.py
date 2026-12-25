@@ -170,10 +170,6 @@ def _cloudflare_post(key: str, model: str, body: dict, timeout: float) -> dict:
         raise RuntimeError(f"cloudflare {model}: {e.code} {text[:200]}") from e
 
 
-def _cloudflare_embed(key: str, model: str, texts: list[str], timeout: float) -> list[list[float]]:
-    return _cloudflare_post(key, model, {"text": texts}, timeout)["data"]
-
-
 def _cloudflare(key: str, model: str, prompt: str, timeout: float) -> str:
     res = _cloudflare_post(key, model, {"messages": [{"role": "user", "content": prompt}], "temperature": 0.9, "max_tokens": 8000}, timeout)
     answer = res.get("response")
@@ -215,8 +211,8 @@ _groq, _requesty = _chat("groq"), _chat("requesty")
 class Models:
     """Keys by provider; counts every call per key so the runner can settle the pool's ledger."""
 
-    def __init__(self, keys: dict[str, list[str]], timeout: float = 900, more=None):
-        self.keys, self.timeout, self.used, self.more = keys, timeout, {}, more
+    def __init__(self, keys: dict[str, list[str]], timeout: float = 900, more=None, embed=None):
+        self.keys, self.timeout, self.used, self.more, self._embed = keys, timeout, {}, more, embed
         self.asked: dict[str, float] = {}
         self.lock = threading.Lock()
         self.turn = 0
@@ -230,11 +226,11 @@ class Models:
         fn = {"nim": _nim, "gemini": _gemini, "cloudflare": _cloudflare, "groq": _groq, "requesty": _requesty}[provider]
         return self._try(model, lambda key: fn(key, name, prompt, self.timeout), rounds)
 
-    def embed(self, model: str, texts: list[str]) -> list[list[float]]:
-        """One vector per text ("cloudflare:<embedding model>"), over the same keys, waits and retirements as a call."""
-        provider, name = model.split(":", 1)
-        fn = {"cloudflare": _cloudflare_embed}[provider]
-        return self._try(model, lambda key: fn(key, name, texts, self.timeout))
+    def embed(self, texts: list[str]) -> list[list[float]]:
+        """One vector per text, from the embedder the job was given (GodsEye's own, POST /runner/embed)."""
+        if not self._embed:
+            raise RuntimeError("no embedder for this job")
+        return self._embed(texts)
 
     def _try(self, model: str, call, rounds: int = BUSY_ROUNDS):
         provider = model.split(":", 1)[0]

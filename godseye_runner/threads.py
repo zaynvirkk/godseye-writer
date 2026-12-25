@@ -64,7 +64,7 @@ def with_keys(client, job: dict, models: list[str], body: Callable[[Models], dic
         first = models[0].split(":", 1)[0]
         if not leased[first]:
             raise RuntimeError(f"no {first} key with room today: quota")
-        ask = Models({provider: [k for _, k in got] for provider, got in leased.items()}, more=more)
+        ask = Models({provider: [k for _, k in got] for provider, got in leased.items()}, more=more, embed=lambda texts: client.embed(job, texts))
         return {**body(ask), "seconds": round(time.monotonic() - started), "models": ask.stats}
     finally:
         for lid, key in [x for got in leased.values() for x in got]:

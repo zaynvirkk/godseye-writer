@@ -23,8 +23,8 @@ jobs:
       - uses: actions/cache/restore@v6
         with:
           path: ~/.cache/godseye
-          key: embeddings-${{ github.run_id }}
-          restore-keys: embeddings-
+          key: vectors-${{ github.run_id }}
+          restore-keys: vectors-
       - run: python3 -m godseye_runner.writer
         env:
           GODSEYE_URL: ${{ secrets.GODSEYE_URL }}
@@ -36,4 +36,4 @@ jobs:
         if: always()
         with:
           path: ~/.cache/godseye
-          key: embeddings-${{ github.run_id }}
+          key: vectors-${{ github.run_id }}
