@@ -1,0 +1,193 @@
+{
+ "measured": "2026-12-25",
+ "audience": "People aged 18 to 34, mostly in the US and UK, who love dark things: horror films, dark anime and manga (Junji Ito, Berserk, Devilman), and the goth and witchy look (a mostly black wardrobe, tarot, moths, candles, a black cat). Dreadr makes free dark anime serials (EVERYONE GETS ONE MURDER, THE SMILE, GOD IS IN THE BASEMENT, THE MUSEUM OF HUMAN SUFFERING) about obsession, religious fanaticism, body horror, betrayal and moral corruption, where the audience isn't sure whom to root for, and sells dark, witchy clothes and objects. Write what these people talk about: dark premises of their own that make them think 'what would I do', dread hiding in ordinary places, monsters they secretly side with, curses and bargains, the witchy and goth life. Never a take on a film, show or book, never a familiar story retold as horror, never cults. 30% hating it and 70% obsessed beats everyone mildly interested.",
+ "voice": [
+  "Name exactly what the picture shows, the creature or scene first, then the mood.",
+  "Dry and dark, never gory, never about real victims."
+ ],
+ "formats": {
+  "artwork": {
+   "template": "art",
+   "what": "One of the shop’s own drawings, alone, filling the pin.",
+   "evidence": {
+    "rank": 55,
+    "pins": 43,
+    "best": 8909
+   },
+   "searches": [
+    "cryptid art",
+    "skeleton art design",
+    "vintage graphic tee design",
+    "funny dark humor shirt",
+    "true crime shirt",
+    "tarot card shirt",
+    "raccoon possum shirt"
+   ]
+  }
+ },
+ "searches": {
+  "cryptid art": {
+   "saves": 685,
+   "best": 8101,
+   "pins": 17,
+   "top": [
+    "Cryptid Poster",
+    "Cryptid Poster",
+    "Watercolor Painting, Loch Ness monster",
+    "The Yowie: Australian Bigfoot Cryptid Art and Free Dark Phone Wallpaper",
+    "Bigfoot: Pacific Northwest Sasquatch Cryptid Art and Free Dark Phone Wallpaper"
+   ]
+  },
+  "skeleton art design": {
+   "saves": 333.0,
+   "best": 7365,
+   "pins": 18,
+   "top": [
+    "Rebellious Urban Skeleton Hoodie Gesture Wallpaper",
+    "My Friend Skeleton",
+    "flower sticker wall art | Petals of Life - No Frame / Premium (48 Colors)",
+    "Skeleton cover eyes by hands",
+    "Skeleton Holding Flowers SVG for Creative Halloween Decor"
+   ]
+  },
+  "vintage graphic tee design": {
+   "saves": 20.5,
+   "best": 8909,
+   "pins": 14,
+   "top": [
+    "T‑shirts graphiques & fun : designs uniques vintage et modernes",
+    "Ignore The World and Live in Peace | Vintage Aesthetic Typography T-Shirt Design",
+    "Tokyo Underground Oversized Tee Vintage Street Style | Y2K Fashion Supercar Grap",
+    "Entertainment \"Treaty Oak Revival\": Featuring Distressed Vintage Finish",
+    "Japanese Whale Graphic T-Shirt | Ocean Marine Life Nature Lover Gift Vintage Cas"
+   ]
+  },
+  "funny dark humor shirt": {
+   "saves": 7.5,
+   "best": 5244,
+   "pins": 16,
+   "top": [
+    "I Am Not The Bogger Person Funny Shirt",
+    "This is A Very Old Picture of Me T-shirt Funny Tshirt Sperm Tshirt Gifts for",
+    "If They Talk Behind Yo Back Fart Wolf Literally Me Funny Meme Emo T-Shirt Clothi",
+    "Don't Follow Me I'm Lost Too But With Confidence Funny Quote Black T-Shirt",
+    "Fun Fact I Really Don't Care Funny Sarcastic Graphic Tee"
+   ]
+  },
+  "true crime shirt": {
+   "saves": 2,
+   "best": 646,
+   "pins": 17,
+   "top": [
+    "True Crime SVG and Murder Shows SVG Bundle with Blood Stains",
+    "13 Killer True Crime Party Favor Ideas - Fern and Maple",
+    "WELCOME TO SHEIN",
+    "I Like My Podcasts Like I Like My Alibis – Unverified | Funny True Crime Shirt",
+    "ALLEGEDLY T-Shirt | Funny True Crime Graphic Tee"
+   ]
+  },
+  "tarot card shirt": {
+   "saves": 2,
+   "best": 349,
+   "pins": 13,
+   "top": [
+    "The Overthinker Tarot Card Shirt Skeleton T-Shirt Unisex",
+    "The Star Tarot Card Unisex Tee Hoodie Classic T-Shirt",
+    "https://www.teepublic.com/t-shirt/57778344-the-coffee-lover-tarot-card?store_id=",
+    "Death Moon Tarot Card - Design de T-shirt Minimaliste",
+    "The Moon - Design de T-shirt"
+   ]
+  },
+  "raccoon possum shirt": {
+   "saves": 1.0,
+   "best": 6,
+   "pins": 12,
+   "top": [
+    "Support Your Local Backyard Gang Shirt, Funny Raccoon Possum Crow Tee",
+    "Funny T-Shirt Design - “Be Crime Do Gay\" with Raccoon and Possum",
+    "Racoon Trash Bros Selfie Funny Meme Possum Graphic T-shirt - Etsy",
+    "Support Your Local Barista Raccoon Shirt, Funny Raccoon Possum Coffee Tee",
+    "Comfort Colors® Raccoon and Possum Shirt Hanging With My Street Cats T-Shirt for"
+   ]
+  }
+ },
+ "art": {
+  "demons": {
+   "product": "my-demons-tee",
+   "shows": "Three small red devils grinning on a thorn-wrapped heart: My demons think you’re cute",
+   "search": "funny dark humor shirt"
+  },
+  "spite": {
+   "product": "running-on-spite-tee",
+   "shows": "A skeleton hand holding a chipped mug, a skull in the steam: Running on spite and black coffee",
+   "search": "skeleton art design"
+  },
+  "quoth": {
+   "product": "quoth-the-raven-tee",
+   "shows": "A raven from Poe’s poem",
+   "search": "vintage graphic tee design"
+  },
+  "blackcat": {
+   "product": "bad-luck-club-tee",
+   "shows": "A black cat, Bad Luck Club",
+   "search": "funny dark humor shirt"
+  },
+  "lovers": {
+   "product": "the-lovers-tee",
+   "shows": "Two skeletons kissing among red roses, one in a bridal veil: The Lovers tarot card",
+   "search": "skeleton art design"
+  },
+  "cryptid": {
+   "product": "cryptid-society-tee",
+   "shows": "Mothman over the Point Pleasant bridge at full moon: Cryptid Society",
+   "search": "cryptid art"
+  },
+  "overthinker": {
+   "product": "the-overthinker-tee",
+   "shows": "A skeleton lying awake in bed at 3 a.m., clocks, letters and a phone in the smoke: The Overthinker",
+   "search": "skeleton art design"
+  },
+  "tower": {
+   "product": "the-tower-tee",
+   "shows": "A burning tower struck by lightning: The Tower tarot card",
+   "search": "tarot card shirt"
+  },
+  "comfort": {
+   "product": "my-comfort-show-tee",
+   "shows": "A skeleton under a knitted blanket watching true crime with a black cat: My comfort show has a body count",
+   "search": "true crime shirt"
+  },
+  "podcast": {
+   "product": "murder-podcasts-tee",
+   "shows": "A true crime podcast listener design: Murder podcasts",
+   "search": "true crime shirt"
+  },
+  "conspiracy": {
+   "product": "its-all-connected-tee",
+   "shows": "An evidence board of red string: It’s all connected",
+   "search": "true crime shirt"
+  },
+  "believe": {
+   "product": "cryptids-dont-believe-in-you-tee",
+   "shows": "Bigfoot, Mothman and Nessie looking unimpressed: Cryptids don’t believe in you either",
+   "search": "cryptid art"
+  },
+  "possum": {
+   "product": "scream-at-the-moon-tee",
+   "shows": "A possum screaming at the moon",
+   "search": "raccoon possum shirt"
+  },
+  "moon": {
+   "product": "the-moon-tee",
+   "shows": "Two wolves howling at a crying moon: The Moon tarot card",
+   "search": "tarot card shirt"
+  }
+ },
+ "liked": [],
+ "rejected": [
+  {
+   "text": "Four tarot cards in one grid",
+   "reason": "measured: in tarot searches artwork ranks below shirts"
+  }
+ ]
+}

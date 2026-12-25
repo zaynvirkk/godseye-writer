@@ -1,0 +1,180 @@
+{
+ "measured": "2026-12-25",
+ "audience": "Adults in the US, UK, Canada and Australia who have decided to speak Spanish: the ones who studied for years and still freeze when it's their turn, people moving abroad, people whose partner's family speaks Spanish, anyone who wants the fastest route. They are done with apps and want to actually talk.",
+ "voice": [
+  "Spanish as people really speak it, correct accents and marks, natural everyday English meanings.",
+  "One clear theme per pin, never a random mix.",
+  "Never crude, never a slur, and say Mexican, Latin American or Spain when a phrase belongs to one place."
+ ],
+ "formats": {
+  "phrase sheet": {
+   "template": "rows",
+   "what": "20 ready-to-say phrases for one real situation or feeling, with the English meaning and how to say it.",
+   "evidence": {
+    "rank": 61,
+    "pins": 36,
+    "best": 14373
+   },
+   "searches": [
+    "how to speak spanish fluently",
+    "spanish slang words",
+    "spanish conversation questions",
+    "spanish travel phrases",
+    "mexican spanish slang"
+   ],
+   "count": 20,
+   "columns": 1,
+   "say": true
+  },
+  "word sheet": {
+   "template": "rows",
+   "what": "40 words of one kind (verbs, connectors, opposites, feelings), each with its English meaning.",
+   "evidence": {
+    "rank": 58,
+    "pins": 44,
+    "best": 17057
+   },
+   "searches": [
+    "spanish vocabulary",
+    "spanish verbs",
+    "how to learn spanish fast",
+    "spanish grammar cheat sheet"
+   ],
+   "count": 40,
+   "columns": 2
+  },
+  "picture words": {
+   "template": "icons",
+   "what": "20 everyday things from one place or topic, each drawn, with its Spanish name (with el or la) and English.",
+   "evidence": {
+    "rank": 58,
+    "pins": 11,
+    "best": 5714
+   },
+   "searches": [
+    "spanish vocabulary"
+   ],
+   "count": 20,
+   "icons": "things"
+  }
+ },
+ "searches": {
+  "how to speak spanish fluently": {
+   "saves": 914,
+   "best": 3479,
+   "pins": 17,
+   "top": [
+    "How to learn Spanish",
+    "Espanglish",
+    "Learn 300 new Spanish Words with this Method!",
+    "596 reactions · 72 shares | #english #spanish #espanol #usa #spain | Spanish & E",
+    "How to learn Spanish🇪🇸"
+   ]
+  },
+  "spanish slang words": {
+   "saves": 153,
+   "best": 3817,
+   "pins": 13,
+   "top": [
+    "36 Spanish Curse Words that are NSFW",
+    "spanish words #learnspanish #spanish #howtolearnspanish #study #spain",
+    "Flirty Phrases in Spanish",
+    "8 slang words you’ll hear in Spain",
+    "Top 20 Best Expressions in Spanish Slang to Make You Sound Cool"
+   ]
+  },
+  "spanish conversation questions": {
+   "saves": 69.5,
+   "best": 580,
+   "pins": 18,
+   "top": [
+    "Spanish Question Words Made Simple",
+    "https://www.fluentin3months.com/wp-content/uploads/2021/09/conversational-spanis",
+    "137K views · 1.7K reactions | 🇪🇸 20 MUST-KNOW SPANISH CONVERSATIONS! 😱 From aski",
+    "Questions about the Family in Spanish: PDF Worksheet - Spanish Learning Lab",
+    "Spanish Question Words"
+   ]
+  },
+  "spanish travel phrases": {
+   "saves": 49,
+   "best": 1128,
+   "pins": 17,
+   "top": [
+    "Spanish travel cheat sheet - Spanish phrases for travelers",
+    "97 EASY Spanish Words and Phrases for Travel",
+    "50 Essential Spanish Phrases for Travelers",
+    "Spanish Phrases for Traveling: Learn Common Spanish Words",
+    "20 Spanish Phrases You Need to Know for Travel"
+   ]
+  },
+  "mexican spanish slang": {
+   "saves": 48,
+   "best": 777,
+   "pins": 15,
+   "top": [
+    "Common Mexican Slang Words 🇲🇽",
+    "Mexican slang",
+    "Common Mexican Expressions with English Translation",
+    "60 Mexican Slang Words to Improve Your Spanish | Lingvist",
+    "Mexican Spanish Slang You Won't Learn in Textbooks: ¿Qué onda?, Órale, Chido & M"
+   ]
+  },
+  "spanish vocabulary": {
+   "saves": 464,
+   "best": 4576,
+   "pins": 15,
+   "top": [
+    "Spanish Words for Animals",
+    "Vocabulario de las bebidas",
+    "Spanish Colors Chart (Free Printable + Easy Vocabulary List)",
+    "Spanish Vocabulary Lists (+FREE PDF)",
+    "20 Common Vegetables in Spanish: Essential Food Vocabulary for Beginners"
+   ]
+  },
+  "spanish verbs": {
+   "saves": 205,
+   "best": 17057,
+   "pins": 17,
+   "top": [
+    "100+ Most Used Spanish Verbs [+ PDF for Beginners & Up]",
+    "100 most used spanish verbs",
+    "The 20 Most Common Spanish Verbs And How To Use Them",
+    "spanish",
+    "Learn Spanish - Spanish verbs #onlinespanish #spanishclass #spanishverbs #spanis"
+   ]
+  },
+  "how to learn spanish fast": {
+   "saves": 158.0,
+   "best": 1085,
+   "pins": 8,
+   "top": [
+    "Spanish Vocabulary Made Easy 🇪🇸 | Learn Basic Words Fast",
+    "15 Fun and Easy Spanish Learning Hacks | Become Fluent Fast",
+    "7 Tips To Learn Spanish Fast – StoryLearning",
+    "How To Self-Study Spanish: The Best Ways to Learn on Your Own",
+    "Learn Spanish Fast: Common Cognates You Already Know"
+   ]
+  },
+  "spanish grammar cheat sheet": {
+   "saves": 111,
+   "best": 3271,
+   "pins": 17,
+   "top": [
+    "The Ultimate Spanish Grammar Rules Cheat Sheet (+PDF)",
+    "Spanish 1 study guide (Unit 1) Cheat Sheet",
+    "Spanish Grammar Cheat Sheet (High-Yield Rules to Know)",
+    "Spanish Grammar Cheat Sheet",
+    "Free Downloads - Spanish with Tati"
+   ]
+  }
+ },
+ "liked": [
+  "25 Mexican Spanish phrases for every day"
+ ],
+ "rejected": [
+  {
+   "text": "A plain text list on a flat brand colour under a big headline",
+   "reason": "none given"
+  }
+ ]
+}

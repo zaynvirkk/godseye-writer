@@ -1,0 +1,147 @@
+{
+ "measured": "2026-12-25",
+ "audience": "Anyone at any level, from a first job to buying a company, who wants to think like the few operators who are ten moves ahead: the dealmaker who reads a term sheet and knows who really gets paid, the investor who sees the structure behind a famous fortune, the negotiator who has won before the meeting starts. They follow for what they can't get anywhere else: the mechanics of money, deals, ownership and power that most people, and most professionals, never learn.",
+ "voice": [
+  "Business the way a sharp operator says it: each entry a real term or move, explained in one plain line a beginner gets.",
+  "Correct and specific. Never motivation, never get rich, never a promise of money.",
+  "US dollars, short numbers."
+ ],
+ "formats": {
+  "12 ideas": {
+   "template": "icons",
+   "what": "12 named ideas, moves or mistakes on one topic, each with an icon and one plain line.",
+   "evidence": {
+    "rank": 59,
+    "pins": 64,
+    "best": 27352
+   },
+   "searches": [
+    "business lessons",
+    "sales techniques",
+    "marketing psychology",
+    "negotiation tips",
+    "small business tips"
+   ],
+   "count": 12,
+   "icons": "business"
+  },
+  "20 words": {
+   "template": "icons",
+   "what": "20 terms of one part of business, each with an icon and a line of at most seven words.",
+   "evidence": {
+    "rank": 58,
+    "pins": 45,
+    "best": 4686
+   },
+   "searches": [
+    "learn business basics",
+    "business terms",
+    "pricing strategy"
+   ],
+   "count": 20,
+   "icons": "business"
+  }
+ },
+ "searches": {
+  "business lessons": {
+   "saves": 432.0,
+   "best": 27352,
+   "pins": 18,
+   "top": [
+    "( 16 ) Easy Skill to Learn for Entrepreneurs to Start a Business | Junaid Ali",
+    "20 laws of business",
+    "Hyper-Visuals | Sachin Ramje (@thehypervisualmediaco) on Threads",
+    "BUSINESS",
+    "All Entrepreneurship Must Know This skills To Be Rich"
+   ]
+  },
+  "sales techniques": {
+   "saves": 286.0,
+   "best": 4491,
+   "pins": 18,
+   "top": [
+    "What Makes a Great Salesperson: 6 Personality Traits (Good vs Bad Salespeople)",
+    "How to Build a Winning Sales Process | Smartsheet",
+    "Top 10 sales techniques",
+    "Sales Psychology Secrets to Influence Buyers & Increase Sales",
+    "Sales 💲"
+   ]
+  },
+  "marketing psychology": {
+   "saves": 257.0,
+   "best": 4253,
+   "pins": 18,
+   "top": [
+    "9 Psychology Concepts That Will Help You Improve Your Marketing",
+    "9 Psychology Concepts to Supercharge Your Marketing Strategy 🧠📈",
+    "Boost Your Digital Marketing Results with These 7 Powerful Psychology Triggers 💡",
+    "The Psychology Behind More Sales",
+    "7 Simple Marketing Sales Psychology Hacks"
+   ]
+  },
+  "negotiation tips": {
+   "saves": 35.5,
+   "best": 1561,
+   "pins": 18,
+   "top": [
+    "The Art Of Negotiation | How to get everything you want",
+    "Negotiation Skills That Help You Communicate With Confidence",
+    "11 Negotiation Strategies Not Taught in School (Real-World Power Moves)",
+    "How To Learn Powerful Negotiation Skills In The Workplace",
+    "How to Negotiate: 5 Steps to Get Ready and Negotiate Like a Pro"
+   ]
+  },
+  "small business tips": {
+   "saves": 29,
+   "best": 22473,
+   "pins": 17,
+   "top": [
+    "Small Business Bookkeeping Basics",
+    "Free Resources | Small Business | Small Business Tips",
+    "Crafting a Welcoming Business Aesthetic ✨ | Ideas for Your Small Business 🌱",
+    "50 Marketing Ideas for Small Businesses to Grow Online",
+    "20 marketing tips for small businesses (to start right now!)"
+   ]
+  },
+  "learn business basics": {
+   "saves": 184.0,
+   "best": 5406,
+   "pins": 18,
+   "top": [
+    "20 laws of business",
+    "skills to learn for investors",
+    "How to Launch a Business in 2026 | Smart Finance Tips & Startup Strategies",
+    "52 Critical Business Skills For Success",
+    "How to Start a Business in 10 Simple Steps"
+   ]
+  },
+  "business terms": {
+   "saves": 91,
+   "best": 947,
+   "pins": 15,
+   "top": [
+    "10 Business Terms Every Student Must Know (Easy & Quick Guide)",
+    "20 Business Vocabulary Words for PTE & IELTS (With Definitions)",
+    "Essential business terms everyone should know!",
+    "100 Words Every Small Business Owner Should Know",
+    "BUSINESS TERMS EVERY FOUNDER SHOULD KNOW"
+   ]
+  },
+  "pricing strategy": {
+   "saves": 24.0,
+   "best": 2027,
+   "pins": 18,
+   "top": [
+    "psyhi",
+    "Before You Price Anything, Save This Pricing Checklist",
+    "7 Freelance Pricing Strategies to Earn More and Attract Better Clients",
+    "How to Leverage Strategic Pricing for Your Small Business",
+    "Airbnb Pricing Strategy | Stop Copying Your Competitors"
+   ]
+  }
+ },
+ "liked": [
+  "20 business words in plain English"
+ ],
+ "rejected": []
+}

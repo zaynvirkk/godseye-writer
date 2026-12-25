@@ -1,0 +1,242 @@
+{
+ "measured": "2026-12-25",
+ "audience": "People in their 20s and 30s, mostly in the US, UK and India, into Vedic (sidereal) astrology or moving to it from Western: they know their moon sign and lagna, and check which mahadasha and antardasha they are in when something in love or work keeps repeating: the same kind of partner, a relationship that won't move forward, waiting for marriage while friends settle, a career that stalls however hard they push. They want to know why it keeps happening and when it changes, and that is what they'd pay a reading for. Write about those patterns and the placement or period behind them, so they go and look at their own chart more closely. Astrology fans who only want a laugh will join in, but every post is for this person.",
+ "voice": [
+  "Vedic astrology only: the nine planets are Sun, Moon, Mars, Mercury, Jupiter, Venus, Saturn, Rahu and Ketu. Never Pluto, Neptune, Uranus, aspects or a yearly horoscope.",
+  "Every sign, house or planet gets its own line that fits no other one.",
+  "Plain words a stranger feels at once: love, marriage, money, family, career, moods.",
+  "Never predict death, illness, divorce or doom."
+ ],
+ "formats": {
+  "all 12 signs": {
+   "template": "cards",
+   "what": "One card for each of the 12 signs, answering the same one or two questions about it (what it needs, what hurts it, how it loves, how it spends). Say whose sign: Moon sign, Venus sign or rising sign.",
+   "evidence": {
+    "rank": 62,
+    "pins": 50,
+    "best": 2549
+   },
+   "searches": [
+    "moon sign traits",
+    "zodiac signs as",
+    "venus sign love language",
+    "rising sign meaning"
+   ],
+   "keys": [
+    "Aries",
+    "Taurus",
+    "Gemini",
+    "Cancer",
+    "Leo",
+    "Virgo",
+    "Libra",
+    "Scorpio",
+    "Sagittarius",
+    "Capricorn",
+    "Aquarius",
+    "Pisces"
+   ]
+  },
+  "all 12 houses": {
+   "template": "cards",
+   "what": "One card for each of the 12 houses of a birth chart: what a planet, or one topic such as love or money, means in it.",
+   "evidence": {
+    "rank": 64,
+    "pins": 43,
+    "best": 19092
+   },
+   "searches": [
+    "how to read a birth chart",
+    "birth chart houses",
+    "astrology cheat sheet"
+   ],
+   "keys": [
+    "1st house",
+    "2nd house",
+    "3rd house",
+    "4th house",
+    "5th house",
+    "6th house",
+    "7th house",
+    "8th house",
+    "9th house",
+    "10th house",
+    "11th house",
+    "12th house"
+   ]
+  },
+  "all 9 planets": {
+   "template": "cards",
+   "what": "One card for each of the nine Vedic planets, answering the same one or two questions about it.",
+   "evidence": {
+    "rank": 63,
+    "pins": 24,
+    "best": 19092
+   },
+   "searches": [
+    "how to read a birth chart",
+    "astrology cheat sheet"
+   ],
+   "keys": [
+    "Sun",
+    "Moon",
+    "Mars",
+    "Mercury",
+    "Jupiter",
+    "Venus",
+    "Saturn",
+    "Rahu",
+    "Ketu"
+   ]
+  },
+  "all 27 nakshatras": {
+   "template": "rows",
+   "what": "One line for each of the 27 nakshatras (birth stars): two to five plain words on what people born under it are like.",
+   "evidence": {
+    "rank": 62,
+    "pins": 50,
+    "best": 2549
+   },
+   "searches": [
+    "nakshatra meanings"
+   ],
+   "keys": [
+    "Ashwini",
+    "Bharani",
+    "Krittika",
+    "Rohini",
+    "Mrigashira",
+    "Ardra",
+    "Punarvasu",
+    "Pushya",
+    "Ashlesha",
+    "Magha",
+    "Purva Phalguni",
+    "Uttara Phalguni",
+    "Hasta",
+    "Chitra",
+    "Swati",
+    "Vishakha",
+    "Anuradha",
+    "Jyeshtha",
+    "Mula",
+    "Purva Ashadha",
+    "Uttara Ashadha",
+    "Shravana",
+    "Dhanishta",
+    "Shatabhisha",
+    "Purva Bhadrapada",
+    "Uttara Bhadrapada",
+    "Revati"
+   ],
+   "columns": 2
+  }
+ },
+ "searches": {
+  "moon sign traits": {
+   "saves": 37.0,
+   "best": 2549,
+   "pins": 18,
+   "top": [
+    "Moon Sign Psychology🌖",
+    "MOON SIGN PERSONALITY TYPES",
+    "Moon Signs Cheat Sheet: Zodiac Moon Sign Chart for Full Moon Journaling",
+    "Moon Signs ☽",
+    "The Bright and Dark Side of Each Moon Sign"
+   ]
+  },
+  "zodiac signs as": {
+   "saves": 145.0,
+   "best": 2239,
+   "pins": 18,
+   "top": [
+    "The 12 zodiac signs✨",
+    "The Black Zodiac | 12 Dark Zodiac Signs as Mythical Creatures",
+    "Traditional Zodiac vs Dark Zodiac | What Is Your Sign’s Dark Side?",
+    "The Dark Side of Your Zodiac Sign",
+    "Zodiac Signs Dark-Level Index"
+   ]
+  },
+  "venus sign love language": {
+   "saves": 2.5,
+   "best": 410,
+   "pins": 18,
+   "top": [
+    "Venus Sign Love Language by Element",
+    "Zodiac Sign Love Language Cheat Sheet: How Each Venus Sign Shows Love",
+    "Venus Sign & Love: Discover Your Relationship Style",
+    "What Your Venus Sign Says About Your Love Language",
+    "Venus Sign Meaning: Your Cosmic Love Language Explained"
+   ]
+  },
+  "rising sign meaning": {
+   "saves": 2.0,
+   "best": 1190,
+   "pins": 18,
+   "top": [
+    "Rising Sign Cheat Sheet",
+    "Rising Sign Meaning: What Your Ascendant Reveals About You",
+    "Rising Sign Personality: How Each Ascendant Answers \"How Are You?\"",
+    "Rising Sign Meaning: The First Impression of Each Ascendant",
+    "Rising Sign Meaning: The Mask You Wear 👁️ | Code Of Ascension"
+   ]
+  },
+  "how to read a birth chart": {
+   "saves": 20.0,
+   "best": 3362,
+   "pins": 18,
+   "top": [
+    "How to Read Your Birth Chart (Beginner Guide)",
+    "How to Read a Birth Chart: 6-Step Visual Cheat Sheet",
+    "How to Read a Birth Chart (Placidus System Explained)",
+    "The Ultimate Guide to Reading Your Chart Like an Astrologer",
+    "How to Read a Birth Chart: 5 Steps in the Order Astrologers Use"
+   ]
+  },
+  "birth chart houses": {
+   "saves": 14.0,
+   "best": 561,
+   "pins": 18,
+   "top": [
+    "12 Birth Chart Houses: Find Your Life Themes",
+    "Birth Chart Houses: A Simple Reading Map",
+    "Birth Chart Houses and Their Meanings: A Practical 12-Room Guide",
+    "Birth Chart Houses Meaning: A 12-Room Reading Map",
+    "Birth Chart Houses Astrology: One Planet, Four Reading Lenses"
+   ]
+  },
+  "astrology cheat sheet": {
+   "saves": 15.5,
+   "best": 19092,
+   "pins": 16,
+   "top": [
+    "Astrology 101: Printable Astrology Cheat Sheet PDF - Digital Hygge",
+    "How to Read a Birth Chart: 6-Step Visual Cheat Sheet",
+    "tarot cheat sheet",
+    "How to Read a Birth Chart: The Grammar of Astrology | Planets, Signs, Houses & A",
+    "Zodiac sign facts astrology cheat sheet | Astrology charts, Wiccan quo"
+   ]
+  },
+  "nakshatra meanings": {
+   "saves": 24.0,
+   "best": 996,
+   "pins": 18,
+   "top": [
+    "27 Nakshatra",
+    "Nakshatra",
+    "27 Nakshatras Symbols, Animals, Birds & Lucky Colors in Vedic Astrology",
+    "Nakshatra vs Rashi: What's the Difference?",
+    "Bharani Nakshatra: The Star of Restraint and Transformation"
+   ]
+  }
+ },
+ "liked": [
+  "What your Moon sign needs, and what it does when it’s hurt (all 12 signs)"
+ ],
+ "rejected": [
+  {
+   "text": "A plain text list on a flat brand colour under a big headline",
+   "reason": "none given"
+  }
+ ]
+}

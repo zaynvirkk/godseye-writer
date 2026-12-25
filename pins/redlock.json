@@ -1,0 +1,136 @@
+{
+ "measured": "2026-12-25",
+ "audience": "Lifters and people starting the gym, aged 18 to 34, mostly in the US. REDLOCK is a training app first (calories, macros, plans, logging, progress, gym friends); the clothes are one part of it. The lines they repeat to each other are blunt gym truths and the small moments every regular has lived.",
+ "voice": [
+  "Every plan is one a good coach would sign: big lifts first, a sensible number of sets, muscles trained match the day.",
+  "Say who or what the plan is for: days a week, a goal, a body part, the equipment.",
+  "Never promise a result, a body or a time to get it. Never shame."
+ ],
+ "formats": {
+  "weekly plan": {
+   "template": "plan",
+   "what": "A full training week, one row a day, each move drawn with its sets and reps.",
+   "evidence": {
+    "rank": 62,
+    "pins": 33,
+    "best": 4646
+   },
+   "searches": [
+    "push pull legs workout",
+    "workout split",
+    "gym workout plan",
+    "dumbbell workout plan"
+   ]
+  },
+  "one muscle": {
+   "template": "moves",
+   "what": "9 moves for one muscle group, each drawn with sets and reps, chosen so every part of the muscle is covered.",
+   "evidence": {
+    "rank": 53,
+    "pins": 25,
+    "best": 71084
+   },
+   "searches": [
+    "back workout gym",
+    "chest workout gym",
+    "shoulder workout",
+    "dumbbell workout plan"
+   ]
+  }
+ },
+ "searches": {
+  "push pull legs workout": {
+   "saves": 130.0,
+   "best": 3988,
+   "pins": 18,
+   "top": [
+    "Chris Bumstead Push Pull Legs Routine (Exact 6-Day Split)",
+    "push-pull workout split🙌",
+    "Push, Pull, and Legs is a great way to split up your workouts",
+    "Push Pull Legs Split 💪 The Ultimate Workout Routine",
+    "PPL WORKOUT"
+   ]
+  },
+  "workout split": {
+   "saves": 54,
+   "best": 538,
+   "pins": 15,
+   "top": [
+    "6 Day Workout Split 💪 Build Muscle & Strength",
+    "4-Day Workout Split for Busy Men: Build Strength & Muscle",
+    "David Laid Workout Plan: The Aesthetic Training Split for Muscle Growth",
+    "5-Day Gym Split 🏋️‍♂️ | Your Complete Weekly Workout Plan",
+    "Body Doubling Guidelines WORKOUT"
+   ]
+  },
+  "gym workout plan": {
+   "saves": 34,
+   "best": 4646,
+   "pins": 17,
+   "top": [
+    "Ultimate Weekly Workout Plan!",
+    "6 Day Gym Workout Plan 💪 Build Muscle & Strength Faster",
+    "“7-Day Beginner Gym Workout Plan for Muscle Gain & Fat Loss”",
+    "Weekly workout routine for best muscle growth 📈",
+    "Weekly Gym Split 💪 | 6-Day Workout Plan"
+   ]
+  },
+  "dumbbell workout plan": {
+   "saves": 14.5,
+   "best": 26697,
+   "pins": 18,
+   "top": [
+    "💥 One Week Transformation: Dumbbell Workouts & Real Body Poses!",
+    "Full body dumbbell workout",
+    "Dumbbell Arm Workout Infographic: Biceps & Triceps Routine",
+    "Get Stronger in a Week With This 5-Day Dumbbell Workout Plan",
+    "30-minute Dumbbell Superset Workout (30-day Plan woth PDF)"
+   ]
+  },
+  "back workout gym": {
+   "saves": 1837.5,
+   "best": 29971,
+   "pins": 10,
+   "top": [
+    "🔥 Unleash Your Back Gains: The Ultimate Back Workout Routine! 💪",
+    "Back Workout, Smaller waist, women gym videos",
+    "Amazing back workouts❤️",
+    "Try This Back Workout • Back Workout For Men • Back Workout Gym • Romanestrng",
+    "BACK WORKOUT"
+   ]
+  },
+  "chest workout gym": {
+   "saves": 25.5,
+   "best": 71084,
+   "pins": 18,
+   "top": [
+    "Ultimate Chest Workouts for Men: Build Strength and Size",
+    "✅ Target Upper, Middle & Lower Chest on the Pec Fly Machine",
+    "Chest Workout for Strength and Muscle Growth",
+    "Best Dumbbell Chest Workout | Build a Bigger, Stronger & More Defined Chest",
+    "Chest Workout"
+   ]
+  },
+  "shoulder workout": {
+   "saves": 10.0,
+   "best": 22735,
+   "pins": 16,
+   "top": [
+    "Rayane fogal",
+    "BEST Dumbbell Exercises to Build Bigger Shoulders and Trapezius Muscles. #should",
+    "#Health #USAHealth #HealthyLifestyle #Wellness #HealthTips #Fitness #Nutrition #",
+    "Discover the Ultimate Shoulder Workout to Build Bigger Delts and Stronger Should",
+    "7 Best Shoulder Exercises for Bigger, Stronger 3D Delts 💪🔥"
+   ]
+  }
+ },
+ "liked": [
+  "6-day push pull legs plan"
+ ],
+ "rejected": [
+  {
+   "text": "A workout plan in plain text",
+   "reason": "measured: text-only plans rank 28 of 100"
+  }
+ ]
+}

@@ -1,0 +1,382 @@
+{
+"bench-press": {
+"name": "Bench press",
+"muscle": "chest",
+"kit": "barbell"
+},
+"incline-bench": {
+"name": "Incline bench",
+"muscle": "chest",
+"kit": "barbell"
+},
+"dumbbell-press": {
+"name": "Dumbbell press",
+"muscle": "chest",
+"kit": "dumbbells"
+},
+"incline-dumbbell-press": {
+"name": "Incline dumbbell press",
+"muscle": "chest",
+"kit": "dumbbells"
+},
+"dip": {
+"name": "Dip",
+"muscle": "chest",
+"kit": "bodyweight"
+},
+"push-up": {
+"name": "Push-up",
+"muscle": "chest",
+"kit": "bodyweight"
+},
+"feet-up-push-up": {
+"name": "Decline push-up",
+"muscle": "chest",
+"kit": "bodyweight"
+},
+"machine-chest-press": {
+"name": "Machine chest press",
+"muscle": "chest",
+"kit": "machine or cable"
+},
+"chest-fly": {
+"name": "Chest fly",
+"muscle": "chest",
+"kit": "machine or cable"
+},
+"pec-deck": {
+"name": "Pec deck",
+"muscle": "chest",
+"kit": "machine or cable"
+},
+"barbell-row": {
+"name": "Barbell row",
+"muscle": "back",
+"kit": "barbell"
+},
+"deadlift": {
+"name": "Deadlift",
+"muscle": "back",
+"kit": "barbell"
+},
+"trap-bar-deadlift": {
+"name": "Trap bar deadlift",
+"muscle": "back",
+"kit": "barbell"
+},
+"dumbbell-row": {
+"name": "Dumbbell row",
+"muscle": "back",
+"kit": "dumbbells"
+},
+"chest-supported-row": {
+"name": "Chest supported row",
+"muscle": "back",
+"kit": "dumbbells"
+},
+"pull-up": {
+"name": "Pull-up",
+"muscle": "back",
+"kit": "bodyweight"
+},
+"chin-up": {
+"name": "Chin-up",
+"muscle": "back",
+"kit": "bodyweight"
+},
+"lat-pulldown": {
+"name": "Lat pulldown",
+"muscle": "back",
+"kit": "machine or cable"
+},
+"seated-row": {
+"name": "Seated row",
+"muscle": "back",
+"kit": "machine or cable"
+},
+"back-extension": {
+"name": "Back extension",
+"muscle": "back",
+"kit": "bodyweight"
+},
+"overhead-press": {
+"name": "Overhead press",
+"muscle": "shoulders",
+"kit": "barbell"
+},
+"dumbbell-shoulder-press": {
+"name": "Dumbbell shoulder press",
+"muscle": "shoulders",
+"kit": "dumbbells"
+},
+"machine-shoulder-press": {
+"name": "Machine shoulder press",
+"muscle": "shoulders",
+"kit": "machine or cable"
+},
+"lateral-raise": {
+"name": "Lateral raise",
+"muscle": "shoulders",
+"kit": "dumbbells"
+},
+"cable-lateral-raise": {
+"name": "Cable lateral raise",
+"muscle": "shoulders",
+"kit": "machine or cable"
+},
+"rear-delt-fly": {
+"name": "Rear delt fly",
+"muscle": "shoulders",
+"kit": "dumbbells"
+},
+"reverse-pec-deck": {
+"name": "Reverse pec deck",
+"muscle": "shoulders",
+"kit": "machine or cable"
+},
+"face-pull": {
+"name": "Face pull",
+"muscle": "shoulders",
+"kit": "machine or cable"
+},
+"prone-y-raise": {
+"name": "Prone y raise",
+"muscle": "shoulders",
+"kit": "bodyweight"
+},
+"shrug": {
+"name": "Shrug",
+"muscle": "traps",
+"kit": "dumbbells"
+},
+"biceps-curl": {
+"name": "Biceps curl",
+"muscle": "biceps",
+"kit": "dumbbells"
+},
+"hammer-curl": {
+"name": "Hammer curl",
+"muscle": "biceps",
+"kit": "dumbbells"
+},
+"cable-curl": {
+"name": "Cable curl",
+"muscle": "biceps",
+"kit": "machine or cable"
+},
+"preacher-curl": {
+"name": "Preacher curl",
+"muscle": "biceps",
+"kit": "barbell"
+},
+"reverse-curl": {
+"name": "Reverse curl",
+"muscle": "biceps",
+"kit": "barbell"
+},
+"triceps-pushdown": {
+"name": "Triceps pushdown",
+"muscle": "triceps",
+"kit": "machine or cable"
+},
+"overhead-extension": {
+"name": "Overhead extension",
+"muscle": "triceps",
+"kit": "dumbbells"
+},
+"skull-crusher": {
+"name": "Skull crusher",
+"muscle": "triceps",
+"kit": "barbell"
+},
+"wrist-curl": {
+"name": "Wrist curl",
+"muscle": "forearms",
+"kit": "dumbbells"
+},
+"reverse-wrist-curl": {
+"name": "Reverse wrist curl",
+"muscle": "forearms",
+"kit": "dumbbells"
+},
+"farmers-carry": {
+"name": "Farmers carry",
+"muscle": "forearms",
+"kit": "dumbbells"
+},
+"squat": {
+"name": "Squat",
+"muscle": "quads",
+"kit": "barbell"
+},
+"front-squat": {
+"name": "Front squat",
+"muscle": "quads",
+"kit": "barbell"
+},
+"goblet-squat": {
+"name": "Goblet squat",
+"muscle": "quads",
+"kit": "dumbbells"
+},
+"hack-squat": {
+"name": "Hack squat",
+"muscle": "quads",
+"kit": "machine or cable"
+},
+"leg-press": {
+"name": "Leg press",
+"muscle": "quads",
+"kit": "machine or cable"
+},
+"lunge": {
+"name": "Lunge",
+"muscle": "quads",
+"kit": "dumbbells"
+},
+"bulgarian-split-squat": {
+"name": "Split squat",
+"muscle": "quads",
+"kit": "dumbbells"
+},
+"leg-extension": {
+"name": "Leg extension",
+"muscle": "quads",
+"kit": "machine or cable"
+},
+"romanian-deadlift": {
+"name": "Romanian deadlift",
+"muscle": "hamstrings",
+"kit": "barbell"
+},
+"dumbbell-rdl": {
+"name": "Dumbbell RDL",
+"muscle": "hamstrings",
+"kit": "dumbbells"
+},
+"leg-curl": {
+"name": "Leg curl",
+"muscle": "hamstrings",
+"kit": "machine or cable"
+},
+"seated-leg-curl": {
+"name": "Seated leg curl",
+"muscle": "hamstrings",
+"kit": "machine or cable"
+},
+"single-leg-hinge": {
+"name": "Single leg hinge",
+"muscle": "hamstrings",
+"kit": "bodyweight"
+},
+"hip-thrust": {
+"name": "Hip thrust",
+"muscle": "glutes",
+"kit": "barbell"
+},
+"glute-bridge": {
+"name": "Glute bridge",
+"muscle": "glutes",
+"kit": "bodyweight"
+},
+"cable-kickback": {
+"name": "Cable kickback",
+"muscle": "glutes",
+"kit": "machine or cable"
+},
+"hip-abduction": {
+"name": "Hip abduction",
+"muscle": "glutes",
+"kit": "machine or cable"
+},
+"side-lying-hip-raise": {
+"name": "Side lying hip raise",
+"muscle": "glutes",
+"kit": "bodyweight"
+},
+"calf-raise": {
+"name": "Calf raise",
+"muscle": "calves",
+"kit": "bodyweight"
+},
+"seated-calf-raise": {
+"name": "Seated calf raise",
+"muscle": "calves",
+"kit": "machine or cable"
+},
+"single-leg-calf-raise": {
+"name": "Single leg calf raise",
+"muscle": "calves",
+"kit": "bodyweight"
+},
+"leg-press-calf-raise": {
+"name": "Leg press calf raise",
+"muscle": "calves",
+"kit": "machine or cable"
+},
+"tibialis-raise": {
+"name": "Tibialis raise",
+"muscle": "calves",
+"kit": "bodyweight"
+},
+"cable-crunch": {
+"name": "Cable crunch",
+"muscle": "core",
+"kit": "machine or cable"
+},
+"crunch": {
+"name": "Crunch",
+"muscle": "core",
+"kit": "bodyweight"
+},
+"hanging-leg-raise": {
+"name": "Hanging leg raise",
+"muscle": "core",
+"kit": "bodyweight"
+},
+"lying-leg-raise": {
+"name": "Lying leg raise",
+"muscle": "core",
+"kit": "bodyweight"
+},
+"reverse-crunch": {
+"name": "Reverse crunch",
+"muscle": "core",
+"kit": "bodyweight"
+},
+"plank": {
+"name": "Plank",
+"muscle": "core",
+"kit": "bodyweight"
+},
+"side-plank": {
+"name": "Side plank",
+"muscle": "core",
+"kit": "bodyweight"
+},
+"ab-wheel": {
+"name": "Ab wheel",
+"muscle": "core",
+"kit": "bodyweight"
+},
+"dead-bug": {
+"name": "Dead bug",
+"muscle": "core",
+"kit": "bodyweight"
+},
+"bicycle-crunch": {
+"name": "Bicycle crunch",
+"muscle": "core",
+"kit": "bodyweight"
+},
+"cable-woodchop": {
+"name": "Cable woodchop",
+"muscle": "core",
+"kit": "machine or cable"
+},
+"pallof-press": {
+"name": "Pallof press",
+"muscle": "core",
+"kit": "machine or cable"
+}
+}

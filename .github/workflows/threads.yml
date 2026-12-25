@@ -1,5 +1,5 @@
-# GodsEye's Threads writer: live Threads batches and idea trials. GodsEye's control plane starts a run when Threads work
-# waits and nobody writes it; a run writes until no Threads job is left, then stops. Model calls only: keys come leased
+# GodsEye's writer: live Threads batches, Threads trials and Pinterest trials. GodsEye's control plane starts a run when such work
+# waits and nobody writes it; a run writes until no such job is left, then stops. Model calls only: keys come leased
 # from GodsEye's pool, so the run holds no provider key of its own. Published from GodsEye (scripts/publish-writer.sh).
 name: Threads writer
 on:
@@ -18,7 +18,8 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
-      - run: pip install numpy==2.4.6 sentry-sdk==2.19.2
+      - run: pip install numpy==2.4.6 sentry-sdk==2.19.2 playwright==1.61.0
+      - run: playwright install --with-deps --only-shell chromium  # pins are drawn as pages (godseye_runner/pin_pages.py)
       # the owner's lines are embedded once, not every run (godseye_runner/ideas.py CACHE)
       - uses: actions/cache/restore@v6
         with:

@@ -1,0 +1,122 @@
+{
+ "measured": "2026-12-25",
+ "audience": "Curious adults aged 20 to 45 who love a good mind: the quick one at school, the former gifted kid, anyone who wonders where they'd land on a real IQ test. They stop for true stories of people who outthought everyone around them, the hidden methods and strange habits of brilliant people, and what intelligence really is: things they've never heard, read out of pure curiosity and retold the same day.",
+ "voice": [
+  "Every puzzle has exactly one right answer that feels obvious once seen.",
+  "Never a trick that depends on bad grammar, general knowledge, or a joke that insults someone.",
+  "Never claim a puzzle measures IQ, or that only geniuses or a share of people solve it."
+ ],
+ "formats": {
+  "riddle sheet": {
+   "template": "answers",
+   "what": "12 short riddles, each with its answer under it.",
+   "evidence": {
+    "rank": 51,
+    "pins": 19,
+    "best": 46974
+   },
+   "searches": [
+    "riddles with answers",
+    "brain teasers with answers"
+   ],
+   "count": 12
+  },
+  "which tile": {
+   "template": "matrix",
+   "what": "A 3 by 3 grid of shapes with the last tile missing and six options.",
+   "evidence": {
+    "rank": 51,
+    "pins": 26,
+    "best": 3563
+   },
+   "searches": [
+    "visual puzzles",
+    "logic puzzles for adults",
+    "iq test"
+   ]
+  },
+  "picture sums": {
+   "template": "sums",
+   "what": "Four sums made of pictures; work out what each picture is worth.",
+   "evidence": {
+    "rank": 50,
+    "pins": 18,
+    "best": 3563
+   },
+   "searches": [
+    "visual puzzles",
+    "brain teasers with answers",
+    "iq test"
+   ]
+  }
+ },
+ "searches": {
+  "riddles with answers": {
+   "saves": 92,
+   "best": 46974,
+   "pins": 17,
+   "top": [
+    "Brilliant minds",
+    "What Am I riddles with answers | Brain Teasers to test your smarts",
+    "86+ Hard Riddles (With Answers) - Really Hardest to Solve - Happily Lover",
+    "73+ Tricky Riddles With Answers - Happily Lover",
+    "67 Awesome Riddles For Kids With Answers (Easy, Funny, Tricky, and More!)"
+   ]
+  },
+  "brain teasers with answers": {
+   "saves": 149.0,
+   "best": 4840,
+   "pins": 18,
+   "top": [
+    "Brain Teasers With Answers - 20 Free PDF Printables | Printablee",
+    "1300 + Free printable rebus puzzles with answers (PDF)",
+    "50+ Free Printable Brain Teasers (with answers) - ESL Vault",
+    "Brain Teasers With Answers For Adults 2026",
+    "Brain teasers with answers | Picture riddles | Riddlester"
+   ]
+  },
+  "visual puzzles": {
+   "saves": 115.0,
+   "best": 3563,
+   "pins": 18,
+   "top": [
+    "Solve this puzzle",
+    "15 Brain Teasers That Can Make Your Brain Work to the Fullest",
+    "Can you see the cat? - Viral Riddle - Visual Puzzles - The 99 Puzzle",
+    "Printable Tetris Puzzles & Pieces",
+    "City Street Hidden Object Puzzle Printable for Kids and Adults"
+   ]
+  },
+  "logic puzzles for adults": {
+   "saves": 2.5,
+   "best": 175,
+   "pins": 18,
+   "top": [
+    "Logic Grid Puzzle: Case 1 (Hard)",
+    "Free Printable Logic Puzzle for Adults: Can You Solve The First Pots?",
+    "Logic Puzzles for Adults: A Practical Guide",
+    "10 Free Printable Logic Puzzles for Adults (PDF)",
+    "Murder Mystery Logic Puzzle for Adults – Solve The Captain's Table"
+   ]
+  },
+  "iq test": {
+   "saves": 32.0,
+   "best": 953,
+   "pins": 18,
+   "top": [
+    "Mensa IQ test",
+    "IQ Test",
+    "Are you smart quiz!",
+    "If This Logic Test Is Easy, You Have A High IQ",
+    "60 Free Printable IQ Test For Kids From 5 to 16 years old [ Part 1 ]"
+   ]
+  }
+ },
+ "liked": [],
+ "rejected": [
+  {
+   "text": "A screenshot of the test’s first screen",
+   "reason": "a screenshot of the website is a terrible idea for a pin"
+  }
+ ]
+}
