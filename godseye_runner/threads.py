@@ -45,6 +45,11 @@ def problems(kit: dict, text: str) -> list[str]:
     return out + [f"uses the word '{w}'" for w in kit["banned"] if re.search(rf"\b{re.escape(w)}\b", text, re.I)]
 
 
+# A day's quota is per model on these, so a model running out is marked against the key and the key stays for the rest
+# (12-25: Threads' Gemma on the Gemini keys, whose other models write the reels).
+PER_MODEL = {"gemini", "groq", "nim"}
+
+
 def with_keys(client, job: dict, models: list[str], body: Callable[[Models], dict], log=print) -> dict:
     """Runs `body` with a pool key of every provider the models need (more join as they come free mid-run) and settles
     each key with how it went, whatever happens."""
@@ -67,12 +72,12 @@ def with_keys(client, job: dict, models: list[str], body: Callable[[Models], dic
         ask = Models({provider: [k for _, k in got] for provider, got in leased.items()}, more=more, embed=lambda texts: client.embed(job, texts))
         return {**body(ask), "seconds": round(time.monotonic() - started), "models": ask.stats}
     finally:
-        for lid, key in [x for got in leased.values() for x in got]:
+        for provider, lid, key in [(p, *x) for p, got in leased.items() for x in got]:
             if not ask:
                 outcome = "unused"
             elif key in ask.denied:
                 outcome = "denied"
-            elif key in ask.spent:
+            elif key in ask.spent and provider not in PER_MODEL:
                 outcome = "spent_after_use" if key in ask.used else "exhausted"
             else:
                 outcome = "ok" if key in ask.used else "unknown" if key in ask.attempted else "unused"

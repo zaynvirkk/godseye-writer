@@ -54,13 +54,16 @@ TRIAL_IDEAS = "trial.ideas"
 # Nemotron Super's 94 (32%) and 2 of Qwen 3.8's 17 (12%); Nemotron wrote 3 of 21 Dreadr posts worth posting. Gemma writes
 # every draft, and the other two only read: the next trial showed 31 of 59 worth posting (53%), Dreadr 8 of 12, in about
 # two hours a project instead of one.
-WRITERS = ["requesty:google/gemma-4-31b-it"]
+# 12-25: Requesty's free tier carried one trial, then answered "You've hit the rate limit for free models" on all four
+# accounts for hours (two trials with no posts); the same Gemma runs on Google's own API, on the Gemini keys, where each
+# model has its own day (the owner: Threads may use Gemma there; the reels' Gemini models keep theirs).
+WRITERS = ["gemini:gemma-4-31b-it"]
 # The editor's readings go to the strongest reader first (12-23: with Nemotron reading, muddled lines, unexplained
 # jargon and two posts about Shannon's unicycle passed; given the account's bar, Gemma caught most of Claude's C's).
 # 12-25: shown two posts, one Claude graded A and one B or C, Gemma picked the A in 31 of 43, Nemotron Super in 32 of 50
 # (33 thinking, at 142 s a call), GPT-OSS 120B on Groq in 22 of 50; Kimi K3.1 Pro, MiniMax M3.1, GLM 5.3 and Qwen 4 on
 # NVIDIA never answered.
-EDITORS = ["requesty:google/gemma-4-31b-it", "nim:nvidia/nemotron-3.5-super-vl-120b-a12b:instant", "groq:qwen/qwen3.8-27b"]
+EDITORS = ["gemini:gemma-4-31b-it", "nim:nvidia/nemotron-3.5-super-vl-120b-a12b:instant", "groq:qwen/qwen3.8-27b"]
 # 12-22: NVIDIA's Nemotron embedder (71% of the owner's pairs ordered right) was down two days and failed every trial;
 # of the hosted ones bge-small on Workers AI orders 67% (Gemini's 68% would share the writers' Google quota, the other
 # five Workers AI models 65-66%). 12-25: it runs on GodsEye's own account (POST /runner/embed): the reels had spent
