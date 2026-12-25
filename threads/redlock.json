@@ -225,7 +225,42 @@
      0
     ],
     "liked": [
-     "You racked early. Then called it a strategic stop."
+     "You racked early. Then called it a strategic stop.",
+     "Half-repped the set. Then checked the mirror to see if it looked deep."
+    ],
+    "invented": true
+   },
+   "The Muscle Mismatch": {
+    "what": "Starts from the intention to target a specific muscle, surprises with the realization that a completely different muscle is the only thing burning, leaves the reader wincing at the inefficiency, and is shared to ask if anyone else is 'doing it wrong' too.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [
+     "The curl started for the biceps. The forearms gave out first.",
+     "Back day ends. The biceps took the whole session."
+    ],
+    "invented": true
+   },
+   "The Performance Lift": {
+    "what": "Starts from the moment a stranger starts watching your set, surprises with the sudden, subconscious improvement in your form, leaves the reader feeling caught in their own ego, and is shared to call out the 'hidden' strength that only appears with an audience.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [
+     "The gym is packed. The weight moves better with eyes on it than it ever did alone."
+    ],
+    "invented": true
+   },
+   "The Headphone Shield": {
+    "what": "Starts from spotting a gym friend from across the room, surprises with the complex internal negotiation over whether to say hi or keep the headphones on to avoid a conversation, leaves the reader feeling the social dread, and is reposted by introverted lifters.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [
+     "Taking an earbud out. Now you're open for a long update."
     ],
     "invented": true
    }
@@ -950,6 +985,36 @@
     "text": "Sitting on the machine backwards. Then the athlete fit looks right.",
     "reason": "12-25 Claude, owner-endorsed (C): Muddled.",
     "angle": "The Social Dance"
+   },
+   {
+    "text": "Picked up the dumbbells. Realized halfway through they were two different sizes.",
+    "reason": "12-25 Claude, owner-endorsed (B): The wrong-dumbbells moment again, in other words.",
+    "angle": "gym moments everyone has had"
+   },
+   {
+    "text": "The confidence of the first rep. The panic of the third.",
+    "reason": "12-25 Claude, owner-endorsed (B): The set-turns-heavy point again, in other words.",
+    "angle": "blunt truths with a turn"
+   },
+   {
+    "text": "The weight is moving. Then the grip just vanishes.",
+    "reason": "12-25 Claude, owner-endorsed (B): Mild.",
+    "angle": "The Grip Betrayal"
+   },
+   {
+    "text": "The energy peaks and the music is suddenly too slow.",
+    "reason": "12-25 Claude, owner-endorsed (B): Mild.",
+    "angle": "The Pre-Workout Window"
+   },
+   {
+    "text": "Leaving the gym feeling like a god. Then losing a fight with a seatbelt.",
+    "reason": "12-25 Claude, owner-endorsed (B): The leave-like-a-god-then-a-jacket joke again.",
+    "angle": "The God-to-Mortal Shift"
+   },
+   {
+    "text": "The first set felt fine. Then the body remembered it skipped one side.",
+    "reason": "12-25 Claude, owner-endorsed (C): Muddled.",
+    "angle": "gym moments everyone has had"
    }
   ],
   "overused": [

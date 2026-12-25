@@ -6,7 +6,7 @@ model opinion stands in for the owner. Two things do predict the owner: a taste 
 pairs right over the 25 rounds of marks, each predicted from the rounds before it), and an angle's own record (marks on
 GodsEye's posts in it: angles passing PROVEN got 11 of their next 16 posts liked, the others 2 of 23):
 
-1. Pitch: two writers in turn (`PITCHERS`) draft in each of the owner's angles, until `DRAFT_BY`, the best of twenty subjects, from that angle's kept lines
+1. Pitch: the writers in turn draft twice (`PITCHERS`) in each of the owner's angles, until `DRAFT_BY`, the best of twenty subjects, from that angle's kept lines
    and the owner's reasons for what they turned down.
 2. Check: code cuts what breaks a rule (length past the owner's longest, I/me, asks, links, repeats, banned words).
 3. Taste: every kept and rejected line of the owner is embedded (bge-small on GodsEye's own Workers AI, cached) and a ridge model learns
@@ -50,13 +50,16 @@ TRIAL_IDEAS = "trial.ideas"
 # Requesty's two slots for 3.7 hours; Nemotron 3.5 Super, on its own NVIDIA function, answered in a second.
 # 12-24: no Gemini (the owner): its per-day allowance goes to the reels, which trials had left waiting since the reset.
 # 12-25: Nemotron Ultra left: "function not found" in all of 850 calls over two trials, each a turn the pitch waited.
-WRITERS = ["nim:nvidia/nemotron-3.5-super-vl-120b-a12b:instant", "requesty:google/gemma-4-31b-it", "groq:qwen/qwen3.8-27b"]  # the punch-up goes to the first that answers
+# 12-25: of the 222 shown posts Claude graded over four trials, 54 of Gemma's 111 were ones Claude would post (49%), 30 of
+# Nemotron Super's 94 (32%) and 2 of Qwen 3.8's 17 (12%); Nemotron wrote 3 of 21 Dreadr posts worth posting. Gemma writes
+# every draft, and the other two only read.
+WRITERS = ["requesty:google/gemma-4-31b-it"]
 # The editor's readings go to the strongest reader first (12-23: with Nemotron reading, muddled lines, unexplained
 # jargon and two posts about Shannon's unicycle passed; given the account's bar, Gemma caught most of Claude's C's).
 # 12-25: shown two posts, one Claude graded A and one B or C, Gemma picked the A in 31 of 43, Nemotron Super in 32 of 50
 # (33 thinking, at 142 s a call), GPT-OSS 120B on Groq in 22 of 50; Kimi K3.1 Pro, MiniMax M3.1, GLM 5.3 and Qwen 4 on
 # NVIDIA never answered.
-EDITORS = ["requesty:google/gemma-4-31b-it", *(w for w in WRITERS if w != "requesty:google/gemma-4-31b-it")]
+EDITORS = ["requesty:google/gemma-4-31b-it", "nim:nvidia/nemotron-3.5-super-vl-120b-a12b:instant", "groq:qwen/qwen3.8-27b"]
 # 12-22: NVIDIA's Nemotron embedder (71% of the owner's pairs ordered right) was down two days and failed every trial;
 # of the hosted ones bge-small on Workers AI orders 67% (Gemini's 68% would share the writers' Google quota, the other
 # five Workers AI models 65-66%). 12-25: it runs on GodsEye's own account (POST /runner/embed): the reels had spent
@@ -72,7 +75,7 @@ ECHO = 2  # the most of a batch's posts one distinctive word may appear in (12-2
 PER_ANGLE = 3  # the most of a trial's drafts one angle or concept may fill
 LESSONS = 6  # lessons of what the project teaches (Empyr's course) handed to each pitch, a different six each time
 NEW_CONCEPTS = 6  # concepts a trial invents beyond the owner's angles (12-19: "come up with more concepts instead of repeating the same kind")
-PITCHERS = 2  # writers drafting each angle and each new concept, taking the writers in turn (12-24: with every writer on
+PITCHERS = 2  # pitches drafting each angle and each new concept, taking the writers in turn (12-24: with every writer on
 # every angle, 260-490 drafts a project took the whole job on the two writers left free and the editor read none)
 SPENT = 0.4  # a concept GodsEye invented is no longer written in once (liked + 1) / (liked + turned down + 2) of its graded
 TURNED = 4  # posts falls below this, after at least this many turned down (12-24: Moths Eat Memories, The Procurement Moat
@@ -547,7 +550,7 @@ def ideas(kit: dict, avoid: list[str], ask, writers: list[str], lessons: list[st
     avoid = [*avoid, *(x.split("\n")[0] for x in liked(kit))]
     new = concepts(kit, ask, writers, explore, lessons, log) if explore else {}
     kit = {**kit, "ideas": {**kit["ideas"], "angles": {**kit["ideas"]["angles"], **new}}}
-    calls = [(writers[(i + j) % len(writers)], a) for i, a in enumerate([*(only or live), *new]) for j in range(min(PITCHERS, len(writers)))]
+    calls = [(writers[(i + j) % len(writers)], a) for i, a in enumerate([*(only or live), *new]) for j in range(PITCHERS)]
 
     def draft(k: int, call: tuple[str, str]) -> list[dict]:
         w, a = call
@@ -926,7 +929,7 @@ def vetted(ask, writers: list[str], cards: list[dict], n: int, batch, show, log=
 
 
 def models() -> list[str]:
-    return list(WRITERS)
+    return list(dict.fromkeys([*WRITERS, *EDITORS]))
 
 
 def make_threads(client, job: dict, log=print) -> dict:

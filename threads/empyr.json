@@ -124,7 +124,8 @@
      "The reseller owns the customer relationship. One phone call to a competitor kills your revenue.",
      "The supplier patents the process you outsourced. You now pay them a royalty to exist.",
      "You buy the company. The trademark is in the founder's personal name. He wants a second payout.",
-     "You build on a 'free' framework. The license changes for companies over $5M. Success is now a tax."
+     "You build on a 'free' framework. The license changes for companies over $5M. Success is now a tax.",
+     "You promise 1,000 units based on nominal capacity. The real yield is 70%. You owe 300 units."
     ],
     "invented": true
    },
@@ -146,7 +147,8 @@
      0
     ],
     "liked": [
-     "The audit clause lets the buyer claw back three years of spend from one invoice missing a purchase order."
+     "The audit clause lets the buyer claw back three years of spend from one invoice missing a purchase order.",
+     "You pressure partners to load inventory to hit your number. The revenue spikes. You just killed next year's demand."
     ],
     "invented": true
    },
@@ -158,7 +160,8 @@
     ],
     "liked": [
      "You disclose your current salary to be transparent. The offer is a 10% bump. Your interview performance was irrelevant.",
-     "The client mentions a $50k budget. You save them $1M. The bonus is $5k."
+     "The client mentions a $50k budget. You save them $1M. The bonus is $5k.",
+     "You over-deliver for a year only to find the raise was capped by the band you accepted."
     ],
     "invented": true
    },
@@ -169,7 +172,8 @@
      0
     ],
     "liked": [
-     "You buy the SaaS. The API keys are tied to the founder's personal account. You are locked out."
+     "You buy the SaaS. The API keys are tied to the founder's personal account. You are locked out.",
+     "You sign a distributor for reach. Their contract lets them hold your product without selling it. You paid for a shelf."
     ],
     "invented": true
    },
@@ -180,7 +184,8 @@
      0
     ],
     "liked": [
-     "Revenue share is based on net revenue. Returns, fees and discounts leave first. Your slice never arrives."
+     "Revenue share is based on net revenue. Returns, fees and discounts leave first. Your slice never arrives.",
+     "A gold partner badge is a subscription. Real reach is a list of customers they actually serve."
     ],
     "invented": true
    },
@@ -191,7 +196,8 @@
      0
     ],
     "liked": [
-     "The pilot was requested, but the decision sat with security, legal, and finance. The winner had already answered all three."
+     "The pilot was requested, but the decision sat with security, legal, and finance. The winner had already answered all three.",
+     "You ask for a meeting. The assistant says they're busy. The winner sends the brief the assistant can forward."
     ],
     "invented": true
    },
@@ -688,6 +694,36 @@
    {
     "text": "You count the rebate and the processing fee as two savings. The math overlaps. You just lost your margin.",
     "reason": "12-25 Claude, owner-endorsed (C): Muddled.",
+    "angle": "The Audit Trigger"
+   },
+   {
+    "text": "You trade services instead of cash. You still need valuation, terms, and a plan for when it breaks.",
+    "reason": "12-25 Claude, owner-endorsed (B): A lesson, not an insight.",
+    "angle": "what the number hides"
+   },
+   {
+    "text": "The incentive targets the user, but the buyer signs the contract. You are rewarding a ghost.",
+    "reason": "12-25 Claude, owner-endorsed (B): Muddled ending.",
+    "angle": "the clause that decides"
+   },
+   {
+    "text": "You fix the reported defects and ship the batch. You just outsourced the quality control to your customers.",
+    "reason": "12-25 Claude, owner-endorsed (B): Doesn't quite follow.",
+    "angle": "Option Pool Refresh Mechanics"
+   },
+   {
+    "text": "The lead investor walks. You take predatory debt to survive. You now work for the lender.",
+    "reason": "12-25 Claude, owner-endorsed (B): Familiar.",
+    "angle": "The Comfortable Baseline"
+   },
+   {
+    "text": "The press release is polished. The board is still panicking. The winner solves the board's fear, not the headline.",
+    "reason": "12-25 Claude, owner-endorsed (B): Vague.",
+    "angle": "The Approval Matrix"
+   },
+   {
+    "text": "The model's internal math is perfect. The inputs are a guess. You just scaled a fatal flaw.",
+    "reason": "12-25 Claude, owner-endorsed (B): Familiar: garbage in, garbage out.",
     "angle": "The Audit Trigger"
    }
   ],

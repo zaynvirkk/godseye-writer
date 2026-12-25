@@ -213,7 +213,8 @@
      0
     ],
     "liked": [
-     "Understanding every word is easy until they ask a question and the world goes quiet."
+     "Understanding every word is easy until they ask a question and the world goes quiet.",
+     "You call a fork a \"pointy knife\" and the meal continues without a pause."
     ],
     "invented": true
    },
@@ -225,6 +226,17 @@
     ],
     "liked": [
      "No one lands in Madrid and asks where the library is. Everyone needs the bathroom within the hour."
+    ],
+    "invented": true
+   },
+   "Talking to the Dog": {
+    "what": "Starts from the unglamorous habit of narrating the commute or speaking to the dog in Spanish, surprises by revealing these weird reps are the only time a confused look does not feel like failure, leaves validation for invisible homework, and gets shared by anyone practicing alone.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [
+     "The dog is the only native speaker who doesn't switch to English when you pause for ten seconds."
     ],
     "invented": true
    }
@@ -1255,6 +1267,56 @@
     "text": "A child stops you mid-sentence to correct one word, then asks you to keep going.",
     "reason": "12-25 Claude, owner-endorsed (B): Mild.",
     "angle": "The Broken Sentence"
+   },
+   {
+    "text": "You rehearse the call for an hour. The toddler picks up the phone and starts.",
+    "reason": "12-25 Claude, owner-endorsed (B): The toddler-speaks-better joke again, in other words.",
+    "angle": "The 'No Sabo' Kid Reversal"
+   },
+   {
+    "text": "A Spanish ER intake is the only time the grammar doesn't matter as much as the scream.",
+    "reason": "12-25 Claude, owner-endorsed (B): Odd and grim.",
+    "angle": "The Emergency Room Intake"
+   },
+   {
+    "text": "You say what you do for work in Spanish. Then they ask what you actually do all day.",
+    "reason": "12-25 Claude, owner-endorsed (B): The follow-up-question wall again, in other words.",
+    "angle": "The Follow-Up Wall"
+   },
+   {
+    "text": "The silence after your perfect sentence is heavier than your broken one.",
+    "reason": "12-25 Claude, owner-endorsed (B): Muddled.",
+    "angle": "The Spreadsheet vs. The Taxi"
+   },
+   {
+    "text": "The customs form is a breeze. The officer's first question turns the brain into static.",
+    "reason": "12-25 Claude, owner-endorsed (B): The landing-day blank again, in other words.",
+    "angle": "The Landing Day Gap"
+   },
+   {
+    "text": "The cop asks where you were at midnight. \"Where is the library\" doesn't help you get home.",
+    "reason": "12-25 Claude, owner-endorsed (B): The library joke again.",
+    "angle": "The One-Way Door"
+   },
+   {
+    "text": "Answering a surprise question from a neighbor is a sudden-death round.",
+    "reason": "12-25 Claude, owner-endorsed (B): Mild.",
+    "angle": "speed-talk claim"
+   },
+   {
+    "text": "The toddler interrupts the native speaker. You wait for your turn until it is gone.",
+    "reason": "12-25 Claude, owner-endorsed (C): Muddled.",
+    "angle": "The 'No Sabo' Kid Reversal"
+   },
+   {
+    "text": "You say your line perfectly. The driver switches to English before you finish the second word.",
+    "reason": "12-25 Claude, owner-endorsed (B): Familiar.",
+    "angle": "The Broken Sentence"
+   },
+   {
+    "text": "The doctor speaks fast about the surgery. You translate for your partner. One wrong word changes the whole day.",
+    "reason": "12-25 Claude, owner-endorsed (B): The fast-speaking official again, in other words.",
+    "angle": "The One-Way Door"
    }
   ],
   "overused": [

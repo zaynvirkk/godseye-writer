@@ -34,7 +34,8 @@
      "Lustig convinced scrap dealers the Eiffel Tower was being sold; he collected the check and vanished.",
      "Garcia created a fake spy network of non-existent agents; the Nazis paid him to feed them lies.",
      "Archimedes built giant claws to lift Roman ships out of the water.",
-     "Elizebeth Friedman broke the rum-runners' secret codes during Prohibition; she treated the smugglers like a math problem."
+     "Elizebeth Friedman broke the rum-runners' secret codes during Prohibition; she treated the smugglers like a math problem.",
+     "Navajo code talkers sent battlefield messages in their own language; Japanese cryptographers never broke it."
     ]
    },
    "masterminds": {
@@ -130,7 +131,8 @@
      "Semmelweis tracked death rates to the autopsy room; he proved the surgeons' hands were the killers.",
      "Galileo timed a swinging lamp against his pulse; he turned a church into a laboratory.",
      "Leavitt was hired to catalog stars; she found the yardstick for the universe.",
-     "Kirchhoff watched flames through a prism; he found the elements hidden in the light."
+     "Kirchhoff watched flames through a prism; he found the elements hidden in the light.",
+     "Newton wrote over a million words on alchemy; his greatest mind chased turning lead into gold."
     ],
     "invented": true
    },
@@ -837,6 +839,36 @@
    },
    {
     "text": "The diplomat left one chair empty at the talks; the other side kept arguing with the person who was not there.",
+    "reason": "12-25 Claude, owner-endorsed (C): No one named; reads invented.",
+    "angle": "The Checkmate Pause"
+   },
+   {
+    "text": "Pavlov cut holes in dogs' stomachs to watch digestion; Nobel prizes came from open wounds.",
+    "reason": "12-25 Claude, owner-endorsed (B): True but grim, no turn.",
+    "angle": "The Contrary Fact Hunter"
+   },
+   {
+    "text": "Molina spent years arguing that CFCs were eating the sky while industry called it a fantasy; he found the hole in the ozone.",
+    "reason": "12-25 Claude, owner-endorsed (C): False: Molina predicted the ozone loss; Farman's team found the hole.",
+    "angle": "The Dead End Decades"
+   },
+   {
+    "text": "IQ scores predict how well someone can rationalize being wrong.",
+    "reason": "12-25 Claude, owner-endorsed (C): Unsupported claim.",
+    "angle": "The Data Twist"
+   },
+   {
+    "text": "Shannon built a maze-solving mouse; it learned the path faster than its creator expected.",
+    "reason": "12-25 Claude, owner-endorsed (B): Vague.",
+    "angle": "what nobody tells you about smart people"
+   },
+   {
+    "text": "Benford noticed that in real data, the number one appears most often; he turned a digit into a lie detector.",
+    "reason": "12-25 Claude, owner-endorsed (B): Half true: Nigrini, not Benford, turned it into fraud detection.",
+    "angle": "The Checkmate Pause"
+   },
+   {
+    "text": "She waited three beats before answering; the other person filled the silence with what they really meant.",
     "reason": "12-25 Claude, owner-endorsed (C): No one named; reads invented.",
     "angle": "The Checkmate Pause"
    }

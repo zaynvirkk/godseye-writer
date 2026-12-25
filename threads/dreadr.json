@@ -54,7 +54,8 @@
      "If you could hear the heartbeat of everyone thinking about you, the most loved people would never sleep.",
      "If nightmares could be harvested as fuel, the most traumatized people would power the city.",
      "A world where you can rent out your body while you sleep would make the morning mirror a crime scene.",
-     "If touching an object played its most traumatic memory, engagement rings would be the most expensive risk."
+     "If touching an object played its most traumatic memory, engagement rings would be the most expensive risk.",
+     "If luck could be stolen, the most successful people would never sleep with the lights off."
     ]
    },
    "daylight dread": {
@@ -86,7 +87,8 @@
      "A bright kitchen where the fruit bruises in the shape of fingerprints.",
      "A sunny picnic where the ants are carrying away pieces of your shadow.",
      "A bright pharmacy where the pharmacist hands you a pill for a grief you haven't felt yet.",
-     "A sunny walk where every dog you pass growls at your reflection in the shop windows."
+     "A sunny walk where every dog you pass growls at your reflection in the shop windows.",
+     "A sunny garden party where everyone is laughing at a joke you haven't told yet."
     ]
    },
    "organic treason": {
@@ -1298,6 +1300,56 @@
     "text": "Your voice tells the joke before your mind decides it is funny.",
     "reason": "12-25 Claude, owner-endorsed (B): The body-before-the-mind point again.",
     "angle": "organic treason"
+   },
+   {
+    "text": "Your black cat isn't indifferent; it's just stamping your 3am deals with a paw print you can't see.",
+    "reason": "12-25 Claude, owner-endorsed (B): Whimsy, no dread.",
+    "angle": "Cat Notary"
+   },
+   {
+    "text": "A world where prayers require a witness would make churches the loneliest rooms on earth.",
+    "reason": "12-25 Claude, owner-endorsed (C): Doesn't follow: a witness rule would fill churches, not empty them.",
+    "angle": "what-if worlds"
+   },
+   {
+    "text": "The whisper in your ear and the knife at your back look identical to your eyes.",
+    "reason": "12-25 Claude, owner-endorsed (C): Muddled.",
+    "angle": "Pupil Parity"
+   },
+   {
+    "text": "The basement light turns itself off. The tenant upstairs is no longer the only one paying rent.",
+    "reason": "12-25 Claude, owner-endorsed (C): Muddled.",
+    "angle": "Ancestral Timeshare"
+   },
+   {
+    "text": "The landlord owns the threshold; every noon you sweep to renew a lease you never signed.",
+    "reason": "12-25 Claude, owner-endorsed (C): Muddled.",
+    "angle": "Sweeping Hours"
+   },
+   {
+    "text": "The eyes open after the heart stops. The body keeps seeing while the mind is already gone.",
+    "reason": "12-25 Claude, owner-endorsed (B): Dubious fact, no turn.",
+    "angle": "organic treason"
+   },
+   {
+    "text": "A bright bathroom where the mirror reflection stays to watch you walk away.",
+    "reason": "12-25 Claude, owner-endorsed (B): The reflection that stays again, in other words.",
+    "angle": "daylight dread"
+   },
+   {
+    "text": "If every smile cost a year of life, customer service would be the most honest job on earth.",
+    "reason": "12-25 Claude, owner-endorsed (B): The smiling-customer-service what-if again.",
+    "angle": "what-if worlds"
+   },
+   {
+    "text": "The great-uncle in the photograph smiles too wide. He has been waiting for the current tenant to notice.",
+    "reason": "12-25 Claude, owner-endorsed (B): Odd word (tenant), no turn.",
+    "angle": "Ancestral Timeshare"
+   },
+   {
+    "text": "Your reflection says \"I love you\" first so you cannot mean it.",
+    "reason": "12-25 Claude, owner-endorsed (C): Muddled.",
+    "angle": "daylight dread"
    }
   ],
   "overused": [
