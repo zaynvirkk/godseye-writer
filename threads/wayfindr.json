@@ -22,22 +22,9 @@
     "what": "A true story, cut to a line or two, of someone who outthought a system, an opponent or the experts: the move nobody else saw lands in the last words.",
     "marks": [
      0,
-     0
+     2
     ],
-    "liked": [
-     "Claude Shannon and Edward Thorp hid a computer in their shoes to predict roulette, gaining a 44 percent edge.",
-     "DARPA hid ten red balloons across America; MIT found them all in nine hours by paying strangers to recruit strangers.",
-     "The Eudaemons built a hidden computer to predict roulette spins, turning a casino's game of chance into a math problem.",
-     "Rochefort's team broke JN-25 enough to know 'AF' was Midway; Nimitz trusted a cryptanalyst over his admirals, and the trap worked.",
-     "A 75-cent accounting error led an astronomer to hunt a KGB hacker across the early internet.",
-     "The CIA bought Soviet titanium through fake companies to build the SR-71; Moscow sold the metal that would spy on them.",
-     "Lustig convinced scrap dealers the Eiffel Tower was being sold; he collected the check and vanished.",
-     "Garcia created a fake spy network of non-existent agents; the Nazis paid him to feed them lies.",
-     "Archimedes built giant claws to lift Roman ships out of the water.",
-     "Elizebeth Friedman broke the rum-runners' secret codes during Prohibition; she treated the smugglers like a math problem.",
-     "Navajo code talkers sent battlefield messages in their own language; Japanese cryptographers never broke it.",
-     "Admiral Yi used the currents of a narrow strait to trap the Japanese; thirteen ships defeated over one hundred."
-    ]
+    "liked": []
    },
    "masterminds": {
     "what": "One real brilliant person and the little-known way they actually thought or worked: the method, rule or odd habit behind what they're famous for.",
@@ -45,18 +32,7 @@
      0,
      0
     ],
-    "liked": [
-     "Feynman kept a notebook titled 'Things I Don't Know' and worked every problem from scratch, refusing to trust any answer he hadn't derived himself.",
-     "Tesla built complete machines in his mind, ran them for weeks, checked wear on imaginary parts, only then touched copper and steel.",
-     "Wiles worked in total secrecy for seven years, told only his wife, published Fermat as a moderate paper.",
-     "Perelman solved Poincaré in isolation, posted it free, then refused the million-dollar prize and vanished.",
-     "Erdős believed God kept a 'Book' of the most elegant proofs; he spent his life hunting them.",
-     "Johnson hand-calculated the re-entry coordinates the mainframe missed; Glenn flew her numbers.",
-     "Mendeleev played chemical solitaire, writing elements on cards and rearranging them until the hidden pattern emerged.",
-     "Tesla fell in love with a white pigeon.",
-     "When told 1729 was a dull number, Ramanujan instantly saw it as the smallest sum of two cubes in two different ways.",
-     "Gauss predicted the location of a lost asteroid using only three observations and a new way to average errors."
-    ]
+    "liked": []
    },
    "what nobody tells you about smart people": {
     "what": "A true, on-the-record pattern in very intelligent people that most people have backwards: how they fail, decide, learn, rest or are treated.",
@@ -64,142 +40,15 @@
      0,
      0
     ],
-    "liked": [
-     "High numeracy makes people better at twisting data to fit their tribe.",
-     "John Glenn refused to orbit until Katherine Johnson verified the computer by hand.",
-     "Feynman cracked Los Alamos safes using default codes and numbers left in drawers; security hunted a spy, found curiosity.",
-     "Fermi measured the first atomic blast by dropping paper scraps and watching them scatter.",
-     "Archimedes was killed while refusing to leave a geometry diagram in the sand.",
-     "Kekulé dreamed of a snake swallowing its tail; he woke up and drew the ring structure of benzene."
-    ]
+    "liked": []
    },
    "what intelligence really is": {
     "what": "A true, little-known finding about how intelligence or thinking actually works, that makes the reader see their own mind differently.",
     "marks": [
      0,
-     0
+     3
     ],
-    "liked": [
-     "Feynman mastered one obscure calculus trick from a used book and solved integrals that stumped PhDs.",
-     "Thorp hid a computer in his shoe to beat roulette in 1961; the first wearable timed the ball with his toes.",
-     "Astronomers didn't find Neptune with a telescope; they calculated its gravity and told the telescope where to look.",
-     "Margaret Hamilton wrote Apollo 11's code to prioritize critical tasks; the computer ignored a radar glitch to save the landing.",
-     "Patients with blindsight correctly guess where objects are, yet swear they see nothing at all.",
-     "Stephen Wiltshire drew New York City from memory after one helicopter ride; his brain treats vision as a blueprint.",
-     "A stroke can rewire the brain's timing, making a person speak their own language with a foreign accent.",
-     "We make more rational decisions when thinking in a second language; the brain mutes the emotion.",
-     "Grandmasters don't see individual pieces; they see a single chunk of a known board state."
-    ]
-   },
-   "The Scruffy Ritual": {
-    "what": "One famous mind’s bafflingly mundane or messy daily habit—sleep schedule, walking route, coffee count—that looks like chaos but was the engineered scaffold for their output, revealing the method in the last word.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [
-     "Dalí slept with a key over a tin plate so the sound of it dropping would wake him at the peak of a dream.",
-     "Sophie Germain mailed Gauss under a man's name; he praised her math before discovering she was a woman.",
-     "Tycho Brahe kept a pet elk that drank beer and fell down stairs at parties.",
-     "Maya Angelou rented hotel rooms to write and had the staff remove all pictures from the walls."
-    ],
-    "invented": true
-   },
-   "The Asymmetric Time Bet": {
-    "what": "A story of a mind spending years on a 'dead end'—barnacles, alchemy, knot theory, a failed diode—that everyone mocked, which turned out to be the only path to the breakthrough, the payoff landing at the end.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [
-     "Mendeleev left gaps in his periodic table for elements that didn't exist; then they were found.",
-     "Rubin clocked stars orbiting too fast at galaxy edges; the data screamed dark matter but the field looked away for decades.",
-     "Dan Shechtman found a crystal that couldn't exist; his lab chief handed him a textbook and told him to read it.",
-     "Wiles worked on Fermat's Last Theorem in total secrecy for seven years; colleagues assumed his career had stalled."
-    ],
-    "invented": true
-   },
-   "The Contrary Fact Hunter": {
-    "what": "A post about the private, daily rule a famous scientist enforced on themselves: the instant a fact contradicted their cherished theory, they wrote it down and prioritized it, treating their own confirmation bias as the enemy.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [
-     "Prusiner chased an infectious agent with no DNA; colleagues called it heresy, the data called it prions.",
-     "While others chased uranium, Curie kept the discarded impurities; the radium was in the trash.",
-     "Stanislaw Ulam discovered the Monte Carlo method while playing solitaire; he stopped calculating and started simulating.",
-     "Pasteur bent the necks of his flasks to trap dust; he proved the air was full of invisible killers.",
-     "Semmelweis tracked death rates to the autopsy room; he proved the surgeons' hands were the killers.",
-     "Galileo timed a swinging lamp against his pulse; he turned a church into a laboratory.",
-     "Leavitt was hired to catalog stars; she found the yardstick for the universe.",
-     "Kirchhoff watched flames through a prism; he found the elements hidden in the light.",
-     "Newton wrote over a million words on alchemy; his greatest mind chased turning lead into gold.",
-     "Anning dug through crumbling cliffs; she found the monsters the scientists only read about.",
-     "McClintock lived among her corn plants to track mutations; she found the jumping gene."
-    ],
-    "invented": true
-   },
-   "The Cross-Domain Heist": {
-    "what": "A post about a specific crisis where a thinker lifted a structural solution from a wildly unrelated field—biology for engineering, music for code, war for peace—and solved it in hours after years of stagnation.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [
-     "Surgeons cut fatal errors by stealing the pre-flight checklist from pilots.",
-     "The Shinkansen's sonic boom vanished when engineers reshaped the nose to match a kingfisher's beak; the bird solved the tunnel pressure wave.",
-     "Paul Baran solved communication collapse by treating data like postal mail; he broke messages into packets to survive war."
-    ],
-    "invented": true
-   },
-   "The Negative Constraint": {
-    "what": "One brilliant person's defining breakthrough came not from a new tool but from a rigid, self-imposed ban on a standard practice everyone else considered essential.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [
-     "Grothendieck rebuilt mathematics from the ground up, then refused the Crafoord Prize and walked into the Pyrenees."
-    ],
-    "invented": true
-   },
-   "The Checkmate Pause": {
-    "what": "A true story of a grandmaster who saw the winning move instantly but waited minutes to play it, revealing the psychological trap he was setting instead of the board position; starts from the reader's own urge to rush when they know they are right, lands with awe, and gets shared because it describes the patience they wish they had.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [
-     "Goodall watched a chimpanzee strip twigs to fish termites from mounds, forcing science to redraw the line between human and animal.",
-     "Turing's Bombe did not test every Enigma setting; it exploited one repeated flaw to collapse the search.",
-     "Harry Beck ignored geography and used a grid to treat the London Underground as a circuit diagram."
-    ],
-    "invented": true
-   },
-   "The Quiet Dominator": {
-    "what": "A true story of a mastermind who won by appearing unremarkable until the final move, starting from the reader's own experience of being underestimated, landing with awe, and shared because it describes the patience they wish they had.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [
-     "Harry Markopolos spent years warning the SEC about Madoff's 'impossible' returns; the regulators ignored him until the crash.",
-     "Stanislav Petrov saw a nuclear strike on his radar; he bet his life the computer was wrong.",
-     "Hannibal let his center line collapse on purpose; he trapped the Romans in their own advance."
-    ],
-    "invented": true
-   },
-   "The Useless Mastery": {
-    "what": "A person who spent years mastering a bizarre, irrelevant skill that later became the only tool capable of solving a high-stakes crisis, vindicating the reader's own 'wasteful' curiosities.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [
-     "Mau Piailug mastered the dead art of star-navigation; he used it to sail the Pacific without a map."
-    ],
-    "invented": true
+    "liked": []
    }
   },
   "taste": [
@@ -911,6 +760,72 @@
    {
     "text": "Leonhard Euler solved the world's hardest calculus while blind; he performed the math entirely in his head.",
     "reason": "12-25 Claude, owner-endorsed (B): Overblown.",
+    "angle": "what intelligence really is"
+   },
+   {
+    "text": "The Tichborne Claimant fooled a family for years; he was exposed by his inability to speak French.",
+    "why": "owner 12-25: not good",
+    "reason": "owner 12-25: not good",
+    "angle": "outthinking stories"
+   },
+   {
+    "text": "Mau Piailug mastered the dead art of star-navigation; he used it to sail the Pacific without a map.",
+    "why": "owner 12-25: not good",
+    "reason": "owner 12-25: not good",
+    "angle": "The Useless Mastery"
+   },
+   {
+    "text": "Anning dug through crumbling cliffs; she found the monsters the scientists only read about.",
+    "why": "owner 12-25: not good",
+    "reason": "owner 12-25: not good",
+    "angle": "The Contrary Fact Hunter"
+   },
+   {
+    "text": "Meitner ignored the expected outcome of the uranium experiment; she saw the atom splitting in two.",
+    "why": "owner 12-25: not good",
+    "reason": "owner 12-25: not good",
+    "angle": "The Strategic Blindspot"
+   },
+   {
+    "text": "Pilots in crisis often fixate on one failing gauge while the plane crashes; the brain tunnels.",
+    "why": "owner 12-25: not good",
+    "reason": "owner 12-25: not good",
+    "angle": "what intelligence really is"
+   },
+   {
+    "text": "Paul Baran solved communication collapse by treating data like postal mail; he broke messages into packets to survive war.",
+    "why": "owner 12-25: not good",
+    "reason": "owner 12-25: not good",
+    "angle": "The Cross-Domain Heist"
+   },
+   {
+    "text": "British intel decoded the German telegram but waited to release it until it would force the US into the war.",
+    "why": "owner 12-25: not good",
+    "reason": "owner 12-25: not good",
+    "angle": "The Checkmate Pause"
+   },
+   {
+    "text": "Admiral Yi used the currents of a narrow strait to trap the Japanese; thirteen ships defeated over one hundred.",
+    "why": "owner 12-25: not good",
+    "reason": "owner 12-25: not good",
+    "angle": "outthinking stories"
+   },
+   {
+    "text": "McClintock lived among her corn plants to track mutations; she found the jumping gene.",
+    "why": "owner 12-25: not good",
+    "reason": "owner 12-25: not good",
+    "angle": "The Contrary Fact Hunter"
+   },
+   {
+    "text": "Leonhard Euler solved the world's hardest calculus while blind; he performed the math entirely in his head.",
+    "why": "owner 12-25: not good",
+    "reason": "owner 12-25: not good",
+    "angle": "what intelligence really is"
+   },
+   {
+    "text": "Grandmasters don't see individual pieces; they see a single chunk of a known board state.",
+    "why": "owner 12-25: not good",
+    "reason": "owner 12-25: not good",
     "angle": "what intelligence really is"
    }
   ],

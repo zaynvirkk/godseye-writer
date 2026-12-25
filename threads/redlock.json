@@ -20,8 +20,8 @@
    "blunt truths with a turn": {
     "what": "A short truth lifters repeat to each other, with a turn in the second half that makes it land (a bad session still counts, the perfect one that never happened doesn't).",
     "marks": [
-     9,
-     15
+     10,
+     17
     ],
     "liked": [
      "Nobody at the gym is judging the beginner. They're all too busy judging themselves in the mirror.",
@@ -40,27 +40,14 @@
      "The weight doesn't actually get lighter. The fear of it just gets smaller.",
      "The sets that feel like a waste of time are the ones that make the PR possible.",
      "Skipping a warm‑up feels like saving time, until the first rep reminds you why it exists.",
-     "Feeling strong is a mood. Moving the weight is a fact.",
-     "The heaviest set is the one you spent too long thinking about.",
-     "Hitting a PR feels great until you see the person next to you warming up with it.",
-     "The time you spend deciding to add weight is the heaviest part of the lift.",
-     "Pre-workout makes you feel invincible. The opening set reminds you that you're still weak.",
-     "Racking the weight early feels smart until you spend the drive home knowing you had more.",
-     "The feeling of being the strongest person in the room lasts until you change gyms.",
-     "Weighing the peanut butter. Licking the spoon. Logging the jar weight.",
-     "The confidence of a pump lasts until you hit the parking lot.",
-     "The rest timer ends. The phone is still in the hand.",
-     "Weighing the chicken. Forgetting to weigh the oil.",
-     "A set that felt like a PR. The log showing it was last month's weight.",
-     "The grunt was accidental. The embarrassment is permanent.",
      "Correcting the form in the mirror. The weight suddenly feels heavier."
     ]
    },
    "gym moments everyone has had": {
     "what": "A small, exact moment every regular has lived, said plainly, the funny part in the detail.",
     "marks": [
-     3,
-     10
+     4,
+     13
     ],
     "liked": [
      "walking the dumbbells back to the rack after a heavy set is the real final boss of push day",
@@ -72,247 +59,8 @@
      "Every lifter has one exercise they quietly skip and hope nobody notices.",
      "adjusting the bench height for three minutes only to realize it was correct the first time",
      "hunting for the matching dumbbell only to find it in the squat rack",
-     "Grabbing the wrong dumbbells and doing the set because reracking feels like quitting",
-     "Seeing your favorite machine taken and suddenly deciding the exercise was optional.",
-     "Form is perfect until someone you actually respect walks by.",
-     "Doing the whole set before realizing your grip was slightly off.",
-     "The start of the set feels like a warm-up. Then the weight actually hits.",
-     "Finishing the set and realizing you've been sitting on the wrong side of the machine.",
-     "The gym is empty and you suddenly have no excuse to skip the hardest exercise.",
-     "Checking the log to remember the exercise, then forgetting the weight you used.",
-     "Calling the first set a warm-up to hide the fact that it actually felt heavy.",
-     "Adjusting the machine to the perfect height, then realizing it's the wrong exercise.",
-     "Picking up the dumbbells and suddenly remembering why you usually use the lighter ones.",
-     "Doing a whole set before realizing it's the exercise you planned to skip.",
-     "Realizing mid-set the weight is wrong and deciding to just finish it.",
-     "Spending the whole rest period convincing yourself the weight isn't actually that heavy.",
-     "Walking out of the gym feeling like a pro. Then trying to put on a jacket.",
-     "The sudden urge to add a set because the pump is too good to leave.",
-     "Telling yourself it's a quick session, then spending the warmup deciding on the first exercise.",
-     "Changing the pin to a weight that's too heavy, then deciding the lighter one was the goal.",
-     "Moving the hardest exercise to the end of the session, then deciding it was optional.",
-     "Trying a new exercise and realizing the tutorial you watched was for a different machine.",
-     "The confidence of a new fit lasts until the first rep doesn't move.",
-     "The sudden realization that you've been holding your breath for the entire set.",
-     "Wearing a pump cover to look mysterious, then taking it off and still being small.",
-     "The sudden realization that the stranger spotting you has no idea what they're doing.",
-     "The pump feels massive until you walk into a room with overhead lighting."
+     "The sudden realization that the stranger spotting you has no idea what they're doing."
     ]
-   },
-   "The Deload Guilt": {
-    "what": "Captures the unique paranoia of a scheduled deload week: sitting on the couch feeling lazy while the body screams 'healed,' the mind screams 'atrophy,' and the program says 'trust,' proving rest is the only lift requiring zero strength and maximum faith.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [
-     "The most stressful part of a deload is how easy the weights feel.",
-     "A week of light weights makes you forget how to struggle. Then the first heavy set remembers for you.",
-     "Lifting light weights in the heavy rack feels like wearing pajamas to a party.",
-     "The couch feels safe until the brain starts calculating muscle mass by the hour.",
-     "Lifting light all week makes the first heavy set feel like an interrogation.",
-     "Lifting light in a crowded gym feels like you're undercover.",
-     "Leaving the gym without a pump feels like you forgot something at home."
-    ],
-    "invented": true
-   },
-   "The Life-Leak Warmup": {
-    "what": "Names the session where the bar feels 20kg heavier on the first warmup set because sleep, stress, or a fight leaked in, turning the planned working weight into a mystery until the last second.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [
-     "A fight before the gym makes the warmup feel impossible, then the heavy set moves out of spite.",
-     "The bad news hits during the first set. The heavy weight moves just to stop the thinking."
-    ],
-    "invented": true
-   },
-   "The Form Check Gap": {
-    "what": "Contrasts how a heavy set feels smooth and controlled in the moment with the shaky, ugly reality revealed watching the video back later, landing on the gap between internal perception and external proof.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [
-     "Felt like a highlight reel. The recording shows a disaster.",
-     "Felt like a machine. The playback shows a malfunction."
-    ],
-    "invented": true
-   },
-   "The Pre-Workout Window": {
-    "what": "Captures the specific panic of the 20-minute countdown after scooping pre-workout: the rush to start before the tingles fade, the dread of it hitting mid-warmup, and the crash if the session gets delayed.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [
-     "When the pre-workout wears off mid-session, you find out how tired you actually were.",
-     "The first sign of the pre-workout is the ego deciding to add weight.",
-     "The pre-workout hits and suddenly the rest period is the hardest part.",
-     "The workout ended. The pre-workout just arrived."
-    ],
-    "invented": true
-   },
-   "The Spotter Contract": {
-    "what": "A post about the unspoken panic when a stranger asks for a spot on a weight you cannot row, forcing you to negotiate hand position and prayer instead of safety.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [
-     "Spotting a weight you can't move. Now you're just a very stressed spectator."
-    ],
-    "invented": true
-   },
-   "The Bench Ghost": {
-    "what": "Starts from walking up to a bench with a towel on it and no person in sight; the surprise is that you wait out a full rest timer for a stranger who vanished, then realize you have become the towel yourself for the next person, making readers laugh at the cycle and send it to the friend who always saves benches.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [
-     "Towel on the bench. You wait. Then you realize you are the reason someone else waits.",
-     "You cursed the empty bench. Then you left your towel on the next one."
-    ],
-    "invented": true
-   },
-   "The Dumbbell Walk": {
-    "what": "Starts from carrying heavy dumbbells back to the rack after the last set, surprised to find that walk feels harder than the lift itself, turning an exact post-set moment into the real final boss.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [
-     "Finishing the set is easy. Walking the weights back to the rack is the part you can't fake.",
-     "The pump feels permanent until you try to pull your shirt over your head."
-    ],
-    "invented": true
-   },
-   "The Machine Reservation": {
-    "what": "Starts from walking up to a machine with a water bottle on it and no person in sight where the surprise is that you wait through two full sets before realizing they left, leaving the quiet frustration of guarding a ghost's equipment that readers repost to call out their gym's unspoken rules.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [
-     "Waiting through a full workout for a ghost to finish their set.",
-     "The polite wait for a ghost. Then noticing the bottle is empty and warm."
-    ],
-    "invented": true
-   },
-   "The Rerack Standoff": {
-    "what": "Starts from the split second after a heavy set when you realize you have no room to rerack the dumbbells because someone else's set is already waiting in your spot, and the surprise is that you become the person holding the equipment hostage just to avoid carrying it back across the gym, leaving the reader caught between courtesy and exhaustion and reposting it to call out the unspoken gym dance.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [
-     "The rack is full. Your arms are empty. You keep the weights another set."
-    ],
-    "invented": true
-   },
-   "The Wrong Weight Shock": {
-    "what": "Starts from the assumption that the weight is correct, with the surprise being the split-second realization mid-lift that it is far heavier than expected, triggering a memory of physical shock.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [
-     "Grabbing the handles and pulling. The split second you realize the pin is in the wrong hole."
-    ],
-    "invented": true
-   },
-   "The Ego Negotiation": {
-    "what": "Starts from a shaky, ugly rep, with the surprise being the internal logic used to convince yourself it still counted as a win, leaving the reader caught in their own mental gymnastics.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [
-     "You racked early. Then called it a strategic stop.",
-     "Half-repped the set. Then checked the mirror to see if it looked deep."
-    ],
-    "invented": true
-   },
-   "The Muscle Mismatch": {
-    "what": "Starts from the intention to target a specific muscle, surprises with the realization that a completely different muscle is the only thing burning, leaves the reader wincing at the inefficiency, and is shared to ask if anyone else is 'doing it wrong' too.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [
-     "The curl started for the biceps. The forearms gave out first.",
-     "Back day ends. The biceps took the whole session."
-    ],
-    "invented": true
-   },
-   "The Performance Lift": {
-    "what": "Starts from the moment a stranger starts watching your set, surprises with the sudden, subconscious improvement in your form, leaves the reader feeling caught in their own ego, and is shared to call out the 'hidden' strength that only appears with an audience.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [
-     "The gym is packed. The weight moves better with eyes on it than it ever did alone."
-    ],
-    "invented": true
-   },
-   "The Headphone Shield": {
-    "what": "Starts from spotting a gym friend from across the room, surprises with the complex internal negotiation over whether to say hi or keep the headphones on to avoid a conversation, leaves the reader feeling the social dread, and is reposted by introverted lifters.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [
-     "Taking an earbud out. Now you're open for a long update.",
-     "Seeing a gym friend. The sudden urge to check a non-existent text."
-    ],
-    "invented": true
-   },
-   "The Empty Gym Anxiety": {
-    "what": "Starts with the desire for an empty gym and turns on the realization that without a crowd, every grunt and plate drop echoes, leaving the reader feeling exposed and self-conscious.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [
-     "The joy of an empty gym. Until the first grunt makes you look around for witnesses."
-    ],
-    "invented": true
-   },
-   "The Memory Gap": {
-    "what": "Starts with the moment of rest between sets and turns on the brief, confusing panic of forgetting if the previous set actually happened or was just imagined, leaving the reader feeling seen in their brain fog.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [
-     "Starting the set. Then remembering you already did it."
-    ],
-    "invented": true
-   },
-   "The Unsolicited Spot": {
-    "what": "Starts with a stranger deciding to spot a set without being asked, turning on the sudden panic of having unwanted hands on the bar, making the reader wince at the loss of control.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [
-     "A stranger spots the set. The weight feels light because they're doing the work."
-    ],
-    "invented": true
-   },
-   "The Set Count Lie": {
-    "what": "Starts with the common question 'How many sets left?' and turns on the social pressure of lying to the person waiting, leaving the reader feeling caught in a relatable gym-social deception.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [
-     "Telling a stranger you're almost done. Then realizing the working sets haven't even started."
-    ],
-    "invented": true
    }
   },
   "taste": [
@@ -1129,6 +877,60 @@
    {
     "text": "The sudden realization that you've been staring at the same spot on the wall for the whole set.",
     "reason": "12-25 Claude, owner-endorsed (B): Mild.",
+    "angle": "gym moments everyone has had"
+   },
+   {
+    "text": "The pre-workout hits. Now the gym’s front door feels like a finish line.",
+    "why": "owner 12-25: trash (only TR1 and TR3 were good)",
+    "reason": "owner 12-25: trash (only TR1 and TR3 were good)",
+    "angle": "The Pre-Workout Window"
+   },
+   {
+    "text": "The peace of an empty gym. Until your breathing sounds like a panic attack.",
+    "why": "owner 12-25: trash (only TR1 and TR3 were good)",
+    "reason": "owner 12-25: trash (only TR1 and TR3 were good)",
+    "angle": "The Empty Gym Anxiety"
+   },
+   {
+    "text": "The polite wait for a ghost. Then noticing the bottle is empty and warm.",
+    "why": "owner 12-25: trash (only TR1 and TR3 were good)",
+    "reason": "owner 12-25: trash (only TR1 and TR3 were good)",
+    "angle": "The Machine Reservation"
+   },
+   {
+    "text": "Felt like a machine. The playback shows a malfunction.",
+    "why": "owner 12-25: trash (only TR1 and TR3 were good)",
+    "reason": "owner 12-25: trash (only TR1 and TR3 were good)",
+    "angle": "The Form Check Gap"
+   },
+   {
+    "text": "The grip was slipping. A stranger stopped to watch. The bar feels locked in.",
+    "why": "owner 12-25: trash (only TR1 and TR3 were good)",
+    "reason": "owner 12-25: trash (only TR1 and TR3 were good)",
+    "angle": "The Performance Lift"
+   },
+   {
+    "text": "Didn't hit the bottom. Then called it protecting the joint.",
+    "why": "owner 12-25: trash (only TR1 and TR3 were good)",
+    "reason": "owner 12-25: trash (only TR1 and TR3 were good)",
+    "angle": "The Ego Negotiation"
+   },
+   {
+    "text": "The pump feels massive until you walk into a room with overhead lighting.",
+    "why": "owner 12-25: trash (only TR1 and TR3 were good)",
+    "reason": "owner 12-25: trash (only TR1 and TR3 were good)",
+    "angle": "gym moments everyone has had"
+   },
+   {
+    "text": "The weight hasn't moved in a month. The effort has doubled.",
+    "why": "owner 12-25: trash (only TR1 and TR3 were good)",
+    "reason": "owner 12-25: trash (only TR1 and TR3 were good)",
+    "angle": "blunt truths with a turn"
+   },
+   {
+    "text": "The sudden realization that you've been staring at the same spot on the wall for the whole set.",
+    "why": "owner 12-25: trash (only TR1 and TR3 were good)",
+    "reason": "owner 12-25: trash (only TR1 and TR3 were good)",
     "angle": "gym moments everyone has had"
    }
   ],

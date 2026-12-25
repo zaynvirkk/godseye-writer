@@ -22,7 +22,7 @@
     "what": "One change to how the world works, said as a plain fact ('If...', 'A world where...'), and the second half lands on the darkest or funniest practical result for ordinary people.",
     "marks": [
      0,
-     7
+     9
     ],
     "liked": [
      "A country where every citizen gets one legal murder would have the politest drivers on earth.",
@@ -41,193 +41,32 @@
      "If everyone could hear what the people around them were thinking for one minute a year, most friendships would end at 12:01.",
      "If dreams could be recorded, the police would want them first.",
      "If the last person someone thought of before dying got a notification, phones would buzz at 3am and nobody would ever say why.",
-     "If everyone could pause time for one hour a year, nobody would ever find out what the neighbours did with theirs.",
-     "If borrowing time charged compound interest, the desperate would age in hours.",
-     "A world where you can hear a person's last thought by touching their belongings would make thrift stores a nightmare.",
-     "If shadows could be arrested for their owner's crimes, alibis would require a cloudy day.",
-     "If memories could be borrowed, the elderly would rent out their childhoods.",
-     "If every goodbye took a memory, the elderly would forget how to leave.",
-     "If 3am bargains were legally binding, the courts would be full of people arguing with demons over the fine print.",
-     "If sleep debt had a collector, they'd knock at 3am and take the dream you were just about to remember.",
-     "If dreams were broadcast on a public channel, the most wholesome people would be the first to be arrested.",
-     "If every lie left a mark on the skin, long marriages would look like road maps written in scars.",
-     "If you could hear the heartbeat of everyone thinking about you, the most loved people would never sleep.",
-     "If nightmares could be harvested as fuel, the most traumatized people would power the city.",
-     "A world where you can rent out your body while you sleep would make the morning mirror a crime scene.",
-     "If touching an object played its most traumatic memory, engagement rings would be the most expensive risk.",
-     "If luck could be stolen, the most successful people would never sleep with the lights off.",
-     "If every candle you lit stole a minute from someone you love, the most romantic dinners would be the most cruel."
+     "If everyone could pause time for one hour a year, nobody would ever find out what the neighbours did with theirs."
     ]
    },
    "daylight dread": {
     "what": "Horror in full daylight and ordinary places: the picnic, the empty supermarket at 3pm, the neighbour waving at 4am. What fans really want from horror, said flat.",
     "marks": [
      0,
-     4
+     6
     ],
     "liked": [
      "horror films where the phone works, the car starts and nobody does anything daft: competent people having an absolutely awful time",
      "daylight horror is ruder than the dark: at night you can at least blame the lighting",
      "a film can ruin a perfectly nice picnic: full sun, someone slicing watermelon, and suddenly the trees feel wrong",
      "A completely empty supermarket at 3pm on a Tuesday is scarier than any haunted house ever built.",
-     "A neighbour waving from their window at 4am is a full horror film with no budget.",
-     "Shop window reflection blinks late; the delay grows each day.",
-     "An elevator mirror that shows the people on the floor above you.",
-     "Something taps under the floorboards. It's 2pm. You're cutting crusts off a sandwich.",
-     "A bright kitchen at noon where the shadows all point toward you.",
-     "Children's shadows detach from their feet at pickup. Parents pretend not to notice. 3:15pm.",
-     "A sunny afternoon where you realize your shadow is holding something you aren't.",
-     "Window reflection shows the station burning. Outside, commuters read papers.",
-     "A bright kitchen where the reflection in the toaster shows you're standing behind yourself.",
-     "Your reflection blinks one second after you do. The delay is growing.",
-     "The toaster pops. The reflection in the chrome shows the kitchen on fire.",
-     "Full sun, but every shadow points away from the light source. The geometry is wrong.",
-     "A laundromat at 2pm where the dryers are spinning clothes for people who died years ago.",
-     "A sunny sidewalk where your shadow is reaching for a stranger's hand.",
-     "A sunny sidewalk where your shadow is two steps ahead of you.",
-     "A bright kitchen where the fruit bruises in the shape of fingerprints.",
-     "A sunny picnic where the ants are carrying away pieces of your shadow.",
-     "A bright pharmacy where the pharmacist hands you a pill for a grief you haven't felt yet.",
-     "A sunny walk where every dog you pass growls at your reflection in the shop windows.",
-     "A sunny garden party where everyone is laughing at a joke you haven't told yet.",
-     "A bright pharmacy where the pharmacist asks if the shadow is still complaining.",
-     "A bright kitchen where the salt spills into the shape of a name you’ve spent years forgetting."
+     "A neighbour waving from their window at 4am is a full horror film with no budget."
     ]
    },
    "organic treason": {
     "what": "Delivers a clinical, matter-of-fact observation about a biological reflex or bodily process where human flesh prioritizes its own base programming over the mind living inside it.",
     "marks": [
      1,
-     1
+     3
     ],
     "liked": [
-     "The pupils dilate the same way for the person you love and the thing that is about to kill you.",
-     "Your fingers instinctively catch the falling knife your mind would rather let hit the floor.",
-     "The blink lasts just long enough for something to step closer without being seen.",
-     "Sleep paralysis keeps your body still so the thing wearing your shadow does not wake up.",
-     "The sneeze is a momentary blindness that lets the room rearrange itself.",
-     "The muscle spasms in your sleep to shake off a hand that isn't there."
+     "The pupils dilate the same way for the person you love and the thing that is about to kill you."
     ]
-   },
-   "Moths Eat Memories": {
-    "what": "A post reframes moths not as fabric pests but as memory eaters—they consume the recollection of the last person who wore the garment, so your favorite sweater slowly forgets you ever owned it.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [
-     "If moths eat the wearer's memories, a hole in your sleeve is a Tuesday you'll never remember.",
-     "Darning a hole stitches the memory back wrong. You'll recall a Tuesday that never happened."
-    ],
-    "invented": true
-   },
-   "Salt Line Inversion": {
-    "what": "The salt line across the threshold doesn't keep things out — it keeps you in until the house collects what it's owed, so sweeping the porch at noon feels like paying rent to a landlord you never signed a lease with.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [
-     "The porch light flickers when the house decides you're overdue.",
-     "The house takes a childhood memory for every month the rent is late."
-    ],
-    "invented": true
-   },
-   "Candle Confessionals": {
-    "what": "A post treats candle flames as lie detectors that gutter when someone in the room deceives themselves, then lands on the practical cost: the most honest person in the house stops lighting candles at dinner because the flame goes out every time they say they're fine.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [
-     "If candle flames guttered during self-deception, the 'happiest' homes would be the darkest on the street.",
-     "Funeral parlors would be pitch black if candles guttered every time someone said 'they're in a better place.'",
-     "The couple who claim they never fight eat every meal by candlelight that never flickers.",
-     "Your shadow checks the lock while you stand at the door in full sun."
-    ],
-    "invented": true
-   },
-   "Ancestral Timeshare": {
-    "what": "A post states your body is a timeshare between you and every ancestor who survived worse: the panic attack at the grocery store is your great-grandmother's famine memory triggering, the flinch at raised voices is your grandfather's trench reflex, and you're just the current tenant paying rent in cortisol.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [
-     "Night terrors at 3am are your great-grandmother's memory of soldiers breaking down the door.",
-     "A sudden chill in a warm room is your grandmother remembering the fire going out.",
-     "The mirror holds your gaze a second longer than you do. It is deciding if you are still the tenant.",
-     "That sudden distrust of a kind stranger is an ancestor remembering the bait."
-    ],
-    "invented": true
-   },
-   "The Basement Deed": {
-    "what": "A post claiming God is not in the basement but holds the lease to it, and every time you go down to fetch something you sign your name in dust you cannot see, so eventually the stairs stop leading back up and only lead to the counter where the rent is collected; it works because it names a dark serial premise and an ordinary place, surprises by making a basement a legal contract, and gets shared b",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [
-     "Your shadow sublets the space beneath your bed at 3am. The rent comes out of your sleep."
-    ],
-    "invented": true
-   },
-   "God Is Competent": {
-    "what": "Starts from religious fanaticism and betrayal, frames God as a meticulous project manager who never makes mistakes, reveals the follower’s suffering is simply on schedule, and gets shared by ex-religious readers who feel caught out by the calm logic of abandonment.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [
-     "God didn't forget you; you're just scheduled for a tragedy in three years.",
-     "Every prayer receives a receipt. None of them are refundable."
-    ],
-    "invented": true
-   },
-   "One Murder": {
-    "what": "Starts from everyone getting one legal murder, observes that the politest people are the ones saving theirs, and ends with the reader realizing they already know who they would spend it on.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [
-     "One legal murder per person. The neighbor who waves every morning has already picked their house."
-    ],
-    "invented": true
-   },
-   "The Fine-Print Salvation": {
-    "what": "Starts from the premise that every prayer comes with an itemized receipt payable in years of your life, reframing religious devotion as a ledger; ends on the devastating realization that the most desperate bargains are the ones signed without reading, leaving dread about faith and a reason for ex-religious readers to feel caught out and share.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [
-     "The fine print of a miracle specifies that the years are taken from your prime, not your old age.",
-     "A prayer for a long life takes the years you would have spent being loved."
-    ],
-    "invented": true
-   },
-   "The Wax Mirror": {
-    "what": "Starts with candles, claims the melting wax shapes itself into the face of the person who currently hates you most, leaving the reader feeling exposed and anxious to look at the candle.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [
-     "Melt a candle to see who hates you most. The wax forms the face of the person you love most."
-    ],
-    "invented": true
-   },
-   "The Sympathetic Predator": {
-    "what": "Starts with a monster the reader would side with, turns the monster into a 'mercy service' for the miserable, leaving a feeling of dark awe that makes the reader admit they'd sign up.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [
-     "A parasite that eats your chronic pain and asks for nothing but a warm place to sleep in your skin."
-    ],
-    "invented": true
    }
   },
   "taste": [
@@ -1398,6 +1237,78 @@
     "text": "If the dead could choose one person to haunt for eternity, the most hated people would never have a moment of silence.",
     "reason": "12-25 Claude, owner-endorsed (B): Mild.",
     "angle": "what-if worlds"
+   },
+   {
+    "text": "If every candle you lit stole a minute from someone you love, the most romantic dinners would be the most cruel.",
+    "why": "owner 12-25: most of the Dreadr ones are bad, even the ones Claude graded post it",
+    "reason": "owner 12-25: most of the Dreadr ones are bad, even the ones Claude graded post it",
+    "angle": "what-if worlds"
+   },
+   {
+    "text": "If every lie lifted a nail from the skin, the most 'perfect' couples would wear gloves.",
+    "why": "owner 12-25: most of the Dreadr ones are bad, even the ones Claude graded post it",
+    "reason": "owner 12-25: most of the Dreadr ones are bad, even the ones Claude graded post it",
+    "angle": "The Somatic Lie"
+   },
+   {
+    "text": "A bright pharmacy where the pharmacist asks if the shadow is still complaining.",
+    "why": "owner 12-25: most of the Dreadr ones are bad, even the ones Claude graded post it",
+    "reason": "owner 12-25: most of the Dreadr ones are bad, even the ones Claude graded post it",
+    "angle": "daylight dread"
+   },
+   {
+    "text": "Melt a candle to see who hates you most. The wax forms the face of the person you love most.",
+    "why": "owner 12-25: most of the Dreadr ones are bad, even the ones Claude graded post it",
+    "reason": "owner 12-25: most of the Dreadr ones are bad, even the ones Claude graded post it",
+    "angle": "The Wax Mirror"
+   },
+   {
+    "text": "A prayer for a long life takes the years you would have spent being loved.",
+    "why": "owner 12-25: most of the Dreadr ones are bad, even the ones Claude graded post it",
+    "reason": "owner 12-25: most of the Dreadr ones are bad, even the ones Claude graded post it",
+    "angle": "The Fine-Print Salvation"
+   },
+   {
+    "text": "A parasite that eats your chronic pain and asks for nothing but a warm place to sleep in your skin.",
+    "why": "owner 12-25: most of the Dreadr ones are bad, even the ones Claude graded post it",
+    "reason": "owner 12-25: most of the Dreadr ones are bad, even the ones Claude graded post it",
+    "angle": "The Sympathetic Predator"
+   },
+   {
+    "text": "The screen brightness is a beacon. The entity on the other side collects your attention in years.",
+    "why": "owner 12-25: most of the Dreadr ones are bad, even the ones Claude graded post it",
+    "reason": "owner 12-25: most of the Dreadr ones are bad, even the ones Claude graded post it",
+    "angle": "The Basement Deed"
+   },
+   {
+    "text": "An all-black wardrobe makes you invisible to the happy. The shadows, however, recognize the uniform.",
+    "why": "owner 12-25: most of the Dreadr ones are bad, even the ones Claude graded post it",
+    "reason": "owner 12-25: most of the Dreadr ones are bad, even the ones Claude graded post it",
+    "angle": "The Wardrobe Filter"
+   },
+   {
+    "text": "The sneeze is a momentary blindness that lets the room rearrange itself.",
+    "why": "owner 12-25: most of the Dreadr ones are bad, even the ones Claude graded post it",
+    "reason": "owner 12-25: most of the Dreadr ones are bad, even the ones Claude graded post it",
+    "angle": "organic treason"
+   },
+   {
+    "text": "If the dead could choose one person to haunt for eternity, the most hated people would never have a moment of silence.",
+    "why": "owner 12-25: most of the Dreadr ones are bad, even the ones Claude graded post it",
+    "reason": "owner 12-25: most of the Dreadr ones are bad, even the ones Claude graded post it",
+    "angle": "what-if worlds"
+   },
+   {
+    "text": "A bright kitchen where the salt spills into the shape of a name you’ve spent years forgetting.",
+    "why": "owner 12-25: most of the Dreadr ones are bad, even the ones Claude graded post it",
+    "reason": "owner 12-25: most of the Dreadr ones are bad, even the ones Claude graded post it",
+    "angle": "daylight dread"
+   },
+   {
+    "text": "The muscle spasms in your sleep to shake off a hand that isn't there.",
+    "why": "owner 12-25: most of the Dreadr ones are bad, even the ones Claude graded post it",
+    "reason": "owner 12-25: most of the Dreadr ones are bad, even the ones Claude graded post it",
+    "angle": "organic treason"
    }
   ],
   "overused": [

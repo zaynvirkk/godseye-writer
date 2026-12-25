@@ -29,19 +29,9 @@
     "what": "One term, clause or structure in a deal (a liquidation preference, an earn-out, a ratchet, a personal guarantee, a waterfall, a most-favoured-nation clause) and who it quietly makes rich or poor, in plain words.",
     "marks": [
      0,
-     0
+     2
     ],
-    "liked": [
-     "The anti-dilution ratchet triggers on a down round led by the same investors who hold the ratchet.",
-     "The earnout defines EBITDA using buyer's post-close accounting policies, so the target they agreed to hit no longer exists.",
-     "You buy a competitor because it's cheap. The price reflects the top customer leaving on day one.",
-     "Platform takes 15%. Mandatory fulfillment adds 12%. Advertising 'required for visibility' adds 18%. Your margin was 20%.",
-     "The most-favoured-nation clause turns your best discount into the floor for every future deal.",
-     "You buy the company. The top customer's change-of-control clause lets them leave on day one.",
-     "The company files for bankruptcy. The guarantee stays on your name.",
-     "You buy the division. The license is corporate. The vendor kills your access on day one.",
-     "The vendor emails new bank details. You update the system. The money goes to a stranger."
-    ]
+    "liked": []
    },
    "what the number hides": {
     "what": "A number everyone quotes (a valuation, a fund's return, revenue, a raise, a discount, an ownership share) and what it hides, which the sharp operator reads instead.",
@@ -49,184 +39,7 @@
      0,
      0
     ],
-    "liked": [
-     "Revenue share sounds fair until 'revenue' excludes returns, discounts, platform fees, and the vendor's own costs.",
-     "Pilot succeeds. Rollout costs 3x pilot. Cash covers one. You own a working prototype you can't afford to build.",
-     "Revenue share on 'net revenue.' Platform deducts payment processing, fraud fees, chargebacks, refunds. Your share shrinks 18% before you see a dollar.",
-     "Your top supplier vanishes. You activate the backup. The price is the same, but the payment terms drain your cash.",
-     "You buy a company to save 20% on costs. You spend 30% on a new management layer to run it.",
-     "Cost-plus means the supplier earns more when costs rise. You paid them to waste your money.",
-     "You own 50% of the equity. The other partner holds 100% of the voting rights. You own an expensive trophy."
-    ]
-   },
-   "The Procurement Moat": {
-    "what": "The competitor who wins the enterprise deal isn't the one with the best demo but the one who mapped the buyer's three-layer approval matrix, pre-filled the security questionnaire, and got the MSA redlined before the champion even asked for a pilot.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [
-     "A technical whitepaper is useless if the buyer's actual fear is looking incompetent to the board.",
-     "Procurement's KPI is savings off list. You anchored a \"discount\" that protects your margin."
-    ],
-    "invented": true
-   },
-   "The Obligation Ledger": {
-    "what": "The private register a sharp operator keeps of every verbal promise, email commitment, and handshake deal — dated, owned, and tracked — because the only leverage that survives a dispute is the paper trail you built before you needed it.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [
-     "Treating a concession as a discount instead of a trade is how you pay for the privilege of doing the deal.",
-     "You drop price 20% to win the deal. You raise it 20% at renewal. You are still 4% below start."
-    ],
-    "invented": true
-   },
-   "The Incrementality Trap": {
-    "what": "The channel reporting a 5:1 ROAS that the operator kills anyway because holdout tests prove 80% of those conversions were organic demand the brand already owned, turning 'marketing spend' into 'margin destruction' overnight.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [
-     "Attribution claims the conversion. The holdout group proves the customer was already yours. The difference is the check you write for nothing.",
-     "Churn is low because switching is expensive, not because the product is essential. You are taxing inertia.",
-     "If ad spend doubles and sales double, you bought revenue. If sales stay flat, you bought nothing.",
-     "The affiliate coupon site ranks for your brand. You pay commission on sales your SEO already earned.",
-     "The loyalty discount targets your highest churn-resistant users. You subsidize the sale that required no incentive to close.",
-     "Change attribution model. Incremental revenue doubles overnight. Same spend, new math, bonus paid.",
-     "The coupon site bids your brand terms. You pay for clicks your search results already owned.",
-     "The advance hits the bank. You treat it as profit. You just spent the customer's money."
-    ],
-    "invented": true
-   },
-   "Option Pool Refresh Mechanics": {
-    "what": "A post breaks down the exact math of a pre‑money option‑pool refresh that dilutes only founders while investors’ pro‑rata rights protect them, starting from the reader’s familiarity with “standard” refresh language — and finishes with the sharp click of seeing who really pays, a line they’ll quote in the next board meeting.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [
-     "You give up 2% so the company can hire. The investors keep their 10%. The founder pays for the growth they promised."
-    ],
-    "invented": true
-   },
-   "The Consent Map": {
-    "what": "A post draws the hidden dependency chain—third-party IP licenses, government permits, key-customer change-of-control clauses, open-source copyleft—that lets a single counterparty veto the whole transaction or extract a toll after the LOI expires.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [
-     "You buy the user list. The privacy policy forbids transfer. The data is legally useless.",
-     "Your app scales. The third-party API switches to per-call pricing. Your growth now costs more than it earns.",
-     "You build on their marketplace. Their terms let them suspend you without cause. Your customer list is now their lead list.",
-     "Your cofounder holds a board veto on any sale. You run the company. They decide if you ever exit.",
-     "The reseller owns the customer relationship. One phone call to a competitor kills your revenue.",
-     "The supplier patents the process you outsourced. You now pay them a royalty to exist.",
-     "You buy the company. The trademark is in the founder's personal name. He wants a second payout.",
-     "You build on a 'free' framework. The license changes for companies over $5M. Success is now a tax.",
-     "You promise 1,000 units based on nominal capacity. The real yield is 70%. You owe 300 units."
-    ],
-    "invented": true
-   },
-   "The Recruiting Anchor": {
-    "what": "A post starts from the candidate who believes the salary band on the job post is the real offer range, then shows how the first number whispered in the screening call sets a ceiling no interview performance can lift, leaving the reader feeling caught out by the invisible wall, and compelling them to share it with anyone negotiating a new role.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [
-     "The range is $100k to $150k. You mention $110k to be 'competitive.' The offer is $115k despite a perfect interview."
-    ],
-    "invented": true
-   },
-   "The Audit Trigger": {
-    "what": "A post starts from the operator who thinks compliance is a checkbox completed at onboarding, then describes the specific contractual clause that allows a buyer to audit three years of spend and claw back payments the moment a single invoice lacks a supporting purchase order, leaving the reader feeling exposed, and urging them to forward it to anyone who signs vendor contracts.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [
-     "The audit clause lets the buyer claw back three years of spend from one invoice missing a purchase order.",
-     "You pressure partners to load inventory to hit your number. The revenue spikes. You just killed next year's demand."
-    ],
-    "invented": true
-   },
-   "The Comfortable Baseline": {
-    "what": "Starts from the salary band or project fee a reader is about to accept, then shows how the first number whispered in a screening call becomes an invisible ceiling no interview performance can lift, leaving them feeling caught out and forwarding it to anyone negotiating their next role.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [
-     "You disclose your current salary to be transparent. The offer is a 10% bump. Your interview performance was irrelevant.",
-     "The client mentions a $50k budget. You save them $1M. The bonus is $5k.",
-     "You over-deliver for a year only to find the raise was capped by the band you accepted."
-    ],
-    "invented": true
-   },
-   "The Hidden Dependency": {
-    "what": "Starts from an acquirer who thinks they bought the user list, then reveals the privacy policy forbids transfer, making the data legally useless, leaving shock and an immediate forward to anyone doing diligence.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [
-     "You buy the SaaS. The API keys are tied to the founder's personal account. You are locked out.",
-     "You sign a distributor for reach. Their contract lets them hold your product without selling it. You paid for a shelf.",
-     "You ship the goods. The export permit expired yesterday. You just paid to send your product to a government warehouse."
-    ],
-    "invented": true
-   },
-   "The Definition Swap": {
-    "what": "Starts from an earnout shaken on gross revenue, then shows how the buyer quietly switches to net revenue post-close, deducting every discount until the target disappears, producing surprise at the second half and reposts from dealmakers who have seen the trick.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [
-     "Revenue share is based on net revenue. Returns, fees and discounts leave first. Your slice never arrives.",
-     "A gold partner badge is a subscription. Real reach is a list of customers they actually serve.",
-     "The billing is recurring. The value is delivered once. You're just taxing the customer's forgetfulness."
-    ],
-    "invented": true
-   },
-   "The Approval Matrix": {
-    "what": "Starts from a seller who won the demo but lost the enterprise deal, then shows how the winner mapped the buyer's three-layer approval chain and pre-filled the security questionnaire before the pilot was even requested, leaving respect and reposts from procurement-savvy operators.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [
-     "The pilot was requested, but the decision sat with security, legal, and finance. The winner had already answered all three.",
-     "You ask for a meeting. The assistant says they're busy. The winner sends the brief the assistant can forward."
-    ],
-    "invented": true
-   },
-   "The Reference Price": {
-    "what": "Starts from the buyer who thinks 'market rate' is a fact they can verify online, then reveals that the seller's first quote is not an offer but an anchor that makes every later concession feel like a win while the final price stays above what the buyer would have paid had they named the first number; leaves the feeling of being outplayed before the negotiation starts, and gets sent to anyone about",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [
-     "The vendor quotes the premium tier first. Your negotiated discount still leaves you above the price you would have named."
-    ],
-    "invented": true
-   },
-   "The Systemic Deadlock": {
-    "what": "Starts from a negotiator who gets two parties in a three-way deal to agree on price, then reveals the third party's technical requirements force a cost that the first two already refused to pay, leaving the reader feeling caught out by negotiating in silos.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [
-     "The client and agency agree on a fixed fee. The API costs scale with the promised volume.",
-     "The buyer and seller agree on price. The port requires a bond that exceeds the deal's profit."
-    ],
-    "invented": true
+    "liked": []
    }
   },
   "taste": [
@@ -770,6 +583,78 @@
    {
     "text": "You match the giant's feature list. They ignore one regulatory rule. You own the bottleneck.",
     "reason": "12-25 Claude, owner-endorsed (C): Muddled.",
+    "angle": "The Definition Swap"
+   },
+   {
+    "text": "The VP says yes. Procurement kills the contract over a liability clause. You mistook a champion for a decision-maker.",
+    "why": "owner 12-25: too obvious and boring, sometimes irrelevant and basic",
+    "reason": "owner 12-25: too obvious and boring, sometimes irrelevant and basic",
+    "angle": "The Consent Map"
+   },
+   {
+    "text": "The client and agency agree on a fixed fee. The API costs scale with the promised volume.",
+    "why": "owner 12-25: too obvious and boring, sometimes irrelevant and basic",
+    "reason": "owner 12-25: too obvious and boring, sometimes irrelevant and basic",
+    "angle": "The Systemic Deadlock"
+   },
+   {
+    "text": "You copy a template approval matrix. The $10k limit is a rounding error for them, not you.",
+    "why": "owner 12-25: too obvious and boring, sometimes irrelevant and basic",
+    "reason": "owner 12-25: too obvious and boring, sometimes irrelevant and basic",
+    "angle": "the clause that decides"
+   },
+   {
+    "text": "A shipping giant kills an old API. The customs clearance endpoints are gone. The global freight forwarders are stuck.",
+    "why": "owner 12-25: too obvious and boring, sometimes irrelevant and basic",
+    "reason": "owner 12-25: too obvious and boring, sometimes irrelevant and basic",
+    "angle": "The Sunset Signal"
+   },
+   {
+    "text": "You win the pitch. Compliance blocks the launch. The winner provides the audit trail before the question is asked.",
+    "why": "owner 12-25: too obvious and boring, sometimes irrelevant and basic",
+    "reason": "owner 12-25: too obvious and boring, sometimes irrelevant and basic",
+    "angle": "The Approval Matrix"
+   },
+   {
+    "text": "The buyer and seller agree on price. The port requires a bond that exceeds the deal's profit.",
+    "why": "owner 12-25: too obvious and boring, sometimes irrelevant and basic",
+    "reason": "owner 12-25: too obvious and boring, sometimes irrelevant and basic",
+    "angle": "The Systemic Deadlock"
+   },
+   {
+    "text": "The partner promises huge reach. You trace their actual buyers. They've never sold a similar product.",
+    "why": "owner 12-25: too obvious and boring, sometimes irrelevant and basic",
+    "reason": "owner 12-25: too obvious and boring, sometimes irrelevant and basic",
+    "angle": "The Comfortable Baseline"
+   },
+   {
+    "text": "You ship the goods. The export permit expired yesterday. You just paid to send your product to a government warehouse.",
+    "why": "owner 12-25: too obvious and boring, sometimes irrelevant and basic",
+    "reason": "owner 12-25: too obvious and boring, sometimes irrelevant and basic",
+    "angle": "The Hidden Dependency"
+   },
+   {
+    "text": "The billing is recurring. The value is delivered once. You're just taxing the customer's forgetfulness.",
+    "why": "owner 12-25: too obvious and boring, sometimes irrelevant and basic",
+    "reason": "owner 12-25: too obvious and boring, sometimes irrelevant and basic",
+    "angle": "The Definition Swap"
+   },
+   {
+    "text": "The advance hits the bank. You treat it as profit. You just spent the customer's money.",
+    "why": "owner 12-25: too obvious and boring, sometimes irrelevant and basic",
+    "reason": "owner 12-25: too obvious and boring, sometimes irrelevant and basic",
+    "angle": "The Incrementality Trap"
+   },
+   {
+    "text": "The vendor emails new bank details. You update the system. The money goes to a stranger.",
+    "why": "owner 12-25: too obvious and boring, sometimes irrelevant and basic",
+    "reason": "owner 12-25: too obvious and boring, sometimes irrelevant and basic",
+    "angle": "the clause that decides"
+   },
+   {
+    "text": "You match the giant's feature list. They ignore one regulatory rule. You own the bottleneck.",
+    "why": "owner 12-25: too obvious and boring, sometimes irrelevant and basic",
+    "reason": "owner 12-25: too obvious and boring, sometimes irrelevant and basic",
     "angle": "The Definition Swap"
    }
   ],

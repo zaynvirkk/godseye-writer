@@ -21,7 +21,7 @@
     "what": "A short, confident truth about how people really get to speak a language, a different point every time, with a turn at the end.",
     "marks": [
      1,
-     13
+     15
     ],
     "liked": [
      "Six hours a day for three months beats one lesson a week for ten years, and it isn't close.",
@@ -35,23 +35,14 @@
      "Ten minutes of speaking beats an hour of flashcards, and everyone who has done both knows it.",
      "Forgetting a word and describing it instead is what native speakers do all day too.",
      "Spanish only sounds fast until the ear learns where one word ends and the next begins.",
-     "A single, messy sentence a day builds more confidence than a perfect paragraph studied in silence.",
-     "They switch to English not because you're bad. They switch because you stopped moving.",
-     "You spend ten seconds picking the right tense and the conversation has already moved on.",
-     "The grocery checkout is the only oral exam where the cashier grades you by how fast the line moves.",
-     "Grandma tells a long story at full speed and expects a real answer.",
-     "The text is easy to write. The voice note is easy to record. Sending it is impossible.",
-     "The moment they don't ask you to repeat yourself is when you actually start speaking.",
-     "Speaking Spanish is easy until the person you're talking to is actually listening.",
-     "Confidence in Spanish is just the ability to be wrong at full speed.",
-     "You order the steak in Spanish. You get the fish. The conversation was a success."
+     "A single, messy sentence a day builds more confidence than a perfect paragraph studied in silence."
     ]
    },
    "the moment Spanish gets real": {
     "what": "The exact moment Spanish stops being a lesson: a phone call, a follow-up question, a taxi, the teacher's mother, the coffee that arrives.",
     "marks": [
      1,
-     11
+     12
     ],
     "liked": [
      "A 900-day Spanish streak and one phone call to a dentist in Madrid are two very different levels.",
@@ -62,209 +53,31 @@
      "Every Spanish learner understands their teacher perfectly and their teacher's mother not at all.",
      "The moment a Spanish-speaking barber asks a follow-up question is the moment the haircut becomes a surprise.",
      "A taxi in Mexico City is where Spanish gets tested properly: fast, no subtitles, and the driver has opinions.",
-     "The real test of Spanish is not ordering wine. It is explaining a leaking pipe to an impatient landlord.",
-     "Translating 'biopsy' to your mother in Spanish is the only time fluency feels heavy.",
-     "They laugh. You realize the joke was about your accent. You laugh too. That's the level.",
-     "Reading a voice note is easy. Replying with one without pausing for twenty seconds is a different sport entirely.",
-     "Grandma talks for an hour. You understand every other word. It still feels like home.",
-     "The teacher speaks fast. Your seven-year-old translates: 'she says you're doing great.' You cry. The kid shrugs.",
-     "The interview is fine. The small talk in the lobby is where you actually panic.",
-     "Overhearing the neighbor's drama about the fence is the only listening exam that matters.",
-     "The silence between your sentences is louder than your accent."
+     "The real test of Spanish is not ordering wine. It is explaining a leaking pipe to an impatient landlord."
     ]
    },
    "textbook Spanish vs the Spanish people speak": {
     "what": "The gap between the Spanish courses teach and what a learner actually meets: the phrasebook line nobody needs, the place that speaks another language, the country that speaks it fastest, and where Spanish is spoken more than anyone thinks.",
     "marks": [
      0,
-     10
+     13
     ],
     "liked": [
      "Spanish courses teach '¿dónde está la biblioteca?' like the library is the first stop after landing in Madrid.",
      "Chilean Spanish: same language, double the speed, half the consonants, and every sentence ends in 'po'.",
      "Learning Spanish for a holiday in Barcelona, then landing and finding half the signs are in Catalan.",
-     "The US has more Spanish speakers than Spain, so 'when will anyone ever use it' is a bold thing to say in Texas.",
-     "A Spanish phone call is the final boss of language learning because you can't see the other person's hands.",
-     "The textbook audio is a slow stroll; a native speaker is a sprint through a windstorm.",
-     "Latin America doesn't text. It sends two-minute voice notes you can't skim at 2x.",
-     "Textbooks list hair terms. The barber just points. You nod, and it works.",
-     "Native speakers don't use sentences; they use one long, breathless word that somehow contains an entire story.",
-     "Say \"estoy aprendiendo español\" and they hear \"speak English to me.\" The switch is instant.",
-     "A phone call is worse than a face-to-face chat. You can't see their hands.",
-     "The brain is perfectly fluent until a native speaker asks a question while you're still chewing.",
-     "The in-laws switch to Spanish to discuss you while you're sitting right there.",
-     "Asking for the time and receiving a three-minute story about a broken clock is the real Spanish experience.",
-     "The confidence of a new word lasts until the look on their face tells you it means something else."
+     "The US has more Spanish speakers than Spain, so 'when will anyone ever use it' is a bold thing to say in Texas."
     ]
    },
    "speed-talk claim": {
     "what": "A bold comparison between a few minutes of real speaking and a long stretch of studying, said flatly, so learners argue about it. Plainly an opinion: never a score, a study or a measurement.",
     "marks": [
      1,
-     4
+     5
     ],
     "liked": [
-     "Five minutes of role‑play with a native equals three months of textbook study.",
-     "Reading Spanish is easy. Standing in a barber's chair while he talks is a panic attack.",
-     "A ten-minute first date in Spanish is a higher-stakes exam than any university test.",
-     "The moment you successfully lie in Spanish is the moment you actually speak it.",
-     "Telling a native speaker they are wrong is the ultimate fluency peak.",
-     "A three-minute fight with a partner equals a semester of grammar."
+     "Five minutes of role‑play with a native equals three months of textbook study."
     ]
-   },
-   "The Landing Day Gap": {
-    "what": "A flat comparison between the spreadsheet of phrases prepared for moving abroad and the three words actually needed in the first hour on the ground, starting from the relocation trigger, turning on the uselessness of 'perfect' prep, leaving dread mixed with dark humor, shared by anyone booking a one-way ticket.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [
-     "The spreadsheet for moving abroad is beautiful. The first hour on the ground is a series of panicked nods.",
-     "You feel fluent for the whole eleven hour flight. You forget everything the moment the doors open.",
-     "They speak full speed until they see you struggle. Then they speak to a child."
-    ],
-    "invented": true
-   },
-   "The Voice Note Loop": {
-    "what": "Describes the visceral 12-minute cycle of typing, deleting, recording, panicking, and re-recording a 15-second voice note to a landlord or boss, capturing the dread that makes anyone who has held the phone to their chest stop and nod.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [
-     "You analyze the Spanish for an hour after the call. You don't analyze it during it.",
-     "The voice note says only sí. The mental preparation takes the entire morning."
-    ],
-    "invented": true
-   },
-   "The One-Way Door": {
-    "what": "Paints the high-stakes moment with no retry — the ER intake, the police checkpoint, the school call about a sick child — where the spreadsheet burns and the only tool is the messy Spanish living in the body, leaving dread mixed with dark respect for the survivor.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [
-     "The school calls about a sick child. The principal speaks fast. The textbook is a thousand miles away.",
-     "The teacher speaks slowly for the schedule. Then she speeds up for the fee."
-    ],
-    "invented": true
-   },
-   "The Invisible Homework": {
-    "what": "Lists the unglamorous, unshareable reps that actually build the reflex — talking to the dog, narrating the commute, replaying a voice note until the throat knows the shape — validating the reader's 'weird' habits and making them feel seen, not sold to.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [
-     "Talking to a dog in Spanish is the only time a confused look doesn't feel like a failure.",
-     "The cat ignores 'ven aquí' perfectly in both languages. Consistency is fluency.",
-     "The ghost conversation you have while walking is the only place your Spanish is flawless.",
-     "The phone rings in Spanish and the mouth forgets every word the face already knows."
-    ],
-    "invented": true
-   },
-   "The 'No Sabo' Kid Reversal": {
-    "what": "Begins with the reader's shame of being the adult who speaks worse than a toddler, then pivots to the toddler's actual superpower: zero fear of looking stupid, landing the truth that the child isn't better at Spanish—they're just willing to be wrong louder, which the reader sends to their perfectionist partner.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [
-     "You hand the phone to your toddler. \"Habla con abuela.\" The toddler chats for twenty minutes. You studied for three years."
-    ],
-    "invented": true
-   },
-   "The 'Slow Down' Lie": {
-    "what": "Sets up the learner's gratitude when a native says 'I'll speak slower,' then reveals the brutal truth: they speak slower for three sentences then accelerate back to warp speed, leaving the reader feeling caught out by a universal betrayal they repost to warn the next newcomer.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [
-     "A native speaker slows down for two sentences, then assumes you've suddenly become fluent.",
-     "They slow down for the easy parts, then accelerate for the details that actually matter."
-    ],
-    "invented": true
-   },
-   "The Follow-Up Wall": {
-    "what": "Starts from a learner who understood the first sentence of a phone call and felt confident, surprises by revealing the second question—the one they didn't rehearse—makes the world go silent, leaves a feeling of being exposed mid-conversation, and gets shared because every reader has been stopped cold by a follow-up they didn't see coming.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [
-     "You answer the phone in Spanish perfectly. The second sentence erases it all.",
-     "The Spanish \"fine, thanks\" is a success. \"How was your weekend?\" is a story you can't tell."
-    ],
-    "invented": true
-   },
-   "The Joke Delay": {
-    "what": "Starts from a learner following a Spanish conversation perfectly until the punchline lands, surprises by showing the three seconds it takes to translate the joke mean the room has already moved on, leaves a wince of being left behind socially, and gets commented on by readers who describe their own version of the missed laugh.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [
-     "The Spanish punchline lands and the room erupts. You finish translating it just as the conversation moves on."
-    ],
-    "invented": true
-   },
-   "The Broken Sentence": {
-    "what": "Starts from the speaker who stumbles through a messy first sentence and gets understood anyway, surprises by showing that exact awkward moment is when real Spanish begins, leaves relief, and gets shared by anyone tired of waiting to be perfect.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [
-     "Understanding every word is easy until they ask a question and the world goes quiet.",
-     "You call a fork a \"pointy knife\" and the meal continues without a pause."
-    ],
-    "invented": true
-   },
-   "The Library Line": {
-    "what": "Starts from textbook Spanish teaching '¿dónde está la biblioteca?' like the library is the first stop after landing, surprises by revealing the actual first phrase learners need instead, leaving wince-inducing recognition that gets shared by anyone who has felt coursework was useless.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [
-     "No one lands in Madrid and asks where the library is. Everyone needs the bathroom within the hour."
-    ],
-    "invented": true
-   },
-   "Talking to the Dog": {
-    "what": "Starts from the unglamorous habit of narrating the commute or speaking to the dog in Spanish, surprises by revealing these weird reps are the only time a confused look does not feel like failure, leaves validation for invisible homework, and gets shared by anyone practicing alone.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [
-     "The dog is the only native speaker who doesn't switch to English when you pause for ten seconds.",
-     "Narrating your teeth brushing in Spanish is the only time the foam justifies the stutter."
-    ],
-    "invented": true
-   },
-   "The Survival Brain": {
-    "what": "Starts from the frustration of forgetting a basic word studied for years, surprises by revealing the brain instead provides a random piece of slang heard once in a bar, proving that 'lived' Spanish beats 'studied' Spanish.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [
-     "The internal grammar for \"where is the bathroom\" fails, but a bar phrase for \"no way\" is instant."
-    ],
-    "invented": true
-   },
-   "The Literary Ghost": {
-    "what": "Starts from the confidence of someone who can read a Spanish novel or newspaper, surprises by contrasting it with the total paralysis of trying to order a sandwich, highlighting the gap between 'eye Spanish' and 'mouth Spanish'.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [
-     "You can read a Spanish novel. You can't handle a three-second interaction with a cashier."
-    ],
-    "invented": true
    }
   },
   "taste": [
@@ -1373,6 +1186,78 @@
     "text": "'I speak a little Spanish' is a safe bet. 'How long have you studied?' is a trap.",
     "reason": "12-25 Claude, owner-endorsed (B): The follow-up wall again, in other words.",
     "angle": "The Follow-Up Wall"
+   },
+   {
+    "text": "One minute of speaking while the room is silent equals a month of apps.",
+    "why": "owner 12-25: bad, even the ones Claude graded post it",
+    "reason": "owner 12-25: bad, even the ones Claude graded post it",
+    "angle": "speed-talk claim"
+   },
+   {
+    "text": "The internal grammar for \"where is the bathroom\" fails, but a bar phrase for \"no way\" is instant.",
+    "why": "owner 12-25: bad, even the ones Claude graded post it",
+    "reason": "owner 12-25: bad, even the ones Claude graded post it",
+    "angle": "The Survival Brain"
+   },
+   {
+    "text": "Narrating your teeth brushing in Spanish is the only time the foam justifies the stutter.",
+    "why": "owner 12-25: bad, even the ones Claude graded post it",
+    "reason": "owner 12-25: bad, even the ones Claude graded post it",
+    "angle": "Talking to the Dog"
+   },
+   {
+    "text": "You can read a Spanish novel. You can't handle a three-second interaction with a cashier.",
+    "why": "owner 12-25: bad, even the ones Claude graded post it",
+    "reason": "owner 12-25: bad, even the ones Claude graded post it",
+    "angle": "The Literary Ghost"
+   },
+   {
+    "text": "The courage to start a conversation in Spanish lasts exactly until the other person answers.",
+    "why": "owner 12-25: bad, even the ones Claude graded post it",
+    "reason": "owner 12-25: bad, even the ones Claude graded post it",
+    "angle": "textbook Spanish vs the Spanish people speak"
+   },
+   {
+    "text": "In the clinic, you forget the anatomy. \"Pain! Here!\" and a finger point is the only translation needed.",
+    "why": "owner 12-25: bad, even the ones Claude graded post it",
+    "reason": "owner 12-25: bad, even the ones Claude graded post it",
+    "angle": "The Caveman Win"
+   },
+   {
+    "text": "Speaking Spanish is a workout for muscles English never asked to use.",
+    "why": "owner 12-25: bad, even the ones Claude graded post it",
+    "reason": "owner 12-25: bad, even the ones Claude graded post it",
+    "angle": "how speaking is really learned"
+   },
+   {
+    "text": "The street food vendor's question is fast, loud, and requires an immediate answer.",
+    "why": "owner 12-25: bad, even the ones Claude graded post it",
+    "reason": "owner 12-25: bad, even the ones Claude graded post it",
+    "angle": "the moment Spanish gets real"
+   },
+   {
+    "text": "'I speak a little Spanish' is a safe bet. 'How long have you studied?' is a trap.",
+    "why": "owner 12-25: bad, even the ones Claude graded post it",
+    "reason": "owner 12-25: bad, even the ones Claude graded post it",
+    "angle": "The Follow-Up Wall"
+   },
+   {
+    "text": "Asking for the time and receiving a three-minute story about a broken clock is the real Spanish experience.",
+    "why": "owner 12-25: bad, even the ones Claude graded post it",
+    "reason": "owner 12-25: bad, even the ones Claude graded post it",
+    "angle": "textbook Spanish vs the Spanish people speak"
+   },
+   {
+    "text": "You order the steak in Spanish. You get the fish. The conversation was a success.",
+    "why": "owner 12-25: bad, even the ones Claude graded post it",
+    "reason": "owner 12-25: bad, even the ones Claude graded post it",
+    "angle": "how speaking is really learned"
+   },
+   {
+    "text": "The confidence of a new word lasts until the look on their face tells you it means something else.",
+    "why": "owner 12-25: bad, even the ones Claude graded post it",
+    "reason": "owner 12-25: bad, even the ones Claude graded post it",
+    "angle": "textbook Spanish vs the Spanish people speak"
    }
   ],
   "overused": [
