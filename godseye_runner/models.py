@@ -30,8 +30,10 @@ CHAT = {"groq": "https://api.groq.com/openai/v1/chat/completions",
 # Calls in flight at once per provider, across every job in the process. A call waits for a slot instead of going out
 # into a crowd (12-19: 240 pitches went out at once, about 1,600 attempts for 20-60 answers a trial, nearly all of them
 # 429s, silences and our own full slots). Groq's free tier is about 8,000 tokens a minute per account and a pitch about
-# 5,000; Requesty's free models take two at once; NVIDIA's trial keys 40 a minute each.
-AT_ONCE = {"nim": 6, "gemini": 8, "groq": 2, "requesty": 2, "cloudflare": 4}
+# 5,000; NVIDIA's trial keys 40 a minute each. Requesty takes one call at a time per account (12-25: two at once on
+# each of the pool's four keys answered four, eight on one key answered one, the rest "reached its limit of concurrent
+# requests"), and the pool holds four.
+AT_ONCE = {"nim": 6, "gemini": 8, "groq": 2, "requesty": 4, "cloudflare": 4}
 _gates = {p: threading.Semaphore(n) for p, n in AT_ONCE.items()}
 BUSY_ROUNDS = 4
 BUSY_WAIT_S = 20.0

@@ -53,6 +53,9 @@ TRIAL_IDEAS = "trial.ideas"
 WRITERS = ["nim:nvidia/nemotron-3.5-super-vl-120b-a12b:instant", "requesty:google/gemma-4-31b-it", "groq:qwen/qwen3.8-27b"]  # the punch-up goes to the first that answers
 # The editor's readings go to the strongest reader first (12-23: with Nemotron reading, muddled lines, unexplained
 # jargon and two posts about Shannon's unicycle passed; given the account's bar, Gemma caught most of Claude's C's).
+# 12-25: shown two posts, one Claude graded A and one B or C, Gemma picked the A in 31 of 43, Nemotron Super in 32 of 50
+# (33 thinking, at 142 s a call), GPT-OSS 120B on Groq in 22 of 50; Kimi K3.1 Pro, MiniMax M3.1, GLM 5.3 and Qwen 4 on
+# NVIDIA never answered.
 EDITORS = ["requesty:google/gemma-4-31b-it", *(w for w in WRITERS if w != "requesty:google/gemma-4-31b-it")]
 # 12-22: NVIDIA's Nemotron embedder (71% of the owner's pairs ordered right) was down two days and failed every trial;
 # of the hosted ones bge-small on Workers AI orders 67% (Gemini's 68% would share the writers' Google quota, the other
@@ -840,6 +843,9 @@ def edit(ask, writers: list[str], cards: list[dict], log=print, look=evidence, b
                     why.append((f"edit, flat: {x.get('why') or 'a stranger would scroll on'}", xw))
                     break
         c["read"] = "cut" if why else "kept"
+        # what each reader said, on a kept post too (12-25: two untrue posts were shown and nothing told which check passed them)
+        c["said"] = {"facts": f[i]["check"], **({"look_up": f[i]["look_up"], "proof": proof[i]["check"]} if i in proof else {}),
+                     "readers": [r[i]["check"], r2[i]["check"]]}
         if why:
             c["was"] = {"verdict": c["verdict"], **({"score": c.pop("score")} if "score" in c else {})}
             c.update({"verdict": "cut", "checks": [*c.get("checks", []), *(w for w, _ in why)], "editor": why[0][1]})
@@ -862,7 +868,7 @@ def edit(ask, writers: list[str], cards: list[dict], log=print, look=evidence, b
     for n, (_, i) in enumerate(wrong, 1):
         c = cards[i - 1]
         if got.get(n) and got[n] != text(c):
-            out.append({**{k: v for k, v in c.items() if k not in ("read", "was", "checks", "editor", "list")}, **c["was"], "id": f"{c['id']}_fixed",
+            out.append({**{k: v for k, v in c.items() if k not in ("read", "was", "checks", "editor", "list", "said")}, **c["was"], "id": f"{c['id']}_fixed",
                         "observation": got[n], "from": text(c), "fixed": True, "checks": []})
     return out
 
