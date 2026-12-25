@@ -10,7 +10,7 @@ for the job; a key is spent only when every model the job tried on it is. A job 
 holds is busy, spent or refused it takes more of the pool's (`more`) and goes on with them at once. Once the pool has none
 to give it is not asked again for MORE_EVERY_S. When every key fails the call raises and the council treats that model as absent. A model that ends a call
 busy rests for every caller in the process, not just the one that heard it, for longer each time it is still busy; when
-the rest ends one caller tries it while the others wait on that answer."""
+the rest ends one caller tries it while the others wait on that answer. Google's 5xx is only that call's bad luck, and rests nothing."""
 from __future__ import annotations
 
 import json
@@ -74,6 +74,11 @@ class Busy(RuntimeError):
 
 class Full(Busy):
     """Every slot this process allows the provider is in use: our own crowd, so the model itself does not rest."""
+
+
+class Unlucky(Busy):
+    """Google turned this one call away (its 5xx); the next may well be answered, so the model itself does not rest.
+    12-25: Gemma answered 25 of 66 calls while each refusal rested it for everyone, up to five minutes at a time."""
 
 
 def _turn(model: str, wait: bool) -> None:
@@ -157,7 +162,7 @@ def _gemini_post(key: str, model: str, url: str, body: dict, timeout: float) -> 
             delay = re.search(r'"retryDelay":\s*"([\d.]+)s"', body)
             raise Busy(f"gemini {model}: busy", float(delay.group(1)) if delay else 0.0) from e
         if e.code in (500, 503, 504):
-            raise Busy(f"gemini {model}: {e.code}", wide=True) from e
+            raise Unlucky(f"gemini {model}: {e.code}", wide=True) from e
         if e.code in (401, 403):
             raise Denied(f"gemini {model}: {e.code}") from e
         raise
@@ -312,9 +317,9 @@ class Models:
                 break
             time.sleep(max(wait, BUSY_WAIT_S * 2 ** round_))
             round_ += 1
-        if isinstance(last, Busy):
+        if isinstance(last, Busy) and not isinstance(last, Unlucky):
             _rested(model, last)
-        raise (Busy if isinstance(last, Busy) else RuntimeError)(f"{model}: {type(last).__name__}: {str(last)[:240]}" if last else f"{model}: quota")
+        raise (type(last) if isinstance(last, Busy) else RuntimeError)(f"{model}: {type(last).__name__}: {str(last)[:240]}" if last else f"{model}: quota")
 
     @property
     def spent(self) -> set[str]:

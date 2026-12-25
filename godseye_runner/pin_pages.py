@@ -60,8 +60,8 @@ def cards(project: str, pin: dict, look: int) -> str:
 main div{{background:var(--tint);border:3px solid var(--c);border-radius:22px;padding:14px 14px 8px 18px;position:relative}}main div:nth-child(even){{border-color:var(--d)}}
 u{{position:absolute;right:12px;top:10px;width:56px;height:56px;border-radius:50%;background:var(--c);color:#fff;text-decoration:none;display:grid;place-items:center;font:800 28px Archivo}}u.s{{font:500 33px/1 "Noto Sans Symbols"}}div:nth-child(even) u{{background:var(--d)}}
 h2{{font:800 35px/1.1 Fraunces;letter-spacing:-.03em;color:var(--c);margin:8px 56px 14px 0;white-space:nowrap}}div:nth-child(even) h2{{color:var(--d)}}
-main p{{font-size:calc({31 if len(labels) > 1 else 37}px*var(--k));line-height:1.12;font-weight:600;letter-spacing:-.02em;margin-bottom:9px;text-wrap:balance}}p b{{display:block;font-size:19px;font-weight:800;letter-spacing:0;opacity:.6}}""",
-                 _head(pin) + f"<main>{out}</main>")
+main p{{font-size:calc({31 if len(labels) > 1 else 37}px*var(--k));line-height:1.12;font-weight:600;letter-spacing:-.02em;margin-bottom:9px;text-wrap:balance}}p b{{display:block;font-size:calc(19px*var(--k));font-weight:800;letter-spacing:0;opacity:.6}}""",
+                 _head(pin) + f"<main data-grow>{out}</main>")
 
 
 def rows(project: str, pin: dict, look: int) -> str:
@@ -119,10 +119,10 @@ figcaption{background:var(--ink);color:#fff;text-align:center;padding:9px 10px 1
 
 
 def answers(project: str, pin: dict, look: int) -> str:
-    out = "".join(f"<div data-fit><p>{E(r['q'])}</p><b>{E(r['a'])}</b></div>" for r in pin["rows"])
+    out = "".join(f"<div data-fit><p data-fit>{E(r['q'])}</p><b>{E(r['a'])}</b></div>" for r in pin["rows"])
     return _page(project, look, f"""main{{grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat({-(-len(pin['rows']) // 3)},minmax(0,1fr));gap:14px}}
-main div{{border:4px solid var(--ink);border-radius:20px;background:var(--tint);display:grid;grid-template-rows:minmax(0,1fr) auto}}main p{{align-self:center;padding:8px 14px;text-align:center;font-size:calc(31px*var(--k));line-height:1.14;font-weight:750;letter-spacing:-.025em;text-wrap:balance}}
-main b{{background:var(--c);color:#fff;text-align:center;padding:12px 8px;font-size:calc(28px*var(--k));line-height:1.1;font-weight:800;letter-spacing:-.02em}}""", _head(pin) + f"<main>{out}</main>")
+main div{{border:4px solid var(--ink);border-radius:20px;background:var(--tint);display:grid;grid-template-rows:minmax(0,1fr) auto}}main p{{min-height:0;display:grid;align-content:center;padding:8px 14px;text-align:center;font-size:calc(31px*var(--k));line-height:1.14;font-weight:750;letter-spacing:-.025em;text-wrap:balance}}
+main b{{background:var(--c);color:#fff;text-align:center;padding:12px 8px;font-size:calc(28px*var(--k));line-height:1.1;font-weight:800;letter-spacing:-.02em}}""", _head(pin) + f"<main data-grow>{out}</main>")
 
 
 def tile(cell: tuple[int, int, int]) -> str:
@@ -160,7 +160,9 @@ TEMPLATES = {f.__name__: f for f in (cards, rows, icons, plan, moves, answers, m
 _FIT = """async least => { await document.fonts.ready; await Promise.all([...document.images].map(i => i.decode().catch(() => { throw new Error('no picture ' + i.src) })));
  const root = document.documentElement, over = s => [...document.querySelectorAll(s)].filter(e => e.scrollWidth > e.clientWidth + 1 || e.scrollHeight > e.clientHeight + 1), wide = () => [...document.querySelectorAll('[data-word]')].filter(e => e.scrollWidth > e.clientWidth + 1);
  let h = 1, k = 1; while (over('[data-fit=head]').length && h > .5) root.style.setProperty('--h', (h -= .04).toFixed(2));
- while ((over('[data-fit]:not([data-fit=head])').length || wide().length) && k - .03 >= least) root.style.setProperty('--k', (k -= .03).toFixed(2));
+ const spills = () => over('[data-fit]:not([data-fit=head])').length || wide().length;
+ if (document.querySelector('[data-grow]')) while (!spills() && k < 1.4) root.style.setProperty('--k', (k += .03).toFixed(2));
+ while (spills() && k - .03 >= least) root.style.setProperty('--k', (k -= .03).toFixed(2));
  return { style: root.getAttribute('style'), over: [...over('[data-fit]'), ...wide()].map(e => e.innerText.replace(/\\s+/g, ' ').slice(0, 90)) } }"""
 
 

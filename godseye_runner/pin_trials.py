@@ -21,11 +21,14 @@ import urllib.request
 
 from . import pin_pages as P
 from .client import BadJob
-from .ideas import EDITORS, WRITERS, bullets, close, drafts_in, first
+from .ideas import WRITERS, bullets, close, drafts_in, first
 from .pin_rules import RULES, problem
 from .threads import with_keys
 
 TRIAL_PINS = "trial.pins"
+# The reader thinks before it answers. On the first trial (12-25) an instant reading passed "EBITDA: profit before tax and
+# interest"; read again three times each way, only the thinking one also caught "current assets minus liabilities" every time.
+READERS = ["nim:nvidia/nemotron-3.5-super-vl-120b-a12b", "groq:qwen/qwen3.8-27b", *WRITERS]
 SHOWN = 6  # pins a trial shows for each project
 IDEAS = 14  # ideas asked for, so a kind whose first idea fails has another
 TRIES = 4  # times one pin is written before its idea is given up
@@ -300,6 +303,8 @@ def check(kit: dict, idea: dict, got: dict) -> list[str]:
 def lines(kit: dict, idea: dict, got: dict) -> list[str]:
     """A written pin as numbered lines a reader can judge; none for a pin code already proved."""
     t = kit["formats"][idea["kind"]]["template"]
+    if t == "answers":
+        return [f"{r['q']} Answer: {r['a']}" for r in got["rows"]]
     if t == "cards":
         return [f"{r['key']}: " + "; ".join(f"{l}: {v}" for l, v in zip(got["labels"], r["values"])) for r in got["rows"]]
     if t == "rows":
@@ -322,7 +327,7 @@ What always holds:
 The entries:
 {chr(10).join(f'{i + 1}. {x}' for i, x in enumerate(said))}
 
-Read each as an expert in the subject and as the person who searched for "{idea['search']}". An entry fails when it is false or a wrong translation or pronunciation, when it does not deliver what the title promises, when it breaks something that always holds, when it says nothing a stranger could use, or when it says the same as an earlier entry. A picture must show the thing named. Do not fail an entry over taste or wording you would only prefer.
+Read each as an expert in the subject and as the person who searched for "{idea['search']}". An entry fails when it is false or a wrong translation or pronunciation, when it does not deliver what the title promises, when it breaks something that always holds, when it says nothing a stranger could use, or when it says the same as an earlier entry. A definition that leaves out what sets the term apart from its nearest neighbour is false: recall the exact definition of each first, then compare. A picture must show the thing named. Do not fail an entry over taste or wording you would only prefer.
 
 Return only a JSON array, one object for every entry: {{"n": 1, "verdict": "ok" or "fails", "why": "empty, or what is wrong and the right version, in one short sentence"}}"""
 
@@ -348,17 +353,15 @@ plain = lambda s: {w.rstrip("s") for w in re.findall(r"[a-z0-9]+", str(s).lower(
 
 def read(ask, kit: dict, idea: dict, got: dict, log=print) -> list[str]:
     """What a second reader finds wrong. Spare entries let a failed one simply go."""
-    f = kit["formats"][idea["kind"]]
+    f, fails, said = kit["formats"][idea["kind"]], {}, lines(kit, idea, got)
+    if not said:
+        return []
     if f["template"] == "answers":
         rows = got["rows"]
-        _, seen = first(ask, EDITORS, solve_prompt(rows), lambda t: reading(t, len(rows)), log, "solver")
+        _, seen = first(ask, READERS, solve_prompt(rows), lambda t: reading(t, len(rows)), log, "solver")
         fails = {i: f"\"{r['q']}\": someone solving it blind said {seen[i + 1]['verdict']}, not {r['a']}" for i, r in enumerate(rows) if not plain(r["a"]) & plain(seen[i + 1]["verdict"])}
-    else:
-        said = lines(kit, idea, got)
-        if not said:
-            return []
-        _, seen = first(ask, EDITORS, read_prompt(kit, idea, said), lambda t: reading(t, len(said)), log, "reader")
-        fails = {i: f"{x}: {seen[i + 1].get('why') or 'fails'}" for i, x in enumerate(said) if str(seen[i + 1]["verdict"]).lower() != "ok"}
+    _, seen = first(ask, READERS, read_prompt(kit, idea, said), lambda t: reading(t, len(said)), log, "reader")
+    fails |= {i: f"{x}: {seen[i + 1].get('why') or 'fails'}" for i, x in enumerate(said) if str(seen[i + 1]["verdict"]).lower() != "ok"}
     if "count" in f:
         got["rows"] = [r for i, r in enumerate(got["rows"]) if i not in fails]
         if len(got["rows"]) >= f["count"]:
@@ -475,4 +478,4 @@ def make_pins(client, job: dict, log=print) -> dict:
             raise RuntimeError(f"no pin passed: {given_up[-1]['why'] if given_up else 'no ideas'}")
         return {"pins": pins, "given_up": given_up}
 
-    return with_keys(client, job, [*WRITERS, *EDITORS], body, log)
+    return with_keys(client, job, list(dict.fromkeys([*WRITERS, *READERS])), body, log)
