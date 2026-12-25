@@ -49,6 +49,17 @@
      3
     ],
     "liked": []
+   },
+   "when brilliant people actually lived": {
+    "what": "A true perspective fact about a brilliant person's timeline (who was alive at the same time, what existed already, how young or old they were), so the reader rearranges when they thought it happened.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [],
+    "invented": true,
+    "from": "research 12-25: from the top posts in the niche",
+    "words": 35
    }
   },
   "taste": [
@@ -869,5 +880,17 @@
    "the test memory"
   ]
  },
- "lists": false
+ "lists": false,
+ "proven": [
+  {
+   "shape": "A perspective fact: two true timelines that overlap in a way nobody expects.",
+   "post": "for a brief window a samurai could have sent a fax to Abraham Lincoln",
+   "likes": "Weird History, viral again in 2025"
+  },
+  {
+   "shape": "A true story with a person and a move, told in two lines.",
+   "post": "the outthinking stories and perspective facts behind history's most shared posts",
+   "likes": "the most shared kind of history post"
+  }
+ ]
 }

@@ -1,8 +1,8 @@
-"""python3 -m godseye_runner.writer  — GodsEye's writer: live Threads batches (make.threads), Threads trials
-(trial.ideas) and Pinterest trials (trial.pins). Model calls only, so it runs off the laptop: on GitHub Actions in its own public repository, which
-scripts/publish-writer.sh fills from this one (the writer's modules, the Threads and Pinterest kits, its workflow). The control plane
-starts a run when such work waits and nobody writes it (control/src/textrunner.ts). WORKERS loops each lease one job
-at a time and keep it alive until done, and stop once none has had a job for IDLE_EXIT_S.
+"""python3 -m godseye_runner.writer  — GodsEye's writer: live Threads batches (make.threads), Threads trials (trial.ideas)
+and Pinterest trials (trial.pins). It needs no laptop: it runs on GitHub Actions in its own public repository, which
+scripts/publish-writer.sh fills from this one (the writer's modules, the Threads and Pinterest kits, its workflow). The
+control plane starts a run when such work waits and nobody writes it (control/src/textrunner.ts). WORKERS loops each
+lease one job at a time and keep it alive until done, and stop once none has had a job for IDLE_EXIT_S.
 
 Env: GODSEYE_URL, RUNNER_SECRET, SENTRY_DSN (GodsEye's project), RUNNER_ID (default: hostname).
 """
@@ -58,7 +58,7 @@ def main() -> None:
         t.start()
     for t in loops:
         t.join()
-    print("writer: no Threads work left")
+    print("writer: no work left")
 
 
 if __name__ == "__main__":

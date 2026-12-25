@@ -61,6 +61,39 @@
      "hunting for the matching dumbbell only to find it in the squat rack",
      "The sudden realization that the stranger spotting you has no idea what they're doing."
     ]
+   },
+   "the gym and the rest of life": {
+    "what": "The gym tied to what sits outside it (a breakup, a partner, a parent, a job, getting old, a kid watching), the real reason behind the lifting landing in the last words.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [],
+    "invented": true,
+    "from": "research 12-25: from the top posts in the niche",
+    "words": 35
+   },
+   "the answer that turns it": {
+    "what": "Someone asks a lifter a question (why they train, what motivates them, when they will stop) and the answer, reported without \"I\", turns it.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [],
+    "invented": true,
+    "from": "research 12-25: from the top posts in the niche",
+    "words": 30
+   },
+   "a take lifters argue about": {
+    "what": "A plain take that splits lifters into two sides (when to train, why people start, what counts), said flatly so they reply to argue, never shaming anyone.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [],
+    "invented": true,
+    "from": "research 12-25: from the top posts in the niche",
+    "words": 30
    }
   },
   "taste": [
@@ -965,5 +998,27 @@
    "the sore stairs"
   ]
  },
- "lists": true
+ "lists": true,
+ "proven": [
+  {
+   "shape": "A short exchange where the answer turns it, tying the gym to life outside it.",
+   "post": "asked what motivates him in the gym, a lifter said his wife's texts",
+   "likes": "166K likes on Threads"
+  },
+  {
+   "shape": "A take lifters split over, said flatly.",
+   "post": "men start lifting after a breakup as if their muscles were the problem",
+   "likes": "11.6K likes and 2K replies on Threads"
+  },
+  {
+   "shape": "The gym tied to ageing and the long game, the real reason last.",
+   "post": "a 53-year-old lifts not to look 25 but to carry his own luggage at 85",
+   "likes": "14.4K likes on Threads"
+  },
+  {
+   "shape": "A blunt reason to train that has nothing to do with looks.",
+   "post": "the goal is to be hard to kill",
+   "likes": "12.5K likes on Threads"
+  }
+ ]
 }

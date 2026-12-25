@@ -67,6 +67,39 @@
     "liked": [
      "The pupils dilate the same way for the person you love and the thing that is about to kill you."
     ]
+   },
+   "ordinary life, one beat of horror": {
+    "what": "A real, everyday moment from these readers' lives (a toddler at night, a new flat, a roommate, a night shift, a pet staring at a corner), told plainly about someone, that turns into pure horror for one beat and lands on its ordinary end.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [],
+    "invented": true,
+    "from": "research 12-25: from the top posts in the niche",
+    "words": 40
+   },
+   "two-sentence horror": {
+    "what": "Two plain sentences: the first an ordinary setup anyone has lived, the second a twist that turns it into dread by implication, never gore.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [],
+    "invented": true,
+    "from": "research 12-25: from the top posts in the niche",
+    "words": 35
+   },
+   "the dark childhood everyone had": {
+    "what": "A dark or eerie thing nearly every childhood had (the house the kids dared each other to touch, the game played in the mirror, the rule an adult never explained), said straight so the reader replies with their own.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [],
+    "invented": true,
+    "from": "research 12-25: from the top posts in the niche",
+    "words": 35
    }
   },
   "taste": [
@@ -1340,5 +1373,27 @@
    "the happy ending audit"
   ]
  },
- "lists": false
+ "lists": false,
+ "proven": [
+  {
+   "shape": "A real everyday moment, told plainly about someone, that is pure horror for one beat; the ordinary end lands it.",
+   "post": "a parent moved their toddler into a big kid bed and woke at 3am to him standing beside the bed, whispering that he wanted cantaloupe",
+   "likes": "52K likes on Threads"
+  },
+  {
+   "shape": "A flip on how people treat something, once the dread is real.",
+   "post": "people mock the Catholic Church until the house is haunted, and then it is the only number they call",
+   "likes": "25K likes on Threads"
+  },
+  {
+   "shape": "A childhood memory nearly everyone shares, with the dark thing in it said straight.",
+   "post": "every street had a witch house the kids dared each other to egg",
+   "likes": "7.6K likes on Threads"
+  },
+  {
+   "shape": "Two-sentence horror: the first line an ordinary setup, the second the twist that turns it.",
+   "post": "the genre of r/TwoSentenceHorror, whose 2013 origin thread drew over 14,000 replies",
+   "likes": "one of Reddit's largest writing communities"
+  }
+ ]
 }

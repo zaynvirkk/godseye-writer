@@ -97,7 +97,7 @@ EDIT_BY = 160 * 60  # seconds into a job after which the editor starts no new re
 # five trials ran past the writer's 150 minutes and every post was lost)
 BAR = 12  # the owner's newest rejected lines, with their reasons, the stranger is shown as the account's bar
 POSTED = 30  # and the lines it already posted, so a post saying one again is cut (12-23: "the recording shows a limp", then "a spasm")
-MAX_WORDS = 28  # the posts that travel are one line or a short list
+MAX_WORDS = 45  # the posts that travel are one line, a short list or a moment told in two lines (12-25: the top posts in each niche run to 40 words)
 SAME = 0.835  # a draft this close to a line the owner kept is that line reworded (12-22: on bge-small this marks as many of the owner's 554 lines as Nemotron's 0.83 did, where copies sat at 0.83-0.88)
 TURNS_WAITED = 60  # rounds a piece of work waits while its writers are only busy, at most WAIT_MAX_S apart: about an hour
 WAIT_MAX_S = 60.0
@@ -107,7 +107,7 @@ NAME = r"[A-Z][a-z\u00df-\u024f'’-]+"
 NAMED = re.compile(rf"\b{NAME}(?:\s+(?:{NAME}|[A-Z]\.))*")  # a name in a post: Paul Erdős, Edward O. Thorp
 QUOTED = re.compile(r"'[^']*'|\"[^\"]*\"|“[^”]*”|‘[^’]*’")  # quoted speech: words said, not the post's voice
 LETTERS = re.compile(r"\b(?:[A-Z],\s*){2,}[A-Z]\b")  # a puzzle's letter run (R, O, Y, G, B, I) is not the word I
-FIRST_PERSON = re.compile(r"\b(i|i'm|im|i've|i'd|i'll|me|my|mine|myself)\b", re.I)
+FIRST_PERSON = re.compile(r"\b(i|i'm|im|i've|i'd|i'll|me|my|mine|myself|we|we're|we've|we'd|we'll|our|ours|ourselves)\b", re.I)
 ASKS = re.compile(r"\brecommend me\b|\bis it just me\b|\bbe honest\b|\banyone else\b|\bwho else\b|\bam i the only\b|\btell me\b|\bthoughts\b", re.I)
 WORN = ["nobody talks about", "unpopular opinion", "hits different", "core memory", "rent free", "it's giving", "we need to talk about", "normalize",
         # 12-22, the humanizer and anti-ai-slop-writing skills' stock run-ups, deep-sounding sayings and AI words, none in a
@@ -128,7 +128,7 @@ PROMISES = re.compile(r":\s*$|\bin (?:this|that|the following) order\b|\bas foll
 TICS = {"not X, it's Y": re.compile(r"\b(?:isn't|is not|aren't|are not|wasn't|weren't|doesn't|don't|didn't)\b[^.;:!?\n]{0,60}[.;,]\s*(?:it's|it is|they're|they are|that's|it was|they|it|but)\b", re.I),
         "a polite way of": re.compile(r"\bpolite way\b", re.I)}
 # Words a concept's name may share with another's without being the same concept.
-COMMON = set("people everyone moment real horror spanish gym list fact joke line thing post".split())
+COMMON = set("people everyone moment real horror spanish language gym list fact joke line thing post".split())
 
 GOAL = "a stranger scrolling past stops, feels seen or surprised, and replies, reposts or follows. A line only the account's followers would get fails."
 
@@ -155,9 +155,10 @@ def craft(kit: dict) -> str:
     shape = (f"One line of at most {MAX_WORDS} words, or an opening line and a list (each entry at most {ENTRY_WORDS} words), all inside {T.MAX} characters."
              if kit["lists"] else f"One line of at most {MAX_WORDS} words, inside {T.MAX} characters. Never a list.")
     return f"""- {shape}
-- A plain statement, never a question or a request ("recommend me", "is it just me", "anyone else"). Never I, me or my.
+- A plain statement, never a question or a request ("recommend me", "is it just me", "anyone else").
+- Never I, me, my or we, not even inside quoted speech. A moment that happened to someone (a parent, a lifter, a roommate, someone's grandmother) is welcome, told about them; so is a short exchange between two people, reported without "I".
 - A stranger scrolling with zero context knows the world from the first words, and gets it without knowing any show, game, book or character this audience loves.
-- As short as the owner's kept lines: the fewest words a person would actually type. No scene-setting: no times, cities, weights or names unless the turn needs them.
+- The fewest words a person would actually type. A moment gets one plain line of setup and only the details its turn needs: no times, cities, weights or names for colour.
 - The turn lands in the last words, nothing after it; cut every word before it that isn't needed.
 - The turn makes sense the moment it is read: surprise with a logic, never randomness.
 - Never explain it: no lesson, moral or verdict after the turn. Trust the reader to finish it.
@@ -198,7 +199,10 @@ def longest(kit: dict, angle: str) -> int:
     """The most words the owner kept in one line of this angle, never past MAX_WORDS. An angle with fewer than LENGTHS
     kept lines takes the project's: one line says nothing about length (12-19: a third of the drafts in such angles
     were cut for passing the twelve words of their only example)."""
-    kept = kit["ideas"]["angles"][angle]["liked"]
+    a = kit["ideas"]["angles"][angle]
+    kept = a["liked"]
+    if "words" in a and len(kept) < LENGTHS:  # an angle taken from the niche's top posts runs to their length
+        return min(MAX_WORDS, a["words"])
     return min(MAX_WORDS, max((len(x.split("\n")[0].split()) for x in (kept if len(kept) >= LENGTHS else liked(kit))), default=MAX_WORDS))
 
 
@@ -230,6 +234,13 @@ def drafts_in(answer: str, field: str = "observation") -> list[dict]:
 
 def bullets(xs) -> str:
     return "\n".join(f"- {one(x)}" for x in xs) or "- none yet"
+
+
+def top_posts(kit: dict) -> str:
+    """What the top accounts in this niche posted, with their likes (12-25, the owner: "we need the top performers")."""
+    return ("What did best for the top accounts in this niche, with its likes. Take the shape (the kind of moment, where the turn sits, "
+            "the length), never the subject or the words:\n" + "\n".join(f"- {x['shape']} For example: {x['post']} ({x['likes']})" for x in kit.get("proven", [])) + "\n"
+            if kit.get("proven") else "")
 
 
 def turned_down(ideas: dict, per: int = 3, plain: int = 10) -> str:
@@ -267,7 +278,8 @@ The goal of every post: {GOAL}
 The angle: {angle}. {a['what']}
 
 {examples(kit, a)}
-{taught(lessons)}
+
+{top_posts(kit)}{taught(lessons)}
 What the owner wants:
 {bullets(ideas['taste'])}
 
@@ -294,6 +306,8 @@ First plan 20 posts for this angle, each with a different subject, and spread th
 def examples(kit: dict, a: dict) -> str:
     if a["liked"]:
         return f"The owner kept these in this angle. They are the bar. Match their length, rhythm and the kind of turn they take; never reuse a subject:\n{bullets(a['liked'])}"
+    if "words" in a:  # taken from the niche's top posts: their shape, not the owner's other angles, shows how it goes
+        return "This angle is new: the owner has not seen it. It comes from the top posts in this niche, below; write in their shape."
     voice = sorted(liked(kit), key=lambda x: hashlib.sha1(x.encode()).hexdigest())[:12]
     if not voice:  # a new project (12-22: Empyr): the owner's taste lines above set the voice until the first marks
         return "This account is new: the owner has not marked any of its posts yet."
@@ -322,6 +336,7 @@ What the owner wants:
 The owner's angles so far:
 {known}
 
+{top_posts(kit)}
 Concepts the owner already turned down:
 {bullets(ideas.get('concepts_turned_down', []))}
 {taught(lessons)}
@@ -410,6 +425,7 @@ The goal of every post: {GOAL}
 The owner kept these. They are the bar:
 {bullets(liked(kit))}
 
+{top_posts(kit)}
 What the owner wants:
 {bullets(kit['ideas']['taste'])}
 
@@ -452,7 +468,7 @@ def problems(kit: dict, card: dict, avoid: list[str]) -> list[str]:
     cap = longest_entry(ideas["angles"][card["angle"]])
     if long := [e for e in entries(card) if len(e.split()) > cap]:
         out.append(f"a list entry is over {cap} words: {long[0][:60]}")
-    if FIRST_PERSON.search(LETTERS.sub(" ", QUOTED.sub(" ", said))):
+    if FIRST_PERSON.search(LETTERS.sub(" ", said)):  # quoted speech too (12-25, the owner: "no I, me or anything like that")
         out.append("says I, me or my")
     if ASKS.search(QUOTED.sub(" ", card["observation"])) or card["observation"].strip().endswith("?"):
         out.append("is an ask, not a statement")
@@ -551,7 +567,7 @@ def ideas(kit: dict, avoid: list[str], ask, writers: list[str], lessons: list[st
     taste model predicts the owner. No pitch starts again after `until`."""
     model = taste(kit, ask)
     live = [a for a in kit["ideas"]["angles"] if not spent(kit, a)]
-    avoid = [*avoid, *(x.split("\n")[0] for x in liked(kit))]
+    avoid = [*avoid, *(x.split("\n")[0] for x in liked(kit)), *(x["post"] for x in kit.get("proven", []))]
     new = concepts(kit, ask, writers, explore, lessons, log) if explore else {}
     kit = {**kit, "ideas": {**kit["ideas"], "angles": {**kit["ideas"]["angles"], **new}}}
     calls = [(writers[(i + j) % len(writers)], a) for i, a in enumerate([*(only or live), *new]) for j in range(PITCHERS)]

@@ -78,6 +78,28 @@
     "liked": [
      "Five minutes of role‑play with a native equals three months of textbook study."
     ]
+   },
+   "when the stranger understood": {
+    "what": "A moment where someone found out a stranger spoke Spanish all along (the gossip on the train, the comment about the waiter, the grandmother who answered), told about them, with the social stakes in the last words.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [],
+    "invented": true,
+    "from": "research 12-25: from the top posts in the niche",
+    "words": 40
+   },
+   "what a second language does to a mind": {
+    "what": "A true, on-the-record thing speaking Spanish as a second language does to a person (swearing hurts less, counting stays in the first language, the personality that changes), said so a stranger stops and checks it on themselves.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [],
+    "invented": true,
+    "from": "research 12-25: from the top posts in the niche",
+    "words": 35
    }
   },
   "taste": [
@@ -1289,5 +1311,27 @@
    "the toddler tutor"
   ]
  },
- "lists": false
+ "lists": false,
+ "proven": [
+  {
+   "shape": "A tip with social stakes: what happens when strangers understand more than anyone assumed.",
+   "post": "never gossip about strangers in another language, because more people speak a second one than anyone thinks",
+   "likes": "26K likes on Threads"
+  },
+  {
+   "shape": "A surprising, true claim about what a second language does to the reader's own mind.",
+   "post": "speaking a second language every day can make childhood memories feel out of reach, because they were stored in the first one",
+   "likes": "21K likes on Threads"
+  },
+  {
+   "shape": "Relatable comedy about the struggle of trying to speak: the most shared kind of language-learning post.",
+   "post": "rehearsing an order in the queue, then the cashier asks one follow-up question",
+   "likes": "the strongest pattern in language-learning posts (Virlo)"
+  },
+  {
+   "shape": "Playful Spanish inside the line itself, short and lowercase, so the reader gets it at once.",
+   "post": "tengo mucho flow",
+   "likes": "Duolingo's top Threads post; brand accounts get hundreds, people get tens of thousands"
+  }
+ ]
 }

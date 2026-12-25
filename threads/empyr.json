@@ -40,6 +40,17 @@
      0
     ],
     "liked": []
+   },
+   "how it really makes money": {
+    "what": "A famous company, fortune or product whose real money comes from somewhere most people never guess (the float, the financing arm, the fee, the land under it), true and checkable, the source of the money in the last words.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [],
+    "invented": true,
+    "from": "research 12-25: from the top posts in the niche",
+    "words": 40
    }
   },
   "taste": [
@@ -691,5 +702,22 @@
    "the masterstroke"
   ]
  },
- "lists": false
+ "lists": false,
+ "proven": [
+  {
+   "shape": "How a famous company really makes its money, the surprising part last.",
+   "post": "how Crocs went from the world's ugliest shoe to a $4 billion brand",
+   "likes": "one of X's most shared business threads"
+  },
+  {
+   "shape": "A line that contradicts what business people believe, so the reader feels they found a secret.",
+   "post": "the reason a business isn't growing has nothing to do with marketing",
+   "likes": "Alex Hormozi's most shared kind of post"
+  },
+  {
+   "shape": "Proof over advice: a checkable number or fact beats a tip.",
+   "post": "posts built on data or proof are 22% of viral Threads posts, and contrarian openers average 8.1% engagement against 3.2% for generic advice",
+   "likes": "Replia, 100 viral Threads posts"
+  }
+ ]
 }
