@@ -60,6 +60,10 @@ class Spent(RuntimeError):
     """A key's daily quota is gone (a Gemini 429 naming a per-day quota)."""
 
 
+class Denied(RuntimeError):
+    """The provider refuses the key itself (401 or 403): trying it again cannot help, so its account is put on hold."""
+
+
 class Busy(RuntimeError):
     """The model is saturated or a per-minute limit hit: worth trying again after `wait` seconds."""
 
@@ -152,6 +156,8 @@ def _gemini_post(key: str, model: str, url: str, body: dict, timeout: float) -> 
             raise Busy(f"gemini {model}: busy", float(delay.group(1)) if delay else 0.0) from e
         if e.code in (500, 503, 504):
             raise Busy(f"gemini {model}: {e.code}") from e
+        if e.code in (401, 403):
+            raise Denied(f"gemini {model}: {e.code}") from e
         raise
     return d
 
@@ -221,6 +227,7 @@ class Models:
         self.out: dict[str, set[str]] = {}  # key -> the models whose quota on it ran out
         self.tried: dict[str, set[str]] = {}
         self.attempted: set[str] = set()
+        self.denied: set[str] = set()  # keys their provider refuses outright
         self.stats: dict[str, dict[str, int]] = {}
 
     def __call__(self, model: str, prompt: str, rounds: int = BUSY_ROUNDS) -> str:
@@ -260,7 +267,7 @@ class Models:
             for i in range(len(keys)):
                 key = keys[(start + i) % len(keys)]
                 with self.lock:
-                    if model in self.out.get(key, ()):
+                    if key in self.denied or model in self.out.get(key, ()):
                         continue
                     self.attempted.add(key)
                     self.tried.setdefault(key, set()).add(model)
@@ -280,6 +287,10 @@ class Models:
                     with self.lock:
                         self.out.setdefault(key, set()).add(model)
                     last = e
+                except Denied as e:
+                    with self.lock:
+                        self.denied.add(key)
+                    last = e
                 except Busy as e:
                     wait = max(wait, e.wait)
                     last = e
@@ -290,7 +301,7 @@ class Models:
                         stats["elapsed_ms"] += round(1000 * (time.monotonic() - start_call))
                 if isinstance(last, Busy) and last.wide:
                     break  # every key would queue behind the same crowd
-            if isinstance(last, (Busy, Spent)) and self.top_up(provider):
+            if isinstance(last, (Busy, Spent, Denied)) and self.top_up(provider):
                 continue  # fresh keys: straight on with them
             if not isinstance(last, Busy) or round_ == rounds - 1:
                 break

@@ -70,6 +70,8 @@ def with_keys(client, job: dict, models: list[str], body: Callable[[Models], dic
         for lid, key in [x for got in leased.values() for x in got]:
             if not ask:
                 outcome = "unused"
+            elif key in ask.denied:
+                outcome = "denied"
             elif key in ask.spent:
                 outcome = "spent_after_use" if key in ask.used else "exhausted"
             else:
