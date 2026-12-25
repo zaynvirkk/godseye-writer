@@ -140,7 +140,8 @@
     "liked": [
      "When the pre-workout wears off mid-session, you find out how tired you actually were.",
      "The first sign of the pre-workout is the ego deciding to add weight.",
-     "The pre-workout hits and suddenly the rest period is the hardest part."
+     "The pre-workout hits and suddenly the rest period is the hardest part.",
+     "The workout ended. The pre-workout just arrived."
     ],
     "invented": true
    },
@@ -174,7 +175,8 @@
      0
     ],
     "liked": [
-     "Finishing the set is easy. Walking the weights back to the rack is the part you can't fake."
+     "Finishing the set is easy. Walking the weights back to the rack is the part you can't fake.",
+     "The pump feels permanent until you try to pull your shirt over your head."
     ],
     "invented": true
    },
@@ -186,6 +188,17 @@
     ],
     "liked": [
      "Waiting through a full workout for a ghost to finish their set."
+    ],
+    "invented": true
+   },
+   "The Rerack Standoff": {
+    "what": "Starts from the split second after a heavy set when you realize you have no room to rerack the dumbbells because someone else's set is already waiting in your spot, and the surprise is that you become the person holding the equipment hostage just to avoid carrying it back across the gym, leaving the reader caught between courtesy and exhaustion and reposting it to call out the unspoken gym dance.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [
+     "The rack is full. Your arms are empty. You keep the weights another set."
     ],
     "invented": true
    }
@@ -840,6 +853,51 @@
     "text": "You finished the set. Now you have to walk ten feet without looking like you're dying.",
     "reason": "12-25 Claude, owner-endorsed (B): The dumbbell-walk point again.",
     "angle": "The Dumbbell Walk"
+   },
+   {
+    "text": "Sitting on the machine before knowing the exercise turns rest periods into an existential crisis.",
+    "reason": "12-25 Claude, owner-endorsed (C): Muddled.",
+    "angle": "gym moments everyone has had"
+   },
+   {
+    "text": "The set that feels too easy is where the bad decisions begin.",
+    "reason": "12-25 Claude, owner-endorsed (B): Vague.",
+    "angle": "The Dumbbell Walk"
+   },
+   {
+    "text": "The log shows a perfect streak. The set was a fight for survival.",
+    "reason": "12-25 Claude, owner-endorsed (B): Mild.",
+    "angle": "The App Question"
+   },
+   {
+    "text": "The first set felt easy. The scoop did all the work.",
+    "reason": "12-25 Claude, owner-endorsed (B): Mild.",
+    "angle": "The Pre-Workout Window"
+   },
+   {
+    "text": "You waited out a full rest timer for a stranger who vanished, then realized you are the towel now.",
+    "reason": "12-25 Claude, owner-endorsed (C): Muddled.",
+    "angle": "The Bench Ghost"
+   },
+   {
+    "text": "You waited out the whole session. They came back for one last set.",
+    "reason": "12-25 Claude, owner-endorsed (B): The machine-reservation point again, from last round.",
+    "angle": "The Machine Reservation"
+   },
+   {
+    "text": "Felt solid. The playback shows a shake.",
+    "reason": "12-25 Claude, owner-endorsed (B): The recording-shows-a-limp line again.",
+    "angle": "The Form Check Gap"
+   },
+   {
+    "text": "Carrying the barbell across the gym feels like a parade nobody asked for until the collars hit the wall.",
+    "reason": "12-25 Claude, owner-endorsed (B): Overwritten.",
+    "angle": "gym moments everyone has had"
+   },
+   {
+    "text": "Leaving a towel on the bench is a hostage negotiation. The rest timer counts down while you pretend to leave.",
+    "reason": "12-25 Claude, owner-endorsed (B): Muddled.",
+    "angle": "gym moments everyone has had"
    }
   ],
   "overused": [

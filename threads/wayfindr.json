@@ -33,7 +33,8 @@
      "The CIA bought Soviet titanium through fake companies to build the SR-71; Moscow sold the metal that would spy on them.",
      "Lustig convinced scrap dealers the Eiffel Tower was being sold; he collected the check and vanished.",
      "Garcia created a fake spy network of non-existent agents; the Nazis paid him to feed them lies.",
-     "Archimedes built giant claws to lift Roman ships out of the water."
+     "Archimedes built giant claws to lift Roman ships out of the water.",
+     "Elizebeth Friedman broke the rum-runners' secret codes during Prohibition; she treated the smugglers like a math problem."
     ]
    },
    "masterminds": {
@@ -80,7 +81,10 @@
      "Thorp hid a computer in his shoe to beat roulette in 1961; the first wearable timed the ball with his toes.",
      "Astronomers didn't find Neptune with a telescope; they calculated its gravity and told the telescope where to look.",
      "Margaret Hamilton wrote Apollo 11's code to prioritize critical tasks; the computer ignored a radar glitch to save the landing.",
-     "Patients with blindsight correctly guess where objects are, yet swear they see nothing at all."
+     "Patients with blindsight correctly guess where objects are, yet swear they see nothing at all.",
+     "Stephen Wiltshire drew New York City from memory after one helicopter ride; his brain treats vision as a blueprint.",
+     "A stroke can rewire the brain's timing, making a person speak their own language with a foreign accent.",
+     "We make more rational decisions when thinking in a second language; the brain mutes the emotion."
     ]
    },
    "The Scruffy Ritual": {
@@ -92,7 +96,8 @@
     "liked": [
      "Dalí slept with a key over a tin plate so the sound of it dropping would wake him at the peak of a dream.",
      "Sophie Germain mailed Gauss under a man's name; he praised her math before discovering she was a woman.",
-     "Tycho Brahe kept a pet elk that drank beer and fell down stairs at parties."
+     "Tycho Brahe kept a pet elk that drank beer and fell down stairs at parties.",
+     "Maya Angelou rented hotel rooms to write and had the staff remove all pictures from the walls."
     ],
     "invented": true
    },
@@ -169,7 +174,8 @@
      0
     ],
     "liked": [
-     "Harry Markopolos spent years warning the SEC about Madoff's 'impossible' returns; the regulators ignored him until the crash."
+     "Harry Markopolos spent years warning the SEC about Madoff's 'impossible' returns; the regulators ignored him until the crash.",
+     "Stanislav Petrov saw a nuclear strike on his radar; he bet his life the computer was wrong."
     ],
     "invented": true
    }
@@ -773,6 +779,21 @@
    {
     "text": "Nash found the equilibrium while walking through a park; he broke the rules of competition.",
     "reason": "12-25 Claude, owner-endorsed (C): Invented: no record of Nash finding the equilibrium on a walk.",
+    "angle": "The Contrary Fact Hunter"
+   },
+   {
+    "text": "Feynman gave himself permission to abandon any book; he stopped reading when curiosity died and never looked back.",
+    "reason": "12-25 Claude, owner-endorsed (C): Not backed: no source checked, and it reads like a misattribution.",
+    "angle": "The Contrary Fact Hunter"
+   },
+   {
+    "text": "The Persians carried cats into battle against Egypt; the Egyptians refused to attack for fear of harming the gods.",
+    "reason": "12-25 Claude, owner-endorsed (B): A legend told as fact.",
+    "angle": "outthinking stories"
+   },
+   {
+    "text": "Chamberlain invented the method of multiple working hypotheses; he forced himself to disprove his favorite theory.",
+    "reason": "12-25 Claude, owner-endorsed (B): Lost on a stranger: who Chamberlain was.",
     "angle": "The Contrary Fact Hunter"
    }
   ],

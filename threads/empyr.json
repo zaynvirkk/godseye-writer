@@ -119,7 +119,9 @@
      "You buy the user list. The privacy policy forbids transfer. The data is legally useless.",
      "Your app scales. The third-party API switches to per-call pricing. Your growth now costs more than it earns.",
      "You build on their marketplace. Their terms let them suspend you without cause. Your customer list is now their lead list.",
-     "Your cofounder holds a board veto on any sale. You run the company. They decide if you ever exit."
+     "Your cofounder holds a board veto on any sale. You run the company. They decide if you ever exit.",
+     "The reseller owns the customer relationship. One phone call to a competitor kills your revenue.",
+     "The supplier patents the process you outsourced. You now pay them a royalty to exist."
     ],
     "invented": true
    },
@@ -142,6 +144,51 @@
     ],
     "liked": [
      "The audit clause lets the buyer claw back three years of spend from one invoice missing a purchase order."
+    ],
+    "invented": true
+   },
+   "The Comfortable Baseline": {
+    "what": "Starts from the salary band or project fee a reader is about to accept, then shows how the first number whispered in a screening call becomes an invisible ceiling no interview performance can lift, leaving them feeling caught out and forwarding it to anyone negotiating their next role.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [
+     "You disclose your current salary to be transparent. The offer is a 10% bump. Your interview performance was irrelevant.",
+     "The client mentions a $50k budget. You save them $1M. The bonus is $5k."
+    ],
+    "invented": true
+   },
+   "The Hidden Dependency": {
+    "what": "Starts from an acquirer who thinks they bought the user list, then reveals the privacy policy forbids transfer, making the data legally useless, leaving shock and an immediate forward to anyone doing diligence.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [
+     "You buy the SaaS. The API keys are tied to the founder's personal account. You are locked out."
+    ],
+    "invented": true
+   },
+   "The Definition Swap": {
+    "what": "Starts from an earnout shaken on gross revenue, then shows how the buyer quietly switches to net revenue post-close, deducting every discount until the target disappears, producing surprise at the second half and reposts from dealmakers who have seen the trick.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [
+     "Revenue share is based on net revenue. Returns, fees and discounts leave first. Your slice never arrives."
+    ],
+    "invented": true
+   },
+   "The Approval Matrix": {
+    "what": "Starts from a seller who won the demo but lost the enterprise deal, then shows how the winner mapped the buyer's three-layer approval chain and pre-filled the security questionnaire before the pilot was even requested, leaving respect and reposts from procurement-savvy operators.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [
+     "The pilot was requested, but the decision sat with security, legal, and finance. The winner had already answered all three."
     ],
     "invented": true
    }
@@ -568,6 +615,26 @@
     "text": "The project manager is eager to start. The terms still conflict. You are building on ground that shifts.",
     "reason": "12-25 Claude, owner-endorsed (C): Abstract.",
     "angle": "what the number hides"
+   },
+   {
+    "text": "The range is $5k to $15k. You say $6k to be reasonable. The offer is $7k despite the competing term sheet.",
+    "reason": "12-25 Claude, owner-endorsed (B): The anchoring point again, from last round.",
+    "angle": "The Recruiting Anchor"
+   },
+   {
+    "text": "You sell the company. The personal guarantee stays in your name while the debt stays on theirs.",
+    "reason": "12-25 Claude, owner-endorsed (B): The personal-guarantee point again, from last round.",
+    "angle": "the clause that decides"
+   },
+   {
+    "text": "You transfer the customer list. The contract only transfers the contact info. The sales rights stay put.",
+    "reason": "12-25 Claude, owner-endorsed (C): Muddled.",
+    "angle": "the clause that decides"
+   },
+   {
+    "text": "You match the buyer's rules, then they change the scoring weights. Your bid is now last.",
+    "reason": "12-25 Claude, owner-endorsed (B): Mild.",
+    "angle": "The Consent Map"
    }
   ],
   "overused": [

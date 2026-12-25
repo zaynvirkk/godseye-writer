@@ -51,7 +51,8 @@
      "If sleep debt had a collector, they'd knock at 3am and take the dream you were just about to remember.",
      "If dreams were broadcast on a public channel, the most wholesome people would be the first to be arrested.",
      "If every lie left a mark on the skin, long marriages would look like road maps written in scars.",
-     "If you could hear the heartbeat of everyone thinking about you, the most loved people would never sleep."
+     "If you could hear the heartbeat of everyone thinking about you, the most loved people would never sleep.",
+     "If nightmares could be harvested as fuel, the most traumatized people would power the city."
     ]
    },
    "daylight dread": {
@@ -130,7 +131,8 @@
     "liked": [
      "If candle flames guttered during self-deception, the 'happiest' homes would be the darkest on the street.",
      "Funeral parlors would be pitch black if candles guttered every time someone said 'they're in a better place.'",
-     "The couple who claim they never fight eat every meal by candlelight that never flickers."
+     "The couple who claim they never fight eat every meal by candlelight that never flickers.",
+     "Your shadow checks the lock while you stand at the door in full sun."
     ],
     "invented": true
    },
@@ -178,6 +180,17 @@
     ],
     "liked": [
      "One legal murder per person. The neighbor who waves every morning has already picked their house."
+    ],
+    "invented": true
+   },
+   "The Fine-Print Salvation": {
+    "what": "Starts from the premise that every prayer comes with an itemized receipt payable in years of your life, reframing religious devotion as a ledger; ends on the devastating realization that the most desperate bargains are the ones signed without reading, leaving dread about faith and a reason for ex-religious readers to feel caught out and share.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [
+     "The fine print of a miracle specifies that the years are taken from your prime, not your old age."
     ],
     "invented": true
    }
@@ -1200,6 +1213,51 @@
     "text": "The skin bristles to feel the displacement of air before the touch actually lands.",
     "reason": "12-25 Claude, owner-endorsed (B): A body fact, not dread.",
     "angle": "organic treason"
+   },
+   {
+    "text": "One legal murder per person. The person who always holds the door is just imagining how easy it would be to close it.",
+    "reason": "12-25 Claude, owner-endorsed (B): The one-legal-murder premise again.",
+    "angle": "One Murder"
+   },
+   {
+    "text": "The receipt for a saved life doesn't charge money. It charges the decades you'll spend wishing you hadn't survived.",
+    "reason": "12-25 Claude, owner-endorsed (B): Grim without a turn.",
+    "angle": "The Fine-Print Salvation"
+   },
+   {
+    "text": "Color draws the hunt. Black draws nothing. You are invisible to the thing, and to the person waving at you.",
+    "reason": "12-25 Claude, owner-endorsed (C): Muddled.",
+    "angle": "The Goth Visibility Tax"
+   },
+   {
+    "text": "Your own house feels like someone else's because your grandmother hid in it.",
+    "reason": "12-25 Claude, owner-endorsed (B): Muddled: why the grandmother hid.",
+    "angle": "Ancestral Timeshare"
+   },
+   {
+    "text": "A bright laundromat where the dryers spin clothes for people who haven't arrived yet.",
+    "reason": "12-25 Claude, owner-endorsed (B): The laundromat line again.",
+    "angle": "daylight dread"
+   },
+   {
+    "text": "Your stomach turns at a laugh the mind has not yet decided is cruel.",
+    "reason": "12-25 Claude, owner-endorsed (B): Subtle, no dread.",
+    "angle": "organic treason"
+   },
+   {
+    "text": "If children inherited their parents' regrets, toddlers would wake up with a lifetime of guilt.",
+    "reason": "12-25 Claude, owner-endorsed (B): Mild.",
+    "angle": "what-if worlds"
+   },
+   {
+    "text": "A sunny afternoon where the ice in your drink freezes into a key you lost years ago.",
+    "reason": "12-25 Claude, owner-endorsed (B): Surreal, not dread.",
+    "angle": "daylight dread"
+   },
+   {
+    "text": "One legal murder per citizen would mean drivers never honk.",
+    "reason": "12-25 Claude, owner-endorsed (B): The one-legal-murder drivers joke again.",
+    "angle": "what-if worlds"
    }
   ],
   "overused": [

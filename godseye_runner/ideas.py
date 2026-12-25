@@ -730,6 +730,28 @@ Return only a JSON array with one object per point, every post in exactly one po
 {{"point": "the point in plain words", "posts": [{{"n": a post's number, "means": "what it means, in plain words", "check": "clear" or "lost" or "flat", "why": "one short sentence; empty when clear"}}]}}"""
 
 
+def repeat_prompt(cards: list[dict], kit: dict | None) -> str:
+    """The posts under the lines the owner already kept in their angles, or "" while none of their angles has any
+    (12-25: twelve of 57 shown posts said a kept line again in other words, and both strangers called them clear)."""
+    angles = kit["ideas"]["angles"] if kit else {}
+    if not any(angles.get(c["angle"], {}).get("liked") for c in cards):
+        return ""
+    by: dict[str, list[int]] = {}
+    for n, c in enumerate(cards, 1):
+        by.setdefault(c["angle"], []).append(n)
+    each = "\n\n".join(f"Already posted on this angle:\n{bullets(angles.get(a, {}).get('liked') or ['(nothing yet)'])}\nNew posts:\n"
+                        + "\n".join(f"{n}. {one(text(cards[n - 1]))}" for n in ns) for a, ns in by.items())
+    return f"""You keep a Threads account from saying the same thing twice. The account's new posts are numbered, under the lines it already posted on the same angle.
+
+{each}
+
+For each new post decide:
+- "same": it makes the same claim or the same joke as one of the lines already posted, in other words, with other numbers or about another example of the same thing.
+- "new": it says something none of them says, even about the same situation. A story or fact about a different person, event, place or thing is new, whatever its shape.
+Return only a JSON array with one object per new post, in the posts' number order:
+{{"n": the post's number, "check": "same" or "new", "as": "the line it repeats; empty when new"}}"""
+
+
 def proof_prompt(cards: list[dict], found: list[str]) -> str:
     each = "\n\n".join(f"{i}. {one(text(c))}\nWikipedia:\n{f or '(nothing found)'}" for i, (c, f) in enumerate(zip(cards, found), 1))
     return f"""You check a Threads account's posts against Wikipedia before it posts. Under each post are the Wikipedia passages found for it.
@@ -799,7 +821,8 @@ def edit(ask, writers: list[str], cards: list[dict], log=print, look=evidence, b
     """The finalists, best first, read by a fact-checker and by a stranger at once, and every named fact the
     fact-checker believes then proved on Wikipedia (12-23: models vouched for an invented unicycle ruling and a study
     told backwards). Cut: a false, unconfirmed or unproved claim; a post the stranger had to guess at or would scroll
-    past; a later post making an earlier one's point, the posts the editor already passed (`before`) read first.
+    past; a later post making an earlier one's point, the posts the editor already passed (`before`) read first; a
+    post saying again what the owner already kept in its angle.
     The stranger reads twice, on two models, held to the account's bar, and a post is clear only when both say so
     (12-23: one reader passed muddled metaphors). Every card read is marked `read`: kept or cut. Returns the posts
     Wikipedia didn't back, rewritten from its passages, for the next reading."""
@@ -808,11 +831,14 @@ def edit(ask, writers: list[str], cards: list[dict], log=print, look=evidence, b
     b = len(before)
     everything = [*before, *cards]
     prompt = reader_prompt(everything, kit)
-    with ThreadPoolExecutor(3) as ex:  # the second stranger starts halfway down the list, so the two read on different models
+    again = repeat_prompt(cards, kit)
+    with ThreadPoolExecutor(4) as ex:  # the second stranger starts halfway down the list, so the two read on different models
         facts = ex.submit(reading, ask, writers, facts_prompt(cards), len(cards), ("true", "false", "unsure"), log, "fact-checker")
         reader = ex.submit(reading, ask, writers, prompt, b + len(cards), ("clear", "lost", "flat"), log, "reader", "point")
         second = ex.submit(reading, ask, writers[len(writers) // 2:] + writers[:len(writers) // 2], prompt, b + len(cards), ("clear", "lost", "flat"), log, "second reader", "point")
+        repeats = ex.submit(reading, ask, writers, again, len(cards), ("same", "new"), log, "repeat checker") if again else None
         (fw, f), (rw, r), (rw2, r2) = facts.result(), reader.result(), second.result()
+        aw, said_again = repeats.result() if repeats else ("", {})
     r = {i: r[i + b] for i in range(1, len(cards) + 1)}
     r2 = {i: r2[i + b] for i in range(1, len(cards) + 1)}
     named = [i for i in range(1, len(cards) + 1) if f[i]["check"] == "true" and str(f[i].get("look_up") or "").strip()]
@@ -832,6 +858,8 @@ def edit(ask, writers: list[str], cards: list[dict], log=print, look=evidence, b
             why.append((f"edit, {f[i]['check']}: {f[i].get('why') or 'a claim is untrue'}", fw))
         elif i in proof and proof[i]["check"] != "backed":
             why.append((f"edit, {proof[i]['check']} on Wikipedia: {proof[i].get('why') or f[i]['look_up']}", pw))
+        if i in said_again and said_again[i]["check"] == "same":
+            why.append((f"edit, says again: {str(said_again[i].get('as') or 'a line already posted')[:80]}", aw))
         if r[i]["same_as"]:
             why.append((f"edit, same point as: {one(text(everything[r[i]['same_as'] - 1]))[:80]}", rw))
         else:
@@ -845,7 +873,7 @@ def edit(ask, writers: list[str], cards: list[dict], log=print, look=evidence, b
         c["read"] = "cut" if why else "kept"
         # what each reader said, on a kept post too (12-25: two untrue posts were shown and nothing told which check passed them)
         c["said"] = {"facts": f[i]["check"], **({"look_up": f[i]["look_up"], "proof": proof[i]["check"]} if i in proof else {}),
-                     "readers": [r[i]["check"], r2[i]["check"]]}
+                     "readers": [r[i]["check"], r2[i]["check"]], **({"again": said_again[i]["check"]} if i in said_again else {})}
         if why:
             c["was"] = {"verdict": c["verdict"], **({"score": c.pop("score")} if "score" in c else {})}
             c.update({"verdict": "cut", "checks": [*c.get("checks", []), *(w for w, _ in why)], "editor": why[0][1]})

@@ -40,7 +40,8 @@
      "You spend ten seconds picking the right tense and the conversation has already moved on.",
      "The grocery checkout is the only oral exam where the cashier grades you by how fast the line moves.",
      "Grandma tells a long story at full speed and expects a real answer.",
-     "The text is easy to write. The voice note is easy to record. Sending it is impossible."
+     "The text is easy to write. The voice note is easy to record. Sending it is impossible.",
+     "The moment they don't ask you to repeat yourself is when you actually start speaking."
     ]
    },
    "the moment Spanish gets real": {
@@ -197,6 +198,17 @@
     ],
     "liked": [
      "The Spanish punchline lands and the room erupts. You finish translating it just as the conversation moves on."
+    ],
+    "invented": true
+   },
+   "The Broken Sentence": {
+    "what": "Starts from the speaker who stumbles through a messy first sentence and gets understood anyway, surprises by showing that exact awkward moment is when real Spanish begins, leaves relief, and gets shared by anyone tired of waiting to be perfect.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [
+     "Understanding every word is easy until they ask a question and the world goes quiet."
     ],
     "invented": true
    }
@@ -1152,6 +1164,56 @@
     "text": "You say something in Spanish. They say your English is amazing. The room keeps moving.",
     "reason": "12-25 Claude, owner-endorsed (C): Muddled: their answer about your English doesn't follow.",
     "angle": "how speaking is really learned"
+   },
+   {
+    "text": "Face to face, you manage. On the phone, with no lips to read, your Spanish stops existing entirely.",
+    "reason": "12-25 Claude, owner-endorsed (B): The phone point again.",
+    "angle": "the moment Spanish gets real"
+   },
+   {
+    "text": "Prepared phrases cover the greeting. The native speaker keeps talking anyway.",
+    "reason": "12-25 Claude, owner-endorsed (B): The greeting-then-lost point again.",
+    "angle": "The Spreadsheet"
+   },
+   {
+    "text": "Waking up mid-sentence in Spanish is the only time the panic doesn't follow you into the morning.",
+    "reason": "12-25 Claude, owner-endorsed (C): Muddled.",
+    "angle": "The Invisible Homework"
+   },
+   {
+    "text": "Polished Spanish impresses teachers. Broken Spanish wins friends. The toddler already knows which one matters.",
+    "reason": "12-25 Claude, owner-endorsed (B): Muddled.",
+    "angle": "The 'No Sabo' Kid Reversal"
+   },
+   {
+    "text": "The new job starts without coffee. The manager expects answers in Spanish. The courage runs out before the first meeting ends.",
+    "reason": "12-25 Claude, owner-endorsed (B): Overwritten.",
+    "angle": "The One-Way Door"
+   },
+   {
+    "text": "The slow voice lasts until they realize you are still lost.",
+    "reason": "12-25 Claude, owner-endorsed (B): Mild.",
+    "angle": "The 'Slow Down' Lie"
+   },
+   {
+    "text": "Listening to your own voice in Spanish makes you sound like a different, braver person.",
+    "reason": "12-25 Claude, owner-endorsed (B): Mild.",
+    "angle": "The Voice Note Loop"
+   },
+   {
+    "text": "You understand your teacher perfectly. You understand your teacher’s mother about eleven percent. The rest is just smiling.",
+    "reason": "12-25 Claude, owner-endorsed (B): The teacher's-mother line again.",
+    "angle": "the moment Spanish gets real"
+   },
+   {
+    "text": "The internal debate over one verb is where most Spanish conversations go to die.",
+    "reason": "12-25 Claude, owner-endorsed (B): The ten-seconds-on-a-tense line again.",
+    "angle": "how speaking is really learned"
+   },
+   {
+    "text": "Your Spanish is perfect in Madrid. In Bogotá, you sound like a tourist who just landed with a guidebook.",
+    "reason": "12-25 Claude, owner-endorsed (B): Not true as said: Spain's Spanish doesn't sound like a tourist's in Bogotá.",
+    "angle": "the moment Spanish gets real"
    }
   ],
   "overused": [
