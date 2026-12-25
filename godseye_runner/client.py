@@ -116,16 +116,17 @@ class BadJob(ValueError):
     """The payload can't be turned into a safe command. Not retryable."""
 
 
-def keys(client: "Client", job: dict, provider: str, amount: int = 1, held: list[str] | None = None) -> list[tuple[int, str]]:
-    """Every pool key of a provider with room today, each reserved against this job (`amount` neurons on Cloudflare,
+def keys(client: "Client", job: dict, provider: str, amount: int = 1, held: list[str] | None = None, limit: int | None = None) -> list[tuple[int, str]]:
+    """Every pool key of a provider with room today (at most `limit`), each reserved against this job (`amount` neurons on Cloudflare,
     whose key comes back as "<account id>:<token>"). `held` lists the accounts the job already has, and grows."""
     got, ids = [], held if held is not None else []
-    while True:
+    while limit is None or len(got) < limit:
         r = client.credential(job, provider, exclude=ids, amount=amount)
         if not r.get("ok"):
             return got
         got.append((r["ledger_id"], f"{r['account']}:{r['key']}" if r.get("account") else r["key"]))
         ids.append(r["account_id"])
+    return got
 
 
 def scrub(event: dict, _hint: dict) -> dict:

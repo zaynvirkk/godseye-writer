@@ -6,9 +6,9 @@ NIM_SILENCE_S is the model saturated for everyone, so the round ends there; and
 when every key is busy the call waits and tries the round again, up to `rounds` times (BUSY_ROUNDS unless the caller
 has another model to hand the work to: then 1). A per-day quota is per
 model (12-18: Gemini 4 Hydrogen ran out on every key while Gemini Flash had room), so it retires that model on that key
-for the job; a key is spent only when every model the job tried on it is. When every key it holds is busy or spent, it takes the pool's other keys with room (`more`,
-at most once every MORE_EVERY_S per provider) and goes on with them at once; keys added to the pool mid-batch join
-that way. When every key fails the call raises and the council treats that model as absent. A model that ends a call
+for the job; a key is spent only when every model the job tried on it is. A job starts with the few keys it needs; when every key it
+holds is busy, spent or refused it takes more of the pool's (`more`) and goes on with them at once. Once the pool has none
+to give it is not asked again for MORE_EVERY_S. When every key fails the call raises and the council treats that model as absent. A model that ends a call
 busy rests for every caller in the process, not just the one that heard it, for longer each time it is still busy; when
 the rest ends one caller tries it while the others wait on that answer."""
 from __future__ import annotations
@@ -150,12 +150,14 @@ def _gemini_post(key: str, model: str, url: str, body: dict, timeout: float) -> 
     except urllib.error.HTTPError as e:
         if e.code == 429:
             body = e.read().decode(errors="replace")
+            if re.search(r'"quota_limit_value":\s*"0"', body):  # Google has shut the project off: no reset brings it back (12-25: 10 of 25 keys)
+                raise Denied(f"gemini {model}: the project's quota is 0") from e
             if "PerDay" in body:
                 raise Spent(f"gemini {model}: quota") from e
             delay = re.search(r'"retryDelay":\s*"([\d.]+)s"', body)
             raise Busy(f"gemini {model}: busy", float(delay.group(1)) if delay else 0.0) from e
         if e.code in (500, 503, 504):
-            raise Busy(f"gemini {model}: {e.code}") from e
+            raise Busy(f"gemini {model}: {e.code}", wide=True) from e
         if e.code in (401, 403):
             raise Denied(f"gemini {model}: {e.code}") from e
         raise
@@ -223,6 +225,7 @@ class Models:
         self.keys, self.timeout, self.used, self.more, self._embed = keys, timeout, {}, more, embed
         self.asked: dict[str, float] = {}
         self.lock = threading.Lock()
+        self.asking = threading.Lock()
         self.turn = 0
         self.out: dict[str, set[str]] = {}  # key -> the models whose quota on it ran out
         self.tried: dict[str, set[str]] = {}
@@ -244,7 +247,7 @@ class Models:
     def _try(self, model: str, call, rounds: int = BUSY_ROUNDS):
         provider = model.split(":", 1)[0]
         keys = self.keys.setdefault(provider, [])
-        if not keys and not self.top_up(provider):
+        if not keys and not self.top_up(provider, 0):
             raise RuntimeError(f"no {provider} key")
         _turn(model, wait=rounds > 1)
         gate = _gates[provider]
@@ -262,10 +265,11 @@ class Models:
             self.turn += 1
             start = self.turn
         last: Exception | None = None
-        for round_ in range(rounds):
-            wait = 0.0
-            for i in range(len(keys)):
-                key = keys[(start + i) % len(keys)]
+        round_ = 0
+        while True:
+            wait, held = 0.0, len(keys)
+            for i in range(held):
+                key = keys[(start + i) % held]
                 with self.lock:
                     if key in self.denied or model in self.out.get(key, ()):
                         continue
@@ -301,11 +305,13 @@ class Models:
                         stats["elapsed_ms"] += round(1000 * (time.monotonic() - start_call))
                 if isinstance(last, Busy) and last.wide:
                     break  # every key would queue behind the same crowd
-            if isinstance(last, (Busy, Spent, Denied)) and self.top_up(provider):
+            crowded = isinstance(last, Busy) and last.wide
+            if not crowded and (last is None or isinstance(last, (Busy, Spent, Denied))) and self.top_up(provider, held):
                 continue  # fresh keys: straight on with them
             if not isinstance(last, Busy) or round_ == rounds - 1:
                 break
             time.sleep(max(wait, BUSY_WAIT_S * 2 ** round_))
+            round_ += 1
         if isinstance(last, Busy):
             _rested(model, last)
         raise (Busy if isinstance(last, Busy) else RuntimeError)(f"{model}: {type(last).__name__}: {str(last)[:240]}" if last else f"{model}: quota")
@@ -316,18 +322,21 @@ class Models:
         return {k for k, ms in self.tried.items() if ms <= self.out.get(k, set())}
 
     def models_out(self, key: str) -> list[str]:
-        """The models out of quota on a key that still has room for others."""
-        return [] if key in self.spent else sorted(m.split(":", 1)[1] for m in self.out.get(key, ()))
+        """The models out of quota on a key."""
+        return sorted(m.split(":", 1)[1] for m in self.out.get(key, ()))
 
-    def top_up(self, provider: str) -> bool:
-        """Take the pool's other keys of a provider with room; True when any came."""
+    def top_up(self, provider: str, held: int) -> bool:
+        """More of the pool's keys for a caller that has been through `held` of them; True when there are any."""
         if not self.more:
             return False
-        with self.lock:
+        with self.asking:  # one caller asks; the others go on with what it got
+            if len(self.keys.get(provider, [])) > held:
+                return True
             if time.monotonic() - self.asked.get(provider, -MORE_EVERY_S) < MORE_EVERY_S:
                 return False
-            self.asked[provider] = time.monotonic()
-        fresh = [k for k in self.more(provider) if k not in self.keys.get(provider, [])]
-        with self.lock:
-            self.keys.setdefault(provider, []).extend(fresh)
-        return bool(fresh)
+            fresh = [k for k in self.more(provider) if k not in self.keys.get(provider, [])]
+            if not fresh:
+                self.asked[provider] = time.monotonic()
+            with self.lock:
+                self.keys.setdefault(provider, []).extend(fresh)
+            return bool(fresh)

@@ -260,7 +260,52 @@
      0
     ],
     "liked": [
-     "Taking an earbud out. Now you're open for a long update."
+     "Taking an earbud out. Now you're open for a long update.",
+     "Seeing a gym friend. The sudden urge to check a non-existent text."
+    ],
+    "invented": true
+   },
+   "The Empty Gym Anxiety": {
+    "what": "Starts with the desire for an empty gym and turns on the realization that without a crowd, every grunt and plate drop echoes, leaving the reader feeling exposed and self-conscious.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [
+     "The joy of an empty gym. Until the first grunt makes you look around for witnesses."
+    ],
+    "invented": true
+   },
+   "The Memory Gap": {
+    "what": "Starts with the moment of rest between sets and turns on the brief, confusing panic of forgetting if the previous set actually happened or was just imagined, leaving the reader feeling seen in their brain fog.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [
+     "Starting the set. Then remembering you already did it."
+    ],
+    "invented": true
+   },
+   "The Unsolicited Spot": {
+    "what": "Starts with a stranger deciding to spot a set without being asked, turning on the sudden panic of having unwanted hands on the bar, making the reader wince at the loss of control.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [
+     "A stranger spots the set. The weight feels light because they're doing the work."
+    ],
+    "invented": true
+   },
+   "The Set Count Lie": {
+    "what": "Starts with the common question 'How many sets left?' and turns on the social pressure of lying to the person waiting, leaving the reader feeling caught in a relatable gym-social deception.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [
+     "Telling a stranger you're almost done. Then realizing the working sets haven't even started."
     ],
     "invented": true
    }
@@ -1015,6 +1060,41 @@
     "text": "The first set felt fine. Then the body remembered it skipped one side.",
     "reason": "12-25 Claude, owner-endorsed (C): Muddled.",
     "angle": "gym moments everyone has had"
+   },
+   {
+    "text": "Picking up a dumbbell and realizing it's the only one of that weight in the building.",
+    "reason": "12-25 Claude, owner-endorsed (B): The missing-dumbbell moment again.",
+    "angle": "gym moments everyone has had"
+   },
+   {
+    "text": "The most honest part of the gym is the scale when you're bulking.",
+    "reason": "12-25 Claude, owner-endorsed (C): Muddled.",
+    "angle": "blunt truths with a turn"
+   },
+   {
+    "text": "The set is done. The rack is full. Now you're the one they're waiting for.",
+    "reason": "12-25 Claude, owner-endorsed (B): Muddled.",
+    "angle": "The Rerack Standoff"
+   },
+   {
+    "text": "Jumping into the dips. The shock of the belt being heavier than you remember.",
+    "reason": "12-25 Claude, owner-endorsed (B): Mild.",
+    "angle": "The Wrong Weight Shock"
+   },
+   {
+    "text": "Racking the final weight. The exhaustion hits once the music stops.",
+    "reason": "12-25 Claude, owner-endorsed (B): Mild.",
+    "angle": "The Exit Energy"
+   },
+   {
+    "text": "Spending the whole rest period staring at the weight and hoping it looks smaller.",
+    "reason": "12-25 Claude, owner-endorsed (B): The rest-period staring point again.",
+    "angle": "gym moments everyone has had"
+   },
+   {
+    "text": "The weight moves. The rest starts. The memory of the effort vanishes instantly.",
+    "reason": "12-25 Claude, owner-endorsed (B): Muddled.",
+    "angle": "The Memory Gap"
    }
   ],
   "overused": [

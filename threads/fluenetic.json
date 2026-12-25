@@ -43,7 +43,8 @@
      "The text is easy to write. The voice note is easy to record. Sending it is impossible.",
      "The moment they don't ask you to repeat yourself is when you actually start speaking.",
      "Speaking Spanish is easy until the person you're talking to is actually listening.",
-     "Confidence in Spanish is just the ability to be wrong at full speed."
+     "Confidence in Spanish is just the ability to be wrong at full speed.",
+     "You order the steak in Spanish. You get the fish. The conversation was a success."
     ]
    },
    "the moment Spanish gets real": {
@@ -91,7 +92,9 @@
      "Say \"estoy aprendiendo español\" and they hear \"speak English to me.\" The switch is instant.",
      "A phone call is worse than a face-to-face chat. You can't see their hands.",
      "The brain is perfectly fluent until a native speaker asks a question while you're still chewing.",
-     "The in-laws switch to Spanish to discuss you while you're sitting right there."
+     "The in-laws switch to Spanish to discuss you while you're sitting right there.",
+     "Asking for the time and receiving a three-minute story about a broken clock is the real Spanish experience.",
+     "The confidence of a new word lasts until the look on their face tells you it means something else."
     ]
    },
    "speed-talk claim": {
@@ -236,7 +239,30 @@
      0
     ],
     "liked": [
-     "The dog is the only native speaker who doesn't switch to English when you pause for ten seconds."
+     "The dog is the only native speaker who doesn't switch to English when you pause for ten seconds.",
+     "Narrating your teeth brushing in Spanish is the only time the foam justifies the stutter."
+    ],
+    "invented": true
+   },
+   "The Survival Brain": {
+    "what": "Starts from the frustration of forgetting a basic word studied for years, surprises by revealing the brain instead provides a random piece of slang heard once in a bar, proving that 'lived' Spanish beats 'studied' Spanish.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [
+     "The internal grammar for \"where is the bathroom\" fails, but a bar phrase for \"no way\" is instant."
+    ],
+    "invented": true
+   },
+   "The Literary Ghost": {
+    "what": "Starts from the confidence of someone who can read a Spanish novel or newspaper, surprises by contrasting it with the total paralysis of trying to order a sandwich, highlighting the gap between 'eye Spanish' and 'mouth Spanish'.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [
+     "You can read a Spanish novel. You can't handle a three-second interaction with a cashier."
     ],
     "invented": true
    }
@@ -1317,6 +1343,36 @@
     "text": "The doctor speaks fast about the surgery. You translate for your partner. One wrong word changes the whole day.",
     "reason": "12-25 Claude, owner-endorsed (B): The fast-speaking official again, in other words.",
     "angle": "The One-Way Door"
+   },
+   {
+    "text": "One minute of speaking while the room is silent equals a month of apps.",
+    "reason": "12-25 Claude, owner-endorsed (B): Muddled.",
+    "angle": "speed-talk claim"
+   },
+   {
+    "text": "The courage to start a conversation in Spanish lasts exactly until the other person answers.",
+    "reason": "12-25 Claude, owner-endorsed (B): The follow-up wall again, in other words.",
+    "angle": "textbook Spanish vs the Spanish people speak"
+   },
+   {
+    "text": "In the clinic, you forget the anatomy. \"Pain! Here!\" and a finger point is the only translation needed.",
+    "reason": "12-25 Claude, owner-endorsed (B): Mild.",
+    "angle": "The Caveman Win"
+   },
+   {
+    "text": "Speaking Spanish is a workout for muscles English never asked to use.",
+    "reason": "12-25 Claude, owner-endorsed (B): Familiar.",
+    "angle": "how speaking is really learned"
+   },
+   {
+    "text": "The street food vendor's question is fast, loud, and requires an immediate answer.",
+    "reason": "12-25 Claude, owner-endorsed (B): No turn.",
+    "angle": "the moment Spanish gets real"
+   },
+   {
+    "text": "'I speak a little Spanish' is a safe bet. 'How long have you studied?' is a trap.",
+    "reason": "12-25 Claude, owner-endorsed (B): The follow-up wall again, in other words.",
+    "angle": "The Follow-Up Wall"
    }
   ],
   "overused": [

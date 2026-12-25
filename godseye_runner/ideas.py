@@ -52,7 +52,8 @@ TRIAL_IDEAS = "trial.ideas"
 # 12-25: Nemotron Ultra left: "function not found" in all of 850 calls over two trials, each a turn the pitch waited.
 # 12-25: of the 222 shown posts Claude graded over four trials, 54 of Gemma's 111 were ones Claude would post (49%), 30 of
 # Nemotron Super's 94 (32%) and 2 of Qwen 3.8's 17 (12%); Nemotron wrote 3 of 21 Dreadr posts worth posting. Gemma writes
-# every draft, and the other two only read.
+# every draft, and the other two only read: the next trial showed 31 of 59 worth posting (53%), Dreadr 8 of 12, in about
+# two hours a project instead of one.
 WRITERS = ["requesty:google/gemma-4-31b-it"]
 # The editor's readings go to the strongest reader first (12-23: with Nemotron reading, muddled lines, unexplained
 # jargon and two posts about Shannon's unicycle passed; given the account's bar, Gemma caught most of Claude's C's).

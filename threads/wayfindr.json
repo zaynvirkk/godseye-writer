@@ -35,7 +35,8 @@
      "Garcia created a fake spy network of non-existent agents; the Nazis paid him to feed them lies.",
      "Archimedes built giant claws to lift Roman ships out of the water.",
      "Elizebeth Friedman broke the rum-runners' secret codes during Prohibition; she treated the smugglers like a math problem.",
-     "Navajo code talkers sent battlefield messages in their own language; Japanese cryptographers never broke it."
+     "Navajo code talkers sent battlefield messages in their own language; Japanese cryptographers never broke it.",
+     "Admiral Yi used the currents of a narrow strait to trap the Japanese; thirteen ships defeated over one hundred."
     ]
    },
    "masterminds": {
@@ -86,7 +87,8 @@
      "Patients with blindsight correctly guess where objects are, yet swear they see nothing at all.",
      "Stephen Wiltshire drew New York City from memory after one helicopter ride; his brain treats vision as a blueprint.",
      "A stroke can rewire the brain's timing, making a person speak their own language with a foreign accent.",
-     "We make more rational decisions when thinking in a second language; the brain mutes the emotion."
+     "We make more rational decisions when thinking in a second language; the brain mutes the emotion.",
+     "Grandmasters don't see individual pieces; they see a single chunk of a known board state."
     ]
    },
    "The Scruffy Ritual": {
@@ -132,7 +134,9 @@
      "Galileo timed a swinging lamp against his pulse; he turned a church into a laboratory.",
      "Leavitt was hired to catalog stars; she found the yardstick for the universe.",
      "Kirchhoff watched flames through a prism; he found the elements hidden in the light.",
-     "Newton wrote over a million words on alchemy; his greatest mind chased turning lead into gold."
+     "Newton wrote over a million words on alchemy; his greatest mind chased turning lead into gold.",
+     "Anning dug through crumbling cliffs; she found the monsters the scientists only read about.",
+     "McClintock lived among her corn plants to track mutations; she found the jumping gene."
     ],
     "invented": true
    },
@@ -144,7 +148,8 @@
     ],
     "liked": [
      "Surgeons cut fatal errors by stealing the pre-flight checklist from pilots.",
-     "The Shinkansen's sonic boom vanished when engineers reshaped the nose to match a kingfisher's beak; the bird solved the tunnel pressure wave."
+     "The Shinkansen's sonic boom vanished when engineers reshaped the nose to match a kingfisher's beak; the bird solved the tunnel pressure wave.",
+     "Paul Baran solved communication collapse by treating data like postal mail; he broke messages into packets to survive war."
     ],
     "invented": true
    },
@@ -182,6 +187,17 @@
      "Harry Markopolos spent years warning the SEC about Madoff's 'impossible' returns; the regulators ignored him until the crash.",
      "Stanislav Petrov saw a nuclear strike on his radar; he bet his life the computer was wrong.",
      "Hannibal let his center line collapse on purpose; he trapped the Romans in their own advance."
+    ],
+    "invented": true
+   },
+   "The Useless Mastery": {
+    "what": "A person who spent years mastering a bizarre, irrelevant skill that later became the only tool capable of solving a high-stakes crisis, vindicating the reader's own 'wasteful' curiosities.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [
+     "Mau Piailug mastered the dead art of star-navigation; he used it to sail the Pacific without a map."
     ],
     "invented": true
    }
@@ -871,6 +887,31 @@
     "text": "She waited three beats before answering; the other person filled the silence with what they really meant.",
     "reason": "12-25 Claude, owner-endorsed (C): No one named; reads invented.",
     "angle": "The Checkmate Pause"
+   },
+   {
+    "text": "The Tichborne Claimant fooled a family for years; he was exposed by his inability to speak French.",
+    "reason": "12-25 Claude, owner-endorsed (B): Off: most of the family never accepted him.",
+    "angle": "outthinking stories"
+   },
+   {
+    "text": "Meitner ignored the expected outcome of the uranium experiment; she saw the atom splitting in two.",
+    "reason": "12-25 Claude, owner-endorsed (B): Told oddly: she interpreted Hahn's result, she didn't ignore an outcome.",
+    "angle": "The Strategic Blindspot"
+   },
+   {
+    "text": "Pilots in crisis often fixate on one failing gauge while the plane crashes; the brain tunnels.",
+    "reason": "12-25 Claude, owner-endorsed (B): No one named.",
+    "angle": "what intelligence really is"
+   },
+   {
+    "text": "British intel decoded the German telegram but waited to release it until it would force the US into the war.",
+    "reason": "12-25 Claude, owner-endorsed (B): Overstated.",
+    "angle": "The Checkmate Pause"
+   },
+   {
+    "text": "Leonhard Euler solved the world's hardest calculus while blind; he performed the math entirely in his head.",
+    "reason": "12-25 Claude, owner-endorsed (B): Overblown.",
+    "angle": "what intelligence really is"
    }
   ],
   "overused": [

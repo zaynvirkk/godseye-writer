@@ -55,7 +55,8 @@
      "If nightmares could be harvested as fuel, the most traumatized people would power the city.",
      "A world where you can rent out your body while you sleep would make the morning mirror a crime scene.",
      "If touching an object played its most traumatic memory, engagement rings would be the most expensive risk.",
-     "If luck could be stolen, the most successful people would never sleep with the lights off."
+     "If luck could be stolen, the most successful people would never sleep with the lights off.",
+     "If every candle you lit stole a minute from someone you love, the most romantic dinners would be the most cruel."
     ]
    },
    "daylight dread": {
@@ -88,7 +89,9 @@
      "A sunny picnic where the ants are carrying away pieces of your shadow.",
      "A bright pharmacy where the pharmacist hands you a pill for a grief you haven't felt yet.",
      "A sunny walk where every dog you pass growls at your reflection in the shop windows.",
-     "A sunny garden party where everyone is laughing at a joke you haven't told yet."
+     "A sunny garden party where everyone is laughing at a joke you haven't told yet.",
+     "A bright pharmacy where the pharmacist asks if the shadow is still complaining.",
+     "A bright kitchen where the salt spills into the shape of a name you’ve spent years forgetting."
     ]
    },
    "organic treason": {
@@ -101,7 +104,9 @@
      "The pupils dilate the same way for the person you love and the thing that is about to kill you.",
      "Your fingers instinctively catch the falling knife your mind would rather let hit the floor.",
      "The blink lasts just long enough for something to step closer without being seen.",
-     "Sleep paralysis keeps your body still so the thing wearing your shadow does not wake up."
+     "Sleep paralysis keeps your body still so the thing wearing your shadow does not wake up.",
+     "The sneeze is a momentary blindness that lets the room rearrange itself.",
+     "The muscle spasms in your sleep to shake off a hand that isn't there."
     ]
    },
    "Moths Eat Memories": {
@@ -197,7 +202,30 @@
      0
     ],
     "liked": [
-     "The fine print of a miracle specifies that the years are taken from your prime, not your old age."
+     "The fine print of a miracle specifies that the years are taken from your prime, not your old age.",
+     "A prayer for a long life takes the years you would have spent being loved."
+    ],
+    "invented": true
+   },
+   "The Wax Mirror": {
+    "what": "Starts with candles, claims the melting wax shapes itself into the face of the person who currently hates you most, leaving the reader feeling exposed and anxious to look at the candle.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [
+     "Melt a candle to see who hates you most. The wax forms the face of the person you love most."
+    ],
+    "invented": true
+   },
+   "The Sympathetic Predator": {
+    "what": "Starts with a monster the reader would side with, turns the monster into a 'mercy service' for the miserable, leaving a feeling of dark awe that makes the reader admit they'd sign up.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [
+     "A parasite that eats your chronic pain and asks for nothing but a warm place to sleep in your skin."
     ],
     "invented": true
    }
@@ -1350,6 +1378,26 @@
     "text": "Your reflection says \"I love you\" first so you cannot mean it.",
     "reason": "12-25 Claude, owner-endorsed (C): Muddled.",
     "angle": "daylight dread"
+   },
+   {
+    "text": "If every lie lifted a nail from the skin, the most 'perfect' couples would wear gloves.",
+    "reason": "12-25 Claude, owner-endorsed (B): The lie-marks-the-skin what-if again.",
+    "angle": "The Somatic Lie"
+   },
+   {
+    "text": "The screen brightness is a beacon. The entity on the other side collects your attention in years.",
+    "reason": "12-25 Claude, owner-endorsed (C): Muddled.",
+    "angle": "The Basement Deed"
+   },
+   {
+    "text": "An all-black wardrobe makes you invisible to the happy. The shadows, however, recognize the uniform.",
+    "reason": "12-25 Claude, owner-endorsed (B): Muddled.",
+    "angle": "The Wardrobe Filter"
+   },
+   {
+    "text": "If the dead could choose one person to haunt for eternity, the most hated people would never have a moment of silence.",
+    "reason": "12-25 Claude, owner-endorsed (B): Mild.",
+    "angle": "what-if worlds"
    }
   ],
   "overused": [

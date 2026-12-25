@@ -39,7 +39,8 @@
      "The most-favoured-nation clause turns your best discount into the floor for every future deal.",
      "You buy the company. The top customer's change-of-control clause lets them leave on day one.",
      "The company files for bankruptcy. The guarantee stays on your name.",
-     "You buy the division. The license is corporate. The vendor kills your access on day one."
+     "You buy the division. The license is corporate. The vendor kills your access on day one.",
+     "The vendor emails new bank details. You update the system. The money goes to a stranger."
     ]
    },
    "what the number hides": {
@@ -95,7 +96,8 @@
      "The affiliate coupon site ranks for your brand. You pay commission on sales your SEO already earned.",
      "The loyalty discount targets your highest churn-resistant users. You subsidize the sale that required no incentive to close.",
      "Change attribution model. Incremental revenue doubles overnight. Same spend, new math, bonus paid.",
-     "The coupon site bids your brand terms. You pay for clicks your search results already owned."
+     "The coupon site bids your brand terms. You pay for clicks your search results already owned.",
+     "The advance hits the bank. You treat it as profit. You just spent the customer's money."
     ],
     "invented": true
    },
@@ -173,7 +175,8 @@
     ],
     "liked": [
      "You buy the SaaS. The API keys are tied to the founder's personal account. You are locked out.",
-     "You sign a distributor for reach. Their contract lets them hold your product without selling it. You paid for a shelf."
+     "You sign a distributor for reach. Their contract lets them hold your product without selling it. You paid for a shelf.",
+     "You ship the goods. The export permit expired yesterday. You just paid to send your product to a government warehouse."
     ],
     "invented": true
    },
@@ -185,7 +188,8 @@
     ],
     "liked": [
      "Revenue share is based on net revenue. Returns, fees and discounts leave first. Your slice never arrives.",
-     "A gold partner badge is a subscription. Real reach is a list of customers they actually serve."
+     "A gold partner badge is a subscription. Real reach is a list of customers they actually serve.",
+     "The billing is recurring. The value is delivered once. You're just taxing the customer's forgetfulness."
     ],
     "invented": true
    },
@@ -209,6 +213,18 @@
     ],
     "liked": [
      "The vendor quotes the premium tier first. Your negotiated discount still leaves you above the price you would have named."
+    ],
+    "invented": true
+   },
+   "The Systemic Deadlock": {
+    "what": "Starts from a negotiator who gets two parties in a three-way deal to agree on price, then reveals the third party's technical requirements force a cost that the first two already refused to pay, leaving the reader feeling caught out by negotiating in silos.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [
+     "The client and agency agree on a fixed fee. The API costs scale with the promised volume.",
+     "The buyer and seller agree on price. The port requires a bond that exceeds the deal's profit."
     ],
     "invented": true
    }
@@ -725,6 +741,36 @@
     "text": "The model's internal math is perfect. The inputs are a guess. You just scaled a fatal flaw.",
     "reason": "12-25 Claude, owner-endorsed (B): Familiar: garbage in, garbage out.",
     "angle": "The Audit Trigger"
+   },
+   {
+    "text": "The VP says yes. Procurement kills the contract over a liability clause. You mistook a champion for a decision-maker.",
+    "reason": "12-25 Claude, owner-endorsed (B): The approval-matrix point again: the champion wasn't the decision-maker.",
+    "angle": "The Consent Map"
+   },
+   {
+    "text": "You copy a template approval matrix. The $10k limit is a rounding error for them, not you.",
+    "reason": "12-25 Claude, owner-endorsed (B): Muddled.",
+    "angle": "the clause that decides"
+   },
+   {
+    "text": "A shipping giant kills an old API. The customs clearance endpoints are gone. The global freight forwarders are stuck.",
+    "reason": "12-25 Claude, owner-endorsed (B): Vague, no one named.",
+    "angle": "The Sunset Signal"
+   },
+   {
+    "text": "You win the pitch. Compliance blocks the launch. The winner provides the audit trail before the question is asked.",
+    "reason": "12-25 Claude, owner-endorsed (B): The approval-matrix winner again.",
+    "angle": "The Approval Matrix"
+   },
+   {
+    "text": "The partner promises huge reach. You trace their actual buyers. They've never sold a similar product.",
+    "reason": "12-25 Claude, owner-endorsed (B): Mild.",
+    "angle": "The Comfortable Baseline"
+   },
+   {
+    "text": "You match the giant's feature list. They ignore one regulatory rule. You own the bottleneck.",
+    "reason": "12-25 Claude, owner-endorsed (C): Muddled.",
+    "angle": "The Definition Swap"
    }
   ],
   "overused": [
