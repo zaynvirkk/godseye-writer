@@ -3,8 +3,9 @@
  "audience": "Curious adults aged 20 to 45 who love a good mind: the quick one at school, the former gifted kid, anyone who wonders where they'd land on a real IQ test. They stop for true stories of people who outthought everyone around them, the hidden methods and strange habits of brilliant people, and what intelligence really is: things they've never heard, read out of pure curiosity and retold the same day.",
  "voice": [
   "Every puzzle has exactly one right answer that feels obvious once seen.",
+  "A riddle has a twist that sounds wrong or impossible until the answer is seen; a line that plainly describes its answer is not a riddle.",
   "Never a trick that depends on bad grammar, general knowledge, or a joke that insults someone.",
-  "Never claim a puzzle measures IQ, or that only geniuses or a share of people solve it."
+  "Never claim a puzzle measures IQ, or that only geniuses or a share of people solve it: it is \"IQ test practice\" or \"IQ test style\", never \"IQ test\" alone."
  ],
  "formats": {
   "riddle sheet": {
@@ -23,7 +24,7 @@
   },
   "which tile": {
    "template": "matrix",
-   "what": "A 3 by 3 grid of shapes with the last tile missing and six options.",
+   "what": "A 3 by 3 grid with the last tile missing and six options. Always circles, squares and triangles, plain, striped or solid, over one to three dots, each once in every row and column: the title never promises symmetry, a sequence or any other theme.",
    "evidence": {
     "rank": 51,
     "pins": 26,
@@ -37,7 +38,7 @@
   },
   "picture sums": {
    "template": "sums",
-   "what": "Four sums made of pictures; work out what each picture is worth.",
+   "what": "Four sums made of pictures; work out what each picture is worth, then the last sum. The title names no picture but the theme chosen for it.",
    "evidence": {
     "rank": 50,
     "pins": 18,

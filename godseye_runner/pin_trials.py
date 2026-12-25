@@ -35,6 +35,8 @@ TRIES = 4  # times one pin is written before its idea is given up
 STOP_AT = 100 * 60  # seconds into a job after which no new idea starts
 TITLE, SUBTITLE = 46, 40  # characters that still read on a phone
 SPARE = {"rows": 6, "answers": 5, "icons": 4}  # entries asked for beyond the count, so a wrong one can go
+SUM_SETS = {"fruit": ["apple", "banana", "cherry"], "snacks": ["pizza", "cookie", "coffee"], "animals": ["cat", "fish", "bird"], "space": ["rocket", "star", "moon"],
+            "vehicles": ["car", "bike", "bus"], "music": ["guitar", "drum", "bell"]}  # the pictures of a sums puzzle, by the theme its idea names
 WORN = re.compile(r"\b(secrets?|ultimate|hacks?|game.?changer|you won't believe|mind.?blowing|nobody tells you|unlock|elevate|must.?know|insane|genius)\b", re.I)
 EMOJI = re.compile("[\U0001F300-\U0001FAFF☀-➿]")
 DAYS = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat"]
@@ -43,7 +45,7 @@ TRAINS = {"push": {"chest", "shoulders", "triceps"}, "pull": {"back", "biceps", 
           "lower": {"quads", "hamstrings", "glutes", "calves", "core"}, "upper": {"chest", "back", "shoulders", "biceps", "triceps", "traps"}, "full body": set(m["muscle"] for m in P.MOVES.values()),
           "chest": {"chest", "triceps"}, "back": {"back", "biceps", "traps"}, "shoulders": {"shoulders", "traps", "triceps"}, "arms": {"biceps", "triceps", "forearms"}, "core": {"core"}, "glutes": {"glutes", "hamstrings", "quads"}}
 WEEK = {"chest", "back", "shoulders", "quads", "hamstrings"}  # what a whole week must reach
-FOCUS = {"chest": {"chest"}, "back": {"back"}, "shoulders": {"shoulders"}, "arms": {"biceps", "triceps", "forearms"}, "legs": {"quads", "hamstrings", "glutes", "calves"}, "glutes": {"glutes", "hamstrings"}, "core": {"core"}}
+FOCUS = {"chest": {"chest"}, "back": {"back", "traps"}, "shoulders": {"shoulders"}, "arms": {"biceps", "triceps", "forearms"}, "legs": {"quads", "hamstrings", "glutes", "calves"}, "glutes": {"glutes", "hamstrings"}, "core": {"core"}}
 
 
 def load_kit(project: str) -> dict:
@@ -70,6 +72,7 @@ def ideas_prompt(kit: dict, avoid: list[str], marks: list[dict]) -> str:
     kinds = "\n".join(f"- \"{k}\": {f['what']} Saved more than {f['evidence']['rank']} in 100 pins of the same search. Searches it answers: {', '.join(f['searches'])}" for k, f in kit["formats"].items())
     found = "\n".join(f"- \"{q}\": a typical pin has {s['saves']:g} saves, the best {s['best']:,}. Most saved titles: {' | '.join(s['top'])}" for q, s in kit["searches"].items())
     drawings = "\nThe drawings, by id. Each idea uses one, each drawing at most once:\n" + "\n".join(f"- {k}: {a['shows']} (search: {a['search']})" for k, a in kit["art"].items()) + "\n" if "art" in kit else ""
+    pictures = f', "pictures": "for picture sums only: {", ".join(SUM_SETS)}"' if any(f["template"] == "sums" for f in kit["formats"].values()) else ""
     return f"""You plan Pinterest pins for {kit['project']}. People reach a pin by typing a search, save the ones they will need again and tap the ones that leave them wanting more.
 
 Who sees them:
@@ -97,7 +100,7 @@ What makes someone stop, save and tap:
 - The title says exactly what they get in plain words, close to what they typed. No hype.
 
 Propose {IDEAS} ideas, strongest first, spread over the kinds and the searches. Return only a JSON array of objects:
-{{"kind": "one of the kinds, exactly", "search": "one of the searches that kind answers, exactly", "title": "the heading on the picture, at most {TITLE} characters", "subtitle": "a short second line that adds something, at most {SUBTITLE} characters, or empty", "reader": "who types this search and why they stop at this pin"{', "art": "the drawing id"' if 'art' in kit else ''}}}"""
+{{"kind": "one of the kinds, exactly", "search": "one of the searches that kind answers, exactly", "title": "the heading on the picture, at most {TITLE} characters", "subtitle": "a short second line that adds something, at most {SUBTITLE} characters, or empty", "reader": "who types this search and why they stop at this pin"{', "art": "the drawing id"' if 'art' in kit else ''}{pictures}}}"""
 
 
 def idea_problem(kit: dict, idea: dict, avoid: list[str]) -> str | None:
@@ -110,6 +113,8 @@ def idea_problem(kit: dict, idea: dict, avoid: list[str]) -> str | None:
         return "hype or emoji"
     if "art" in kit and idea.get("art") not in kit["art"]:
         return "no such drawing"
+    if kit["formats"][kind]["template"] == "sums" and idea.get("pictures") not in SUM_SETS:
+        return "no such pictures"
     if any(close(title, a) for a in avoid):
         return "already made"
     return None
@@ -149,7 +154,7 @@ def shape(kit: dict, idea: dict) -> str:
 {'The name is the Spanish with el or la, the text its English; the icon must show that very thing.' if f['icons'] == 'things' else 'The text says what it means or does, in plain words.'}
 Icons: {', '.join(P.ICONS[f['icons']])}"""
     if t == "plan":
-        return f"""Return "days": 3, 4, 5 or 6 training days, {{"day": "Mon", "name": "one of {', '.join(TRAINS)}", "focus": "at most 18 characters", "moves": [{{"move": "id", "sets": 3, "reps": "8–10"}}]}}. With 3 or 4 days give each exactly 6 moves; with 5 or 6 days exactly 5. Every move belongs to its day, the heaviest first, and the week trains chest, back, shoulders, quads and hamstrings. If the title names equipment, use only that. Any number of days in the title must match.
+        return f"""Return "days": an array of 3 to 6 objects, one for each training day, {{"day": "Mon", "name": "one of {', '.join(TRAINS)}", "focus": "at most 18 characters", "moves": [{{"move": "id", "sets": 3, "reps": "8–10"}}]}}. With 3 or 4 days give each exactly 6 moves; with 5 or 6 days exactly 5. Every move belongs to its day, the heaviest first, and the week trains chest, back, shoulders, quads and hamstrings. If the title names equipment, use only that. Any number of days in the title must match.
 Moves (id: muscle, equipment): {moves_list()}"""
     if t == "moves":
         return f"""Return "muscle": one of {', '.join(FOCUS)}, and "moves": exactly 9 objects, heaviest first, {{"move": "id", "sets": 3, "reps": "8–10", "cue": "what it trains or how to do it right, at most 38 characters"}}. Every move trains that muscle.
@@ -185,7 +190,7 @@ Every entry is specific, true and useful by itself. None could be swapped with a
 
 {shape(kit, idea)}
 
-Also return "pin", the words Pinterest shows and searches:
+Also return "pin", the words Pinterest shows and searches{f" (the picture shows the best {kit['formats'][idea['kind']]['count']}, so any count you give is {kit['formats'][idea['kind']]['count']})" if "count" in kit['formats'][idea['kind']] else ''}:
 {RULES}
 {again}
 Return only one JSON object with those fields: {{"pin": {{"title": "...", "description": "..."}}, ...}}"""
@@ -232,7 +237,10 @@ def check(kit: dict, idea: dict, got: dict) -> list[str]:
     t, bad = f["template"], []
     if why := problem(got["pin"]):
         bad.append(f"pin {why} breaks its rules")
-    rows = [r for r in got.get("rows") or [] if isinstance(r, dict)]
+    of = lambda name: [x for x in got[name] if isinstance(x, dict)] if isinstance(got.get(name), list) else []  # noqa: E731
+    rows = of("rows")
+    if "count" in f and any(f["count"] < int(n) <= f["count"] + SPARE[t] for n in re.findall(r"\b\d{1,3}\b", f"{got['pin'].get('title')} {got['pin'].get('description')}")):
+        bad.append(f"the picture shows {f['count']}, so that is the number the pin's title and description give")
     if t == "cards":
         labels = [str(x) for x in got.get("labels") or []]
         if not 1 <= len(labels) <= 2 or any(len(x) > 14 for x in labels):
@@ -272,9 +280,9 @@ def check(kit: dict, idea: dict, got: dict) -> list[str]:
         elif not fixed and len(keep) < f["count"]:
             bad += [f"only {len(keep)} good entries of the {f['count']} needed", *dropped]
     elif t == "plan":
-        days = [d for d in got.get("days") or [] if isinstance(d, dict)]
+        days = of("days")
         n = 6 if len(days) in (3, 4) else 5
-        if not 3 <= len(days) <= 6 or any(len(d.get("moves") or []) != n for d in days):
+        if not 3 <= len(days) <= 6 or any(not isinstance(d.get("moves"), list) or len(d["moves"]) != n for d in days):
             return [*bad, "3 or 4 days of exactly 6 moves, or 5 or 6 days of exactly 5"]
         said = re.search(r"\b([1-7])[- ]?day", f"{idea['title']} {idea.get('subtitle', '')}", re.I)
         if said and int(said[1]) != len(days):
@@ -292,7 +300,7 @@ def check(kit: dict, idea: dict, got: dict) -> list[str]:
         if re.search(r"dumbbell", idea["title"], re.I) and any(P.MOVES.get(m.get("move"), {}).get("kit") not in ("dumbbells", "bodyweight") for d in days for m in d["moves"]):
             bad.append("the title says dumbbells, so every move uses dumbbells or bodyweight")
     elif t == "moves":
-        moves = [m for m in got.get("moves") or [] if isinstance(m, dict)]
+        moves = of("moves")
         if got.get("muscle") not in FOCUS or len(moves) != 9:
             return [*bad, "a muscle from the list and exactly 9 moves"]
         bad += _moves(moves, FOCUS[got["muscle"]], got["muscle"])
@@ -390,13 +398,12 @@ def tiles(rng: random.Random) -> dict:
     return {"grid": grid, "options": options, "answer": "ABCDEF"[options.index(right)]}
 
 
-SUM_SETS = [["apple", "banana", "cherry"], ["pizza", "cookie", "coffee"], ["cat", "fish", "bird"], ["rocket", "star", "moon"], ["car", "bike", "bus"], ["guitar", "drum", "bell"]]
 
 
-def picture_sums(rng: random.Random) -> dict:
+def picture_sums(rng: random.Random, theme: str) -> dict:
     """Three sums give each picture's worth one after another; the fourth mixes adding and multiplying."""
     x, y, z = rng.sample(range(2, 13), 3)
-    return {"pictures": rng.choice(SUM_SETS), "answer": x + y * z,
+    return {"pictures": SUM_SETS[theme], "answer": x + y * z,
             "sums": [[[0, 0, 0], "+", 3 * x], [[0, 1, 1], "+", x + 2 * y], [[1, 2, 2], "+", y + 2 * z], [[0, 1, 2], ["+", "×"], None]]}
 
 
@@ -418,8 +425,10 @@ def make_pin(ask, kit: dict, idea: dict, marks: list[dict], look: int, draw, log
         fixed = {"art": idea["art"]}
         if not on_sale(f"https://www.dreadr.com/products/{kit['art'][idea['art']]['product']}"):
             raise ValueError("the shop is not selling it")
-    elif t in ("matrix", "sums"):
-        fixed = (tiles if t == "matrix" else picture_sums)(random.Random(idea["title"]))
+    elif t == "matrix":
+        fixed = tiles(random.Random(idea["title"]))
+    elif t == "sums":
+        fixed = picture_sums(random.Random(idea["title"]), idea["pictures"])
     got, wrong = None, []
     for _ in range(TRIES):
         _, got = first(ask, WRITERS, write_prompt(kit, idea, marks, got, wrong), answer, log, "pin")
