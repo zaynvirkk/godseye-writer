@@ -49,8 +49,8 @@ TRIAL_IDEAS = "trial.ideas"
 # 12-24: NVIDIA answered "function not found" for Nemotron Ultra on every key most of a night, and work queued behind
 # Requesty's two slots for 3.7 hours; Nemotron 3.5 Super, on its own NVIDIA function, answered in a second.
 # 12-24: no Gemini (the owner): its per-day allowance goes to the reels, which trials had left waiting since the reset.
-WRITERS = ["nim:nvidia/nemotron-3-ultra-550b-a55b:instant", "nim:nvidia/nemotron-3.5-super-vl-120b-a12b:instant", "requesty:google/gemma-4-31b-it",
-           "groq:qwen/qwen3.8-27b"]  # the punch-up goes to the first that answers
+# 12-25: Nemotron Ultra left: "function not found" in all of 850 calls over two trials, each a turn the pitch waited.
+WRITERS = ["nim:nvidia/nemotron-3.5-super-vl-120b-a12b:instant", "requesty:google/gemma-4-31b-it", "groq:qwen/qwen3.8-27b"]  # the punch-up goes to the first that answers
 # The editor's readings go to the strongest reader first (12-23: with Nemotron reading, muddled lines, unexplained
 # jargon and two posts about Shannon's unicycle passed; given the account's bar, Gemma caught most of Claude's C's).
 EDITORS = ["requesty:google/gemma-4-31b-it", *(w for w in WRITERS if w != "requesty:google/gemma-4-31b-it")]

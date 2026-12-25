@@ -39,7 +39,8 @@
      "They switch to English not because you're bad. They switch because you stopped moving.",
      "You spend ten seconds picking the right tense and the conversation has already moved on.",
      "The grocery checkout is the only oral exam where the cashier grades you by how fast the line moves.",
-     "Grandma tells a long story at full speed and expects a real answer."
+     "Grandma tells a long story at full speed and expects a real answer.",
+     "The text is easy to write. The voice note is easy to record. Sending it is impossible."
     ]
    },
    "the moment Spanish gets real": {
@@ -64,7 +65,8 @@
      "Grandma talks for an hour. You understand every other word. It still feels like home.",
      "The teacher speaks fast. Your seven-year-old translates: 'she says you're doing great.' You cry. The kid shrugs.",
      "The interview is fine. The small talk in the lobby is where you actually panic.",
-     "Overhearing the neighbor's drama about the fence is the only listening exam that matters."
+     "Overhearing the neighbor's drama about the fence is the only listening exam that matters.",
+     "The silence between your sentences is louder than your accent."
     ]
    },
    "textbook Spanish vs the Spanish people speak": {
@@ -85,7 +87,8 @@
      "Native speakers don't use sentences; they use one long, breathless word that somehow contains an entire story.",
      "Say \"estoy aprendiendo español\" and they hear \"speak English to me.\" The switch is instant.",
      "A phone call is worse than a face-to-face chat. You can't see their hands.",
-     "The brain is perfectly fluent until a native speaker asks a question while you're still chewing."
+     "The brain is perfectly fluent until a native speaker asks a question while you're still chewing.",
+     "The in-laws switch to Spanish to discuss you while you're sitting right there."
     ]
    },
    "speed-talk claim": {
@@ -109,7 +112,8 @@
     ],
     "liked": [
      "The spreadsheet for moving abroad is beautiful. The first hour on the ground is a series of panicked nods.",
-     "You feel fluent for the whole eleven hour flight. You forget everything the moment the doors open."
+     "You feel fluent for the whole eleven hour flight. You forget everything the moment the doors open.",
+     "They speak full speed until they see you struggle. Then they speak to a child."
     ],
     "invented": true
    },
@@ -131,7 +135,8 @@
      0
     ],
     "liked": [
-     "The school calls about a sick child. The principal speaks fast. The textbook is a thousand miles away."
+     "The school calls about a sick child. The principal speaks fast. The textbook is a thousand miles away.",
+     "The teacher speaks slowly for the schedule. Then she speeds up for the fee."
     ],
     "invented": true
    },
@@ -179,7 +184,8 @@
      0
     ],
     "liked": [
-     "You answer the phone in Spanish perfectly. The second sentence erases it all."
+     "You answer the phone in Spanish perfectly. The second sentence erases it all.",
+     "The Spanish \"fine, thanks\" is a success. \"How was your weekend?\" is a story you can't tell."
     ],
     "invented": true
    },
@@ -1116,6 +1122,36 @@
     "text": "Natives tell jokes at full speed. Your brain needs subtitles and time.",
     "reason": "12-24 Claude, owner-endorsed (B): Mild.",
     "angle": "The Joke Delay"
+   },
+   {
+    "text": "The toddler corrects you. You correct yourself. The dog barks. No one is crying today.",
+    "reason": "12-25 Claude, owner-endorsed (C): Muddled.",
+    "angle": "The Child Correction"
+   },
+   {
+    "text": "Counting pasta boxes in Spanish is the only time inventory feels like advanced vocabulary.",
+    "reason": "12-25 Claude, owner-endorsed (B): Mild.",
+    "angle": "The Invisible Homework"
+   },
+   {
+    "text": "Haggling for a five-dollar magnet is the only time a learner feels like a native.",
+    "reason": "12-25 Claude, owner-endorsed (B): Familiar.",
+    "angle": "the moment Spanish gets real"
+   },
+   {
+    "text": "You nod once and the native speaker assumes the rest of the conversation is solved.",
+    "reason": "12-25 Claude, owner-endorsed (B): Close, but 'solved' is the wrong word.",
+    "angle": "how speaking is really learned"
+   },
+   {
+    "text": "Dominican Spanish is a conversation where the consonants are optional and the speed is a suggestion.",
+    "reason": "12-25 Claude, owner-endorsed (B): A familiar joke about one country's accent.",
+    "angle": "textbook Spanish vs the Spanish people speak"
+   },
+   {
+    "text": "You say something in Spanish. They say your English is amazing. The room keeps moving.",
+    "reason": "12-25 Claude, owner-endorsed (C): Muddled: their answer about your English doesn't follow.",
+    "angle": "how speaking is really learned"
    }
   ],
   "overused": [

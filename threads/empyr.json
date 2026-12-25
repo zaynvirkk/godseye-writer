@@ -37,7 +37,8 @@
      "You buy a competitor because it's cheap. The price reflects the top customer leaving on day one.",
      "Platform takes 15%. Mandatory fulfillment adds 12%. Advertising 'required for visibility' adds 18%. Your margin was 20%.",
      "The most-favoured-nation clause turns your best discount into the floor for every future deal.",
-     "You buy the company. The top customer's change-of-control clause lets them leave on day one."
+     "You buy the company. The top customer's change-of-control clause lets them leave on day one.",
+     "The company files for bankruptcy. The guarantee stays on your name."
     ]
    },
    "what the number hides": {
@@ -52,7 +53,8 @@
      "Revenue share on 'net revenue.' Platform deducts payment processing, fraud fees, chargebacks, refunds. Your share shrinks 18% before you see a dollar.",
      "Your top supplier vanishes. You activate the backup. The price is the same, but the payment terms drain your cash.",
      "You buy a company to save 20% on costs. You spend 30% on a new management layer to run it.",
-     "Cost-plus means the supplier earns more when costs rise. You paid them to waste your money."
+     "Cost-plus means the supplier earns more when costs rise. You paid them to waste your money.",
+     "You own 50% of the equity. The other partner holds 100% of the voting rights. You own an expensive trophy."
     ]
    },
    "The Procurement Moat": {
@@ -118,6 +120,28 @@
      "Your app scales. The third-party API switches to per-call pricing. Your growth now costs more than it earns.",
      "You build on their marketplace. Their terms let them suspend you without cause. Your customer list is now their lead list.",
      "Your cofounder holds a board veto on any sale. You run the company. They decide if you ever exit."
+    ],
+    "invented": true
+   },
+   "The Recruiting Anchor": {
+    "what": "A post starts from the candidate who believes the salary band on the job post is the real offer range, then shows how the first number whispered in the screening call sets a ceiling no interview performance can lift, leaving the reader feeling caught out by the invisible wall, and compelling them to share it with anyone negotiating a new role.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [
+     "The range is $100k to $150k. You mention $110k to be 'competitive.' The offer is $115k despite a perfect interview."
+    ],
+    "invented": true
+   },
+   "The Audit Trigger": {
+    "what": "A post starts from the operator who thinks compliance is a checkbox completed at onboarding, then describes the specific contractual clause that allows a buyer to audit three years of spend and claw back payments the moment a single invoice lacks a supporting purchase order, leaving the reader feeling exposed, and urging them to forward it to anyone who signs vendor contracts.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [
+     "The audit clause lets the buyer claw back three years of spend from one invoice missing a purchase order."
     ],
     "invented": true
    }
@@ -519,6 +543,31 @@
     "text": "You buy the platform. A third-party IP license forbids change of control. The acquirer walks at the signing table.",
     "reason": "12-24 Claude, owner-endorsed (B): Same point as the change-of-control customer, less clear.",
     "angle": "The Consent Map"
+   },
+   {
+    "text": "The vendor scales with you. Their contract caps support once you pass ten locations.",
+    "reason": "12-25 Claude, owner-endorsed (B): Mild.",
+    "angle": "The Consent Map"
+   },
+   {
+    "text": "Your model predicts who will buy. It doesn't predict if the ad made them buy. You paid for certainty.",
+    "reason": "12-25 Claude, owner-endorsed (B): The point is right, the last line is off: they would have bought anyway.",
+    "angle": "The Incrementality Trap"
+   },
+   {
+    "text": "You pay for a second test to confirm a win. It adds nothing. Value only exists when the first fails.",
+    "reason": "12-25 Claude, owner-endorsed (C): Muddled.",
+    "angle": "what the number hides"
+   },
+   {
+    "text": "You sell the company. The open-source license forces every derivative to disclose its code. Your IP is now public.",
+    "reason": "12-25 Claude, owner-endorsed (C): Untrue: an open-source licence does not make your own code public when you sell.",
+    "angle": "The Consent Map"
+   },
+   {
+    "text": "The project manager is eager to start. The terms still conflict. You are building on ground that shifts.",
+    "reason": "12-25 Claude, owner-endorsed (C): Abstract.",
+    "angle": "what the number hides"
    }
   ],
   "overused": [

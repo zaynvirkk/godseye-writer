@@ -80,7 +80,8 @@
      "A laundromat at 2pm where the dryers are spinning clothes for people who died years ago.",
      "A sunny sidewalk where your shadow is reaching for a stranger's hand.",
      "A sunny sidewalk where your shadow is two steps ahead of you.",
-     "A bright kitchen where the fruit bruises in the shape of fingerprints."
+     "A bright kitchen where the fruit bruises in the shape of fingerprints.",
+     "A sunny picnic where the ants are carrying away pieces of your shadow."
     ]
    },
    "organic treason": {
@@ -92,7 +93,8 @@
     "liked": [
      "The pupils dilate the same way for the person you love and the thing that is about to kill you.",
      "Your fingers instinctively catch the falling knife your mind would rather let hit the floor.",
-     "The blink lasts just long enough for something to step closer without being seen."
+     "The blink lasts just long enough for something to step closer without being seen.",
+     "Sleep paralysis keeps your body still so the thing wearing your shadow does not wake up."
     ]
    },
    "Moths Eat Memories": {
@@ -140,7 +142,8 @@
     ],
     "liked": [
      "Night terrors at 3am are your great-grandmother's memory of soldiers breaking down the door.",
-     "A sudden chill in a warm room is your grandmother remembering the fire going out."
+     "A sudden chill in a warm room is your grandmother remembering the fire going out.",
+     "The mirror holds your gaze a second longer than you do. It is deciding if you are still the tenant."
     ],
     "invented": true
    },
@@ -1166,6 +1169,36 @@
    {
     "text": "The room spins before the body admits it is drowning.",
     "reason": "12-24 Claude, owner-endorsed (C): Muddled.",
+    "angle": "organic treason"
+   },
+   {
+    "text": "Parents leave every light on to keep the dark from showing their children they are not fine.",
+    "reason": "12-25 Claude, owner-endorsed (B): Muddled: why lights hide that the parents are not fine.",
+    "angle": "Candle Confessionals"
+   },
+   {
+    "text": "If you could borrow time from your future self, the desperate would age in hours before rent is due.",
+    "reason": "12-25 Claude, owner-endorsed (B): A what-if that never lands.",
+    "angle": "what-if worlds"
+   },
+   {
+    "text": "The black cat collects the rent in dust you cannot see.",
+    "reason": "12-25 Claude, owner-endorsed (C): Muddled: rent in dust.",
+    "angle": "The Basement Deed"
+   },
+   {
+    "text": "Your luck isn't random; it's just the weight being added to the eventual fall.",
+    "reason": "12-25 Claude, owner-endorsed (B): Familiar fatalism.",
+    "angle": "God Is Competent"
+   },
+   {
+    "text": "Moths don’t chase light. They chase the wax that burns while you pretend you are okay.",
+    "reason": "12-25 Claude, owner-endorsed (C): Muddled: moths, wax and pretending you are okay don't add up.",
+    "angle": "Candle Confessionals"
+   },
+   {
+    "text": "The skin bristles to feel the displacement of air before the touch actually lands.",
+    "reason": "12-25 Claude, owner-endorsed (B): A body fact, not dread.",
     "angle": "organic treason"
    }
   ],

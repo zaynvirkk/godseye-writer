@@ -50,7 +50,8 @@
      "Erdős believed God kept a 'Book' of the most elegant proofs; he spent his life hunting them.",
      "Johnson hand-calculated the re-entry coordinates the mainframe missed; Glenn flew her numbers.",
      "Mendeleev played chemical solitaire, writing elements on cards and rearranging them until the hidden pattern emerged.",
-     "Tesla fell in love with a white pigeon."
+     "Tesla fell in love with a white pigeon.",
+     "When told 1729 was a dull number, Ramanujan instantly saw it as the smallest sum of two cubes in two different ways."
     ]
    },
    "what nobody tells you about smart people": {
@@ -78,7 +79,8 @@
      "Feynman mastered one obscure calculus trick from a used book and solved integrals that stumped PhDs.",
      "Thorp hid a computer in his shoe to beat roulette in 1961; the first wearable timed the ball with his toes.",
      "Astronomers didn't find Neptune with a telescope; they calculated its gravity and told the telescope where to look.",
-     "Margaret Hamilton wrote Apollo 11's code to prioritize critical tasks; the computer ignored a radar glitch to save the landing."
+     "Margaret Hamilton wrote Apollo 11's code to prioritize critical tasks; the computer ignored a radar glitch to save the landing.",
+     "Patients with blindsight correctly guess where objects are, yet swear they see nothing at all."
     ]
    },
    "The Scruffy Ritual": {
@@ -120,7 +122,8 @@
      "Stanislaw Ulam discovered the Monte Carlo method while playing solitaire; he stopped calculating and started simulating.",
      "Pasteur bent the necks of his flasks to trap dust; he proved the air was full of invisible killers.",
      "Semmelweis tracked death rates to the autopsy room; he proved the surgeons' hands were the killers.",
-     "Galileo timed a swinging lamp against his pulse; he turned a church into a laboratory."
+     "Galileo timed a swinging lamp against his pulse; he turned a church into a laboratory.",
+     "Leavitt was hired to catalog stars; she found the yardstick for the universe."
     ],
     "invented": true
    },
@@ -154,7 +157,19 @@
      0
     ],
     "liked": [
-     "Goodall watched a chimpanzee strip twigs to fish termites from mounds, forcing science to redraw the line between human and animal."
+     "Goodall watched a chimpanzee strip twigs to fish termites from mounds, forcing science to redraw the line between human and animal.",
+     "Turing's Bombe did not test every Enigma setting; it exploited one repeated flaw to collapse the search."
+    ],
+    "invented": true
+   },
+   "The Quiet Dominator": {
+    "what": "A true story of a mastermind who won by appearing unremarkable until the final move, starting from the reader's own experience of being underestimated, landing with awe, and shared because it describes the patience they wish they had.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [
+     "Harry Markopolos spent years warning the SEC about Madoff's 'impossible' returns; the regulators ignored him until the crash."
     ],
     "invented": true
    }
@@ -739,6 +754,26 @@
     "text": "A negotiator wrote the contract terms she feared most, then offered them first; her opponent accepted, unaware she had drafted the trap herself.",
     "reason": "12-24 Claude, owner-endorsed (C): An invented story with no one named.",
     "angle": "The Mirror Method"
+   },
+   {
+    "text": "He noticed a chocolate bar had melted in his pocket; Percy Spencer invented the microwave.",
+    "reason": "12-25 Claude, owner-endorsed (B): Everyone knows the microwave story.",
+    "angle": "The Silent Witness"
+   },
+   {
+    "text": "Cicadas hide on prime numbers so predators can never time the ambush.",
+    "reason": "12-25 Claude, owner-endorsed (B): Familiar, and still a hypothesis.",
+    "angle": "The Cross-Domain Heist"
+   },
+   {
+    "text": "Eratosthenes measured a shadow in two cities; he calculated the Earth's circumference with a stick.",
+    "reason": "12-25 Claude, owner-endorsed (B): Familiar.",
+    "angle": "The Contrary Fact Hunter"
+   },
+   {
+    "text": "Nash found the equilibrium while walking through a park; he broke the rules of competition.",
+    "reason": "12-25 Claude, owner-endorsed (C): Invented: no record of Nash finding the equilibrium on a walk.",
+    "angle": "The Contrary Fact Hunter"
    }
   ],
   "overused": [

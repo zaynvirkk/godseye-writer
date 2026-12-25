@@ -85,7 +85,10 @@
      "Walking out of the gym feeling like a pro. Then trying to put on a jacket.",
      "The sudden urge to add a set because the pump is too good to leave.",
      "Telling yourself it's a quick session, then spending the warmup deciding on the first exercise.",
-     "Changing the pin to a weight that's too heavy, then deciding the lighter one was the goal."
+     "Changing the pin to a weight that's too heavy, then deciding the lighter one was the goal.",
+     "Moving the hardest exercise to the end of the session, then deciding it was optional.",
+     "Trying a new exercise and realizing the tutorial you watched was for a different machine.",
+     "The confidence of a new fit lasts until the first rep doesn't move."
     ]
    },
    "The Deload Guilt": {
@@ -172,6 +175,17 @@
     ],
     "liked": [
      "Finishing the set is easy. Walking the weights back to the rack is the part you can't fake."
+    ],
+    "invented": true
+   },
+   "The Machine Reservation": {
+    "what": "Starts from walking up to a machine with a water bottle on it and no person in sight where the surprise is that you wait through two full sets before realizing they left, leaving the quiet frustration of guarding a ghost's equipment that readers repost to call out their gym's unspoken rules.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [
+     "Waiting through a full workout for a ghost to finish their set."
     ],
     "invented": true
    }
@@ -786,6 +800,46 @@
     "text": "Getting it up was simple. Bringing it down without dropping it was not.",
     "reason": "12-24 Claude, owner-endorsed (B): The dumbbell-walk point again.",
     "angle": "blunt truths with a turn"
+   },
+   {
+    "text": "The restroom line is too long. The pre-workout is not waiting.",
+    "reason": "12-25 Claude, owner-endorsed (B): Crude and mild.",
+    "angle": "The Pre-Workout Window"
+   },
+   {
+    "text": "You were in the zone. The snag pulls the bud out. The ego shatters before the weight does.",
+    "reason": "12-25 Claude, owner-endorsed (B): Dated (cords) and overwritten.",
+    "angle": "The Headphone Cord Snag"
+   },
+   {
+    "text": "A deload makes the workout feel like a warm-up that never ends.",
+    "reason": "12-25 Claude, owner-endorsed (B): Mild.",
+    "angle": "The Deload Guilt"
+   },
+   {
+    "text": "The walk to the rack feels different when the shoes are still clean.",
+    "reason": "12-25 Claude, owner-endorsed (B): Mild.",
+    "angle": "The New Shoe Confidence"
+   },
+   {
+    "text": "The lift looked solid on the screen. The first step off the platform proves otherwise.",
+    "reason": "12-25 Claude, owner-endorsed (C): Muddled.",
+    "angle": "The Form Check Gap"
+   },
+   {
+    "text": "The last rep ends the workout. The walk back begins the brain fog.",
+    "reason": "12-25 Claude, owner-endorsed (C): Muddled.",
+    "angle": "The Dumbbell Walk"
+   },
+   {
+    "text": "A deload set ends so fast it feels like you didn't actually go.",
+    "reason": "12-25 Claude, owner-endorsed (B): The deload point again, in the same batch.",
+    "angle": "The Deload Guilt"
+   },
+   {
+    "text": "You finished the set. Now you have to walk ten feet without looking like you're dying.",
+    "reason": "12-25 Claude, owner-endorsed (B): The dumbbell-walk point again.",
+    "angle": "The Dumbbell Walk"
    }
   ],
   "overused": [
