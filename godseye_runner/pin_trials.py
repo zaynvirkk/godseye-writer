@@ -75,7 +75,7 @@ def ideas_prompt(kit: dict, avoid: list[str], marks: list[dict]) -> str:
     kinds = "\n".join(f"- \"{k}\": {f['what']} Saved more than {f['evidence']['rank']} in 100 pins of the same search. Searches it answers: {', '.join(f['searches'])}" for k, f in kit["formats"].items())
     found = "\n".join(f"- \"{q}\": a typical pin has {s['saves']:g} saves, the best {s['best']:,}. Most saved titles: {' | '.join(s['top'])}" for q, s in kit["searches"].items())
     drawings = "\nThe drawings, by id. Each idea uses one, each drawing at most once:\n" + "\n".join(f"- {k}: {a['shows']} (search: {a['search']})" for k, a in kit["art"].items()) + "\n" if "art" in kit else ""
-    pictures = f', "pictures": "for picture sums only: {", ".join(SUM_SETS)}"' if any(f["template"] == "sums" for f in kit["formats"].values()) else ""
+    pictures = f', "pictures": "for picture sums only: exactly one of these words, {", ".join(SUM_SETS)}"' if any(f["template"] == "sums" for f in kit["formats"].values()) else ""
     drawn = f"\nA pin of picture words can only show these, so its topic is one that 20 of them belong to: {', '.join(P.ICONS['things'])}\n" if any(f.get("icons") == "things" for f in kit["formats"].values()) else ""
     return f"""You plan Pinterest pins for {kit['project']}. People reach a pin by typing a search, save the ones they will need again and tap the ones that leave them wanting more.
 
