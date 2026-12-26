@@ -1,0 +1,49 @@
+# GodsEye's TikTok films: story, drawings, voices, sound and checks. GodsEye's control plane starts a run when a film is wanted and nobody makes one.
+# The engine is private: the run fetches it from GodsEye. Published from GodsEye (scripts/publish-writer.sh).
+name: Films
+on:
+  workflow_dispatch:
+concurrency:
+  group: films
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  film:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get install -y -qq ffmpeg
+      - run: pip install -q numpy==2.4.6 scipy==1.18.0 librosa==0.11.0 soundfile==0.14.0 faster-whisper==1.2.1 pillow==12.3.0 playwright==1.61.0 modal==1.6.4 sentry-sdk==2.19.2
+      - run: playwright install --with-deps --only-shell chromium
+      # the stages a film has reached, so the next try goes on from there
+      - uses: actions/cache/restore@v6
+        with:
+          path: |
+            engine/films
+            engine/out
+          key: films-${{ github.run_id }}
+          restore-keys: films-
+      - run: python3 -m godseye_runner.films
+        env:
+          DREADR: ${{ github.workspace }}/engine
+          RUNNER_SECRET: ${{ secrets.RUNNER_SECRET }}
+          GODSEYE_URL: ${{ secrets.GODSEYE_URL }}
+          RUNNER_ID: github-films
+          MODAL_TOKEN_ID: ${{ secrets.MODAL_TOKEN_ID }}
+          MODAL_TOKEN_SECRET: ${{ secrets.MODAL_TOKEN_SECRET }}
+          PYTHONUNBUFFERED: "1"
+          SENTRY_DSN: https://bb9f4b454e5d019e8fe8e826deb58123@o4511443865829376.ingest.us.sentry.io/4512602175242240
+      - run: rm -f engine/out/paper/*.mp4
+        if: always()
+      - uses: actions/cache/save@v6
+        if: always()
+        with:
+          path: |
+            engine/films
+            engine/out
+          key: films-${{ github.run_id }}

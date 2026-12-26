@@ -1,0 +1,113 @@
+"""trial.tiktok: a whole TikTok story film made by GodsEye alone and shown to the owner on Trials. Books nothing.
+
+The engine is Dreadr's (dreadr.paper.make: story, gates, direction, drawings, voices, sound, checks), called in place: DREADR says where it lies.
+It needs no laptop: a run fetches it from GodsEye's database, where scripts/publish-engine.py puts it.
+`python3 -m godseye_runner.films` makes the films that wait, then stops. A free model that is crowded is waited for; a film that fails is tried
+again from the stage it reached (the workflow keeps the stages between runs)."""
+from __future__ import annotations
+
+import base64
+import contextlib
+import io
+import os
+import socket
+import subprocess
+import sys
+import tarfile
+import tempfile
+import time
+from pathlib import Path
+
+import sentry_sdk
+
+from .client import BadJob, Client, run_job, scrub
+from .threads import with_keys
+
+TRIAL_TIKTOK = "trial.tiktok"
+PART = 512 * 1024  # FILM_PART in control/src/toktrials.ts
+PATIENCE_S = 5 * 3600.0  # of the six hours an Actions run may take
+WAIT_S = 120.0
+TAGS = "#scarystories #horrortok #storytime"
+
+
+def fetch_engine(client: Client, folder: Path) -> str:
+    """Unpacks the engine into `folder` and returns its version."""
+    first = client.post("/runner/film-engine", {"part": 0})
+    rest = [client.post("/runner/film-engine", {"part": n}) for n in range(1, first["parts"])]
+    if any((p["version"], p["parts"]) != (first["version"], first["parts"]) for p in rest):
+        raise RuntimeError("the engine changed while it was fetched")
+    folder.mkdir(parents=True, exist_ok=True)
+    with tarfile.open(fileobj=io.BytesIO(b"".join(base64.b64decode(p["data"]) for p in [first, *rest])), mode="r:gz") as t:
+        t.extractall(folder, filter="data")
+    return first["version"]
+
+
+def patient(ask, until: float, log=print, sleep=time.sleep):
+    """A crowded or resting model is asked again until `until`; anything else is raised at once."""
+    def call(model: str, prompt: str, **how):
+        while True:
+            try:
+                return ask(model, prompt, **how)
+            except RuntimeError as e:
+                crowded = any(w in str(e) for w in ("Busy", "Unlucky", "Full", "Spent", "quota", "empty answer"))
+                if not crowded or time.monotonic() > until:
+                    raise
+                log(f"  waiting for {model}: {str(e)[:140]}")
+                sleep(WAIT_S)
+    return call
+
+
+def copies(film: Path, folder: Path) -> tuple[bytes, bytes, int]:
+    """(the film at 720 by 1280, its first picture as a JPEG, seconds)"""
+    small, still = folder / "small.mp4", folder / "still.jpg"
+    run = lambda *a: subprocess.run(["ffmpeg", "-y", "-v", "error", *map(str, a)], check=True)  # noqa: E731
+    run("-i", film, "-vf", "scale=720:1280:flags=lanczos", "-c:v", "libx264", "-preset", "slow", "-crf", "25", "-maxrate", "1500k", "-bufsize", "3000k", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", small)
+    run("-ss", "1", "-i", film, "-frames:v", "1", "-vf", "scale=720:1280:flags=lanczos", "-q:v", "4", still)
+    seconds = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(small)]))
+    return small.read_bytes(), still.read_bytes(), round(seconds)
+
+
+def upload(client: Client, job: dict, story: str, data: bytes) -> None:
+    for n in range(0, len(data), PART):
+        client.post("/runner/film-part", {"job_id": job["id"], "epoch": job["epoch"], "story_id": story, "part": n // PART, "bytes": len(data), "data": base64.b64encode(data[n:n + PART]).decode()})
+
+
+def make_film(client: Client, job: dict, make, models: list[str], log=print) -> dict:
+    p = job["payload"]
+    if p.get("project") != "dreadr":
+        raise BadJob(f"no film engine for {p.get('project')}")
+    until = time.monotonic() + PATIENCE_S
+
+    def body(ask) -> dict:
+        got = make(patient(ask, until, log), list(p.get("avoid") or []), list(p.get("marks") or []), log)
+        with tempfile.TemporaryDirectory() as tmp:
+            film, still, seconds = copies(Path(got["file"]), Path(tmp))
+        upload(client, job, got["id"], film)
+        return {"stories": [{"id": got["id"], "title": got["title"], "caption": f"{got['caption']} {TAGS}", "script": got["script"], "seconds": seconds, "still": base64.b64encode(still).decode()}], "checks": got["checks"]}
+
+    return with_keys(client, job, models, body, log)
+
+
+def main() -> None:
+    sentry_sdk.init(dsn=os.environ["SENTRY_DSN"], environment="production", server_name="godseye-films",
+                    include_local_variables=False, send_default_pii=False, max_breadcrumbs=0, before_send=scrub)
+    client = Client(os.environ["GODSEYE_URL"], os.environ["RUNNER_SECRET"], os.environ.get("RUNNER_ID") or socket.gethostname())
+    engine = Path(os.environ["DREADR"])
+    print("engine", fetch_engine(client, engine))
+    sys.path.insert(0, str(engine))
+    from dreadr.paper.make import MODELS, make
+
+    if job := client.lease([TRIAL_TIKTOK], False):  # one film a run: the control plane starts another run for the next
+        notes = engine / "out" / f"{job['id']}.log"  # these runs are public, so the story stays out of their log
+        notes.parent.mkdir(parents=True, exist_ok=True)
+
+        def log(*a):
+            with notes.open("a") as f:
+                print(time.strftime("%H:%M"), *a, file=f)
+        with notes.open("a") as f, contextlib.redirect_stdout(f):  # the engine's own prints too
+            end = run_job(client, job, lambda _lost: make_film(client, job, make, MODELS, log))
+        print(job["id"], end)
+
+
+if __name__ == "__main__":
+    main()

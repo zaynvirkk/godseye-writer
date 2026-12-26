@@ -13,6 +13,7 @@ busy rests for every caller in the process, not just the one that heard it, for 
 the rest ends one caller tries it while the others wait on that answer. Google's 5xx is only that call's bad luck, and rests nothing."""
 from __future__ import annotations
 
+import base64
 import json
 import re
 import threading
@@ -119,9 +120,9 @@ def _nim_error(e: urllib.error.HTTPError, model: str) -> Exception:
     return RuntimeError(f"nim {model}: {e.code} {text[:200]}")
 
 
-def _nim(key: str, model: str, prompt: str, timeout: float) -> str:
+def _nim(key: str, model: str, prompt: str, timeout: float, temperature: float = 0.9) -> str:
     instant = model.endswith(INSTANT)
-    body = {"model": model.removesuffix(INSTANT), "messages": [{"role": "user", "content": prompt}], "temperature": 0.9, "max_tokens": 24000, "stream": True,
+    body = {"model": model.removesuffix(INSTANT), "messages": [{"role": "user", "content": prompt}], "temperature": temperature, "max_tokens": 24000, "stream": True,
             **({"chat_template_kwargs": {"enable_thinking": False}} if instant else {})}
     req = urllib.request.Request(NIM, json.dumps(body).encode(), {"authorization": f"Bearer {key}", "content-type": "application/json"})
     parts = []
@@ -142,8 +143,9 @@ def _nim(key: str, model: str, prompt: str, timeout: float) -> str:
     return "".join(parts)
 
 
-def _gemini(key: str, model: str, prompt: str, timeout: float) -> str:
-    d = _gemini_post(key, model, GEMINI.format(model), {"contents": [{"parts": [{"text": prompt}]}], "generationConfig": {"temperature": 1.0}}, timeout)
+def _gemini(key: str, model: str, prompt: str, timeout: float, temperature: float = 1.0, images: tuple = ()) -> str:
+    seen = [{"inline_data": {"mime_type": "image/jpeg", "data": base64.b64encode(i).decode()}} for i in images]
+    d = _gemini_post(key, model, GEMINI.format(model), {"contents": [{"parts": [{"text": prompt}, *seen]}], "generationConfig": {"temperature": temperature}}, timeout)
     return "".join(p.get("text", "") for p in d["candidates"][0]["content"]["parts"] if not p.get("thought"))
 
 
@@ -166,6 +168,8 @@ def _gemini_post(key: str, model: str, url: str, body: dict, timeout: float) -> 
         if e.code in (401, 403):
             raise Denied(f"gemini {model}: {e.code}") from e
         raise
+    except TimeoutError as e:  # 12-26: with Google crowded, calls hung until they were cut off; another try often gets through
+        raise Unlucky(f"gemini {model}: silent {timeout:.0f}s") from e
     return d
 
 
@@ -185,8 +189,8 @@ def _cloudflare_post(key: str, model: str, body: dict, timeout: float) -> dict:
         raise RuntimeError(f"cloudflare {model}: {e.code} {text[:200]}") from e
 
 
-def _cloudflare(key: str, model: str, prompt: str, timeout: float) -> str:
-    res = _cloudflare_post(key, model, {"messages": [{"role": "user", "content": prompt}], "temperature": 0.9, "max_tokens": 8000}, timeout)
+def _cloudflare(key: str, model: str, prompt: str, timeout: float, temperature: float = 0.9) -> str:
+    res = _cloudflare_post(key, model, {"messages": [{"role": "user", "content": prompt}], "temperature": temperature, "max_tokens": 8000}, timeout)
     answer = res.get("response")
     if isinstance(answer, str):
         return answer
@@ -202,8 +206,8 @@ def _chat(provider: str):
     """Groq and Requesty: plain OpenAI-style chat. A 429 that names a daily or monthly allowance retires the key
     for the job; any other 429, or an upstream that is down, is busy; anything else says what the provider answered.
     The user agent is named: Groq's Cloudflare refuses Python's default one (error 1010)."""
-    def call(key: str, model: str, prompt: str, timeout: float) -> str:
-        body = {"model": model, "messages": [{"role": "user", "content": prompt}], "temperature": 0.9}
+    def call(key: str, model: str, prompt: str, timeout: float, temperature: float = 0.9) -> str:
+        body = {"model": model, "messages": [{"role": "user", "content": prompt}], "temperature": temperature}
         req = urllib.request.Request(CHAT[provider], json.dumps(body).encode(), {"authorization": f"Bearer {key}", "content-type": "application/json",
                                                                                        "user-agent": "godseye-runner/1"})
         try:
@@ -238,10 +242,12 @@ class Models:
         self.denied: set[str] = set()  # keys their provider refuses outright
         self.stats: dict[str, dict[str, int]] = {}
 
-    def __call__(self, model: str, prompt: str, rounds: int = BUSY_ROUNDS) -> str:
+    def __call__(self, model: str, prompt: str, rounds: int = BUSY_ROUNDS, **how) -> str:
+        """`how`: a temperature, a timeout for each attempt, and for Gemini the pictures (JPEG bytes) the prompt talks about."""
+        timeout = how.pop("timeout", self.timeout)
         provider, name = model.split(":", 1)
         fn = {"nim": _nim, "gemini": _gemini, "cloudflare": _cloudflare, "groq": _groq, "requesty": _requesty}[provider]
-        return self._try(model, lambda key: fn(key, name, prompt, self.timeout), rounds)
+        return self._try(model, lambda key: fn(key, name, prompt, timeout, **how), rounds)
 
     def embed(self, texts: list[str]) -> list[list[float]]:
         """One vector per text, from the embedder the job was given (GodsEye's own, POST /runner/embed)."""
