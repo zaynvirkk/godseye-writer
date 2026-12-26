@@ -10,6 +10,7 @@ down. Pinterest shows nobody else's clicks, so saves stand in for them until God
 4. Read: a second model answers every riddle blind and reads every other line for anything false, vague or said twice;
    what it names goes back to the writer. A puzzle is made and solved by code, never by a model.
 5. Fit: a browser sizes the words to the page, and what still spills goes back to be shortened.
+The pins still missing are made side by side, and when the ideas run out before six pins pass, more are asked for.
 The figures shown under a pin come from the kit, never from a model."""
 from __future__ import annotations
 
@@ -18,6 +19,7 @@ import random
 import re
 import time
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 
 from . import pin_pages as P
 from .client import BadJob
@@ -30,7 +32,8 @@ TRIAL_PINS = "trial.pins"
 # interest"; read again three times each way, only the thinking one also caught "current assets minus liabilities" every time.
 READERS = ["nim:nvidia/nemotron-3.5-super-vl-120b-a12b", "groq:qwen/qwen3.8-27b", *WRITERS]
 SHOWN = 6  # pins a trial shows for each project
-IDEAS = 14  # ideas asked for, so a kind whose first idea fails has another
+IDEAS = 14  # ideas asked for at a time, so a kind whose first idea fails has another
+ASKED = 3  # times ideas are asked for in one job
 TRIES = 4  # times one pin is written before its idea is given up
 STOP_AT = 100 * 60  # seconds into a job after which no new idea starts
 TITLE, SUBTITLE = 46, 40  # characters that still read on a phone
@@ -73,6 +76,7 @@ def ideas_prompt(kit: dict, avoid: list[str], marks: list[dict]) -> str:
     found = "\n".join(f"- \"{q}\": a typical pin has {s['saves']:g} saves, the best {s['best']:,}. Most saved titles: {' | '.join(s['top'])}" for q, s in kit["searches"].items())
     drawings = "\nThe drawings, by id. Each idea uses one, each drawing at most once:\n" + "\n".join(f"- {k}: {a['shows']} (search: {a['search']})" for k, a in kit["art"].items()) + "\n" if "art" in kit else ""
     pictures = f', "pictures": "for picture sums only: {", ".join(SUM_SETS)}"' if any(f["template"] == "sums" for f in kit["formats"].values()) else ""
+    drawn = f"\nA pin of picture words can only show these, so its topic is one that 20 of them belong to: {', '.join(P.ICONS['things'])}\n" if any(f.get("icons") == "things" for f in kit["formats"].values()) else ""
     return f"""You plan Pinterest pins for {kit['project']}. People reach a pin by typing a search, save the ones they will need again and tap the ones that leave them wanting more.
 
 Who sees them:
@@ -83,7 +87,7 @@ The kinds of pin you may use, with how each did among 1,079 real pins:
 
 The searches, with what people save there:
 {found}
-{drawings}
+{drawings}{drawn}
 What always holds here:
 {bullets(kit['voice'])}
 
@@ -97,10 +101,11 @@ What makes someone stop, save and tap:
 - The reader looks for themselves in it at once: their sign, their level, their goal, the trip they are taking.
 - There is a point of view or a turn that the most saved pins above don't have yet. Never copy one of their titles.
 - Every entry will be worth reading by itself, and someone would keep it to use again.
-- The title says exactly what they get in plain words, close to what they typed. No hype.
+- The title says exactly what they get in plain words, close to what they typed, as one natural phrase: "What each Moon sign needs in love", never two halves joined by a colon. No hype.
+- Every entry can keep the title's promise. A theme too narrow to fill the whole pin well is no theme.
 
 Propose {IDEAS} ideas, strongest first, spread over the kinds and the searches. Return only a JSON array of objects:
-{{"kind": "one of the kinds, exactly", "search": "one of the searches that kind answers, exactly", "title": "the heading on the picture, at most {TITLE} characters", "subtitle": "a short second line that adds something, at most {SUBTITLE} characters, or empty", "reader": "who types this search and why they stop at this pin"{', "art": "the drawing id"' if 'art' in kit else ''}{pictures}}}"""
+{{"kind": "one of the kinds, exactly", "search": "one of the searches that kind answers, exactly", "title": "the heading on the picture, 3 to 7 words, never over {TITLE} characters", "subtitle": "a second line of at most 6 words that adds something, or empty", "reader": "who types this search and why they stop at this pin"{', "art": "the drawing id"' if 'art' in kit else ''}{pictures}}}"""
 
 
 def idea_problem(kit: dict, idea: dict, avoid: list[str]) -> str | None:
@@ -115,6 +120,8 @@ def idea_problem(kit: dict, idea: dict, avoid: list[str]) -> str | None:
         return "no such drawing"
     if kit["formats"][kind]["template"] == "sums" and idea.get("pictures") not in SUM_SETS:
         return "no such pictures"
+    if kit["formats"][kind]["template"] == "moves" and re.search(r"dumbbell|home|bodyweight|equipment", f"{title} {sub}", re.I):
+        return "too few drawn moves for that equipment"
     if any(close(title, a) for a in avoid):
         return "already made"
     return None
@@ -154,7 +161,7 @@ def shape(kit: dict, idea: dict) -> str:
 {'The name is the Spanish with el or la, the text its English; the icon must show that very thing.' if f['icons'] == 'things' else 'The text says what it means or does, in plain words.'}
 Icons: {', '.join(P.ICONS[f['icons']])}"""
     if t == "plan":
-        return f"""Return "days": an array of 3 to 6 objects, one for each training day, {{"day": "Mon", "name": "one of {', '.join(TRAINS)}", "focus": "at most 18 characters", "moves": [{{"move": "id", "sets": 3, "reps": "8–10"}}]}}. With 3 or 4 days give each exactly 6 moves; with 5 or 6 days exactly 5. Every move belongs to its day, the heaviest first, and the week trains chest, back, shoulders, quads and hamstrings. If the title names equipment, use only that. Any number of days in the title must match.
+        return f"""Return "days": an array of 3 to 6 objects, one for each training day, {{"day": "Mon", "name": "one of {', '.join(TRAINS)}", "focus": "the muscles it trains, at most 18 characters", "moves": [{{"move": "id", "sets": 3, "reps": "8–10"}}]}}. With 3 or 4 days give each exactly 6 moves; with 5 or 6 days exactly 5. Every move belongs to its day, the heaviest first, and the week trains chest, back, shoulders, quads and hamstrings. If the title names equipment, use only that. Any number of days in the title must match.
 Moves (id: muscle, equipment): {moves_list()}"""
     if t == "moves":
         return f"""Return "muscle": one of {', '.join(FOCUS)}, and "moves": exactly 9 objects, heaviest first, {{"move": "id", "sets": 3, "reps": "8–10", "cue": "what it trains or how to do it right, at most 38 characters"}}. Every move trains that muscle.
@@ -335,7 +342,7 @@ What always holds:
 The entries:
 {chr(10).join(f'{i + 1}. {x}' for i, x in enumerate(said))}
 
-Read each as an expert in the subject and as the person who searched for "{idea['search']}". An entry fails when it is false or a wrong translation or pronunciation, when it does not deliver what the title promises, when it breaks something that always holds, when it says nothing a stranger could use, or when it says the same as an earlier entry. A definition that leaves out what sets the term apart from its nearest neighbour is false: recall the exact definition of each first, then compare. A picture must show the thing named. Do not fail an entry over taste or wording you would only prefer.
+Read each as an expert in the subject and as the person who searched for "{idea['search']}". An entry fails when it is false or a wrong translation or pronunciation, when it does not deliver what the title promises, when it breaks something that always holds, when it says nothing a stranger could use, or when it says the same as an earlier entry. A definition that leaves out what sets the term apart from its nearest neighbour is false: recall the exact definition of each first, then compare. If the title names a theme, an entry that is not plainly about it fails, however good it is. A picture must show the thing named. A training day may also train the muscles that help its main one: triceps with chest, biceps with back. Do not fail an entry over taste or wording you would only prefer.
 
 Return only a JSON array, one object for every entry: {{"n": 1, "verdict": "ok" or "fails", "why": "empty, or what is wrong and the right version, in one short sentence"}}"""
 
@@ -452,11 +459,21 @@ def make_pins(client, job: dict, log=print) -> dict:
     avoid, marks = list(job["payload"]["avoid"]), job["payload"]["marks"]
     started = time.monotonic()
 
-    def body(ask) -> dict:
+    def draw(html: str) -> tuple[str, list[str]]:  # a browser belongs to the thread that opened it
         from playwright.sync_api import sync_playwright
 
+        with sync_playwright() as pw:
+            browser = pw.chromium.launch()
+            try:
+                return P.fit(browser, html)
+            finally:
+                browser.close()
+
+    def body(ask) -> dict:
+        seen, arts, pins, given_up, queue, asked, looks = list(avoid), set(), [], [], [], 0, 0
+
         def ideas(text: str) -> list[dict]:
-            out, seen, arts = [], list(avoid), set()
+            out = []
             for i in drafts_in(text, "title"):
                 why = idea_problem(kit, i, seen)
                 if not why and i.get("art") in arts:
@@ -470,21 +487,30 @@ def make_pins(client, job: dict, log=print) -> dict:
                 out.append(i)
             return out
 
-        pins, given_up, queue = [], [], pick(kit, first(ask, WRITERS, ideas_prompt(kit, avoid, marks), ideas, log, "ideas")[1])
-        with sync_playwright() as pw:
-            page = pw.chromium.launch()
+        def one(idea: dict, look: int) -> dict | None:
             try:
-                while queue and len(pins) < SHOWN and time.monotonic() - started < STOP_AT:
-                    idea = queue.pop(0)
-                    try:
-                        pins.append({"id": f"p{len(pins) + 1}", **make_pin(ask, kit, idea, marks, len(pins), lambda html: P.fit(page, html), log)})
-                    except Exception as e:
-                        given_up.append({"title": idea["title"], "why": f"{type(e).__name__}: {e}"[:400]})
-                        log(f"{kit['project']}: gave up {idea['title']}: {e}")
-            finally:
-                page.close()
+                return make_pin(ask, kit, idea, marks, look, draw, log)
+            except Exception as e:
+                given_up.append({"title": idea["title"], "why": f"{type(e).__name__}: {e}"[:400]})
+                log(f"{kit['project']}: gave up {idea['title']}: {e}")
+                return None
+
+        while len(pins) < SHOWN and time.monotonic() - started < STOP_AT:
+            if not queue:
+                if asked == ASKED:
+                    break
+                asked += 1
+                try:
+                    queue = pick(kit, first(ask, WRITERS, ideas_prompt(kit, seen[len(avoid):] + avoid, marks), ideas, log, "ideas")[1])
+                except RuntimeError as e:
+                    given_up.append({"title": "more ideas", "why": str(e)[:400]})
+                    break
+            now, queue = queue[:SHOWN - len(pins)], queue[SHOWN - len(pins):]
+            with ThreadPoolExecutor(len(now)) as ex:
+                pins += [p for p in ex.map(one, now, range(looks, looks + len(now))) if p]
+            looks += len(now)
         if not pins:
             raise RuntimeError(f"no pin passed: {given_up[-1]['why'] if given_up else 'no ideas'}")
-        return {"pins": pins, "given_up": given_up}
+        return {"pins": [{"id": f"p{n + 1}", **p} for n, p in enumerate(pins)], "given_up": given_up}
 
     return with_keys(client, job, list(dict.fromkeys([*WRITERS, *READERS])), body, log)

@@ -54,7 +54,7 @@ def cards(project: str, pin: dict, look: int) -> str:
     out = ""
     for i, r in enumerate(rows):
         mark = f"<u class=s>{SYMBOLS[r['key']]}&#xFE0E;</u>" if r["key"] in SYMBOLS else f"<u>{i + 1}</u>"
-        lines = "".join(f"<p>{f'<b>{E(l)}</b>' if len(labels) > 1 else ''}{E(v)}</p>" for l, v in zip(labels, r["values"]))
+        lines = "".join(f"<p data-word>{f'<b>{E(l)}</b>' if len(labels) > 1 else ''}{E(v)}</p>" for l, v in zip(labels, r["values"]))
         out += f"<div data-fit>{mark}<h2>{E(r['key'])}</h2>{lines}</div>"
     return _page(project, look, f"""main{{grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat({-(-len(rows) // 3)},minmax(0,1fr));gap:13px}}
 main div{{background:var(--tint);border:3px solid var(--c);border-radius:22px;padding:14px 14px 8px 18px;position:relative}}main div:nth-child(even){{border-color:var(--d)}}

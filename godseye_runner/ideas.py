@@ -383,7 +383,9 @@ def first(ask, order: list[str], prompt: str, parse, log=print, what: str = "wri
             continue
         if not busy:
             break
-        time.sleep(min(WAIT_MAX_S, M.BUSY_WAIT_S * 2 ** round_))
+        # Google turning one call away says nothing about the next, so that wait never grows (12-26: 37 of 221 Gemma calls
+        # were answered, and pins spent most of their time in waits of a minute)
+        time.sleep(M.BUSY_WAIT_S if isinstance(last, M.Unlucky) else min(WAIT_MAX_S, M.BUSY_WAIT_S * 2 ** round_))
     raise RuntimeError(str(last)[:300])
 
 

@@ -10,7 +10,7 @@
  "formats": {
   "riddle sheet": {
    "template": "answers",
-   "what": "12 short riddles, each with its answer under it.",
+   "what": "12 short riddles, each with its answer under it. The title names who or what moment they are for, or a theme only when 17 good riddles have answers that plainly belong to it (animals, food, things at home), never an abstract one.",
    "evidence": {
     "rank": 51,
     "pins": 19,
@@ -38,7 +38,7 @@
   },
   "picture sums": {
    "template": "sums",
-   "what": "Four sums made of pictures; work out what each picture is worth, then the last sum. The title names no picture but the theme chosen for it.",
+   "what": "Four sums made of pictures; work out what each picture is worth, then the last sum. The title and second line name no picture but the theme chosen for it, and call the rest pictures.",
    "evidence": {
     "rank": 50,
     "pins": 18,
