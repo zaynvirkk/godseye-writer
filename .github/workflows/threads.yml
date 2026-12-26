@@ -12,7 +12,7 @@ permissions:
 jobs:
   write:
     runs-on: ubuntu-latest
-    timeout-minutes: 240  # a trial writes for about an hour, then edits until EDIT_BY (godseye_runner/ideas.py)
+    timeout-minutes: 240  # RUN_S in godseye_runner/writer.py: a job writes until DRAFT_BY, edits until EDIT_BY (ideas.py)
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7

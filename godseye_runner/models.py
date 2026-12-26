@@ -82,9 +82,10 @@ class Unlucky(Busy):
     12-25: Gemma answered 25 of 66 calls while each refusal rested it for everyone, up to five minutes at a time."""
 
 
-def _turn(model: str, wait: bool) -> None:
-    """Waits out a model's rest, or (a caller with another model to hand the work to) says it is resting. The first caller
-    after a rest goes as its probe and holds the others off until it hears back."""
+def _turn(model: str, wait: bool, by: float = float("inf")) -> None:
+    """Waits out a model's rest, or (a caller with another model to hand the work to, or one whose rest would outlast its
+    deadline `by`) says it is resting. The first caller after a rest goes as its probe and holds the others off until it
+    hears back."""
     while True:
         with _rest_lock:
             now = time.monotonic()
@@ -93,7 +94,7 @@ def _turn(model: str, wait: bool) -> None:
                 if model in _strikes:
                     _rest[model] = now + NIM_SILENCE_S
                 return
-        if not wait:
+        if not wait or until > by:
             raise Busy(f"{model}: resting {until - now:.0f}s", wait=until - now, wide=True)
         time.sleep(until - now)
 
@@ -242,12 +243,14 @@ class Models:
         self.denied: set[str] = set()  # keys their provider refuses outright
         self.stats: dict[str, dict[str, int]] = {}
 
-    def __call__(self, model: str, prompt: str, rounds: int = BUSY_ROUNDS, **how) -> str:
-        """`how`: a temperature, a timeout for each attempt, and for Gemini the pictures (JPEG bytes) the prompt talks about."""
+    def __call__(self, model: str, prompt: str, rounds: int = BUSY_ROUNDS, until: float = float("inf"), **how) -> str:
+        """`until`: the monotonic time after which the call stops waiting, for a slot or out a busy model, and raises
+        Busy (12-26: forty pitches queued for Gemini's eight slots and drafting ran 184 minutes of its 80). `how`: a
+        temperature, a timeout for each attempt, and for Gemini the pictures (JPEG bytes) the prompt talks about."""
         timeout = how.pop("timeout", self.timeout)
         provider, name = model.split(":", 1)
         fn = {"nim": _nim, "gemini": _gemini, "cloudflare": _cloudflare, "groq": _groq, "requesty": _requesty}[provider]
-        return self._try(model, lambda key: fn(key, name, prompt, timeout, **how), rounds)
+        return self._try(model, lambda key: fn(key, name, prompt, timeout, **how), rounds, until)
 
     def embed(self, texts: list[str]) -> list[list[float]]:
         """One vector per text, from the embedder the job was given (GodsEye's own, POST /runner/embed)."""
@@ -255,23 +258,24 @@ class Models:
             raise RuntimeError("no embedder for this job")
         return self._embed(texts)
 
-    def _try(self, model: str, call, rounds: int = BUSY_ROUNDS):
+    def _try(self, model: str, call, rounds: int = BUSY_ROUNDS, until: float = float("inf")):
         provider = model.split(":", 1)[0]
         keys = self.keys.setdefault(provider, [])
         if not keys and not self.top_up(provider, 0):
             raise RuntimeError(f"no {provider} key")
-        _turn(model, wait=rounds > 1)
+        _turn(model, wait=rounds > 1, by=until)
         gate = _gates[provider]
         # a caller with another model to hand to (rounds 1) never queues for a slot (12-19: 160 drafts waited on
         # Requesty's two while Gemini Flash sat free); one with nobody else waits its turn
-        if not gate.acquire(blocking=rounds > 1):
+        wait = None if until == float("inf") else max(0.0, until - time.monotonic())
+        if not (gate.acquire(timeout=wait) if rounds > 1 else gate.acquire(blocking=False)):
             raise Full(f"{model}: every slot in use", wide=True)
         try:
-            return self._keys(model, provider, keys, call, rounds)
+            return self._keys(model, provider, keys, call, rounds, until)
         finally:
             gate.release()
 
-    def _keys(self, model: str, provider: str, keys: list[str], call, rounds: int):
+    def _keys(self, model: str, provider: str, keys: list[str], call, rounds: int, until: float = float("inf")):
         with self.lock:
             self.turn += 1
             start = self.turn
@@ -319,9 +323,10 @@ class Models:
             crowded = isinstance(last, Busy) and last.wide
             if not crowded and (last is None or isinstance(last, (Busy, Spent, Denied))) and self.top_up(provider, held):
                 continue  # fresh keys: straight on with them
-            if not isinstance(last, Busy) or round_ == rounds - 1:
+            pause = max(wait, BUSY_WAIT_S * 2 ** round_)
+            if not isinstance(last, Busy) or round_ == rounds - 1 or time.monotonic() + pause > until:
                 break
-            time.sleep(max(wait, BUSY_WAIT_S * 2 ** round_))
+            time.sleep(pause)
             round_ += 1
         if isinstance(last, Busy) and not isinstance(last, Unlucky):
             _rested(model, last)

@@ -331,7 +331,7 @@ def first(ask, order: list[str], prompt: str, parse, log=print, what: str = "wri
             log(f"{what} {w}: {last}")
         if full:
             try:
-                got = parse(ask(full[0], prompt))
+                got = parse(ask(full[0], prompt, until=until))  # queues for a slot, never past the deadline
                 if got:
                     return full[0], got
                 last = RuntimeError(f"{full[0]}: nothing usable")
@@ -509,7 +509,7 @@ def ideas(kit: dict, avoid: list[str], ask, writers: list[str], lessons: list[st
           until: float = float("inf")) -> dict:
     """Pitch in each format the kit writes in, check, score on the owner's taste, punch up the drafts just under the bar,
     score again. Every draft comes back with its checks, score and verdict (kept first, best first), and how well the
-    taste model predicts the owner. No pitch starts again after `until`."""
+    taste model predicts the owner. No pitch or punch-up starts or waits for a writer after `until`."""
     model = taste(kit, ask)
     avoid = [*avoid, *(x.split("\n")[0] for x in liked(kit)), *(x["post"] for a in kit["ideas"]["angles"].values() for x in a.get("models", []))]
     calls = [(writers[(i + j) % len(writers)], a) for i, a in enumerate(formats(kit)) for j in range(PITCHERS)]
@@ -535,7 +535,7 @@ def ideas(kit: dict, avoid: list[str], ask, writers: list[str], lessons: list[st
             return [c for c in drafts_in(answer) if str(c.get("from", "")).isdigit() and 1 <= int(c["from"]) <= len(misses)]
 
         try:
-            w, got = first(ask, writers, punch_prompt(kit, misses, avoid), rewrites, log, "punch-up")
+            w, got = first(ask, writers, punch_prompt(kit, misses, avoid), rewrites, log, "punch-up", until)
             punched = [{**c, "id": f"punch_{i}", "angle": misses[int(c["from"]) - 1]["angle"], "writer": w,
                         "from": text(misses[int(c["from"]) - 1])}
                        for i, c in enumerate(got)]
