@@ -25,7 +25,7 @@ from concurrent.futures import ThreadPoolExecutor
 
 from . import pin_pages as P
 from .client import BadJob
-from .ideas import WRITERS, bullets, close, drafts_in, first
+from .ideas import WRITERS as LINES, bullets, close, drafts_in, first
 from .pin_rules import RULES, problem
 from .threads import with_keys
 
@@ -33,7 +33,11 @@ TRIAL_PINS = "trial.pins"
 # The reader thinks before it answers. On the first trial (12-25) an instant reading passed "EBITDA: profit before tax and
 # interest"; read again three times each way, only the thinking one also caught "current assets minus liabilities" every time.
 GATES = json.loads((P.DATA / "gates.json").read_text())["gates"]
-READERS = ["nim:nvidia/nemotron-3.5-super-vl-120b-a12b", "groq:qwen/qwen3.8-27b", *WRITERS]
+NEMOTRON = "nim:nvidia/nemotron-3.5-super-vl-120b-a12b"
+# 12-26: Google turned every Gemma call away for hours and no pin was written. Given the same two prompts, thinking Nemotron
+# had 23 of 28 ideas pass the rules, Qwen 20 and GPT-OSS 14 of 26, so it writes whenever Gemma is busy.
+WRITERS = [*LINES, NEMOTRON]
+READERS = [NEMOTRON, "groq:qwen/qwen3.8-27b", *LINES]
 SHOWN = 6  # pins a trial shows for each project
 IDEAS = 14  # ideas asked for at a time, so a kind whose first idea fails has another
 ASKED = 3  # times ideas are asked for in one job
@@ -138,7 +142,7 @@ def idea_problem(kit: dict, idea: dict, avoid: list[str]) -> str | None:
         return "heading over six words"
     if WORN.search(f"{title} {sub}") or EMOJI.search(f"{title} {sub}"):
         return "hype or emoji"
-    if why := weak(kit, f"{title} {sub}"):
+    if why := weak(kit, title):
         return why
     if known := models(kit, kind):
         if idea.get("model") not in known:
@@ -436,16 +440,16 @@ ARTICLE = {"a", "an", "the", "your", "it", "its"}
 plain = lambda s: {w.rstrip("s") for w in re.findall(r"[a-z0-9]+", str(s).lower()) if w not in ARTICLE}  # noqa: E731
 
 
-def read(ask, kit: dict, idea: dict, got: dict, log=print) -> list[str]:
-    """What a second reader finds wrong. Spare entries let a failed one simply go."""
+def read(ask, kit: dict, idea: dict, got: dict, wrote: str, log=print) -> list[str]:
+    """What a second reader, never the pin's own writer, finds wrong. Spare entries let a failed one simply go."""
     f, fails, said = kit["formats"][idea["kind"]], {}, lines(kit, idea, got)
     if not said:
         return []
     if f["template"] == "answers":
         rows = got["rows"]
-        _, seen = first(ask, READERS, solve_prompt(rows), lambda t: reading(t, len(rows)), log, "solver")
+        _, seen = first(ask, [r for r in READERS if r != wrote], solve_prompt(rows), lambda t: reading(t, len(rows)), log, "solver")
         fails = {i: f"\"{r['q']}\": someone solving it blind said {seen[i + 1]['verdict']}, not {r['a']}" for i, r in enumerate(rows) if not plain(r["a"]) & plain(seen[i + 1]["verdict"])}
-    _, seen = first(ask, READERS, read_prompt(kit, idea, said), lambda t: reading(t, len(said)), log, "reader")
+    _, seen = first(ask, [r for r in READERS if r != wrote], read_prompt(kit, idea, said), lambda t: reading(t, len(said)), log, "reader")
     fails |= {i: f"{x}: {seen[i + 1].get('why') or 'fails'}" for i, x in enumerate(said) if str(seen[i + 1]["verdict"]).lower() != "ok"}
     if "count" in f:
         got["rows"] = [r for i, r in enumerate(got["rows"]) if i not in fails]
@@ -485,8 +489,8 @@ def make_pin(ask, kit: dict, idea: dict, marks: list[dict], look: int, draw, log
         fixed = picture_sums(random.Random(idea["title"]), idea["pictures"])
     got, wrong = None, []
     for _ in range(TRIES):
-        _, got = first(ask, WRITERS, write_prompt(kit, idea, marks, got, wrong), answer, log, "pin")
-        wrong = check(kit, idea, got) or read(ask, kit, idea, got, log)
+        wrote, got = first(ask, WRITERS, write_prompt(kit, idea, marks, got, wrong), answer, log, "pin")
+        wrong = check(kit, idea, got) or read(ask, kit, idea, got, wrote, log)
         if wrong:
             continue
         body = {k: got[k] for k in ("rows", "labels", "days", "parts") if k in got}
