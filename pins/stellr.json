@@ -10,16 +10,17 @@
  "formats": {
   "all 12 signs": {
    "template": "cards",
-   "what": "One card for each of the 12 signs, answering the same one or two questions about it (what it needs, what hurts it, how it loves, how it spends). Say whose sign: Moon sign, Venus sign or rising sign.",
+   "what": "One card for each of the 12 signs, answering the same three questions about it (what it needs, what hurts it, how it spends). Say whose sign: Moon sign or rising sign.",
    "evidence": {
-    "rank": 62,
-    "pins": 50,
+    "times": 1.99,
+    "low": 1.33,
+    "high": 2.95,
+    "pins": 64,
     "best": 2549
    },
    "searches": [
     "moon sign traits",
     "zodiac signs as",
-    "venus sign love language",
     "rising sign meaning"
    ],
    "keys": [
@@ -35,14 +36,53 @@
     "Capricorn",
     "Aquarius",
     "Pisces"
+   ],
+   "models": [
+    {
+     "id": "419397784073594202",
+     "does": "answers sore, private questions about every Moon sign: what triggers it, what makes it feel unsafe, how it sabotages itself, what it needed as a child, how it takes rejection",
+     "title": "moon sign",
+     "saves": 2549,
+     "days": 70
+    },
+    {
+     "id": "1109855901954515927",
+     "does": "gives every Moon sign one character: the Warrior, the Rock, the Talker, the Nurturer",
+     "title": "moon sign",
+     "saves": 881,
+     "days": 187
+    },
+    {
+     "id": "1105211564832147911",
+     "does": "shows for every rising sign the first impression it makes, its strengths and its struggles",
+     "title": "rising sign",
+     "saves": 1190,
+     "days": 188
+    },
+    {
+     "id": "889883207665129576",
+     "does": "matches every sign with one figure everybody knows and says why they are alike",
+     "title": "sign",
+     "saves": 1375,
+     "days": 158
+    },
+    {
+     "id": "878553839831660928",
+     "does": "sets the side of every sign people see beside the side it hides",
+     "title": "sign",
+     "saves": 701,
+     "days": 95
+    }
    ]
   },
   "all 12 houses": {
    "template": "cards",
-   "what": "One card for each of the 12 houses of a birth chart: what a planet, or one topic such as love or money, means in it.",
+   "what": "One card for each of the 12 houses of a birth chart: what a planet, or one topic such as money or work, means in it.",
    "evidence": {
-    "rank": 64,
-    "pins": 43,
+    "times": 3.02,
+    "low": 1.93,
+    "high": 4.79,
+    "pins": 55,
     "best": 19092
    },
    "searches": [
@@ -63,13 +103,38 @@
     "10th house",
     "11th house",
     "12th house"
+   ],
+   "models": [
+    {
+     "id": "1134344224962842489",
+     "does": "names the one life theme of each house in a word, with the everyday things that belong to it",
+     "title": "house",
+     "saves": 561,
+     "days": 37
+    },
+    {
+     "id": "1002402829581933745",
+     "does": "teaches a beginner to read their own chart: what each part tells you and where to look",
+     "title": "chart|house",
+     "saves": 1834,
+     "days": 151
+    },
+    {
+     "id": "839358449350107812",
+     "does": "puts the parts of a chart side by side, so one sheet answers every question about it",
+     "title": "chart|house",
+     "saves": 3975,
+     "days": 92
+    }
    ]
   },
   "all 9 planets": {
    "template": "cards",
-   "what": "One card for each of the nine Vedic planets, answering the same one or two questions about it.",
+   "what": "One card for each of the nine Vedic planets, answering the same three questions about it.",
    "evidence": {
-    "rank": 63,
+    "times": 3.23,
+    "low": 1.75,
+    "high": 5.82,
     "pins": 24,
     "best": 19092
    },
@@ -87,15 +152,33 @@
     "Saturn",
     "Rahu",
     "Ketu"
+   ],
+   "models": [
+    {
+     "id": "464081936615732968",
+     "does": "says in a few plain words what each planet rules, to keep beside a chart",
+     "title": "planet",
+     "saves": 19092,
+     "days": 1562
+    },
+    {
+     "id": "1127659194226092888",
+     "does": "tells a beginner what each planet answers when they read a chart",
+     "title": "planet|chart",
+     "saves": 905,
+     "days": 146
+    }
    ]
   },
   "all 27 nakshatras": {
    "template": "rows",
    "what": "One line for each of the 27 nakshatras (birth stars): two to five plain words on what people born under it are like.",
    "evidence": {
-    "rank": 62,
-    "pins": 50,
-    "best": 2549
+    "times": 1.08,
+    "low": 0.59,
+    "high": 1.99,
+    "pins": 19,
+    "best": 2239
    },
    "searches": [
     "nakshatra meanings"
@@ -129,7 +212,23 @@
     "Uttara Bhadrapada",
     "Revati"
    ],
-   "columns": 2
+   "columns": 2,
+   "models": [
+    {
+     "id": "367043438405863643",
+     "does": "gives each of the 27 nakshatras one character: the Trailblazer, the Sharp Critic, the Stormy Rebel",
+     "title": "nakshatra|birth star",
+     "saves": 996,
+     "days": 290
+    },
+    {
+     "id": "718816790568411460",
+     "does": "lists what each nakshatra is like, one plain line each",
+     "title": "nakshatra|birth star",
+     "saves": 852,
+     "days": 159
+    }
+   ]
   }
  },
  "searches": {
@@ -143,7 +242,8 @@
     "Moon Signs Cheat Sheet: Zodiac Moon Sign Chart for Full Moon Journaling",
     "Moon Signs ☽",
     "The Bright and Dark Side of Each Moon Sign"
-   ]
+   ],
+   "demand": 0.46
   },
   "zodiac signs as": {
    "saves": 145.0,
@@ -155,19 +255,8 @@
     "Traditional Zodiac vs Dark Zodiac | What Is Your Sign’s Dark Side?",
     "The Dark Side of Your Zodiac Sign",
     "Zodiac Signs Dark-Level Index"
-   ]
-  },
-  "venus sign love language": {
-   "saves": 2.5,
-   "best": 410,
-   "pins": 18,
-   "top": [
-    "Venus Sign Love Language by Element",
-    "Zodiac Sign Love Language Cheat Sheet: How Each Venus Sign Shows Love",
-    "Venus Sign & Love: Discover Your Relationship Style",
-    "What Your Venus Sign Says About Your Love Language",
-    "Venus Sign Meaning: Your Cosmic Love Language Explained"
-   ]
+   ],
+   "demand": 2.13
   },
   "rising sign meaning": {
    "saves": 2.0,
@@ -179,7 +268,8 @@
     "Rising Sign Personality: How Each Ascendant Answers \"How Are You?\"",
     "Rising Sign Meaning: The First Impression of Each Ascendant",
     "Rising Sign Meaning: The Mask You Wear 👁️ | Code Of Ascension"
-   ]
+   ],
+   "demand": 0.33
   },
   "how to read a birth chart": {
    "saves": 20.0,
@@ -191,7 +281,8 @@
     "How to Read a Birth Chart (Placidus System Explained)",
     "The Ultimate Guide to Reading Your Chart Like an Astrologer",
     "How to Read a Birth Chart: 5 Steps in the Order Astrologers Use"
-   ]
+   ],
+   "demand": 0.9
   },
   "birth chart houses": {
    "saves": 14.0,
@@ -203,7 +294,8 @@
     "Birth Chart Houses and Their Meanings: A Practical 12-Room Guide",
     "Birth Chart Houses Meaning: A 12-Room Reading Map",
     "Birth Chart Houses Astrology: One Planet, Four Reading Lenses"
-   ]
+   ],
+   "demand": 2.37
   },
   "astrology cheat sheet": {
    "saves": 15.5,
@@ -215,7 +307,8 @@
     "tarot cheat sheet",
     "How to Read a Birth Chart: The Grammar of Astrology | Planets, Signs, Houses & A",
     "Zodiac sign facts astrology cheat sheet | Astrology charts, Wiccan quo"
-   ]
+   ],
+   "demand": 2.16
   },
   "nakshatra meanings": {
    "saves": 24.0,
@@ -227,7 +320,8 @@
     "27 Nakshatras Symbols, Animals, Birds & Lucky Colors in Vedic Astrology",
     "Nakshatra vs Rashi: What's the Difference?",
     "Bharani Nakshatra: The Star of Restraint and Transformation"
-   ]
+   ],
+   "demand": 0.63
   }
  },
  "liked": [
@@ -237,6 +331,16 @@
   {
    "text": "A plain text list on a flat brand colour under a big headline",
    "reason": "none given"
+  }
+ ],
+ "weak": [
+  {
+   "words": "\\blove\\b",
+   "measured": "sheets about love",
+   "times": 0.26,
+   "low": 0.15,
+   "high": 0.48,
+   "pins": 12
   }
  ]
 }

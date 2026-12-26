@@ -11,7 +11,9 @@
    "template": "plan",
    "what": "A full training week, one row a day, each move drawn with its sets and reps.",
    "evidence": {
-    "rank": 62,
+    "times": 1.53,
+    "low": 0.94,
+    "high": 2.45,
     "pins": 33,
     "best": 4646
    },
@@ -20,13 +22,52 @@
     "workout split",
     "gym workout plan",
     "dumbbell workout plan"
+   ],
+   "models": [
+    {
+     "id": "1146588386410971007",
+     "does": "a whole week on one sheet, one muscle group a day, every move drawn with sets and reps",
+     "title": "week|day|plan|split",
+     "saves": 4646,
+     "days": 194
+    },
+    {
+     "id": "1091348922231940073",
+     "does": "push, pull and legs side by side, every move drawn with sets and reps",
+     "title": "push|ppl",
+     "saves": 3140,
+     "days": 216
+    },
+    {
+     "id": "1099089484105455943",
+     "does": "six gym days, each with its own muscles and moves",
+     "title": "day|split|plan",
+     "saves": 1727,
+     "days": 232
+    },
+    {
+     "id": "405112929005635847",
+     "does": "four days for people short on time",
+     "title": "day|split|plan",
+     "saves": 433,
+     "days": 92
+    },
+    {
+     "id": "1021754234217944727",
+     "does": "a week that needs nothing but dumbbells",
+     "title": "dumbbell",
+     "saves": 1102,
+     "days": 498
+    }
    ]
   },
   "one muscle": {
    "template": "moves",
-   "what": "9 moves for one muscle group, each drawn with sets and reps, chosen so every part of the muscle is covered. Always for a full gym, never for dumbbells only or home.",
+   "what": "One muscle group in three parts, three drawn moves for each part, with sets and reps and no other words. Always for a full gym, never for dumbbells only or home.",
    "evidence": {
-    "rank": 53,
+    "times": 1.86,
+    "low": 1.0,
+    "high": 3.4,
     "pins": 25,
     "best": 71084
    },
@@ -35,6 +76,29 @@
     "chest workout gym",
     "shoulder workout",
     "dumbbell workout plan"
+   ],
+   "models": [
+    {
+     "id": "418271884161266999",
+     "does": "one muscle split into its three parts, three drawn moves for each, sets and reps and almost no words",
+     "title": "chest|back|shoulder|delt|arm|leg|glute|core|ab",
+     "saves": 71084,
+     "days": 870
+    },
+    {
+     "id": "1074671529826038298",
+     "does": "every machine and bench move for one muscle, drawn",
+     "title": "chest|back|shoulder|delt|arm|leg|glute|core|ab",
+     "saves": 27036,
+     "days": 834
+    },
+    {
+     "id": "876864989946637485",
+     "does": "one muscle, one simple rule for sets and reps, all the moves drawn",
+     "title": "chest|back|shoulder|delt|arm|leg|glute|core|ab",
+     "saves": 22735,
+     "days": 783
+    }
    ]
   }
  },
@@ -49,7 +113,8 @@
     "Push, Pull, and Legs is a great way to split up your workouts",
     "Push Pull Legs Split 💪 The Ultimate Workout Routine",
     "PPL WORKOUT"
-   ]
+   ],
+   "demand": 1.83
   },
   "workout split": {
    "saves": 54,
@@ -61,7 +126,8 @@
     "David Laid Workout Plan: The Aesthetic Training Split for Muscle Growth",
     "5-Day Gym Split 🏋️‍♂️ | Your Complete Weekly Workout Plan",
     "Body Doubling Guidelines WORKOUT"
-   ]
+   ],
+   "demand": 1.71
   },
   "gym workout plan": {
    "saves": 34,
@@ -73,7 +139,8 @@
     "“7-Day Beginner Gym Workout Plan for Muscle Gain & Fat Loss”",
     "Weekly workout routine for best muscle growth 📈",
     "Weekly Gym Split 💪 | 6-Day Workout Plan"
-   ]
+   ],
+   "demand": 2.86
   },
   "dumbbell workout plan": {
    "saves": 14.5,
@@ -85,7 +152,8 @@
     "Dumbbell Arm Workout Infographic: Biceps & Triceps Routine",
     "Get Stronger in a Week With This 5-Day Dumbbell Workout Plan",
     "30-minute Dumbbell Superset Workout (30-day Plan woth PDF)"
-   ]
+   ],
+   "demand": 1.67
   },
   "back workout gym": {
    "saves": 1837.5,
@@ -97,7 +165,8 @@
     "Amazing back workouts❤️",
     "Try This Back Workout • Back Workout For Men • Back Workout Gym • Romanestrng",
     "BACK WORKOUT"
-   ]
+   ],
+   "demand": 1.79
   },
   "chest workout gym": {
    "saves": 25.5,
@@ -109,7 +178,8 @@
     "Chest Workout for Strength and Muscle Growth",
     "Best Dumbbell Chest Workout | Build a Bigger, Stronger & More Defined Chest",
     "Chest Workout"
-   ]
+   ],
+   "demand": 3.09
   },
   "shoulder workout": {
    "saves": 10.0,
@@ -121,7 +191,8 @@
     "#Health #USAHealth #HealthyLifestyle #Wellness #HealthTips #Fitness #Nutrition #",
     "Discover the Ultimate Shoulder Workout to Build Bigger Delts and Stronger Should",
     "7 Best Shoulder Exercises for Bigger, Stronger 3D Delts 💪🔥"
-   ]
+   ],
+   "demand": 1.9
   }
  },
  "liked": [
@@ -131,6 +202,16 @@
   {
    "text": "A workout plan in plain text",
    "reason": "measured: text-only plans rank 28 of 100"
+  }
+ ],
+ "weak": [
+  {
+   "words": "\\bhome\\b",
+   "measured": "pins about training at home",
+   "times": 0.34,
+   "low": 0.15,
+   "high": 0.7,
+   "pins": 11
   }
  ]
 }

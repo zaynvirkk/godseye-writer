@@ -7,11 +7,47 @@
   "US dollars, short numbers."
  ],
  "formats": {
-  "12 ideas": {
+  "20 words": {
    "template": "icons",
-   "what": "12 named ideas, moves or mistakes on one topic, each with an icon and one plain line.",
+   "what": "20 terms of one part of business, each with an icon and a line of at most seven words.",
    "evidence": {
-    "rank": 59,
+    "times": 3.01,
+    "low": 2.01,
+    "high": 4.44,
+    "pins": 64,
+    "best": 27352
+   },
+   "searches": [
+    "learn business basics",
+    "business terms",
+    "pricing strategy"
+   ],
+   "count": 20,
+   "icons": "business",
+   "models": [
+    {
+     "id": "1139410774493482583",
+     "does": "the money words an owner meets every week, each in one plain line",
+     "title": "money|financ|number|business",
+     "saves": 2079,
+     "days": 273
+    },
+    {
+     "id": "371547038029094965",
+     "does": "business words people hear and never had explained",
+     "title": "business|money|company",
+     "saves": 947,
+     "days": 845
+    }
+   ]
+  },
+  "16 ideas": {
+   "template": "icons",
+   "what": "16 named ideas, moves or skills on one topic, each with an icon and one plain line.",
+   "evidence": {
+    "times": 3.01,
+    "low": 2.01,
+    "high": 4.44,
     "pins": 64,
     "best": 27352
    },
@@ -22,24 +58,94 @@
     "negotiation tips",
     "small business tips"
    ],
-   "count": 12,
-   "icons": "business"
+   "count": 16,
+   "icons": "business",
+   "models": [
+    {
+     "id": "949344796428369021",
+     "does": "16 skills to learn, each an icon and its name",
+     "title": "skill|learn",
+     "saves": 27352,
+     "days": 1450
+    },
+    {
+     "id": "1142577367999458281",
+     "does": "ways a price changes what people decide, each with what to do",
+     "title": "pric",
+     "saves": 1355,
+     "days": 143
+    },
+    {
+     "id": "273664114850280681",
+     "does": "why people buy, one named effect at a time, each in a plain sentence",
+     "title": "psycholog|buy|people",
+     "saves": 4253,
+     "days": 1060
+    },
+    {
+     "id": "1084312047815937207",
+     "does": "short laws of running a business, each with its reason",
+     "title": "law|rule|business",
+     "saves": 5406,
+     "days": 162
+    },
+    {
+     "id": "591871576074780162",
+     "does": "things a small business can post or do this week",
+     "title": "idea|way|thing|market",
+     "saves": 2744,
+     "days": 116
+    },
+    {
+     "id": "644929609156528940",
+     "does": "what good sellers do at each stage of a sale",
+     "title": "sell|sale",
+     "saves": 4491,
+     "days": 1455
+    }
+   ]
   },
-  "20 words": {
+  "12 steps": {
    "template": "icons",
-   "what": "20 terms of one part of business, each with an icon and a line of at most seven words.",
-   "evidence": {
-    "rank": 58,
-    "pins": 45,
-    "best": 4686
-   },
+   "what": "One thing done from start to finish as 12 stops on one path, each a short step with an icon and what to do.",
    "searches": [
     "learn business basics",
-    "business terms",
-    "pricing strategy"
+    "small business tips",
+    "business lessons"
    ],
-   "count": 20,
-   "icons": "business"
+   "count": 12,
+   "icons": "business",
+   "steps": true,
+   "evidence": {
+    "times": 3.37,
+    "low": 1.69,
+    "high": 6.68,
+    "pins": 19,
+    "best": 27352
+   },
+   "models": [
+    {
+     "id": "938930222326253105",
+     "does": "the whole way from an idea to the first sale as 12 stops on one path",
+     "title": "how to|step|from|path|start",
+     "saves": 14559,
+     "days": 375
+    },
+    {
+     "id": "944770828102052797",
+     "does": "how to set up a small business, one plain step at a time",
+     "title": "how to|step|from|path|start",
+     "saves": 1102,
+     "days": 175
+    },
+    {
+     "id": "1019150590697156700",
+     "does": "how to work out a price, one step at a time",
+     "title": "how to|step|pric",
+     "saves": 451,
+     "days": 85
+    }
+   ]
   }
  },
  "searches": {
@@ -53,7 +159,8 @@
     "Hyper-Visuals | Sachin Ramje (@thehypervisualmediaco) on Threads",
     "BUSINESS",
     "All Entrepreneurship Must Know This skills To Be Rich"
-   ]
+   ],
+   "demand": 2.91
   },
   "sales techniques": {
    "saves": 286.0,
@@ -65,7 +172,8 @@
     "Top 10 sales techniques",
     "Sales Psychology Secrets to Influence Buyers & Increase Sales",
     "Sales 💲"
-   ]
+   ],
+   "demand": 1.72
   },
   "marketing psychology": {
    "saves": 257.0,
@@ -77,7 +185,8 @@
     "Boost Your Digital Marketing Results with These 7 Powerful Psychology Triggers 💡",
     "The Psychology Behind More Sales",
     "7 Simple Marketing Sales Psychology Hacks"
-   ]
+   ],
+   "demand": 1.32
   },
   "negotiation tips": {
    "saves": 35.5,
@@ -89,7 +198,8 @@
     "11 Negotiation Strategies Not Taught in School (Real-World Power Moves)",
     "How To Learn Powerful Negotiation Skills In The Workplace",
     "How to Negotiate: 5 Steps to Get Ready and Negotiate Like a Pro"
-   ]
+   ],
+   "demand": 0.59
   },
   "small business tips": {
    "saves": 29,
@@ -101,7 +211,8 @@
     "Crafting a Welcoming Business Aesthetic ✨ | Ideas for Your Small Business 🌱",
     "50 Marketing Ideas for Small Businesses to Grow Online",
     "20 marketing tips for small businesses (to start right now!)"
-   ]
+   ],
+   "demand": 1.73
   },
   "learn business basics": {
    "saves": 184.0,
@@ -113,7 +224,8 @@
     "How to Launch a Business in 2026 | Smart Finance Tips & Startup Strategies",
     "52 Critical Business Skills For Success",
     "How to Start a Business in 10 Simple Steps"
-   ]
+   ],
+   "demand": 1.43
   },
   "business terms": {
    "saves": 91,
@@ -125,7 +237,8 @@
     "Essential business terms everyone should know!",
     "100 Words Every Small Business Owner Should Know",
     "BUSINESS TERMS EVERY FOUNDER SHOULD KNOW"
-   ]
+   ],
+   "demand": 1.41
   },
   "pricing strategy": {
    "saves": 24.0,
@@ -137,11 +250,13 @@
     "7 Freelance Pricing Strategies to Earn More and Attract Better Clients",
     "How to Leverage Strategic Pricing for Your Small Business",
     "Airbnb Pricing Strategy | Stop Copying Your Competitors"
-   ]
+   ],
+   "demand": 0.49
   }
  },
  "liked": [
   "20 business words in plain English"
  ],
- "rejected": []
+ "rejected": [],
+ "weak": []
 }

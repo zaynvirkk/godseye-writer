@@ -10,44 +10,105 @@
  "formats": {
   "riddle sheet": {
    "template": "answers",
-   "what": "12 short riddles, each with its answer under it. The title names who or what moment they are for, or a theme only when 17 good riddles have answers that plainly belong to it (animals, food, things at home), never an abstract one.",
+   "what": "18 short riddles, each with its answer under it. The title names who or what moment they are for, or a theme only when 23 good riddles have answers that plainly belong to it (animals, food, things at home), never an abstract one.",
    "evidence": {
-    "rank": 51,
-    "pins": 19,
+    "times": 1.98,
+    "low": 0.62,
+    "high": 7.51,
+    "pins": 7,
     "best": 46974
    },
    "searches": [
     "riddles with answers",
     "brain teasers with answers"
    ],
-   "count": 12
-  },
-  "which tile": {
-   "template": "matrix",
-   "what": "A 3 by 3 grid with the last tile missing and six options. Always circles, squares and triangles, plain, striped or solid, over one to three dots, each once in every row and column: the title never promises symmetry, a sequence or any other theme.",
-   "evidence": {
-    "rank": 51,
-    "pins": 26,
-    "best": 3563
-   },
-   "searches": [
-    "visual puzzles",
-    "logic puzzles for adults",
-    "iq test"
+   "count": 18,
+   "models": [
+    {
+     "id": "888546201459486352",
+     "does": "dozens of short classic riddles, each with its answer in the same box",
+     "title": "riddle",
+     "saves": 46974,
+     "days": 1571
+    },
+    {
+     "id": "1110559589404648746",
+     "does": "short what-has-this-but-not-that riddles with the answers beside them",
+     "title": "riddle|teaser",
+     "saves": 113,
+     "days": 51
+    },
+    {
+     "id": "1106478202239745704",
+     "does": "only What am I? riddles, with the answers",
+     "title": "what am i|riddle",
+     "saves": 40,
+     "days": 16
+    }
    ]
   },
   "picture sums": {
    "template": "sums",
    "what": "Four sums made of pictures; work out what each picture is worth, then the last sum. The title and second line name no picture but the theme chosen for it, and call the rest pictures.",
    "evidence": {
-    "rank": 50,
-    "pins": 18,
+    "times": 1.18,
+    "low": 0.72,
+    "high": 1.95,
+    "pins": 26,
     "best": 3563
    },
    "searches": [
     "visual puzzles",
     "brain teasers with answers",
     "iq test"
+   ],
+   "models": [
+    {
+     "id": "661466264073418884",
+     "does": "four sums of simple drawings, under a two-word heading",
+     "title": "sum|math|puzzle|iq",
+     "saves": 863,
+     "days": 25
+    },
+    {
+     "id": "1007750854091197345",
+     "does": "four sums made of food",
+     "title": "sum|math|puzzle|iq",
+     "saves": 988,
+     "days": 1734
+    }
+   ]
+  },
+  "word puzzles": {
+   "template": "rebus",
+   "what": "12 well-known phrases hidden in how a word is written or placed, each with its answer under it.",
+   "searches": [
+    "brain teasers with answers",
+    "visual puzzles"
+   ],
+   "count": 12,
+   "evidence": {
+    "times": 2.02,
+    "low": 1.1,
+    "high": 3.54,
+    "pins": 12,
+    "best": 4840
+   },
+   "models": [
+    {
+     "id": "201184308348837540",
+     "does": "12 phrases hidden in how a word is written, each with its answer under it",
+     "title": "teaser|puzzle|phrase|saying|word",
+     "saves": 4840,
+     "days": 1236
+    },
+    {
+     "id": "510243832799681313",
+     "does": "12 word pictures that ask you to guess the saying",
+     "title": "teaser|puzzle|phrase|saying|word",
+     "saves": 1589,
+     "days": 979
+    }
    ]
   }
  },
@@ -62,7 +123,8 @@
     "86+ Hard Riddles (With Answers) - Really Hardest to Solve - Happily Lover",
     "73+ Tricky Riddles With Answers - Happily Lover",
     "67 Awesome Riddles For Kids With Answers (Easy, Funny, Tricky, and More!)"
-   ]
+   ],
+   "demand": 1.52
   },
   "brain teasers with answers": {
    "saves": 149.0,
@@ -74,7 +136,8 @@
     "50+ Free Printable Brain Teasers (with answers) - ESL Vault",
     "Brain Teasers With Answers For Adults 2026",
     "Brain teasers with answers | Picture riddles | Riddlester"
-   ]
+   ],
+   "demand": 1.27
   },
   "visual puzzles": {
    "saves": 115.0,
@@ -86,7 +149,8 @@
     "Can you see the cat? - Viral Riddle - Visual Puzzles - The 99 Puzzle",
     "Printable Tetris Puzzles & Pieces",
     "City Street Hidden Object Puzzle Printable for Kids and Adults"
-   ]
+   ],
+   "demand": 1.03
   },
   "logic puzzles for adults": {
    "saves": 2.5,
@@ -98,7 +162,8 @@
     "Logic Puzzles for Adults: A Practical Guide",
     "10 Free Printable Logic Puzzles for Adults (PDF)",
     "Murder Mystery Logic Puzzle for Adults – Solve The Captain's Table"
-   ]
+   ],
+   "demand": 0.4
   },
   "iq test": {
    "saves": 32.0,
@@ -110,7 +175,8 @@
     "Are you smart quiz!",
     "If This Logic Test Is Easy, You Have A High IQ",
     "60 Free Printable IQ Test For Kids From 5 to 16 years old [ Part 1 ]"
-   ]
+   ],
+   "demand": 0.81
   }
  },
  "liked": [],
@@ -118,6 +184,16 @@
   {
    "text": "A screenshot of the test’s first screen",
    "reason": "a screenshot of the website is a terrible idea for a pin"
+  }
+ ],
+ "weak": [
+  {
+   "words": "\\badults?\\b",
+   "measured": "puzzles and riddles that say they are for adults",
+   "times": 0.55,
+   "low": 0.32,
+   "high": 0.96,
+   "pins": 9
   }
  ]
 }

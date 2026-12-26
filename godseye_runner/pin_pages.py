@@ -81,17 +81,21 @@ def icons(project: str, pin: dict, look: int) -> str:
     n = len(pin["rows"])
     cols = 3 if n <= 12 else 4
     big = n <= 12
-    out = "".join(f"<div data-fit>{icon(pin['icons'], r['icon'])}<b>{E(r['name'])}</b><p>{E(r['text'])}</p></div>" for r in pin["rows"])
-    return _page(project, look, f"""main{{grid-template-columns:repeat({cols},minmax(0,1fr));grid-template-rows:repeat({-(-n // cols)},minmax(0,1fr));gap:{14 if big else 10}px}}
-main div{{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:8px {12 if big else 6}px;background:var(--tint);border:3px solid color-mix(in srgb,var(--c) 22%,var(--paper));border-radius:22px}}
+    steps = pin.get("steps")  # one path that turns at the end of every line, a numbered stop in each cell
+    at = lambda i: f" style='grid-area:{i // 3 + 1}/{(3 - i % 3) if i // 3 % 2 else i % 3 + 1}' class='{'d' if i % 3 == 2 else 'l' if i // 3 % 2 else 'r'}'" if steps else ""  # noqa: E731
+    out = "".join(f"<div{at(i)}><div data-fit>{f'<em>{i + 1}</em>' if steps else ''}{icon(pin['icons'], r['icon'])}<b>{E(r['name'])}</b><p>{E(r['text'])}</p></div></div>" for i, r in enumerate(pin["rows"]))
+    return _page(project, look, f"""main{{grid-template-columns:repeat({cols},minmax(0,1fr));grid-template-rows:repeat({-(-n // cols)},minmax(0,1fr));gap:{'34px' if steps else '14px' if big else '10px'}}}
+main>div{{position:relative;min-width:0;min-height:0}}main>div:not(:last-child).r:after,main>div:not(:last-child).l:after,main>div:not(:last-child).d:after{{content:"";position:absolute;background:var(--c)}}
+.r:after{{left:100%;top:calc(50% - 5px);width:34px;height:10px}}.l:after{{right:100%;top:calc(50% - 5px);width:34px;height:10px}}.d:after{{top:100%;left:calc(50% - 5px);width:10px;height:34px}}
+em{{position:absolute;left:12px;top:12px;width:48px;height:48px;border-radius:50%;background:var(--c);color:#fff;display:grid;place-items:center;font-style:normal;font-weight:850;font-size:26px}}
+main div div{{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:8px {12 if big else 6}px;background:var(--tint);border:3px solid color-mix(in srgb,var(--c) 22%,var(--paper));border-radius:22px}}
 svg{{width:{104 if big else 88}px;height:{104 if big else 88}px;color:var(--c);flex:none;margin-bottom:{12 if big else 6}px}}main b{{font-size:calc({35 if big else 28}px*var(--k));font-weight:850;letter-spacing:-.035em;line-height:1.12}}
 main p{{font-size:calc({28 if big else 24}px*var(--k));line-height:1.14;font-weight:550;letter-spacing:-.02em;opacity:.82;text-wrap:balance;margin-top:3px}}""",
                  _head(pin) + f"<main>{out}</main>")
 
 
-def _move(m: dict, cue: bool = False) -> str:
-    say = f"<small>{E(m['cue'])}</small>" if cue else ""
-    return f"<figure data-fit><span><img src='{MOVE_ART.format(m['move'])}' alt=''></span><figcaption><b>{E(MOVES[m['move']]['name'])}</b><i>{E(m['sets'])} × {E(m['reps'])}</i>{say}</figcaption></figure>"
+def _move(m: dict) -> str:
+    return f"<figure data-fit><span><img src='{MOVE_ART.format(m['move'])}' alt=''></span><figcaption><b>{E(MOVES[m['move']]['name'])}</b><i>{E(m['sets'])} × {E(m['reps'])}</i></figcaption></figure>"
 
 
 DAY = ["#d41f27", "#1f4fb5", "#17784a", "#b85c00", "#6b3fa0", "#0b6f80"]
@@ -112,10 +116,13 @@ span{{display:block;overflow:hidden;min-height:0;height:100%}}img{{display:block
 
 
 def moves(project: str, pin: dict, look: int) -> str:
-    return _page(project, look, """header{height:190px}main{top:226px;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(3,minmax(0,1fr));gap:13px}
-figure{border:3px solid var(--ink);border-radius:18px;display:grid;grid-template-rows:minmax(0,1fr) auto}span{display:block;overflow:hidden;min-height:0}img{display:block;width:100%;height:100%;object-fit:contain;transform:scale(1.06)}
-figcaption{background:var(--ink);color:#fff;text-align:center;padding:9px 10px 12px;min-height:128px}figcaption b{display:block;font-size:calc(29px*var(--k));line-height:1.1;font-weight:850;letter-spacing:-.03em}i{font:400 calc(31px*var(--k))/1.2 Anton;color:#ffd84d}small{display:block;font-size:calc(21px*var(--k));line-height:1.12;font-weight:550;text-wrap:balance}""",
-                 _head(pin) + f"<main>{''.join(_move(m, cue=True) for m in pin['moves'])}</main>")
+    """One muscle in three columns, a part in each."""
+    out = "".join(f"<section style='--c:{DAY[i]}'><h2 data-fit>{E(p['part'])}</h2>{''.join(_move(m) for m in p['moves'])}</section>" for i, p in enumerate(pin["parts"]))
+    return _page(project, look, """header{height:170px}main{top:206px;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+section{border:3px solid var(--c);border-radius:18px;overflow:hidden;display:grid;grid-template-rows:78px repeat(3,minmax(0,1fr));min-height:0}h2{background:var(--c);color:#fff;display:grid;place-items:center;text-align:center;font:400 calc(39px*var(--k))/1 Anton;text-transform:uppercase}
+figure{display:grid;grid-template-rows:minmax(0,1fr) auto;text-align:center;padding-bottom:12px}figure+figure{border-top:2px solid color-mix(in srgb,var(--c) 30%,transparent)}span{display:block;overflow:hidden;min-height:0}img{display:block;width:100%;height:100%;object-fit:contain;transform:scale(1.04)}
+figcaption b{display:block;font-size:calc(29px*var(--k));line-height:1.1;font-weight:850;letter-spacing:-.03em}i{font:400 calc(33px*var(--k))/1.2 Anton;color:var(--c)}""",
+                 _head(pin) + f"<main>{out}</main>")
 
 
 def answers(project: str, pin: dict, look: int) -> str:
@@ -125,21 +132,38 @@ main div{{border:4px solid var(--ink);border-radius:20px;background:var(--tint);
 main b{{background:var(--c);color:#fff;text-align:center;padding:12px 8px;font-size:calc(28px*var(--k));line-height:1.1;font-weight:800;letter-spacing:-.02em}}""", _head(pin) + f"<main data-grow>{out}</main>")
 
 
-def tile(cell: tuple[int, int, int]) -> str:
-    """A shape, its filling and a count of dots under it."""
-    shape, fill, dots = cell
-    paint = ["#fff", "url(#hatch)", "currentColor"][fill]
-    body = ['<circle cx="50" cy="42" r="27"', '<rect x="25" y="17" width="50" height="50"', '<path d="M50 13 80 67H20Z"'][shape]
-    row = "".join(f'<circle cx="{50 + (i - dots / 2) * 17}" cy="85" r="5.5" fill="currentColor"/>' for i in range(dots + 1))
-    return f'<svg viewBox="0 0 100 100">{body} fill="{paint}" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/>{row}</svg>'
+def _hidden(r: dict) -> str:
+    """A phrase drawn the way its answer says it."""
+    a, b, how = E(r["a"].upper()), E(str(r.get("b") or "").upper()), r["how"]
+    half = lambda w: (len(w) + 1) // 2  # noqa: E731
+    word = lambda w, css="": f"<i style='{css}'>{w}</i>"  # noqa: E731
+    if how == "over":
+        return word(a) + "<hr>" + word(b)
+    if how == "inside":
+        return word(f"{E(r['b'].upper()[:half(r['b'])])}<s>{a}</s>{E(r['b'].upper()[half(r['b']):])}")
+    if how == "between":
+        return word(b) + word(a, "color:var(--c)") + word(b)
+    if how == "double":
+        return word(a) + word(a)
+    if how == "broken":
+        return word(f"{E(r['a'].upper()[:half(r['a'])])}<s>⁄⁄</s>{E(r['a'].upper()[half(r['a']):])}")
+    if how in ("down", "up"):
+        return "".join(word(E(x), "font-size:calc(38px*var(--k));line-height:.98") for x in (r["a"].upper() if how == "down" else r["a"].upper()[::-1]))
+    if how == "back":
+        return word(E(r["a"].upper()[::-1]))
+    if how in ("big", "small"):
+        return word(a, f"font-size:calc({92 if how == 'big' else 22}px*var(--k))")
+    return word(a, f"color:{INKS[how]}")
 
 
-def matrix(project: str, pin: dict, look: int) -> str:
-    grid = "".join("<u>?</u>" if (r, c) == (2, 2) else tile(pin["grid"][r][c]) for r in range(3) for c in range(3))
-    options = "".join(f"<span><b>{'ABCDEF'[i]}</b>{tile(o)}</span>" for i, o in enumerate(pin["options"]))
-    return _page(project, look, """.g{position:absolute;left:150px;top:258px;width:700px;height:700px;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.g svg,.g u{width:224px;height:224px;border:5px solid var(--ink);border-radius:20px;background:#fff;padding:14px}
-.g u{display:grid;place-items:center;text-decoration:none;font-size:140px;font-weight:900;background:var(--c);color:#fff}.o{position:absolute;left:105px;right:105px;top:1010px;display:grid;grid-template-columns:repeat(3,1fr);gap:22px 40px}.o span{display:flex;align-items:center;gap:16px}.o b{font-size:50px;font-weight:900;width:38px}.o svg{width:186px;height:186px;border:4px solid var(--ink);border-radius:18px;background:#fff;padding:10px}""",
-                 _head(pin) + f'<svg width="0" height="0" style="position:absolute"><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#fff"/><line x1="0" y1="0" x2="0" y2="8" stroke="#15130f" stroke-width="5"/></pattern></svg><div class="g">{grid}</div><div class="o">{options}</div>')
+INKS = {"red": "#d8291c", "blue": "#1d5fd1", "green": "#12834f", "pink": "#e0459b", "purple": "#7a35c4", "orange": "#e8730c"}
+
+
+def rebus(project: str, pin: dict, look: int) -> str:
+    out = "".join(f"<div><section data-fit>{_hidden(r)}</section><b data-fit>{E(r['answer'])}</b></div>" for r in pin["rows"])
+    return _page(project, look, """main{grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(4,minmax(0,1fr));gap:15px}main div{border:4px solid var(--ink);border-radius:20px;overflow:hidden;display:grid;grid-template-rows:minmax(0,1fr) auto;background:#fff;min-width:0;min-height:0}
+section{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:4px 8px}i{font-style:normal;font-weight:900;font-size:calc(50px*var(--k));line-height:1.04;letter-spacing:-.03em;white-space:nowrap}i s{text-decoration:none;color:var(--c)}hr{width:72%;border:0;border-top:6px solid var(--c)}
+main b{background:var(--ink);color:#fff;text-align:center;padding:13px 8px;font-size:calc(27px*var(--k));line-height:1.1;font-weight:750;letter-spacing:-.02em}""", _head(pin) + f"<main>{out}</main>")
 
 
 def sums(project: str, pin: dict, look: int) -> str:
@@ -155,7 +179,7 @@ def art(project: str, pin: dict, look: int) -> str:
     return _page(project, look, "img{width:1000px;height:1500px;object-fit:contain}", f"<img src='{SHOP_ART.format(pin['art'])}' alt=''>")
 
 
-TEMPLATES = {f.__name__: f for f in (cards, rows, icons, plan, moves, answers, matrix, sums, art)}
+TEMPLATES = {f.__name__: f for f in (cards, rows, icons, plan, moves, answers, rebus, sums, art)}
 
 _FIT = """async least => { await document.fonts.ready; await Promise.all([...document.images].map(i => i.decode().catch(() => { throw new Error('no picture ' + i.src) })));
  const root = document.documentElement, over = s => [...document.querySelectorAll(s)].filter(e => e.scrollWidth > e.clientWidth + 1 || e.scrollHeight > e.clientHeight + 1), wide = () => [...document.querySelectorAll('[data-word]')].filter(e => e.scrollWidth > e.clientWidth + 1);

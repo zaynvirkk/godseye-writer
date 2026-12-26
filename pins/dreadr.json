@@ -10,7 +10,9 @@
    "template": "art",
    "what": "One of the shop’s own drawings, alone, filling the pin.",
    "evidence": {
-    "rank": 55,
+    "times": 1.75,
+    "low": 1.05,
+    "high": 2.91,
     "pins": 43,
     "best": 8909
    },
@@ -18,11 +20,9 @@
     "cryptid art",
     "skeleton art design",
     "vintage graphic tee design",
-    "funny dark humor shirt",
-    "true crime shirt",
-    "tarot card shirt",
-    "raccoon possum shirt"
-   ]
+    "funny dark humor shirt"
+   ],
+   "models": []
   }
  },
  "searches": {
@@ -36,7 +36,8 @@
     "Watercolor Painting, Loch Ness monster",
     "The Yowie: Australian Bigfoot Cryptid Art and Free Dark Phone Wallpaper",
     "Bigfoot: Pacific Northwest Sasquatch Cryptid Art and Free Dark Phone Wallpaper"
-   ]
+   ],
+   "demand": 4.42
   },
   "skeleton art design": {
    "saves": 333.0,
@@ -48,7 +49,8 @@
     "flower sticker wall art | Petals of Life - No Frame / Premium (48 Colors)",
     "Skeleton cover eyes by hands",
     "Skeleton Holding Flowers SVG for Creative Halloween Decor"
-   ]
+   ],
+   "demand": 4.11
   },
   "vintage graphic tee design": {
    "saves": 20.5,
@@ -60,7 +62,8 @@
     "Tokyo Underground Oversized Tee Vintage Street Style | Y2K Fashion Supercar Grap",
     "Entertainment \"Treaty Oak Revival\": Featuring Distressed Vintage Finish",
     "Japanese Whale Graphic T-Shirt | Ocean Marine Life Nature Lover Gift Vintage Cas"
-   ]
+   ],
+   "demand": 0.73
   },
   "funny dark humor shirt": {
    "saves": 7.5,
@@ -72,43 +75,8 @@
     "If They Talk Behind Yo Back Fart Wolf Literally Me Funny Meme Emo T-Shirt Clothi",
     "Don't Follow Me I'm Lost Too But With Confidence Funny Quote Black T-Shirt",
     "Fun Fact I Really Don't Care Funny Sarcastic Graphic Tee"
-   ]
-  },
-  "true crime shirt": {
-   "saves": 2,
-   "best": 646,
-   "pins": 17,
-   "top": [
-    "True Crime SVG and Murder Shows SVG Bundle with Blood Stains",
-    "13 Killer True Crime Party Favor Ideas - Fern and Maple",
-    "WELCOME TO SHEIN",
-    "I Like My Podcasts Like I Like My Alibis – Unverified | Funny True Crime Shirt",
-    "ALLEGEDLY T-Shirt | Funny True Crime Graphic Tee"
-   ]
-  },
-  "tarot card shirt": {
-   "saves": 2,
-   "best": 349,
-   "pins": 13,
-   "top": [
-    "The Overthinker Tarot Card Shirt Skeleton T-Shirt Unisex",
-    "The Star Tarot Card Unisex Tee Hoodie Classic T-Shirt",
-    "https://www.teepublic.com/t-shirt/57778344-the-coffee-lover-tarot-card?store_id=",
-    "Death Moon Tarot Card - Design de T-shirt Minimaliste",
-    "The Moon - Design de T-shirt"
-   ]
-  },
-  "raccoon possum shirt": {
-   "saves": 1.0,
-   "best": 6,
-   "pins": 12,
-   "top": [
-    "Support Your Local Backyard Gang Shirt, Funny Raccoon Possum Crow Tee",
-    "Funny T-Shirt Design - “Be Crime Do Gay\" with Raccoon and Possum",
-    "Racoon Trash Bros Selfie Funny Meme Possum Graphic T-shirt - Etsy",
-    "Support Your Local Barista Raccoon Shirt, Funny Raccoon Possum Coffee Tee",
-    "Comfort Colors® Raccoon and Possum Shirt Hanging With My Street Cats T-Shirt for"
-   ]
+   ],
+   "demand": 0.8
   }
  },
  "art": {
@@ -147,40 +115,10 @@
    "shows": "A skeleton lying awake in bed at 3 a.m., clocks, letters and a phone in the smoke: The Overthinker",
    "search": "skeleton art design"
   },
-  "tower": {
-   "product": "the-tower-tee",
-   "shows": "A burning tower struck by lightning: The Tower tarot card",
-   "search": "tarot card shirt"
-  },
-  "comfort": {
-   "product": "my-comfort-show-tee",
-   "shows": "A skeleton under a knitted blanket watching true crime with a black cat: My comfort show has a body count",
-   "search": "true crime shirt"
-  },
-  "podcast": {
-   "product": "murder-podcasts-tee",
-   "shows": "A true crime podcast listener design: Murder podcasts",
-   "search": "true crime shirt"
-  },
-  "conspiracy": {
-   "product": "its-all-connected-tee",
-   "shows": "An evidence board of red string: It’s all connected",
-   "search": "true crime shirt"
-  },
   "believe": {
    "product": "cryptids-dont-believe-in-you-tee",
    "shows": "Bigfoot, Mothman and Nessie looking unimpressed: Cryptids don’t believe in you either",
    "search": "cryptid art"
-  },
-  "possum": {
-   "product": "scream-at-the-moon-tee",
-   "shows": "A possum screaming at the moon",
-   "search": "raccoon possum shirt"
-  },
-  "moon": {
-   "product": "the-moon-tee",
-   "shows": "Two wolves howling at a crying moon: The Moon tarot card",
-   "search": "tarot card shirt"
   }
  },
  "liked": [],
@@ -189,5 +127,6 @@
    "text": "Four tarot cards in one grid",
    "reason": "measured: in tarot searches artwork ranks below shirts"
   }
- ]
+ ],
+ "weak": []
 }

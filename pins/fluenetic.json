@@ -12,7 +12,9 @@
    "template": "rows",
    "what": "20 ready-to-say phrases for one real situation or feeling, with the English meaning and how to say it.",
    "evidence": {
-    "rank": 61,
+    "times": 2.62,
+    "low": 1.76,
+    "high": 3.93,
     "pins": 36,
     "best": 14373
    },
@@ -25,13 +27,52 @@
    ],
    "count": 20,
    "columns": 1,
-   "say": true
+   "say": true,
+   "models": [
+    {
+     "id": "139330182218003979",
+     "does": "short replies people say all day, ready to use: Of course, Not yet, I'm on my way",
+     "title": "phrase|say|repl|answer|reaction",
+     "saves": 466,
+     "days": 68
+    },
+    {
+     "id": "258253359882594158",
+     "does": "the most common everyday phrases, with the meaning and how to say them",
+     "title": "phrase|say|every ?day|common",
+     "saves": 2119,
+     "days": 89
+    },
+    {
+     "id": "146085581660382216",
+     "does": "everyday questions people really ask each other, with how to say them",
+     "title": "question|ask",
+     "saves": 210,
+     "days": 34
+    },
+    {
+     "id": "158048268168601537",
+     "does": "whole sentences for one trip: lost, hungry, the bank, the bill",
+     "title": "phrase|say|travel|trip|sentence",
+     "saves": 1128,
+     "days": 445
+    },
+    {
+     "id": "198791771041496792",
+     "does": "Mexican slang with what a Mexican means by it",
+     "title": "mexic",
+     "saves": 777,
+     "days": 2033
+    }
+   ]
   },
   "word sheet": {
    "template": "rows",
    "what": "40 words of one kind (verbs, connectors, opposites, feelings), each with its English meaning.",
    "evidence": {
-    "rank": 58,
+    "times": 2.36,
+    "low": 1.57,
+    "high": 3.54,
     "pins": 44,
     "best": 17057
    },
@@ -42,13 +83,38 @@
     "spanish grammar cheat sheet"
    ],
    "count": 40,
-   "columns": 2
+   "columns": 2,
+   "models": [
+    {
+     "id": "424605071128934733",
+     "does": "the verbs used most, each with its meaning",
+     "title": "verb",
+     "saves": 17057,
+     "days": 2083
+    },
+    {
+     "id": "403353710400087937",
+     "does": "one small kind of word that is in every sentence (adverbs), listed whole",
+     "title": "word|adverb|connector|adjective|opposite|verb",
+     "saves": 4043,
+     "days": 136
+    },
+    {
+     "id": "606437906121982268",
+     "does": "words and short lines of everyday talk, for one part of the day or life",
+     "title": "word|every ?day|talk|conversation",
+     "saves": 220,
+     "days": 36
+    }
+   ]
   },
   "picture words": {
    "template": "icons",
    "what": "20 everyday things from one place or topic, each drawn, with its Spanish name (with el or la) and English.",
    "evidence": {
-    "rank": 58,
+    "times": 2.88,
+    "low": 1.63,
+    "high": 5.15,
     "pins": 11,
     "best": 5714
    },
@@ -56,7 +122,30 @@
     "spanish vocabulary"
    ],
    "count": 20,
-   "icons": "things"
+   "icons": "things",
+   "models": [
+    {
+     "id": "1086845322599661107",
+     "does": "one small family of words everybody needs, each with its own picture (directions)",
+     "title": "word|spanish",
+     "saves": 5714,
+     "days": 214
+    },
+    {
+     "id": "1087689747519520681",
+     "does": "one shelf of everyday things, each drawn with its name (drinks)",
+     "title": "word|spanish",
+     "saves": 2353,
+     "days": 407
+    },
+    {
+     "id": "1105915252277318279",
+     "does": "a beginner's first words, each drawn",
+     "title": "word|spanish",
+     "saves": 1085,
+     "days": 137
+    }
+   ]
   }
  },
  "searches": {
@@ -70,7 +159,8 @@
     "Learn 300 new Spanish Words with this Method!",
     "596 reactions · 72 shares | #english #spanish #espanol #usa #spain | Spanish & E",
     "How to learn Spanish🇪🇸"
-   ]
+   ],
+   "demand": 2.25
   },
   "spanish slang words": {
    "saves": 153,
@@ -82,7 +172,8 @@
     "Flirty Phrases in Spanish",
     "8 slang words you’ll hear in Spain",
     "Top 20 Best Expressions in Spanish Slang to Make You Sound Cool"
-   ]
+   ],
+   "demand": 0.72
   },
   "spanish conversation questions": {
    "saves": 69.5,
@@ -94,7 +185,8 @@
     "137K views · 1.7K reactions | 🇪🇸 20 MUST-KNOW SPANISH CONVERSATIONS! 😱 From aski",
     "Questions about the Family in Spanish: PDF Worksheet - Spanish Learning Lab",
     "Spanish Question Words"
-   ]
+   ],
+   "demand": 1.73
   },
   "spanish travel phrases": {
    "saves": 49,
@@ -106,7 +198,8 @@
     "50 Essential Spanish Phrases for Travelers",
     "Spanish Phrases for Traveling: Learn Common Spanish Words",
     "20 Spanish Phrases You Need to Know for Travel"
-   ]
+   ],
+   "demand": 0.79
   },
   "mexican spanish slang": {
    "saves": 48,
@@ -118,7 +211,8 @@
     "Common Mexican Expressions with English Translation",
     "60 Mexican Slang Words to Improve Your Spanish | Lingvist",
     "Mexican Spanish Slang You Won't Learn in Textbooks: ¿Qué onda?, Órale, Chido & M"
-   ]
+   ],
+   "demand": 0.45
   },
   "spanish vocabulary": {
    "saves": 464,
@@ -130,7 +224,8 @@
     "Spanish Colors Chart (Free Printable + Easy Vocabulary List)",
     "Spanish Vocabulary Lists (+FREE PDF)",
     "20 Common Vegetables in Spanish: Essential Food Vocabulary for Beginners"
-   ]
+   ],
+   "demand": 5.26
   },
   "spanish verbs": {
    "saves": 205,
@@ -142,7 +237,8 @@
     "The 20 Most Common Spanish Verbs And How To Use Them",
     "spanish",
     "Learn Spanish - Spanish verbs #onlinespanish #spanishclass #spanishverbs #spanis"
-   ]
+   ],
+   "demand": 4.4
   },
   "how to learn spanish fast": {
    "saves": 158.0,
@@ -154,7 +250,8 @@
     "7 Tips To Learn Spanish Fast – StoryLearning",
     "How To Self-Study Spanish: The Best Ways to Learn on Your Own",
     "Learn Spanish Fast: Common Cognates You Already Know"
-   ]
+   ],
+   "demand": 0.66
   },
   "spanish grammar cheat sheet": {
    "saves": 111,
@@ -166,7 +263,8 @@
     "Spanish Grammar Cheat Sheet (High-Yield Rules to Know)",
     "Spanish Grammar Cheat Sheet",
     "Free Downloads - Spanish with Tati"
-   ]
+   ],
+   "demand": 1.08
   }
  },
  "liked": [
@@ -176,6 +274,16 @@
   {
    "text": "A plain text list on a flat brand colour under a big headline",
    "reason": "none given"
+  }
+ ],
+ "weak": [
+  {
+   "words": "grammar|tenses?\\b|conjugat",
+   "measured": "sheets about grammar or tenses",
+   "times": 0.35,
+   "low": 0.16,
+   "high": 0.77,
+   "pins": 8
   }
  ]
 }
