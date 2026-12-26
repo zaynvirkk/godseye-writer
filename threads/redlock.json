@@ -41,6 +41,29 @@
      "The sets that feel like a waste of time are the ones that make the PR possible.",
      "Skipping a warm‑up feels like saving time, until the first rep reminds you why it exists.",
      "Correcting the form in the mirror. The weight suddenly feels heavier."
+    ],
+    "rules": [
+     "A truth lifters say to each other: the first half the situation or the common belief, the second half the turn.",
+     "One or two short sentences, under 20 words.",
+     "Something said out loud between sets, never a coach's advice, a slogan or a poster line."
+    ],
+    "gates": [
+     "Would a lifter say this out loud to a gym friend?",
+     "Does the second half change the meaning of the first?"
+    ],
+    "models": [
+     {
+      "post": "The goal is to be hard to kill.",
+      "likes": "12.5K likes on Threads"
+     },
+     {
+      "post": "The weight doesn't actually get lighter. The fear of it just gets smaller.",
+      "likes": "kept by the owner"
+     },
+     {
+      "post": "The strongest person in the room is just someone who survived the boring years.",
+      "likes": "kept by the owner"
+     }
     ]
    },
    "gym moments everyone has had": {
@@ -63,26 +86,54 @@
     ]
    },
    "the gym and the rest of life": {
-    "what": "The gym tied to what sits outside it (a breakup, a partner, a parent, a job, getting old, a kid watching), the real reason behind the lifting landing in the last words.",
+    "what": "Lifting tied to the long game (getting old, carrying your own weight, a kid or a parent who needs you), the real reason last.",
     "marks": [
      0,
      0
     ],
     "liked": [],
-    "invented": true,
-    "from": "research 12-25: from the top posts in the niche",
-    "words": 35
+    "from": "research 12-26: from the niche's top posts",
+    "words": 35,
+    "rules": [
+     "The reason someone trains is about later life or family: getting old, staying independent, a kid, a parent, the people who will need them.",
+     "It sets aside the reason a reader expects (looks, a PR), and the real reason lands in the last words.",
+     "Told about someone or as a plain statement, never I or you."
+    ],
+    "gates": [
+     "Is the reason about later life or family, not looks or numbers?",
+     "Is the reason specific and concrete, a thing someone does?"
+    ],
+    "models": [
+     {
+      "post": "A 53-year-old lifts not to look 25 but to carry his own luggage at 85.",
+      "likes": "14.4K likes on Threads"
+     }
+    ]
    },
    "the answer that turns it": {
-    "what": "Someone asks a lifter a question (why they train, what motivates them, when they will stop) and the answer, reported without \"I\", turns it.",
+    "what": "Someone asks a lifter a question (why they train, what motivates them, when they will stop) and the answer, reported without I or you, turns it.",
     "marks": [
      0,
      0
     ],
     "liked": [],
-    "invented": true,
-    "from": "research 12-25: from the top posts in the niche",
-    "words": 30
+    "from": "research 12-26: from the niche's top posts",
+    "words": 30,
+    "rules": [
+     "Someone is asked why they train, what keeps them going, or when they will stop.",
+     "The answer is reported in the third person ('asked what..., a lifter said...'), never I or you.",
+     "The answer is about life outside the gym, short, and lands in the last words."
+    ],
+    "gates": [
+     "Is there a question and an answer, reported without I or you?",
+     "Is the answer about life outside the gym, and not what a reader would guess?"
+    ],
+    "models": [
+     {
+      "post": "Asked what motivates him in the gym, a lifter said his wife's texts.",
+      "likes": "166K likes on Threads, the niche's top post"
+     }
+    ]
    },
    "a take lifters argue about": {
     "what": "A plain take that splits lifters into two sides (when to train, why people start, what counts), said flatly so they reply to argue, never shaming anyone.",
@@ -91,9 +142,23 @@
      0
     ],
     "liked": [],
-    "invented": true,
-    "from": "research 12-25: from the top posts in the niche",
-    "words": 30
+    "from": "research 12-26: from the niche's top posts",
+    "words": 30,
+    "rules": [
+     "One flat claim about lifters that some will agree with loudly and others will argue with: why people start, what counts, what doesn't.",
+     "No hedging, no lesson, no shaming a body or a person.",
+     "One sentence."
+    ],
+    "gates": [
+     "Would lifters split into two sides on it?",
+     "Does it shame no one for their body?"
+    ],
+    "models": [
+     {
+      "post": "Men start lifting after a breakup as if their muscles were the problem.",
+      "likes": "11.6K likes and 2K replies on Threads"
+     }
+    ]
    }
   },
   "taste": [
@@ -977,48 +1042,7 @@
    "level up",
    "rank up",
    "main character"
-  ],
-  "concepts_turned_down": [
-   "gym crush jokes",
-   "gym villain jokes",
-   "rest timer jokes",
-   "food data and myths",
-   "motivation-poster lines",
-   "lists of hard truths",
-   "silent pr afterglow",
-   "belt-loop reveal",
-   "chalk-dust confetti",
-   "locker-mirror time-travel",
-   "plate-clink forecast",
-   "water-bottle rest-marker",
-   "the gym friend drift",
-   "the new guy recognition",
-   "the phantom plateau",
-   "the playlist shuffle",
-   "the sore stairs"
   ]
  },
- "lists": true,
- "proven": [
-  {
-   "shape": "A short exchange where the answer turns it, tying the gym to life outside it.",
-   "post": "asked what motivates him in the gym, a lifter said his wife's texts",
-   "likes": "166K likes on Threads"
-  },
-  {
-   "shape": "A take lifters split over, said flatly.",
-   "post": "men start lifting after a breakup as if their muscles were the problem",
-   "likes": "11.6K likes and 2K replies on Threads"
-  },
-  {
-   "shape": "The gym tied to ageing and the long game, the real reason last.",
-   "post": "a 53-year-old lifts not to look 25 but to carry his own luggage at 85",
-   "likes": "14.4K likes on Threads"
-  },
-  {
-   "shape": "A blunt reason to train that has nothing to do with looks.",
-   "post": "the goal is to be hard to kill",
-   "likes": "12.5K likes on Threads"
-  }
- ]
+ "lists": true
 }

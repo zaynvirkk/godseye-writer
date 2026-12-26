@@ -42,15 +42,62 @@
     "liked": []
    },
    "how it really makes money": {
-    "what": "A famous company, fortune or product whose real money comes from somewhere most people never guess (the float, the financing arm, the fee, the land under it), true and checkable, the source of the money in the last words.",
+    "what": "A famous company, fortune or product whose real money comes from somewhere most people never guess, true and checkable, the source of the money in the last words.",
     "marks": [
      0,
      0
     ],
     "liked": [],
-    "invented": true,
-    "from": "research 12-25: from the top posts in the niche",
-    "words": 40
+    "from": "research 12-26: from the niche's top posts",
+    "words": 40,
+    "rules": [
+     "A real, named company, product or fortune that a stranger has heard of.",
+     "Where its money really comes from, which most people never guess, lands in the last words.",
+     "Plain English a 15-year-old follows: no finance or legal term (float, EBITDA, margin, equity, arbitrage) unless the line says what it means.",
+     "True and checkable on Wikipedia. Never a made-up scenario, never 'you'."
+    ],
+    "gates": [
+     "Is a real, named company, product or fortune at the centre of it?",
+     "Would most people be surprised where the money comes from?",
+     "Could a 15-year-old follow every word?"
+    ],
+    "models": [
+     {
+      "post": "How Crocs went from the world's ugliest shoe to a $4 billion brand.",
+      "likes": "one of X's most shared business threads"
+     }
+    ]
+   },
+   "the deal move": {
+    "what": "A real, named deal where one side saw what the other missed (a right it kept, a clause it asked for, the timing), the move that won it in the last words.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [],
+    "words": 40,
+    "from": "research 12-26: from the niche's top posts",
+    "rules": [
+     "A real, named deal, negotiation or business decision that is on the record.",
+     "The first sentence is the deal everyone saw; the last words are the move one side made that the other didn't see coming.",
+     "Plain English: no finance or legal term unless the line says what it means.",
+     "Never a made-up scenario, never 'you', never advice."
+    ],
+    "gates": [
+     "Is it a real, named deal or decision that can be checked?",
+     "Is the winning move something the other side didn't see?",
+     "Could a 15-year-old follow every word?"
+    ],
+    "models": [
+     {
+      "post": "George Lucas took a smaller fee to direct Star Wars in exchange for the merchandising rights, which the studio thought were worthless.",
+      "likes": "one of the most retold business stories on X and Threads"
+     },
+     {
+      "post": "Microsoft sold IBM the operating system for its first PC but kept the right to sell it to every other computer maker.",
+      "likes": "one of the most retold business stories on X and Threads"
+     }
+    ]
    }
   },
   "taste": [
@@ -681,43 +728,7 @@
    "speaks first",
    "quick sync",
    "owning the pipes"
-  ],
-  "concepts_turned_down": [
-   "the move behind the move",
-   "what the room is really saying",
-   "takes on money and power",
-   "two people, one situation",
-   "reading the room at work",
-   "office politics",
-   "silence in a negotiation",
-   "meeting and review politics",
-   "divergent reflex",
-   "the archive entry",
-   "the leverage axiom",
-   "the pre-meeting",
-   "the silent counter",
-   "translation layer",
-   "the move ten steps ahead",
-   "how fortunes were really built",
-   "the masterstroke"
   ]
  },
- "lists": false,
- "proven": [
-  {
-   "shape": "How a famous company really makes its money, the surprising part last.",
-   "post": "how Crocs went from the world's ugliest shoe to a $4 billion brand",
-   "likes": "one of X's most shared business threads"
-  },
-  {
-   "shape": "A line that contradicts what business people believe, so the reader feels they found a secret.",
-   "post": "the reason a business isn't growing has nothing to do with marketing",
-   "likes": "Alex Hormozi's most shared kind of post"
-  },
-  {
-   "shape": "Proof over advice: a checkable number or fact beats a tip.",
-   "post": "posts built on data or proof are 22% of viral Threads posts, and contrarian openers average 8.1% engagement against 3.2% for generic advice",
-   "likes": "Replia, 100 viral Threads posts"
-  }
- ]
+ "lists": false
 }

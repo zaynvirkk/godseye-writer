@@ -69,26 +69,72 @@
     ]
    },
    "ordinary life, one beat of horror": {
-    "what": "A real, everyday moment from these readers' lives (a toddler at night, a new flat, a roommate, a night shift, a pet staring at a corner), told plainly about someone, that turns into pure horror for one beat and lands on its ordinary end.",
+    "what": "A real, everyday moment (a toddler at night, a baby monitor, a new flat, a night shift, a pet staring at a corner), told plainly about someone, that turns into pure horror for one beat at the end.",
     "marks": [
      0,
      0
     ],
     "liked": [],
-    "invented": true,
-    "from": "research 12-25: from the top posts in the niche",
-    "words": 40
+    "from": "research 12-26: from the niche's top posts",
+    "words": 40,
+    "rules": [
+     "It starts in a real, ordinary place and moment nearly everyone has been in: a bedroom at night, a baby monitor, a new flat, a night shift, a lift, a parked car, a family group chat, a pet.",
+     "It is told about someone (a parent, a roommate, a nurse, a kid, a neighbour), in the past tense, as if it really happened last week.",
+     "The first words are the plain setup; the last words are the one detail that makes it horror, said flatly.",
+     "Nothing supernatural is named: no ghost, demon, entity, spirit, curse, ritual, spell or monster. The reader supplies it.",
+     "Nothing explains the scary detail after it lands."
+    ],
+    "gates": [
+     "Does it happen in a real, everyday place or moment most people have been in, not an invented world, rule, ritual or bargain?",
+     "Is the horror only implied, with no ghost, demon, entity, spirit, curse, ritual or monster named?",
+     "Do the last words carry the scary detail, with nothing explaining it after?"
+    ],
+    "models": [
+     {
+      "post": "A parent moved their toddler into a big kid bed and woke at 3am to him standing beside their bed, holding a cantaloupe.",
+      "likes": "52K likes on Threads, the niche's top post"
+     },
+     {
+      "post": "A neighbour waving from their window at 4am is a full horror film with no budget.",
+      "likes": "kept by the owner"
+     },
+     {
+      "post": "A completely empty supermarket at 3pm on a Tuesday is scarier than any haunted house ever built.",
+      "likes": "kept by the owner"
+     }
+    ]
    },
    "two-sentence horror": {
-    "what": "Two plain sentences: the first an ordinary setup anyone has lived, the second a twist that turns it into dread by implication, never gore.",
+    "what": "Two plain sentences: the first an ordinary, safe setup anyone has lived, the second one added fact that turns it into dread by implication.",
     "marks": [
      0,
      0
     ],
     "liked": [],
-    "invented": true,
-    "from": "research 12-25: from the top posts in the niche",
-    "words": 35
+    "from": "research 12-26: from the niche's top posts",
+    "words": 35,
+    "sentences": 2,
+    "rules": [
+     "Exactly two sentences.",
+     "The first sentence is ordinary and safe on its own: bedtime, a child, a parent, a phone, a home, a call.",
+     "The second sentence adds one fact that changes what the first one meant. The dread is in what the reader works out, never shown.",
+     "No named monster, ghost, demon, ritual or curse, and no gore.",
+     "Told about someone, never I or you."
+    ],
+    "gates": [
+     "Is the first sentence ordinary and safe when read alone?",
+     "Does the second sentence change what the first one meant, without naming a monster, ghost, ritual or curse?"
+    ],
+    "models": [
+     {
+      "post": "A father checked under his son's bed for monsters to settle him. Under the bed was his son, whispering that someone was in his bed.",
+      "likes": "the best-known post of r/TwoSentenceHorror (its origin thread drew over 14,000 replies), told here without I"
+     },
+     {
+      "post": "A mother heard her daughter's voice from the kitchen calling her down. Her daughter was in the bedroom beside her, whispering not to go.",
+      "likes": "a classic of the same subreddit's most shared shape, told without I"
+     }
+    ]
    },
    "the dark childhood everyone had": {
     "what": "A dark or eerie thing nearly every childhood had (the house the kids dared each other to touch, the game played in the mirror, the rule an adult never explained), said straight so the reader replies with their own.",
@@ -97,9 +143,48 @@
      0
     ],
     "liked": [],
-    "invented": true,
-    "from": "research 12-25: from the top posts in the niche",
-    "words": 35
+    "from": "research 12-26: from the niche's top posts",
+    "words": 35,
+    "rules": [
+     "It names something most adults remember from their own childhood: the house the kids dared each other to touch, a sleepover game, a school legend, a rule an adult never explained, the one room nobody went in.",
+     "It is said as a plain, shared memory ('every street had...', 'every school had...'), never an invented rule or world.",
+     "The darkest part comes last, said straight, so the reader wants to reply with their own version."
+    ],
+    "gates": [
+     "Would most adults recognise this from their own childhood?",
+     "Is it said as a shared memory of real life, not a made-up rule, curse or world?"
+    ],
+    "models": [
+     {
+      "post": "Every street had a witch house the kids dared each other to egg.",
+      "likes": "7.6K likes on Threads"
+     }
+    ]
+   },
+   "the flip": {
+    "what": "How people treat something in ordinary life, set against how they treat it once the dread is real.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [],
+    "words": 30,
+    "from": "research 12-26: from the niche's top posts",
+    "rules": [
+     "The first half names a real, everyday attitude people have (mocking, ignoring, laughing at, never needing something).",
+     "The second half is the moment fear arrives and that attitude flips, in the last words.",
+     "One sentence. No lesson after it."
+    ],
+    "gates": [
+     "Does it name an attitude real people really have?",
+     "Do the last words flip that attitude once something frightening happens?"
+    ],
+    "models": [
+     {
+      "post": "People mock the Catholic Church until the house is haunted, and then it is the only number they call.",
+      "likes": "25K likes on Threads"
+     }
+    ]
    }
   },
   "taste": [
@@ -1349,51 +1434,7 @@
    "we need to talk about",
    "jump scare culture",
    "the real monster was"
-  ],
-  "concepts_turned_down": [
-   "being watched",
-   "one wrong detail in an ordinary scene",
-   "dark history facts",
-   "who to root for",
-   "horror-fan jokes",
-   "film recommendations",
-   "trolley problems",
-   "sleep paralysis",
-   "childhood scares",
-   "our own series' worlds",
-   "cold theology",
-   "the pre-betrayal tell",
-   "the witch's invoice",
-   "mourning etiquette",
-   "the justified monster",
-   "cults and con artists",
-   "family films as horror",
-   "horror film takes",
-   "lists nobody agrees on",
-   "the happy ending audit"
   ]
  },
- "lists": false,
- "proven": [
-  {
-   "shape": "A real everyday moment, told plainly about someone, that is pure horror for one beat; the ordinary end lands it.",
-   "post": "a parent moved their toddler into a big kid bed and woke at 3am to him standing beside the bed, whispering that he wanted cantaloupe",
-   "likes": "52K likes on Threads"
-  },
-  {
-   "shape": "A flip on how people treat something, once the dread is real.",
-   "post": "people mock the Catholic Church until the house is haunted, and then it is the only number they call",
-   "likes": "25K likes on Threads"
-  },
-  {
-   "shape": "A childhood memory nearly everyone shares, with the dark thing in it said straight.",
-   "post": "every street had a witch house the kids dared each other to egg",
-   "likes": "7.6K likes on Threads"
-  },
-  {
-   "shape": "Two-sentence horror: the first line an ordinary setup, the second the twist that turns it.",
-   "post": "the genre of r/TwoSentenceHorror, whose 2013 origin thread drew over 14,000 replies",
-   "likes": "one of Reddit's largest writing communities"
-  }
- ]
+ "lists": false
 }

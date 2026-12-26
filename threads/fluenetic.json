@@ -86,20 +86,83 @@
      0
     ],
     "liked": [],
-    "invented": true,
-    "from": "research 12-25: from the top posts in the niche",
-    "words": 40
+    "from": "research 12-26: from the niche's top posts",
+    "words": 40,
+    "rules": [
+     "Someone assumed nobody near them spoke Spanish: on a train, in a shop, at work, at a family dinner, at a hairdresser.",
+     "They said something they shouldn't have, in Spanish or about someone who turned out to speak it.",
+     "The reveal is what the other person said or did, in the last words, never explained.",
+     "Told about them, in the past tense, never I or you."
+    ],
+    "gates": [
+     "Is there a person who assumed they would not be understood?",
+     "Is the reveal shown by what someone said or did, in the last words?"
+    ],
+    "models": [
+     {
+      "post": "Never gossip about strangers in another language, because more people speak a second one than anyone assumes.",
+      "likes": "26K likes on Threads, the niche's top post"
+     }
+    ]
    },
    "what a second language does to a mind": {
-    "what": "A true, on-the-record thing speaking Spanish as a second language does to a person (swearing hurts less, counting stays in the first language, the personality that changes), said so a stranger stops and checks it on themselves.",
+    "what": "A true, on-the-record thing speaking Spanish as a second language does to a person (swearing hurts less, counting stays in the first language, childhood memories feel further away), said so a stranger stops and checks it on themselves.",
     "marks": [
      0,
      0
     ],
     "liked": [],
-    "invented": true,
-    "from": "research 12-25: from the top posts in the niche",
-    "words": 35
+    "from": "research 12-26: from the niche's top posts",
+    "words": 35,
+    "rules": [
+     "One true effect of living in a second language that bilingual people report: swearing hurts less, sums stay in the first language, memories feel further away, a different personality, dreams switching language.",
+     "Said as a plain claim about people, the surprising part last.",
+     "No study, figure or 'research shows'."
+    ],
+    "gates": [
+     "Is the effect real and widely reported by people who speak two languages?",
+     "Would someone who speaks two languages recognise it in themselves?"
+    ],
+    "models": [
+     {
+      "post": "Speaking a second language every day can make childhood memories feel out of reach, because they were made in the first one.",
+      "likes": "21K likes on Threads"
+     }
+    ]
+   },
+   "the follow-up question": {
+    "what": "The learner's plan works until the one thing nobody rehearsed (the follow-up question, the phone call, the joke, the fast reply), in a real everyday place.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [],
+    "words": 35,
+    "from": "research 12-26: from the niche's top posts",
+    "rules": [
+     "A real, everyday place where Spanish is spoken: a café, a barber, a taxi, a landlord, a partner's family, a phone call.",
+     "The rehearsed part goes fine; the last words are the moment something unrehearsed arrives.",
+     "Funny and kind to the learner, never mocking anyone.",
+     "Never I or you: a learner, someone, a man, a woman, everyone who has tried."
+    ],
+    "gates": [
+     "Is it a real, everyday situation where Spanish is spoken?",
+     "Does it end on the moment the rehearsed plan meets something unrehearsed?"
+    ],
+    "models": [
+     {
+      "post": "Rehearsing the order the whole time in the queue, then the cashier asks one follow-up question.",
+      "likes": "the strongest pattern in language-learning posts (Virlo)"
+     },
+     {
+      "post": "The moment a Spanish-speaking barber asks a follow-up question is the moment the haircut becomes a surprise.",
+      "likes": "kept by the owner"
+     },
+     {
+      "post": "Most Spanish learners can order a coffee, and nothing that happens after the coffee arrives.",
+      "likes": "kept by the owner"
+     }
+    ]
    }
   },
   "taste": [
@@ -1289,49 +1352,7 @@
   ],
   "fields": {
    "spanish": "any Spanish in the idea, with its meaning and country, or empty"
-  },
-  "concepts_turned_down": [
-   "the partner's family at dinner",
-   "app and streak jokes",
-   "one-word lessons",
-   "vosotros and textbook phrases",
-   "dialect word facts",
-   "micro-immersion trigger",
-   "textbook vs. street contrast",
-   "conversation reflex checklist",
-   "unexpected spanish hotspot",
-   "real-time feedback moment",
-   "the accent tax",
-   "the first call flinch",
-   "the five-minute immigrant",
-   "the plumber test",
-   "the second question trap",
-   "the silent translator",
-   "the three-month diplomat",
-   "the toddler tutor"
-  ]
- },
- "lists": false,
- "proven": [
-  {
-   "shape": "A tip with social stakes: what happens when strangers understand more than anyone assumed.",
-   "post": "never gossip about strangers in another language, because more people speak a second one than anyone thinks",
-   "likes": "26K likes on Threads"
-  },
-  {
-   "shape": "A surprising, true claim about what a second language does to the reader's own mind.",
-   "post": "speaking a second language every day can make childhood memories feel out of reach, because they were stored in the first one",
-   "likes": "21K likes on Threads"
-  },
-  {
-   "shape": "Relatable comedy about the struggle of trying to speak: the most shared kind of language-learning post.",
-   "post": "rehearsing an order in the queue, then the cashier asks one follow-up question",
-   "likes": "the strongest pattern in language-learning posts (Virlo)"
-  },
-  {
-   "shape": "Playful Spanish inside the line itself, short and lowercase, so the reader gets it at once.",
-   "post": "tengo mucho flow",
-   "likes": "Duolingo's top Threads post; brand accounts get hundreds, people get tens of thousands"
   }
- ]
+ },
+ "lists": false
 }

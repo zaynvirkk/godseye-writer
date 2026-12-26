@@ -43,7 +43,14 @@
      "Jupiter in each house, and where luck finds them:\n1st: in themselves\n2nd: money and family\n3rd: their own effort\n4th: home and land\n5th: children, ideas\n6th: beating rivals\n7th: a good partner\n8th: other people's money\n9th: teachers, travel\n10th: career\n11th: gains, friends\n12th: abroad, spirit",
      "Sun in each house, and where they need to be seen:\n1st: everywhere\n2nd: in what they own\n3rd: in what they say\n4th: at home\n5th: on stage\n6th: at work, fixing\n7th: next to a partner\n8th: rarely, by choice\n9th: as the teacher\n10th: at the top\n11th: in the group\n12th: not at all",
      "Mercury in each house, and how they talk:\n1st: non-stop\n2nd: about money\n3rd: in long texts\n4th: about family\n5th: in jokes\n6th: in lists\n7th: with the partner\n8th: in secrets\n9th: in big ideas\n10th: like a boss\n11th: in group chats\n12th: to themselves"
-    ]
+    ],
+    "rules": [
+     "The opening line names one graha and one theme: '<graha> in each house, and <theme>:'.",
+     "Twelve entries, 1st to 12th in order, each a few plain words about something a person does or wants.",
+     "Every entry different and specific enough that the reader with that placement sends it to a friend."
+    ],
+    "gates": [],
+    "models": []
    },
    "a planet through every sign": {
     "what": "One graha (or Rahu) through all 12 sidereal signs, one short line each on one theme.",
@@ -59,7 +66,14 @@
      "Ketu in each sign, and what stopped mattering:\nAries: races nobody watched\nTaurus: nice things for show\nGemini: the last word\nCancer: being the responsible one\nLeo: applause from strangers\nVirgo: correcting other people\nLibra: keeping everyone comfortable\nScorpio: the revenge planned at nineteen\nSagittarius: converting anyone\nCapricorn: the corner office\nAquarius: fitting in anywhere\nPisces: holding on at all",
      "Mars in each sign, and what makes them snap:\nAries: being interrupted\nTaurus: the third change of plan\nGemini: being talked over\nCancer: a joke about their family\nLeo: credit given to someone else\nVirgo: good enough, said out loud\nLibra: a decision made for them\nScorpio: a lie they already knew\nSagittarius: hearing 'be realistic'\nCapricorn: covering for someone, again\nAquarius: hearing 'that's how it's done'\nPisces: cruelty dressed as a joke",
      "Sun in each sign, and how they quit:\nAries: walks out mid-shift\nTaurus: saves up first, then resigns\nGemini: announces it before deciding\nCancer: leaves a note for everyone\nLeo: makes the exit an event\nVirgo: trains the replacement first\nLibra: quits so gently nobody's hurt\nScorpio: gone between Friday and Monday\nSagittarius: sends it from the airport\nCapricorn: leaves everything documented\nAquarius: resigns by email, no drama\nPisces: cries, then feels free"
-    ]
+    ],
+    "rules": [
+     "The opening line names one graha and one theme: '<graha> in each sign, and <theme>:'.",
+     "Twelve entries, Aries to Pisces in order, each a few plain words about something a person does or wants.",
+     "Every entry different and specific enough that the reader with that sign sends it to a friend."
+    ],
+    "gates": [],
+    "models": []
    },
    "every lagna": {
     "what": "Each of the 12 lagnas, one short line each on one theme (first impression vs the truth, the partner they're drawn to by their 7th sign, their biggest fear, how they get angry).",
@@ -77,7 +91,14 @@
      "Placements linked with meeting the partner through friends:\n7th lord in the 11th: the friend group is the matchmaker\nVenus in the 11th: love shows up at the party\n11th lord in the 7th: someone in the circle introduces them\nMercury with Venus: starts as friendship, stays that way\nJupiter aspecting the 7th: an elder makes the introduction",
      "Each lagna, and what they actually want in a partner:\nAries: a challenge\nTaurus: a plan\nGemini: a debate\nCancer: a hug\nLeo: a spotlight\nVirgo: a system\nLibra: a compromise\nScorpio: a secret\nSagittarius: a passport\nCapricorn: a legacy\nAquarius: a space\nPisces: a dream",
      "Each lagna, and the thing they can't stand in others:\nAries: a long pause\nTaurus: a changing plan\nGemini: a silent room\nCancer: a cold shoulder\nLeo: being ignored\nVirgo: a messy desk\nLibra: a loud argument\nScorpio: a fake smile\nSagittarius: a locked door\nCapricorn: a late arrival\nAquarius: a strict rule\nPisces: a harsh word"
-    ]
+    ],
+    "rules": [
+     "The opening line names one theme for every lagna: 'Each lagna, and <theme>:'.",
+     "Twelve entries, Aries to Pisces in order, each a few plain words; a contrast (looks one way, is another) where the theme asks for it.",
+     "Every entry different and specific enough that the reader sends it to the friend it describes."
+    ],
+    "gates": [],
+    "models": []
    },
    "one mahadasha by antardasha": {
     "what": "One MD, one line per AD in the real order, on one theme.",
@@ -87,7 +108,13 @@
     ],
     "liked": [
      "Saturn MD, one line per AD:\nSaturn AD: the long grind\nMercury AD: work starts paying\nKetu AD: letting go\nVenus AD: the softer years\nSun AD: clashes with bosses\nMoon AD: a heavy heart\nMars AD: short fuse, big push\nRahu AD: ambition and confusion\nJupiter AD: the reward at the end"
-    ]
+    ],
+    "rules": [
+     "The opening line names one mahadasha: '<graha> MD, one line per AD:'.",
+     "Nine entries, the antardashas in their real order starting with the MD's own, each a few plain words on what that period feels like."
+    ],
+    "gates": [],
+    "models": []
    },
    "placements linked with one life event": {
     "what": "Five or six placements known in Vedic texts for one life event (marrying late, settling abroad, sudden money, fame, starting a business).",
@@ -107,7 +134,13 @@
      "Placements linked with a partner from another country:\n7th lord in the 12th\n12th lord in the 7th\nVenus in the 12th\nRahu in the 7th\nVenus with Rahu\n7th lord with Rahu",
      "Placements linked with switching careers completely:\n10th lord in the 8th\nRahu in the 10th\nKetu in the 10th\n10th lord with Rahu or Ketu\n10th lord in the 12th",
      "Placements linked with living with in-laws:\n4th lord in the 7th\n7th lord in the 4th\nSaturn in the 4th\nMoon with the 7th lord\n4th lord with Rahu"
-    ]
+    ],
+    "rules": [
+     "The opening line names one life event: 'Placements linked with <event>:'.",
+     "Five or six placements known in Vedic texts for it, one per line, in the shorthand people use."
+    ],
+    "gates": [],
+    "models": []
    }
   },
   "taste": [
@@ -341,10 +374,6 @@
      "Pisces"
     ]
    }
-  ],
-  "concepts_turned_down": [
-   "Western astrology",
-   "one-liners and jokes"
   ]
  },
  "lists": true

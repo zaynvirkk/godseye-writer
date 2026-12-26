@@ -57,9 +57,65 @@
      0
     ],
     "liked": [],
-    "invented": true,
-    "from": "research 12-25: from the top posts in the niche",
-    "words": 35
+    "from": "research 12-26: from the niche's top posts",
+    "words": 35,
+    "rules": [
+     "Two true things that overlapped in time, or came in an order nobody expects, at least one of them a famous thinker, inventor, scientist or artist.",
+     "One sentence, the second thing last.",
+     "Both sides famous enough that a stranger knows them, and both checkable."
+    ],
+    "gates": [
+     "Are both sides real, famous and checkable?",
+     "Would most people have placed the two in different eras?"
+    ],
+    "models": [
+     {
+      "post": "Orville Wright lived to see a pilot break the sound barrier.",
+      "likes": "295 points, top of Bored Panda's list of things that existed at the same time"
+     },
+     {
+      "post": "Harvard opened before calculus had been invented.",
+      "likes": "263 points on the same list"
+     },
+     {
+      "post": "For a brief window a samurai could have sent a fax to Abraham Lincoln.",
+      "likes": "Weird History, viral again in 2025"
+     }
+    ]
+   },
+   "the side of a famous mind nobody pictures": {
+    "what": "A famous thinker, inventor or artist and one true, little-known thing they did that clashes with how people picture them.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [],
+    "words": 35,
+    "from": "research 12-26: from the niche's top posts",
+    "rules": [
+     "A person a stranger knows by name: a scientist, inventor, artist, writer or leader.",
+     "One true, little-known thing they did that does not fit their image, in the last words.",
+     "One sentence, plain, checkable on Wikipedia."
+    ],
+    "gates": [
+     "Is the person famous enough that a stranger knows the name?",
+     "Does the fact clash with how people picture them?",
+     "Is it a fact most people have not heard?"
+    ],
+    "models": [
+     {
+      "post": "Salvador Dalí designed the Chupa Chups logo.",
+      "likes": "177 points on Bored Panda's list of facts that change how people see history"
+     },
+     {
+      "post": "Winston Churchill rode in a cavalry charge and lived to command nuclear weapons.",
+      "likes": "130 points on the same list"
+     },
+     {
+      "post": "Dmitri Shostakovich went to see Jesus Christ Superstar in London.",
+      "likes": "214 points on the same list"
+     }
+    ]
    }
   },
   "taste": [
@@ -852,45 +908,7 @@
    "right brain",
    "10% of the brain",
    "multiple intelligences"
-  ],
-  "concepts_turned_down": [
-   "brain quirks",
-   "kinds of smart",
-   "everyday genius",
-   "office genius lines",
-   "lines about being average",
-   "IQ facts",
-   "the misplaced mentor",
-   "intelligence re-framed",
-   "metric swap",
-   "hidden rule puzzle",
-   "clever consequence list",
-   "how clever people act",
-   "takes on intelligence",
-   "what-if worlds",
-   "mind-benders",
-   "puzzles that look easy",
-   "perspective paradox",
-   "overthinker and former-gifted-kid roasts",
-   "puzzles",
-   "the effort flinch",
-   "the pattern ghost",
-   "the precision anchor",
-   "the simulated conversation",
-   "the test memory"
   ]
  },
- "lists": false,
- "proven": [
-  {
-   "shape": "A perspective fact: two true timelines that overlap in a way nobody expects.",
-   "post": "for a brief window a samurai could have sent a fax to Abraham Lincoln",
-   "likes": "Weird History, viral again in 2025"
-  },
-  {
-   "shape": "A true story with a person and a move, told in two lines.",
-   "post": "the outthinking stories and perspective facts behind history's most shared posts",
-   "likes": "the most shared kind of history post"
-  }
- ]
+ "lists": false
 }
