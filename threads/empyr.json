@@ -45,48 +45,87 @@
     "what": "A famous company, fortune or product whose real money comes from somewhere most people never guess, true and checkable, the source of the money in the last words.",
     "marks": [
      0,
-     0
+     2
     ],
-    "liked": [],
-    "from": "research 12-26: from the niche's top posts",
-    "words": 40,
-    "rules": [
-     "A real, named company, product or fortune that a stranger has heard of.",
-     "Where its money really comes from, which most people never guess, lands in the last words.",
-     "Plain English a 15-year-old follows: no finance or legal term (float, EBITDA, margin, equity, arbitrage) unless the line says what it means.",
-     "True and checkable on Wikipedia. Never a made-up scenario, never 'you'."
-    ],
-    "gates": [
-     "Is a real, named company, product or fortune at the centre of it?",
-     "Would most people be surprised where the money comes from?",
-     "Could a 15-year-old follow every word?"
-    ],
-    "models": [
-     {
-      "post": "How Crocs went from the world's ugliest shoe to a $4 billion brand.",
-      "likes": "one of X's most shared business threads"
-     }
-    ]
+    "liked": []
    },
    "the deal move": {
     "what": "A real, named deal where one side saw what the other missed (a right it kept, a clause it asked for, the timing), the move that won it in the last words.",
     "marks": [
      0,
+     1
+    ],
+    "liked": []
+   },
+   "operator rules": {
+    "what": "A rule an operator lives by about money, deals, negotiation, hiring or power, said flat like a fact.",
+    "marks": [
+     0,
      0
     ],
     "liked": [],
+    "from": "research 12-27: Threads' own communities (Top), and the owner's choice",
     "words": 40,
-    "from": "research 12-26: from the niche's top posts",
+    "most": 4,
     "rules": [
-     "A real, named deal, negotiation or business decision that is on the record.",
-     "The first sentence is the deal everyone saw; the last words are the move one side made that the other didn't see coming.",
-     "Plain English: no finance or legal term unless the line says what it means.",
-     "Never a made-up scenario, never 'you', never advice."
+     "One line, or a short labelled rule ('Money rule:') of up to four short sentences that set roles or cases side by side.",
+     "About how deals and companies really work: who holds the money, who signs, who waits, who is paid first, who holds the leverage.",
+     "Never motivation, hustle or mindset, never a saying from a famous business book, never a social media marketing tip.",
+     "Never you or your: name who it is about (the buyer, the founder, the one who signs)."
     ],
     "gates": [
-     "Is it a real, named deal or decision that can be checked?",
-     "Is the winning move something the other side didn't see?",
-     "Could a 15-year-old follow every word?"
+     "Would an experienced dealmaker nod while most people in their first job have never thought of it?",
+     "Is it about money, deals, negotiation or power, not motivation or mindset?",
+     "Is it something not seen on a poster, in a famous business book or in a viral thread?"
+    ],
+    "models": [
+     {
+      "post": "Marketing Tip: If you're selling to CEOs, talk revenue. If you're selling to managers, talk efficiency. If you're selling to employees, talk simplicity. Different roles care about different wins.",
+      "likes": "12.8K likes, Business Threads, Top, 12-27"
+     },
+     {
+      "post": "Never make your best employees compensate for your worst ones.",
+      "likes": "3.7K likes, Business Threads, Top, 12-27"
+     },
+     {
+      "post": "Money Rule: The person who gives the money, not the person who takes it, is in control.",
+      "likes": "582 likes, Business Threads, Top, 12-27"
+     },
+     {
+      "post": "Attention allocation predicts business outcomes better than capital allocation.",
+      "likes": "106 likes, Business Threads, Top, 12-27"
+     }
+    ]
+   },
+   "lesser-known cases": {
+    "what": "A real case few people know: the company or person, the move, and what it shows about how the game is played.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [],
+    "from": "owner 12-27: lesser-known real cases, drawn from Wikipedia, never the famous ones",
+    "words": 60,
+    "most": 4,
+    "wiki": [
+     "Corporate scandals",
+     "Accounting scandals",
+     "Corporate raiders",
+     "Pyramid and Ponzi schemes",
+     "Business ethics cases",
+     "Trademark disputes",
+     "Economic bubbles"
+    ],
+    "rules": [
+     "One real case from the subjects handed over, in two to four short sentences.",
+     "Name the company or person and the move; the last sentence shows what the move reveals about money, deals or power.",
+     "Only what the article says, with its real names and years.",
+     "Never a famous case (McDonald's, Michelin, Nike, Apple, Amazon, Coca-Cola, Microsoft, Enron), and nothing a stranger outside one country wouldn't get."
+    ],
+    "gates": [
+     "Would most people in business never have heard of this case?",
+     "Does it show a move or a structure, not only that a fraud or failure happened?",
+     "Does a stranger get it with no context?"
     ],
     "models": [
      {
@@ -101,10 +140,11 @@
    }
   },
   "taste": [
-   "One sentence, two at most; the turn lands at the end.",
+   "A few short sentences at most; the turn lands at the end.",
    "For anyone at any level; never only for founders, freelancers or shop owners.",
    "Evokes the sharp operator from fiction without ever naming a character or a show.",
-   "12-23 owner: never basic. A mastermind's view, ten moves ahead, that the reader can only find on this account."
+   "12-23 owner: never basic. A mastermind's view, ten moves ahead, that the reader can only find on this account.",
+   "12-27 owner: the famous stories (McDonald's land, the Michelin guide, Nike and Tiger) are too obvious and well known."
   ],
   "rejected": [
    {
@@ -714,6 +754,21 @@
     "why": "owner 12-25: too obvious and boring, sometimes irrelevant and basic",
     "reason": "owner 12-25: too obvious and boring, sometimes irrelevant and basic",
     "angle": "The Definition Swap"
+   },
+   {
+    "text": "McDonald's doesn't make its real money from burgers. The profit comes from the rent store owners pay for the land.",
+    "why": "owner 12-27: too obvious and well known",
+    "reason": "too obvious and well known"
+   },
+   {
+    "text": "Phil Knight launched Nike as the exclusive US distributor for Tiger shoes. He owned the market without the cost of a factory.",
+    "why": "owner 12-27: too obvious and well known",
+    "reason": "too obvious and well known"
+   },
+   {
+    "text": "Michelin created a guide to the best restaurants. The goal was to get people to drive more and wear out tires.",
+    "why": "owner 12-27: too obvious and well known",
+    "reason": "too obvious and well known"
    }
   ],
   "overused": [

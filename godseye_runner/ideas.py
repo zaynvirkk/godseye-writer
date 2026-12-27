@@ -11,9 +11,10 @@ be obvious rules and gates which you learn from the best content that already ex
 posts it was learned from, and yes/no questions a post in it must pass. Nothing is invented beyond them.
 
 1. Pitch: the writers in turn draft twice (`PITCHERS`) in each format, until `DRAFT_BY`, the best of twenty subjects,
-   from its rules, its top posts, the owner's kept lines in it and their reasons for what they turned down.
-2. Check: code cuts what breaks a rule (length past the format's, more than two sentences, a semicolon, I/me, you,
-   asks, links, repeats, banned words).
+   from its rules, its top posts, the owner's kept lines in it and their reasons for what they turned down. A format
+   with Wikipedia categories (`wiki`) writes only about DRAWN articles drawn from them, never from a model's memory.
+2. Check: code cuts what breaks a rule (length past the format's, more sentences than its `most`, two unless it says,
+   a semicolon, I/me, you, asks, links, repeats, banned words).
 3. Taste: every kept and rejected line of the owner is embedded (bge-small on GodsEye's own Workers AI, cached) and a ridge model learns
    which side a line falls on. A draft is kept when it scores at least what three in four of the owner's kept lines do.
 4. Punch-up: the best writer rewrites the drafts just under the bar, and they are scored again.
@@ -27,8 +28,10 @@ posts it was learned from, and yes/no questions a post in it must pass. Nothing 
    (PROVEN) is no longer written in."""
 from __future__ import annotations
 
+import functools
 import hashlib
 import json
+import random
 import re
 import threading
 import time
@@ -97,6 +100,9 @@ EDIT_BY = 160 * 60  # seconds into a job after which the editor starts no new re
 # five trials ran past the writer's 150 minutes and every post was lost)
 BAR = 12  # the owner's newest rejected lines, with their reasons, the stranger is shown as the account's bar
 POSTED = 30  # and the lines it already posted, so a post saying one again is cut (12-23: "the recording shows a limp", then "a spasm")
+DRAWN = 12  # Wikipedia articles a pitch in a format with `wiki` categories writes about, drawn at random from them (12-27, the
+# owner: Empyr's McDonald's land, Michelin guide and Nike posts were "too obvious and well known"; a model's memory holds
+# the famous stories, so the subjects come from the categories, not from the writer)
 MAX_WORDS = 45  # the posts that travel are one line, a short list or a moment told in two lines (12-25: the top posts in each niche run to 40 words)
 SAME = 0.835  # a draft this close to a line the owner kept is that line reworded (12-22: on bge-small this marks as many of the owner's 554 lines as Nemotron's 0.83 did, where copies sat at 0.83-0.88)
 TURNS_WAITED = 60  # rounds a piece of work waits while its writers are only busy, at most WAIT_MAX_S apart: about an hour
@@ -142,12 +148,16 @@ GOAL = "a stranger scrolling past stops, feels seen or surprised, and replies, r
 # writing backwards, "one specific lived detail", dropping the first subjects and naming each post's surprise moved the
 # writers into scene-setting (Nemotron wrote Fluenetic scenes wholly in Spanish) and cut Fluenetic's kept drafts from
 # 19 to 5 of 32 and Redlock's from 13 to 9 on the taste model.
-def craft(kit: dict) -> str:
-    shape = (f"One line of at most {MAX_WORDS} words, or an opening line and a list (each entry at most {ENTRY_WORDS} words), all inside {T.MAX} characters."
+def craft(kit: dict, a: dict | None = None) -> str:
+    """What every post keeps; `a`, the format, sets the length (a format with a `most` over two is a longer post told in
+    short lines: 12-27, the owner on Wayfindr, "just a sentence instead of a thread")."""
+    most, cap = (a or {}).get("most", 2), (a or {}).get("words", MAX_WORDS)
+    shape = (f"One post of at most {cap} words in short lines, one sentence a line, inside {T.MAX} characters. Never a list." if most > 2
+             else f"One line of at most {MAX_WORDS} words, or an opening line and a list (each entry at most {ENTRY_WORDS} words), all inside {T.MAX} characters."
              if kit["lists"] else f"One line of at most {MAX_WORDS} words, inside {T.MAX} characters. Never a list.")
     return f"""- {shape}
 - A plain statement, never a question or a request ("recommend me", "is it just me", "anyone else").
-- At most two sentences, and never a semicolon.
+- At most {"two" if most == 2 else most} sentences, and never a semicolon.
 - Never I, me, my or we, and never you or your, not even inside quoted speech. A moment that happened to someone (a parent, a lifter, a roommate, someone's grandmother) is welcome, told about them; so is a short exchange between two people, reported without "I".
 - A stranger scrolling with zero context knows the world from the first words, and gets it without knowing any show, game, book or character this audience loves.
 - The fewest words a person would actually type. A moment gets one plain line of setup and only the details its turn needs: no times, cities, weights or names for colour.
@@ -193,8 +203,8 @@ def longest(kit: dict, angle: str) -> int:
     were cut for passing the twelve words of their only example)."""
     a = kit["ideas"]["angles"][angle]
     kept = a["liked"]
-    if "words" in a and len(kept) < LENGTHS:  # an angle taken from the niche's top posts runs to their length
-        return min(MAX_WORDS, a["words"])
+    if "words" in a and len(kept) < LENGTHS:  # a format taken from the niche's top posts runs to their length
+        return a["words"]
     return min(MAX_WORDS, max((len(x.split("\n")[0].split()) for x in (kept if len(kept) >= LENGTHS else liked(kit))), default=MAX_WORDS))
 
 
@@ -259,9 +269,11 @@ def lessons_for(lessons: list[str], k: int) -> list[str]:
     return [lessons[(k * LESSONS + i) % len(lessons)] for i in range(min(LESSONS, len(lessons)))]
 
 
-def write_prompt(kit: dict, angle: str, avoid: list[str], lately: list[str], n: int, lessons: list[str]) -> str:
+def write_prompt(kit: dict, angle: str, avoid: list[str], lately: list[str], n: int, lessons: list[str], subjects=()) -> str:
     a, ideas = kit["ideas"]["angles"][angle], kit["ideas"]
     late = f"\nWhat this audience answered to lately:\n{bullets(lately)}\n" if lately else ""
+    drawn_ = (f"\nThe subjects: write each post about one of these Wikipedia articles, from what it says, one post an article at most. "
+              f"A post about anything not in this list is thrown away:\n{bullets(subjects)}\n" if subjects else "")
     return f"""You write Threads posts for {kit['project']}. The words you return are the whole post, posted exactly as written.
 
 Who reads them:
@@ -273,7 +285,7 @@ The format: {angle}. {a['what']}
 
 {fmt(a)}
 {examples(kit, a)}
-{taught(lessons)}
+{drawn_ or taught(lessons)}
 What the owner wants:
 {bullets(ideas['taste'])}
 
@@ -284,7 +296,7 @@ What makes one right for this account:
 {bullets(kit['criteria'])}
 
 Every post:
-{craft(kit)}
+{craft(kit, a)}
 {bullets(kit['musts'])}
 
 Already posted or made, so never again:
@@ -368,7 +380,7 @@ What makes one right for this account:
 {bullets(kit['criteria'])}
 
 Every post:
-{craft(kit)}
+{craft(kit, max((kit['ideas']['angles'][c['angle']] for c in misses), key=lambda x: x.get('most', 2)))}
 {bullets(kit['musts'])}
 
 Already posted or made, so never again:
@@ -411,11 +423,12 @@ def problems(kit: dict, card: dict, avoid: list[str]) -> list[str]:
         out.append("says you or your")
     if ";" in said:
         out.append("has a semicolon")
-    got, want = sentences(card["observation"]), ideas["angles"][card["angle"]].get("sentences")
+    a = ideas["angles"][card["angle"]]
+    got, want, most = sentences(card["observation"]), a.get("sentences"), a.get("most", 2)
     if want and got != want:
         out.append(f"is {got} sentences; this format is {want}")
-    elif got > 2:
-        out.append(f"is {got} sentences; the most is two")
+    elif got > most:
+        out.append(f"is {got} sentences; the most here is {most}")
     if ASKS.search(QUOTED.sub(" ", card["observation"])) or card["observation"].strip().endswith("?"):
         out.append("is an ask, not a statement")
     if hit := CITED.search(said):
@@ -506,7 +519,7 @@ def checked(kit: dict, drafted: list[dict], avoid: list[str], seen: list[str]) -
 
 
 def ideas(kit: dict, avoid: list[str], ask, writers: list[str], lessons: list[str], seed: int = 0, lately=(), log=print,
-          until: float = float("inf")) -> dict:
+          until: float = float("inf"), draw=None) -> dict:
     """Pitch in each format the kit writes in, check, score on the owner's taste, punch up the drafts just under the bar,
     score again. Every draft comes back with its checks, score and verdict (kept first, best first), and how well the
     taste model predicts the owner. No pitch or punch-up starts or waits for a writer after `until`."""
@@ -518,7 +531,9 @@ def ideas(kit: dict, avoid: list[str], ask, writers: list[str], lessons: list[st
         w, a = call
         order = writers[writers.index(w):] + writers[:writers.index(w)]  # its own writer first, then whoever is free
         try:
-            w, got = first(ask, order, write_prompt(kit, a, avoid, list(lately), PER_CALL, lessons_for(lessons, k)), drafts_in, log, until=until)
+            cats = kit["ideas"]["angles"][a].get("wiki")
+            subjects = (draw or drawn)(cats, DRAWN, seed + k) if cats else []
+            w, got = first(ask, order, write_prompt(kit, a, avoid, list(lately), PER_CALL, lessons_for(lessons, k), subjects), drafts_in, log, until=until)
             return [{**c, "id": f"{M.lab(w)}{writers.index(w)}_{k}_{i}", "angle": a, "writer": w} for i, c in enumerate(got)]
         except Exception as e:
             return [{"id": f"pitch {k}", "angle": a, "writer": w, "verdict": "failed", "why": [str(e)[:300]]}]
@@ -735,6 +750,27 @@ def wiki(params: dict) -> dict:
     url = f"{WIKI}?{urllib.parse.urlencode({**params, 'format': 'json'})}"
     with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": AGENT}), timeout=30) as r:
         return json.load(r)
+
+
+@functools.lru_cache(maxsize=None)
+def members(category: str) -> tuple[str, ...]:
+    """A Wikipedia category's own articles: never its lists, bibliographies or the article on the category itself."""
+    got = wiki({"action": "query", "list": "categorymembers", "cmtitle": f"Category:{category}", "cmtype": "page", "cmlimit": 500})
+    own = category.lower().rstrip("s")
+    return tuple(t for m in got["query"]["categorymembers"] if not (t := m["title"]).startswith(("List of", "Lists of", "Bibliography"))
+                 and t.lower().rstrip("s") != own and t.lower() not in own)
+
+
+def drawn(categories: list[str], n: int, seed: int) -> list[str]:
+    """n articles drawn at random from the categories, each category as likely as the next however many articles it
+    holds, each article its title and the opening of its Wikipedia intro."""
+    rng, pools, titles = random.Random(seed), {c: list(members(c)) for c in categories}, []
+    while len(titles) < n and (left := [c for c, ts in pools.items() if ts]):
+        ts = pools[rng.choice(left)]
+        titles.append(ts.pop(rng.randrange(len(ts))))
+        pools = {c: [t for t in xs if t not in titles] for c, xs in pools.items()}
+    pages = wiki({"action": "query", "prop": "extracts", "exintro": 1, "explaintext": 1, "exlimit": 20, "redirects": 1, "titles": "|".join(titles)})["query"]["pages"]
+    return [f"{p['title']}: {' '.join(p.get('extract', '').split())[:600]}" for p in pages.values() if p.get("extract")]
 
 
 def evidence(query: str, post: str) -> str:

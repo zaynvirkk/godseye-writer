@@ -56,12 +56,32 @@
      0,
      0
     ],
+    "liked": []
+   },
+   "the side of a famous mind nobody pictures": {
+    "what": "A famous thinker, inventor or artist and one true, little-known thing they did that clashes with how people picture them.",
+    "marks": [
+     0,
+     1
+    ],
+    "liked": []
+   },
+   "when brilliant people actually lived, told in full": {
+    "what": "A true perspective fact about a brilliant person's timeline (who was alive at the same time, what existed already, how young or old they were), so the reader rearranges when they thought it happened. Told in full: a hook line, then the story in short lines.",
+    "marks": [
+     0,
+     0
+    ],
     "liked": [],
-    "from": "research 12-26: from the niche's top posts",
-    "words": 35,
+    "from": "owner 12-27: a thread, never just one sentence; research 12-26: from the niche's top posts",
+    "words": 80,
+    "most": 5,
     "rules": [
+     "A longer post in three to five short lines, one sentence a line.",
+     "The first line is the hook: the person and the surprising fact, so a stranger stops.",
+     "The middle lines give the real detail from the record: dates, places, what happened, what was said.",
+     "The last line lands what it means, without a moral.",
      "Two true things that overlapped in time, or came in an order nobody expects, at least one of them a famous thinker, inventor, scientist or artist.",
-     "One sentence, the second thing last.",
      "Both sides famous enough that a stranger knows them, and both checkable."
     ],
     "gates": [
@@ -70,32 +90,27 @@
     ],
     "models": [
      {
-      "post": "Orville Wright lived to see a pilot break the sound barrier.",
-      "likes": "295 points, top of Bored Panda's list of things that existed at the same time"
-     },
-     {
-      "post": "Harvard opened before calculus had been invented.",
-      "likes": "263 points on the same list"
-     },
-     {
-      "post": "For a brief window a samurai could have sent a fax to Abraham Lincoln.",
-      "likes": "Weird History, viral again in 2025"
+      "post": "Niche strongly held opinion- inflation calculators are basically bullshit over anything more than 100 years and arguably much less. Money doesn't work like that. Saying that \"Mr Darcy's income was £10,000 in the early 19th century, and that calculates to XYZ today\" misses everything important about…",
+      "likes": "915 likes, 54 replies, History Threads, Top, 12-27 (a longer post, several lines)"
      }
     ]
    },
-   "the side of a famous mind nobody pictures": {
-    "what": "A famous thinker, inventor or artist and one true, little-known thing they did that clashes with how people picture them.",
+   "a famous mind nobody pictures, told in full": {
+    "what": "A famous thinker, inventor or artist and one true, little-known thing they did that clashes with how people picture them. Told in full: a hook line, then the story in short lines.",
     "marks": [
      0,
      0
     ],
     "liked": [],
-    "words": 35,
-    "from": "research 12-26: from the niche's top posts",
+    "from": "owner 12-27: a thread, never just one sentence; research 12-26: from the niche's top posts",
+    "words": 80,
+    "most": 5,
     "rules": [
-     "A person a stranger knows by name: a scientist, inventor, artist, writer or leader.",
-     "One true, little-known thing they did that does not fit their image, in the last words.",
-     "One sentence, plain, checkable on Wikipedia."
+     "A longer post in three to five short lines, one sentence a line.",
+     "The first line is the hook: the person and the surprising fact, so a stranger stops.",
+     "The middle lines give the real detail from the record: dates, places, what happened, what was said.",
+     "The last line lands what it means, without a moral.",
+     "A person a stranger knows by name: a scientist, inventor, artist, writer or leader."
     ],
     "gates": [
      "Is the person famous enough that a stranger knows the name?",
@@ -104,23 +119,16 @@
     ],
     "models": [
      {
-      "post": "Salvador Dalí designed the Chupa Chups logo.",
-      "likes": "177 points on Bored Panda's list of facts that change how people see history"
-     },
-     {
-      "post": "Winston Churchill rode in a cavalry charge and lived to command nuclear weapons.",
-      "likes": "130 points on the same list"
-     },
-     {
-      "post": "Dmitri Shostakovich went to see Jesus Christ Superstar in London.",
-      "likes": "214 points on the same list"
+      "post": "Niche strongly held opinion- inflation calculators are basically bullshit over anything more than 100 years and arguably much less. Money doesn't work like that. Saying that \"Mr Darcy's income was £10,000 in the early 19th century, and that calculates to XYZ today\" misses everything important about…",
+      "likes": "915 likes, 54 replies, History Threads, Top, 12-27 (a longer post, several lines)"
      }
     ]
    }
   },
   "taste": [
-   "One or two sentences; the reveal lands in the last words.",
-   "12-23 owner: a completely different angle. Outthinking stories, masterminds, what people don't know about smart people and intelligence: the reader stops out of curiosity and reads it with no context."
+   "The reveal lands in the last line.",
+   "12-23 owner: a completely different angle. Outthinking stories, masterminds, what people don't know about smart people and intelligence: the reader stops out of curiosity and reads it with no context.",
+   "12-27 owner: a thread, never just one sentence."
   ],
   "rejected": [
    {
@@ -894,6 +902,11 @@
     "why": "owner 12-25: not good",
     "reason": "owner 12-25: not good",
     "angle": "what intelligence really is"
+   },
+   {
+    "text": "Pablo Picasso was a prime suspect in the theft of the Mona Lisa.",
+    "why": "owner 12-27: just a sentence instead of a thread",
+    "reason": "just a sentence instead of a thread"
    }
   ],
   "overused": [

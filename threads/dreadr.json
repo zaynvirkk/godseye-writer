@@ -7,9 +7,9 @@
  ],
  "audience": "People aged 18 to 34, mostly in the US and UK, who love dark things: horror films, dark anime and manga (Junji Ito, Berserk, Devilman), and the goth and witchy look (a mostly black wardrobe, tarot, moths, candles, a black cat). Dreadr makes free dark anime serials (EVERYONE GETS ONE MURDER, THE SMILE, GOD IS IN THE BASEMENT, THE MUSEUM OF HUMAN SUFFERING) about obsession, religious fanaticism, body horror, betrayal and moral corruption, where the audience isn't sure whom to root for, and sells dark, witchy clothes and objects. Write what these people talk about: dark premises of their own that make them think 'what would I do', dread hiding in ordinary places, monsters they secretly side with, curses and bargains, the witchy and goth life. Never a take on a film, show or book, never a familiar story retold as horror, never cults. 30% hating it and 70% obsessed beats everyone mildly interested.",
  "criteria": [
-  "It starts from a dark premise of its own: a what-if, a curse or a bargain, a monster worth siding with, dread in an ordinary place, tarot, candles, an all-black wardrobe. Never about a real film, show, book or story, never a familiar story retold as horror, never cults or con artists. Bleak wisdom about people, beauty, money or God with no dark premise belongs to any account, not this one.",
+  "It starts from a dark premise of its own (a what-if, a curse or a bargain, a monster worth siding with) or a true, checkable fact that unsettles. Never about a real film, show, book or story, never a familiar story retold as horror, never cults or con artists. Bleak wisdom about people, beauty, money or God with no dark premise belongs to any account, not this one.",
   "Someone who has never heard of Dreadr gets it in one read: the dark thing is named or everyone knows it.",
-  "The reader asks themselves what they would do, or whose side they are on.",
+  "The reader asks themselves what they would do, whose side they are on, or how this is real.",
   "Past the obvious: if the second half is the first thing anyone would think of, it fails.",
   "Plain words for a concrete, unsettling thing; never a riddle or a poem."
  ],
@@ -24,25 +24,7 @@
      0,
      9
     ],
-    "liked": [
-     "A country where every citizen gets one legal murder would have the politest drivers on earth.",
-     "A world where your soulmate is tied to you by a red thread would have a very busy black market for scissors.",
-     "If people could legally sell years of their life, the rich would never die and the poor would never retire.",
-     "If everyone could see how long everyone else had left, first dates would get a lot shorter.",
-     "If smiling spread like a virus, customer service would be the first job to go.",
-     "A world where every lie left a mark on the skin would turn turtlenecks into the most expensive thing anyone owns.",
-     "If the dead could leave reviews of their own funeral, nobody would volunteer for the eulogy.",
-     "If ghosts were real, landlords would charge extra for the haunted room and call it character.",
-     "If everyone got one undo for their whole life, nobody would ever use it, just in case something worse came along.",
-     "A world where reflections could leave would have a lot of empty mirrors in very expensive houses.",
-     "If the dead could send one text after dying, every last message would just be the password.",
-     "If someone could be paid to carry other people's nightmares, the night shift would be the best-paid job on earth.",
-     "If memories could be sold, the poor would end up forgetting their own children first.",
-     "If everyone could hear what the people around them were thinking for one minute a year, most friendships would end at 12:01.",
-     "If dreams could be recorded, the police would want them first.",
-     "If the last person someone thought of before dying got a notification, phones would buzz at 3am and nobody would ever say why.",
-     "If everyone could pause time for one hour a year, nobody would ever find out what the neighbours did with theirs."
-    ]
+    "liked": []
    },
    "daylight dread": {
     "what": "Horror in full daylight and ordinary places: the picnic, the empty supermarket at 3pm, the neighbour waving at 4am. What fans really want from horror, said flat.",
@@ -68,129 +50,105 @@
      "The pupils dilate the same way for the person you love and the thing that is about to kill you."
     ]
    },
-   "ordinary life, one beat of horror": {
-    "what": "A real, everyday moment (a toddler at night, a baby monitor, a new flat, a night shift, a pet staring at a corner), told plainly about someone, that turns into pure horror for one beat at the end.",
+   "dark what-ifs": {
+    "what": "One sentence: a dark premise treated as real, then the ordinary part of daily life it would change.",
     "marks": [
      0,
      0
     ],
-    "liked": [],
-    "from": "research 12-26: from the niche's top posts",
-    "words": 40,
-    "rules": [
-     "It starts in a real, ordinary place and moment nearly everyone has been in: a bedroom at night, a baby monitor, a new flat, a night shift, a lift, a parked car, a family group chat, a pet.",
-     "It is told about someone (a parent, a roommate, a nurse, a kid, a neighbour), in the past tense, as if it really happened last week.",
-     "The first words are the plain setup; the last words are the one detail that makes it horror, said flatly.",
-     "Nothing supernatural is named: no ghost, demon, entity, spirit, curse, ritual, spell or monster. The reader supplies it.",
-     "Nothing explains the scary detail after it lands."
+    "liked": [
+     "A country where every citizen gets one legal murder would have the politest drivers on earth.",
+     "A world where your soulmate is tied to you by a red thread would have a very busy black market for scissors.",
+     "If people could legally sell years of their life, the rich would never die and the poor would never retire.",
+     "If everyone could see how long everyone else had left, first dates would get a lot shorter.",
+     "If smiling spread like a virus, customer service would be the first job to go.",
+     "A world where every lie left a mark on the skin would turn turtlenecks into the most expensive thing anyone owns.",
+     "If the dead could leave reviews of their own funeral, nobody would volunteer for the eulogy.",
+     "If ghosts were real, landlords would charge extra for the haunted room and call it character.",
+     "If everyone got one undo for their whole life, nobody would ever use it, just in case something worse came along.",
+     "A world where reflections could leave would have a lot of empty mirrors in very expensive houses.",
+     "If the dead could send one text after dying, every last message would just be the password.",
+     "If someone could be paid to carry other people's nightmares, the night shift would be the best-paid job on earth.",
+     "If memories could be sold, the poor would end up forgetting their own children first.",
+     "If everyone could hear what the people around them were thinking for one minute a year, most friendships would end at 12:01.",
+     "If dreams could be recorded, the police would want them first.",
+     "If the last person someone thought of before dying got a notification, phones would buzz at 3am and nobody would ever say why.",
+     "If everyone could pause time for one hour a year, nobody would ever find out what the neighbours did with theirs."
     ],
-    "gates": [
-     "Does it happen in a real, everyday place or moment most people have been in, not an invented world, rule, ritual or bargain?",
-     "Is the horror only implied, with no ghost, demon, entity, spirit, curse, ritual or monster named?",
-     "Do the last words carry the scary detail, with nothing explaining it after?"
-    ],
-    "models": [
-     {
-      "post": "A parent moved their toddler into a big kid bed and woke at 3am to him standing beside their bed, holding a cantaloupe.",
-      "likes": "52K likes on Threads, the niche's top post"
-     },
-     {
-      "post": "A neighbour waving from their window at 4am is a full horror film with no budget.",
-      "likes": "kept by the owner"
-     },
-     {
-      "post": "A completely empty supermarket at 3pm on a Tuesday is scarier than any haunted house ever built.",
-      "likes": "kept by the owner"
-     }
-    ]
-   },
-   "two-sentence horror": {
-    "what": "Two plain sentences: the first an ordinary, safe setup anyone has lived, the second one added fact that turns it into dread by implication.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [],
-    "from": "research 12-26: from the niche's top posts",
-    "words": 35,
-    "sentences": 2,
-    "rules": [
-     "Exactly two sentences.",
-     "The first sentence is ordinary and safe on its own: bedtime, a child, a parent, a phone, a home, a call.",
-     "The second sentence adds one fact that changes what the first one meant. The dread is in what the reader works out, never shown.",
-     "No named monster, ghost, demon, ritual or curse, and no gore.",
-     "Told about someone, never I or you."
-    ],
-    "gates": [
-     "Is the first sentence ordinary and safe when read alone?",
-     "Does the second sentence change what the first one meant, without naming a monster, ghost, ritual or curse?"
-    ],
-    "models": [
-     {
-      "post": "A father checked under his son's bed for monsters to settle him. Under the bed was his son, whispering that someone was in his bed.",
-      "likes": "the best-known post of r/TwoSentenceHorror (its origin thread drew over 14,000 replies), told here without I"
-     },
-     {
-      "post": "A mother heard her daughter's voice from the kitchen calling her down. Her daughter was in the bedroom beside her, whispering not to go.",
-      "likes": "a classic of the same subreddit's most shared shape, told without I"
-     }
-    ]
-   },
-   "the dark childhood everyone had": {
-    "what": "A dark or eerie thing nearly every childhood had (the house the kids dared each other to touch, the game played in the mirror, the rule an adult never explained), said straight so the reader replies with their own.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [],
-    "from": "research 12-26: from the niche's top posts",
-    "words": 35,
-    "rules": [
-     "It names something most adults remember from their own childhood: the house the kids dared each other to touch, a sleepover game, a school legend, a rule an adult never explained, the one room nobody went in.",
-     "It is said as a plain, shared memory ('every street had...', 'every school had...'), never an invented rule or world.",
-     "The darkest part comes last, said straight, so the reader wants to reply with their own version."
-    ],
-    "gates": [
-     "Would most adults recognise this from their own childhood?",
-     "Is it said as a shared memory of real life, not a made-up rule, curse or world?"
-    ],
-    "models": [
-     {
-      "post": "Every street had a witch house the kids dared each other to egg.",
-      "likes": "7.6K likes on Threads"
-     }
-    ]
-   },
-   "the flip": {
-    "what": "How people treat something in ordinary life, set against how they treat it once the dread is real.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [],
+    "from": "owner 12-27: chose dark what-ifs; the lines are the ones the owner kept",
     "words": 30,
-    "from": "research 12-26: from the niche's top posts",
     "rules": [
-     "The first half names a real, everyday attitude people have (mocking, ignoring, laughing at, never needing something).",
-     "The second half is the moment fear arrives and that attitude flips, in the last words.",
-     "One sentence. No lesson after it."
+     "One sentence: a dark premise as if it were real (the dead, souls, curses, a monster, one legal murder, years of life for sale), then what it would do to ordinary life.",
+     "The second half is mundane and practical: drivers, landlords, first dates, customer service, a black market, a job.",
+     "Pushed one step further than the first thing anyone would think of.",
+     "No gore, no ghost story, no scene; never I or you."
     ],
     "gates": [
-     "Does it name an attitude real people really have?",
-     "Do the last words flip that attitude once something frightening happens?"
+     "Is the premise dark: death, the dead, souls, curses, monsters or murder?",
+     "Is the consequence an everyday part of life, not more horror?",
+     "Would a reader not have guessed the second half?"
+    ],
+    "models": []
+   },
+   "unsettling true facts": {
+    "what": "A real, checkable fact that leaves the reader uneasy, told plainly in a few short lines.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [],
+    "from": "research 12-27: Threads' own communities (Top), and the owner's choice",
+    "words": 60,
+    "most": 4,
+    "wiki": [
+     "Mass psychogenic illness",
+     "Delusional disorders",
+     "Ghost ships",
+     "Mummies",
+     "Ossuaries",
+     "Body snatching",
+     "Prions",
+     "Parasites of humans",
+     "Feral children",
+     "Unexplained disappearances",
+     "Medical experimentation on prisoners"
+    ],
+    "rules": [
+     "One true fact from the subjects handed over, told in two to four short lines.",
+     "The first line names the thing plainly; the last line holds the detail that makes it unsettling.",
+     "Only what the article says: no speculation, nothing added, no gore detail.",
+     "Never told as a story or fiction; never I or you."
+    ],
+    "gates": [
+     "Would most people never have heard of it?",
+     "Does the last line leave the reader uneasy?",
+     "Does a stranger get it with no context?"
     ],
     "models": [
      {
-      "post": "People mock the Catholic Church until the house is haunted, and then it is the only number they call.",
-      "likes": "25K likes on Threads"
+      "post": "Surgeons put a tooth in a blind person's eye to restore sight. The procedure dates to the 1960s and is still done today.",
+      "likes": "209 points, Bored Panda, 99 Scary Facts That Will Give You The Heebie-Jeebies (readers' points)"
+     },
+     {
+      "post": "Bodies of over 150 dead hikers are on Mount Everest, and they are used as landmarks.",
+      "likes": "159 points, Bored Panda, 99 Scary Facts That Will Give You The Heebie-Jeebies (readers' points)"
+     },
+     {
+      "post": "A radio station in Russia has broadcast a dull, monotonous tone 24 hours a day for about three and a half decades.",
+      "likes": "153 points, Bored Panda, 99 Scary Facts That Will Give You The Heebie-Jeebies (readers' points)"
+     },
+     {
+      "post": "Crows can recognize and remember human faces.",
+      "likes": "219 points, Bored Panda, 99 Scary Facts That Will Give You The Heebie-Jeebies (readers' points)"
      }
     ]
    }
   },
   "taste": [
    "Push the idea one step further than expected: the poor forget their children first, friendships end at 12:01, the police want the dreams first.",
-   "Dread by implication, never gore. One or two plain sentences.",
-   "12-23 owner: one line, never a list; no cults; no films or familiar stories seen through a horror lens."
+   "Dread by implication, never gore.",
+   "12-23 owner: one line, never a list; no cults; no films or familiar stories seen through a horror lens. (12-27: a true unsettling fact runs to a few short lines.)",
+   "12-27 owner: never a short horror story (two-sentence horror, a flip, one beat of horror in ordinary life): that is not how Threads or its audience works."
   ],
   "rejected": [
    {
@@ -1427,6 +1385,31 @@
     "why": "owner 12-25: most of the Dreadr ones are bad, even the ones Claude graded post it",
     "reason": "owner 12-25: most of the Dreadr ones are bad, even the ones Claude graded post it",
     "angle": "organic treason"
+   },
+   {
+    "text": "People find covering mirrors weird until the reflection stops mimicking them, and then they nail the sheets to the glass.",
+    "why": "owner 12-27: the point is not a short horror story at all; that is not how Threads or its audience works",
+    "reason": "the point is not a short horror story at all; that is not how Threads or its audience works"
+   },
+   {
+    "text": "A security camera captures a figure entering the house at 3am. The figure is the homeowner, who is currently asleep in bed.",
+    "why": "owner 12-27: the point is not a short horror story at all; that is not how Threads or its audience works",
+    "reason": "the point is not a short horror story at all; that is not how Threads or its audience works"
+   },
+   {
+    "text": "People joke about the Death card until a stranger starts following them, and then they check the deck every hour.",
+    "why": "owner 12-27: the point is not a short horror story at all; that is not how Threads or its audience works",
+    "reason": "the point is not a short horror story at all; that is not how Threads or its audience works"
+   },
+   {
+    "text": "A father tucks his daughter in and kisses her forehead. The daughter asks why the man standing behind him is smiling.",
+    "why": "owner 12-27: the point is not a short horror story at all; that is not how Threads or its audience works",
+    "reason": "the point is not a short horror story at all; that is not how Threads or its audience works"
+   },
+   {
+    "text": "A black cat sits on the chest of a sleeping man. It is keeping something from climbing out of his throat.",
+    "why": "owner 12-27: the point is not a short horror story at all; that is not how Threads or its audience works",
+    "reason": "the point is not a short horror story at all; that is not how Threads or its audience works"
    }
   ],
   "overused": [
