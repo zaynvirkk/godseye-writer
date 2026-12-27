@@ -4,8 +4,13 @@
 name: Films
 on:
   workflow_dispatch:
-concurrency:
-  group: films
+    inputs:
+      project:
+        description: whose film (dreadr, empyr)
+        required: true
+run-name: films ${{ inputs.project }}
+concurrency:   # one run at a time for each project; projects run side by side
+  group: films-${{ inputs.project }}
   cancel-in-progress: false
 permissions:
   contents: write   # the press's job branches
@@ -28,8 +33,10 @@ jobs:
           path: |
             engine/films
             engine/out
-          key: films-${{ github.run_id }}
-          restore-keys: films-
+          key: films-${{ inputs.project }}-${{ github.run_id }}
+          restore-keys: |
+            films-${{ inputs.project }}-
+            films-
       - run: python3 -m godseye_runner.films
         env:
           ENGINE: ${{ github.workspace }}/engine
@@ -37,7 +44,8 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           RUNNER_SECRET: ${{ secrets.RUNNER_SECRET }}
           GODSEYE_URL: ${{ secrets.GODSEYE_URL }}
-          RUNNER_ID: github-films
+          RUNNER_ID: github-films-${{ inputs.project }}
+          PROJECT: ${{ inputs.project }}
           PYTHONUNBUFFERED: "1"
           SENTRY_DSN: https://bb9f4b454e5d019e8fe8e826deb58123@o4511443865829376.ingest.us.sentry.io/4512602175242240
       - run: rm -f engine/out/paper/*.mp4 engine/out/empyr/*.mp4
@@ -48,4 +56,4 @@ jobs:
           path: |
             engine/films
             engine/out
-          key: films-${{ github.run_id }}
+          key: films-${{ inputs.project }}-${{ github.run_id }}

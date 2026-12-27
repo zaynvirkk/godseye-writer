@@ -67,9 +67,10 @@ class Client:
                 raise LeaseLost(path) from e
             raise
 
-    def lease(self, kinds: list[str], gpu: bool) -> dict | None:
+    def lease(self, kinds: list[str], gpu: bool, project: str | None = None) -> dict | None:
+        """The next job of these kinds; with a project, only that project's (a Films run makes one project's films)."""
         version = {"revision": REVISION, "loaded": LOADED, "drift": source_digest() != SOURCE}
-        return self.post("/runner/lease", {"kinds": kinds, "gpu": gpu, "version": version}).get("job")
+        return self.post("/runner/lease", {"kinds": kinds, "gpu": gpu, "version": version, **({"project": project} if project else {})}).get("job")
 
     def heartbeat(self, job: dict) -> None:
         self.post("/runner/heartbeat", {"job_id": job["id"], "epoch": job["epoch"]})

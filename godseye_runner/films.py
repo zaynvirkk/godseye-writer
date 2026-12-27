@@ -147,7 +147,7 @@ def main() -> None:
                     include_local_variables=False, send_default_pii=False, max_breadcrumbs=0, before_send=scrub)
     client = Client(os.environ["GODSEYE_URL"], os.environ["RUNNER_SECRET"], os.environ.get("RUNNER_ID") or socket.gethostname())
     engine = Path(os.environ["ENGINE"])
-    if job := client.lease([TRIAL_TIKTOK], False):  # one film a run: the control plane starts another run for the next
+    if job := client.lease([TRIAL_TIKTOK], False, os.environ["PROJECT"]):  # one film a run, of the project the run was started for
         project = job["payload"].get("project")
         if project not in ENGINES:
             def refuse(_lost):
