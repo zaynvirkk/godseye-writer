@@ -75,8 +75,10 @@ PARTS = {
 }
 
 
-SKIRTS = {"velvet", "maxi", "plaid", "mini"}
-OTHER_CLOTHES = re.compile(r"\b(jeans|denim|cargos?|trousers|pants|boots|shoes|sneakers|bag|jacket|coat|dress|tights|layers|layered)\b", re.I)
+LONG_SKIRTS = {"velvet", "maxi"}
+SKIRTS = LONG_SKIRTS | P.SHORT
+STYLES = re.compile(r"\b(goth|alt|grunge|whimsigoth|dark academia|emo|punk|y2k|streetwear)\b", re.I)
+OTHER_CLOTHES = re.compile(r"\b(jeans|denim|cargos?|trousers|pants|boots|shoes|sneakers|bag|jacket|coat|dress|tights|layers|layered|belts?|chokers?|necklaces?|jewell?ery|rings|cuffs?|beanie|sunglasses|backpack|mary janes|arm warmers|witch\w*)\b", re.I)
 # Everything in pins/wardrobe an outfit is laid out from, in the words the writer and the reader are given.
 PIECES = {"blue": "baggy blue jeans", "grey": "baggy light grey ripped jeans", "jeans": "baggy washed black jeans", "cargo": "baggy black cargo trousers with a chain", "olive": "baggy olive cargo trousers",
           "velvet": "a long burgundy velvet skirt", "maxi": "a long black tiered skirt", "plaid": "a short black and red plaid skirt with chains", "mini": "a short black pleated skirt",
@@ -207,8 +209,29 @@ def clash(kit: dict, idea: dict) -> str | None:
     if "skirt" in idea["search"] and not skirt or re.search(r"\bmen\b", idea["search"]) and skirt:
         return "the proven pin does not wear what the search asks for"
     if re.search(r"\bskirts?\b", said, re.I) and not skirt or OTHER_CLOTHES.search(said):
-        return "names clothes the picture may not show"
+        return "names clothes the shop does not sell"
+    for style, arts in kit["styles"].items():
+        if style in f"{idea['search']} {said}".lower() and (idea["art"] not in arts or not LONG_SKIRTS & set(wears["bottoms"])):
+            return f"{style} is a long skirt with one of: {', '.join(arts)}"
     return None
+
+
+def mislabels(kit: dict, idea: dict, pin: dict) -> list[str]:
+    """What the words of an outfit pin get wrong: they sell one garment, in one style."""
+    title, text = str(pin.get("title") or ""), str(pin.get("description") or "")
+    said, bad, garment = f"{title}. {text}", [], kit["art"][idea["art"]]["product"].split("-")[-1]
+    if m := OTHER_CLOTHES.search(said):
+        bad.append(f"it names \"{m[0]}\", which the shop does not sell: name only the {garment} and what it shows")
+    if "skirt" in said.lower() and "skirt" not in idea["search"]:
+        bad.append("it names a skirt, which neither the search nor the shop offers")
+    if not re.search(rf"\b{garment}s?\b", text.split("#")[0], re.I):
+        bad.append(f"the description says it is a {garment}")
+    if len({m.lower() for m in STYLES.findall(text.split("#")[0])}) > 2:
+        bad.append("the description is a row of styles: keep the one the search asks for")
+    for style in kit["styles"]:
+        if style.replace(" ", "") in said.lower().replace(" ", "") and style not in idea["search"]:
+            bad.append(f"this outfit is not {style}")
+    return bad
 
 
 def dress(kit: dict, idea: dict) -> dict:
@@ -326,7 +349,7 @@ def moves_list() -> str:
 
 def write_prompt(kit: dict, idea: dict, marks: list[dict], last: dict | None, wrong: list[str]) -> str:
     again = f"\nYour last version:\n{json.dumps(last, ensure_ascii=False)}\n\nFix all of this and keep the rest:\n{bullets(wrong)}\n" if wrong else ""
-    shows = f"\nThe picture is one outfit laid out. In the middle, the only thing the shop sells: a black {kit['art'][idea['art']]['product'].split('-')[-1]} with {kit['art'][idea['art']]['shows']}. Around it: {worn(dress(kit, idea))}. Name what the {kit['art'][idea['art']]['product'].split('-')[-1]} shows in the title or the description.\n" if "art" in idea else ""
+    shows = f"\nThe picture is one outfit laid out. In the middle, the only thing the shop sells: a black {kit['art'][idea['art']]['product'].split('-')[-1]} with {kit['art'][idea['art']]['shows']}. Around it lie other clothes the shop does not sell, so the words never name them. The description is one sentence before its hashtags. Name what the {kit['art'][idea['art']]['product'].split('-')[-1]} shows in the title or the description.\n" if "art" in idea else ""
     like = models(kit, idea["kind"]).get(idea.get("model"))
     return f"""You write one Pinterest pin for {kit['project']}.
 
@@ -401,6 +424,8 @@ def check(kit: dict, idea: dict, got: dict) -> list[str]:
     name = str(got["pin"].get("title") or "")
     if len(name) > PIN_TITLE or WORN.search(name) or weak(kit, name):
         bad.append(f"the pin's title has at most {PIN_TITLE} characters, no hype word (must, essential, best, top) and {'nothing on ' + kit['weak'][0]['measured'] if kit['weak'] else 'plain words'}")
+    if t == "outfit":
+        bad += mislabels(kit, idea, got["pin"])
     of = lambda name: [x for x in got[name] if isinstance(x, dict)] if isinstance(got.get(name), list) else []  # noqa: E731
     if why := strung(name):
         bad.append(f"the pin's title \"{name}\" is search words in a row, because {why}: say it as \"{PHRASES[0]}\" does")

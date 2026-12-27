@@ -2,8 +2,8 @@
  "measured": "2026-12-27",
  "audience": "People aged 18 to 34, mostly in the US and UK, who love dark things: horror films, dark anime and manga (Junji Ito, Berserk, Devilman), and the goth and witchy look (a mostly black wardrobe, tarot, moths, candles, a black cat). Dreadr makes free dark anime serials (EVERYONE GETS ONE MURDER, THE SMILE, GOD IS IN THE BASEMENT, THE MUSEUM OF HUMAN SUFFERING) about obsession, religious fanaticism, body horror, betrayal and moral corruption, where the audience isn't sure whom to root for, and sells dark, witchy clothes and objects. Write what these people talk about: dark premises of their own that make them think 'what would I do', dread hiding in ordinary places, monsters they secretly side with, curses and bargains, the witchy and goth life. Never a take on a film, show or book, never a familiar story retold as horror, never cults. 30% hating it and 70% obsessed beats everyone mildly interested.",
  "voice": [
-  "Say the style of the outfit and what the shirt shows, in words people search: goth, alt, grunge, whimsigoth, dark academia.",
-  "The shop sells only the shirt or hoodie. Never say or hint that it sells the rest.",
+  "Name the one style the search asks for and what the tee or hoodie shows, never a row of styles.",
+  "The shop sells only the tee or hoodie, so the words name no other clothes, shoes, bags or jewellery.",
   "Dry and dark, never gory, never about real victims."
  ],
  "formats": {
@@ -401,5 +401,16 @@
   }
  ],
  "weak": [],
- "compared": 612
+ "compared": 612,
+ "styles": {
+  "dark academia": [
+   "quoth",
+   "overthinker"
+  ],
+  "whimsigoth": [
+   "moon",
+   "lovers",
+   "tower"
+  ]
+ }
 }
