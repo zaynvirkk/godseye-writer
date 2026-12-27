@@ -666,7 +666,9 @@ def facts_prompt(cards: list[dict]) -> str:
 {numbered(cards)}
 
 Read every claim word for word: who did what to whom, which way round, in which work, how many. For each post decide:
-- "true": every claim of fact in it is right, or it is plainly a joke, a what-if or an opinion.
+- "true": every claim of fact in it is right, or it is plainly a joke, a what-if, an opinion or a rule told about roles,
+  never a named one (12-27: "A buyer acquires a division. The parent charges a fee to keep its payroll running." is how
+  deals work, not a news story; every Empyr rule was called unsure for naming no company).
 - "false": a claim in it is wrong, or it states a guess about a real person's or company's motive as fact. Say what is right.
 - "unsure": it states a specific fact (a person, company, deal, date, number, plot or event) you can't confirm, or tells a
   real event as true without naming who or where it was (12-25: "the twin applied for a passport in his brother's name").
@@ -848,6 +850,8 @@ def edit(ask, writers: list[str], cards: list[dict], log=print, look=evidence, b
         repeats = ex.submit(reading, ask, writers, again, len(cards), ("same", "new"), log, "repeat checker") if again else None
         gates = ex.submit(reading, ask, writers, gates_prompt([cards[i - 1] for i in gated], kit), len(gated), ("pass", "fail"), log, "gatekeeper") if gated else None
         (fw, f), (rw, r), (rw2, r2) = facts.result(), reader.result(), second.result()
+        if rw2 == rw and len(writers) > 1:  # 12-27: Gemma turned away 95% of calls, and both strangers were Nemotron, lumping every fact into one point
+            rw2, r2 = reading(ask, [w for w in writers if w != rw], prompt, b + len(cards), ("clear", "lost", "flat"), log, "second reader", "point")
         aw, said_again = repeats.result() if repeats else ("", {})
         gw, got = gates.result() if gates else ("", {})
         gate = {i: got[k] for k, i in enumerate(gated, 1)}
