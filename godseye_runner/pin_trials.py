@@ -9,9 +9,10 @@ Pinterest shows nobody else's clicks, so saves stand in for them until GodsEye's
 1. Ideas: a writer proposes ideas, each modelled on one proven pin. Code refuses any that breaks a rule.
 2. Pick: the kinds take turns, the best measured first, and no search is used twice while another is free.
 3. Write: the writer fills the kind's template. Code checks it (counts, lengths, repeats, real moves, a balanced week).
-4. Read: a second model answers every riddle blind and reads every other line for anything false, vague or said twice;
+4. Edit: a copy editor puts the heading and the Pinterest words into plain English and names lines that read wrong.
+5. Read: a second model answers every riddle blind and reads every other line for anything false, vague or said twice;
    what it names goes back to the writer. A puzzle is made and solved by code, never by a model.
-5. Fit: a browser sizes the words to the page, and what still spills goes back to be shortened.
+6. Fit: a browser sizes the words to the page, and what still spills goes back to be shortened.
 The pins still missing are made side by side, and when the ideas run out before six pins pass, more are asked for.
 The figures shown under a pin come from the kit, never from a model."""
 from __future__ import annotations
@@ -41,6 +42,7 @@ NEMOTRON = "nim:nvidia/nemotron-3.5-super-vl-120b-a12b"
 # had 23 of 28 ideas pass the rules, Qwen 20 and GPT-OSS 14 of 26, so it writes whenever Gemma is busy.
 WRITERS = [*LINES, NEMOTRON]
 READERS = [NEMOTRON, "groq:qwen/qwen3.8-27b", *LINES]
+EDITORS = [READERS[1], READERS[0], *LINES]  # another model first than the reader's, so two judges see a pin
 SHOWN = 6  # pins a trial shows for each project
 IDEAS = 14  # ideas asked for at a time, so a kind whose first idea fails has another
 ASKED = 3  # times ideas are asked for in one job
@@ -59,6 +61,7 @@ DAYS = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat"]
 TRAINS = {"push": {"chest", "shoulders", "triceps"}, "pull": {"back", "biceps", "traps", "shoulders", "forearms"}, "legs": {"quads", "hamstrings", "glutes", "calves"},
           "lower": {"quads", "hamstrings", "glutes", "calves", "core"}, "upper": {"chest", "back", "shoulders", "biceps", "triceps", "traps"}, "full body": set(m["muscle"] for m in P.MOVES.values()),
           "chest": {"chest", "triceps"}, "back": {"back", "biceps", "traps"}, "shoulders": {"shoulders", "traps", "triceps"}, "arms": {"biceps", "triceps", "forearms"}, "core": {"core"}, "glutes": {"glutes", "hamstrings", "quads"}}
+REAR = {"rear-delt-fly", "reverse-pec-deck", "face-pull", "prone-y-raise"}  # shoulder moves that pull; every other one pushes
 ONE_A_DAY = re.compile(r"\b(one|a|single) (muscle|body)( group| part)? ((a|each|every|per) day|daily)\b", re.I)
 SINGLE = ["chest", "back", "shoulders", "arms", "legs", "glutes", "core"]  # the days that train one body part
 WEEK = {"chest", "back", "shoulders", "quads", "hamstrings"}  # what a whole week must reach
@@ -116,7 +119,7 @@ def ideas_prompt(kit: dict, avoid: list[str], marks: list[dict], full: list[str]
     kinds = "\n".join(f"- \"{k}\": {f['what']} {f['evidence']['times']} times the saves of other pins. Searches it answers: {', '.join(f['searches'])}{'. Proven pins:' + proven(k) if f.get('models') else ''}" for k, f in kit["formats"].items() if k not in full)
     found = "\n".join(f"- \"{q}\": a typical pin has {s['saves']:g} saves, the best {s['best']:,}. Most saved titles: {' | '.join(s['top'])}" for q, s in kit["searches"].items())
     drawings = "\nWhat the shop sells, by id. Each idea dresses one, each at most once. A hoodie answers the hoodie searches and is modelled on the proven hoodie pin; a tee does neither. The title is the Pinterest search said as a phrase, about the style of the outfit and what the garment shows; it never names the trousers, shoes or bag, and says skirt only when the proven pin wears one:\n" + "\n".join(f"- {k}: {a['product'].split('-')[-1]}. {a['shows']}" for k, a in kit["art"].items()) + "\n" if "art" in kit else ""
-    pictures = f', "pictures": "for picture sums only: exactly one of these words, {", ".join(SUM_SETS)}"' if any(f["template"] == "sums" for f in kit["formats"].values()) else ""
+    pictures = f', "pictures": "for picture sums only: exactly one of these words, and the title fits what it shows: {"; ".join(f"{k} ({chr(44).join(v)})" for k, v in SUM_SETS.items())}"' if any(f["template"] == "sums" for f in kit["formats"].values()) else ""
     drawn = f"\nA pin of picture words can only show these, so its topic is one that 20 of them belong to: {', '.join(P.ICONS['things'])}\n" if any(f.get("icons") == "things" for f in kit["formats"].values()) else ""
     model = ', "model": "the short name of the proven pin it is modelled on, like ' + next(iter(models(kit, next(iter(kit["formats"])))), "") + '"' if any(f.get("models") for f in kit["formats"].values()) else ""
     return f"""You plan Pinterest pins for {kit['project']}. People reach a pin by typing a search, save the ones they will need again and tap the ones that leave them wanting more.
@@ -180,9 +183,9 @@ def idea_problem(kit: dict, idea: dict, avoid: list[str]) -> str | None:
         return "too few drawn moves for that equipment"
     if kit["formats"][kind]["template"] == "moves" and re.search(r"\b(every|all|complete|entire|library|machines?|upper|middle|mid|lower|inner|outer|front|side)\b", re.sub(r"(upper|lower) back", "", f"{title} {sub}", flags=re.I), re.I):
         return "promises moves or parts the sheet does not have"
+    if kit["formats"][kind]["template"] in ("cards", "rows") and re.search(r"\b(one|a|single|two|three|four|five|\d) (\w+ )?(words?|lines?|sentences?|questions?)\b", re.sub(r"\d\d+ \w+", "", f"{title} {sub}"), re.I):
+        return "promises a count of words, lines or questions that the entries do not keep"
     if kit["formats"][kind]["template"] == "cards":
-        if re.search(r"\b(one|a|single) (word|line)\b", f"{title} {sub}", re.I):
-            return "promises one word where a card gives three answers"
         if other := next((x for x in ("sign", "house", "planet") if x not in kind and re.search(rf"\b{x}s?\b", f"{title} {sub}", re.I)), None):
             return f"promises {other}s on a sheet of {kind}"
     if kit["formats"][kind]["template"] == "moves" and re.search(r"\b(rules?|laws?|methods?|tricks?|formula)\b", f"{title} {sub}", re.I):
@@ -278,7 +281,7 @@ def shape(kit: dict, idea: dict) -> str:
 {'The name is the Spanish with el or la, the text its English; the icon must show that very thing.' if f['icons'] == 'things' else 'The text says, in plain words, what a term means; for a law, a move or a step, what to do.'}
 Icons: {', '.join(P.ICONS[f['icons']])}"""
     if t == "plan":
-        return f"""Return "days": an array of 3 to 6 objects, one for each training day, {{"day": "Mon", "name": "one of {', '.join(TRAINS)}", "focus": "the muscles it trains, at most 18 characters", "moves": [{{"move": "id", "sets": 3, "reps": "8–10"}}]}}. With 3 or 4 days give each exactly 6 moves; with 5 or 6 days exactly 5. Every move belongs to its day, the heaviest first, and the week trains chest, back, shoulders, quads and hamstrings. If the title names equipment, use only that. Any number of days in the title must match.
+        return f"""Return "days": an array of 3 to 6 objects, one for each training day, {{"day": "Mon", "name": "one of {', '.join(TRAINS)}", "moves": [{{"move": "id", "sets": 3, "reps": "8–10"}}]}}. With 3 or 4 days give each exactly 6 moves; with 5 or 6 days exactly 5. Every move belongs to its day, the heaviest first (rear delt moves on a pull day, presses and side raises on a push day; a plank is held 20 to 60 s), and the week trains chest, back, shoulders, quads and hamstrings. If the title names equipment, use only that. Any number of days in the title must match.
 Moves (id: muscle, equipment): {moves_list()}"""
     if t == "moves":
         return f"""Return "muscle": one of {', '.join(PARTS)}, and "parts": 3 of that muscle's parts, {{"part": "its name, exactly", "moves": [exactly 3 of {{"move": "id", "sets": 3, "reps": "8–10"}}, heaviest first]}}. Under each part only the moves listed for it.
@@ -385,6 +388,15 @@ def answer(text: str) -> dict:
 REPS = re.compile(r"^\d{1,3}(–\d{1,3})?( s)?$")
 
 
+def focus(moves: list) -> str:
+    """The muscles a day trains, most worked first, as many as fit beside its name."""
+    out = ""
+    for muscle, _ in collections.Counter(P.MOVES[m["move"]]["muscle"] for m in moves if m.get("move") in P.MOVES).most_common():
+        if len(out) + len(muscle) <= 18:
+            out += (", " if out else "") + muscle
+    return out
+
+
 def _moves(moves: list, trains: set[str], where: str) -> list[str]:
     bad = []
     ids = [m.get("move") for m in moves]
@@ -399,6 +411,8 @@ def _moves(moves: list, trains: set[str], where: str) -> list[str]:
             bad.append(f"{where}: no move called {m.get('move')}")
         elif known["muscle"] not in trains:
             bad.append(f"{where}: {m['move']} trains {known['muscle']}, not this day")
+        if m.get("move") in HOLDS and REPS.match(m["reps"]) and int(re.match(r"\d+", m["reps"])[0]) < 20:
+            bad.append(f"{where}: {m['move']} is held 20 to 60 s")
         if not REPS.match(m["reps"]) or m.get("sets") not in (2, 3, 4, 5):
             bad.append(f"{where}: {m.get('move')} needs 2 to 5 sets and reps like 8–10")
     return bad
@@ -435,6 +449,10 @@ def check(kit: dict, idea: dict, got: dict) -> list[str]:
         said = [str(v) for r in rows for v in r.get("values") or []]
         if sum(len(v.split()) == 1 for v in said) * 4 > len(said):
             bad.append("over a quarter of the answers are one bare word: say what the person does or lives through")
+        for n, label in enumerate(labels):
+            told = collections.Counter(re.sub(re.escape(str(r.get("key"))), "", "".join(str(v) for v in (r.get("values") or [])[n:n + 1]), flags=re.I).lower() for r in rows)
+            if told and max(told.values()) > 1:
+                bad.append(f"\"{label}\" has the same answer on {max(told.values())} cards, with at most the name changed")
         for r in rows:
             vs = [str(v) for v in r.get("values") or []]
             if len(vs) != len(labels) or any(len(v) > most or not v.strip() for v in vs):
@@ -457,6 +475,8 @@ def check(kit: dict, idea: dict, got: dict) -> list[str]:
                 dropped.append(f"{names[0]}: too long or empty")
             elif f.get("say") and re.search(r"[()\d/]|\b[^\Waeiouáéíóúüy\d_]{2,}\b", r["a"], re.I):
                 dropped.append(f"{names[0]}: whole Spanish words only, no brackets, figures or initials")
+            elif f.get("say") and ("?" in r["b"]) != ("¿" in r["a"] and "?" in r["a"]):
+                dropped.append(f"{names[0]}: a question is one in both languages, with ¿ and ?")
             elif t == "icons" and (r["icon"] not in P.ICONS[f["icons"]] or r["icon"] in seen):
                 dropped.append(f"{names[0]}: icon {r['icon']} is not in the list or already used")
             elif t == "rebus" and not hides(r):
@@ -490,11 +510,13 @@ def check(kit: dict, idea: dict, got: dict) -> list[str]:
             bad.append(f"the title says {said[1]} days and the plan has {len(days)}")
         for d in days:
             name = str(d.get("name", "")).lower()
-            if name not in TRAINS or str(d.get("day", ""))[:3].title() not in [*DAYS, "Sun"] or len(str(d.get("focus", ""))) > 20:
-                bad.append(f"{d.get('day')}: a day, a name from the list and a focus of at most 18 characters")
+            if name not in TRAINS or str(d.get("day", ""))[:3].title() not in [*DAYS, "Sun"]:
+                bad.append(f"{d.get('day')}: a day and a name from the list")
                 continue
             d["day"] = d["day"][:3].title()
             bad += _moves(d["moves"], TRAINS[name], f"{d['day']} {name}")
+            bad += [f"{d['day']} {name}: {m['move']} is a {'pull' if name == 'push' else 'push'} move" for m in d["moves"] if name in ("push", "pull") and P.MOVES.get(m.get("move"), {}).get("muscle") == "shoulders" and (m["move"] in REAR) == (name == "push")]
+            d["focus"] = focus(d["moves"])
         names = [str(d.get("name", "")).lower() for d in days]
         if len(days) > 4 and re.search(r"beginner|new lifter|first (week|month)|starter", f"{idea['title']} {idea.get('subtitle', '')} {got['pin'].get('title')} {got['pin'].get('description')}", re.I):
             bad.append("a beginner trains 3 or 4 days, not more")
@@ -533,7 +555,64 @@ def lines(kit: dict, idea: dict, got: dict) -> list[str]:
         return [f"{r['answer']}, drawn like this: {WAYS[r['how']][0].split(',')[0]}, a = {r['a']}{', b = ' + r['b'] if r.get('b') else ''}" for r in got["rows"]]
     if t == "plan":
         return [f"{d['day']}, {d['name']} ({d['focus']}): " + ", ".join(f"{P.MOVES[m['move']]['name']} {m['sets']} × {m['reps']}" for m in d["moves"]) for d in got["days"]]
+    if t == "sums":
+        return [f"Four sums made of these pictures: {', '.join(SUM_SETS[idea['pictures']])}. The answer to the last is printed upside down below."]
     return []
+
+
+def edit_prompt(kit: dict, idea: dict, got: dict, said: list[str]) -> str:
+    f, a = kit["formats"][idea["kind"]], kit.get("art", {}).get(idea.get("art"))
+    spanish = kit["project"] == "fluenetic"
+    shows = f"One outfit laid out around a black {a['product'].split('-')[-1]} printed with this: {a['shows']}. The pin sells only that and names no other clothes." if a else f["what"]
+    heading = "" if a else f"\nHeading: {idea['title']}\nSecond line: {idea.get('subtitle') or ''}"
+    like = models(kit, idea["kind"]).get(idea.get("model"))
+    keeps = f", and it keeps one of these words: {like['title'].replace('|', ', ').replace(' ?', ' ')}" if like and not a else ""
+    numbered = "\n".join(f"{i + 1}. {x}" for i, x in enumerate(said))
+    judge = f"""
+Then the lines. For each write what it plainly says, then whether it can be printed. It cannot when a word is misspelt or missing, when a label and its answer do not make sense read together, {'when the Spanish is not what a native would write or does not say the English beside it (No tengo llave is not "I lost my key"; postponer is not a word, posponer is), ' if spanish else ''}or when it is not the kind of thing the heading names. Never over taste.
+""" if said else ""
+    head = "" if a else '"title": "the heading", "subtitle": "the second line, or empty", '
+    tail = ', "lines": [{"n": 1, "says": "...", "print": true, "why": "empty, or what is wrong"}]' if said else ""
+    return f"""You are the copy editor of {kit['project']}'s Pinterest pins, the last to touch the words. You are a native speaker of English{' and of Spanish' if spanish else ''}.
+
+The picture: {shows}{heading}
+Pinterest title: {got['pin']['title']}
+Description: {got['pin']['description']}
+{'The lines on the picture:' if said else ''}
+{numbered}
+
+First the words. Return each as it should be printed, unchanged when nothing is wrong:
+- They read like a person wrote them: a whole natural phrase, with its articles and joining words. "Goth outfit graphic tee with skeletons" becomes "Goth outfit with a skeleton graphic tee"; "Moon sign traits with public face private need" becomes "Moon sign traits: public face and private need".
+- They are true of this picture and name what the lines really are. Terms are not skills, a seller's tactics are not ways people buy, a cat is not a zoo animal, and slang from one country says which.
+- The Pinterest title keeps the search "{idea['search']}" recognisable and stops at {PIN_TITLE} characters. The description is one or two sentences, then its hashtags as they are.{'' if a else f' The heading has at most {HEADING_WORDS} words and {TITLE} characters, the second line at most {SUBTITLE} characters{keeps}.'}
+- No new claim, no hype word (must, essential, best, top, ultimate), no emoji.
+{judge}
+Return only one JSON object: {{{head}"pin": {{"title": "...", "description": "..."}}{tail}}}"""
+
+
+def edit(ask, kit: dict, idea: dict, got: dict, wrote: str, log=print) -> tuple[dict, list[str]]:
+    """The idea with its heading as the copy editor left it, and the lines that cannot be printed. The Pinterest words
+    are changed in place. A heading that breaks a rule is put to another editor."""
+    f, said = kit["formats"][idea["kind"]], lines(kit, idea, got)
+
+    def parse(text: str) -> dict:
+        r = answer(text)
+        if said and {int(x["n"]) for x in r.get("lines") or []} != set(range(1, len(said) + 1)):
+            raise ValueError("not every line was read")
+        if "art" not in idea:
+            new = {**idea, "title": str(r.get("title") or idea["title"]).strip(), "subtitle": str(r.get("subtitle") or "").strip()}
+            if why := idea_problem(kit, new, []):
+                raise ValueError(f"the heading \"{new['title']} / {new['subtitle']}\": {why}")
+            r["idea"] = new
+        return r
+
+    _, r = first(ask, [m for m in EDITORS if m != wrote], edit_prompt(kit, idea, got, said), parse, log, "editor")
+    got["pin"] = {k: str(r["pin"].get(k) or got["pin"][k]).strip() for k in ("title", "description")}
+    idea = r.get("idea", idea)
+    fails = {int(x["n"]) - 1: f"{said[int(x['n']) - 1]}: {x.get('why') or 'does not read right'}" for x in r.get("lines") or [] if x.get("print") is False}
+    if "count" in f and len(got["rows"]) - len(fails) >= f["count"]:
+        got["rows"], fails = [x for i, x in enumerate(got["rows"]) if i not in fails], {}
+    return idea, list(fails.values())
 
 
 def read_prompt(kit: dict, idea: dict, said: list[str]) -> str:
@@ -614,14 +693,16 @@ def own(kit: dict, idea: dict, got: dict) -> list[dict]:
         return [{"name": "a week of " + ", ".join(str(d["name"]).lower() for d in got["days"])}]
     if f["template"] == "moves":
         return [{"name": f"a sheet of {got['muscle']} moves"}]
+    if f["template"] == "sums":
+        return [{"name": f"sums of {idea['pictures']}"}]
     return got["rows"][:f["count"]] if "count" in f else []
 
 
 class Taken:
-    """The entries of the pins already made in a job, so that two pins of one set are not half the same sheet."""
+    """What the pins already made in a job show, and those of the set before it, so that no two are half the same sheet."""
 
-    def __init__(self):
-        self.by, self.lock = set(), threading.Lock()
+    def __init__(self, before: list[list[str]] = ()):
+        self.by, self.before, self.lock = set(), [{x.lower() for x in b} for b in before], threading.Lock()
 
     def claim(self, rows: list[dict], final: bool) -> list[str]:
         """What must change because another pin shows it; a quarter may be shared. A final claim keeps the rest for this pin."""
@@ -630,6 +711,10 @@ class Taken:
             again = [name(r) for r in rows if name(r).lower() in self.by]
             if len(again) * 4 > len(rows):
                 return [f"these are on another pin of this set, put others in their place: {', '.join(again)}"]
+            for b in self.before:
+                again = [name(r) for r in rows if name(r).lower() in b]
+                if len(again) * 3 > len(rows):
+                    return [f"an earlier pin already shows these, put others in their place: {', '.join(again)}"]
             if final:
                 self.by |= {name(r).lower() for r in rows}
             return []
@@ -664,12 +749,17 @@ def make_pin(ask, kit: dict, idea: dict, marks: list[dict], look: int, draw, tak
             raise ValueError("the shop is not selling it")
     elif t == "sums":
         fixed = picture_sums(random.Random(idea["title"]), idea["pictures"])
-    got, wrong = None, []
+    got, wrong, asked = None, [], idea
     for _ in range(TRIES):
-        wrote, got = first(ask, WRITERS, write_prompt(kit, idea, marks, got, wrong), answer, log, "pin")
-        wrong = check(kit, idea, got) or taken.claim(own(kit, idea, got), False) or read(ask, kit, idea, got, wrote, log)
+        wrote, got = first(ask, WRITERS, write_prompt(kit, asked, marks, got, wrong), answer, log, "pin")
+        wrong = check(kit, asked, got) or taken.claim(own(kit, asked, got), False)
         if wrong:
             continue
+        idea, wrong = edit(ask, kit, asked, got, wrote, log)
+        wrong = wrong or check(kit, idea, got) or read(ask, kit, idea, got, wrote, log)
+        if wrong:
+            continue
+        got["pin"] = {k: re.sub(r"\biq\b", "IQ", v, flags=re.I) for k, v in got["pin"].items()}
         body = {k: got[k] for k in ("rows", "labels", "days", "parts") if k in got}
         if "count" in f:
             body["rows"] = body["rows"][:f["count"]]
@@ -678,14 +768,15 @@ def make_pin(ask, kit: dict, idea: dict, marks: list[dict], look: int, draw, tak
         if not spills and not (wrong := taken.claim(own(kit, idea, got), True)):
             got["pin"]["title"] = upper(got["pin"]["title"])
             return {"title": pin["title"], "subtitle": pin["subtitle"], "pin": {k: got["pin"][k].strip() for k in ("title", "description")}, "why": str(idea.get("reader") or ""),
-                    "evidence": evidence(kit, idea["kind"], idea["search"], idea.get("model")), "html": html, **({"answer": str(fixed["answer"])} if "answer" in fixed else {}), **({"art": idea["art"]} if t == "outfit" else {})}
+                    "evidence": evidence(kit, idea["kind"], idea["search"], idea.get("model")), "html": html, **({"answer": str(fixed["answer"])} if "answer" in fixed else {}), **({"art": idea["art"]} if t == "outfit" else {}),
+                    "shows": [idea["art"]] if t == "outfit" else [next(str(r[k]) for k in ("answer", "name", "a") if r.get(k)) for r in own(kit, idea, got)]}
         wrong = wrong or [f"too long for its box: {s}" for s in spills]
     raise ValueError("; ".join(wrong)[:400])
 
 
 def make_pins(client, job: dict, log=print) -> dict:
     kit = load_kit(job["payload"]["project"])
-    avoid, marks = list(job["payload"]["avoid"]), job["payload"]["marks"]
+    avoid, marks, before = list(job["payload"]["avoid"]), job["payload"]["marks"], job["payload"]["shown"]
     started = time.monotonic()
 
     def draw(html: str) -> tuple[str, list[str]]:  # a browser belongs to the thread that opened it
@@ -699,7 +790,7 @@ def make_pins(client, job: dict, log=print) -> dict:
                 browser.close()
 
     def body(ask) -> dict:
-        seen, arts, pins, given_up, queue, asked, looks, lent, taken = list(avoid), set(), [], [], [], 0, 0, collections.Counter(), Taken()
+        seen, arts, pins, given_up, queue, asked, looks, lent, taken = list(avoid), {x for b in before for x in b if x in kit.get("art", {})}, [], [], [], 0, 0, collections.Counter(), Taken(before)
 
         subjects: set[str] = set()
 
