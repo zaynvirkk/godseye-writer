@@ -27,6 +27,7 @@ TRIAL_TIKTOK = "trial.tiktok"
 PART = 512 * 1024  # FILM_PART in control/src/toktrials.ts
 PATIENCE_S = 5 * 3600.0  # of the six hours an Actions run may take
 WAIT_S = 120.0
+GOES_ON = "goes on next run: "
 TAGS = "#scarystories #horrortok #storytime"
 
 
@@ -42,15 +43,18 @@ def fetch_engine(client: Client, folder: Path) -> str:
     return first["version"]
 
 
+def crowded(e: Exception) -> bool:
+    return any(w in str(e) for w in ("Busy", "Unlucky", "Full", "Spent", "quota", "empty answer"))
+
+
 def patient(ask, until: float, log=print, sleep=time.sleep):
     """A crowded or resting model is asked again until `until`; anything else is raised at once."""
     def call(model: str, prompt: str, **how):
         while True:
             try:
-                return ask(model, prompt, **how)
+                return ask(model, prompt, until=until, **how)
             except RuntimeError as e:
-                crowded = any(w in str(e) for w in ("Busy", "Unlucky", "Full", "Spent", "quota", "empty answer"))
-                if not crowded or time.monotonic() > until:
+                if not crowded(e) or time.monotonic() > until:
                     raise
                 log(f"  waiting for {model}: {str(e)[:140]}")
                 sleep(WAIT_S)
@@ -88,6 +92,19 @@ def make_film(client: Client, job: dict, make, models: list[str], log=print) -> 
     return with_keys(client, job, models, body, log)
 
 
+def told(work, notes: Path, progress: Path):
+    """`work`, whose failure says how far the film got: the notes are out of reach once the run ends. A crowded model that
+    left the film further on than it was is no failed try: GodsEye reads GOES_ON and starts another run (jobs.ts failJob)."""
+    stood = progress.read_bytes() if progress.exists() else b""
+    try:
+        return work()
+    except RuntimeError as e:
+        further = crowded(e) and progress.exists() and progress.read_bytes() != stood
+        lines = [x[:160] for x in notes.read_text().splitlines() if "waiting for" not in x] if notes.exists() else []
+        e.args = (f"{GOES_ON if further else ''}{str(e)[:300]} | got to: {' / '.join(lines[-4:]) or 'nothing yet'}",)
+        raise
+
+
 def main() -> None:
     sentry_sdk.init(dsn=os.environ["SENTRY_DSN"], environment="production", server_name="godseye-films",
                     include_local_variables=False, send_default_pii=False, max_breadcrumbs=0, before_send=scrub)
@@ -105,7 +122,7 @@ def main() -> None:
             with notes.open("a") as f:
                 print(time.strftime("%H:%M"), *a, file=f)
         with notes.open("a") as f, contextlib.redirect_stdout(f):  # the engine's own prints too
-            end = run_job(client, job, lambda _lost: make_film(client, job, make, MODELS, log))
+            end = run_job(client, job, lambda _lost: told(lambda: make_film(client, job, make, MODELS, log), notes, engine / "out/paper/making.json"))
         print(job["id"], end)
 
 
