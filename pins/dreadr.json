@@ -1,11 +1,5 @@
 {
  "measured": "2026-12-27",
- "audience": "People aged 18 to 34, mostly in the US and UK, who love dark things: horror films, dark anime and manga (Junji Ito, Berserk, Devilman), and the goth and witchy look (a mostly black wardrobe, tarot, moths, candles, a black cat). Dreadr makes free dark anime serials (EVERYONE GETS ONE MURDER, THE SMILE, GOD IS IN THE BASEMENT, THE MUSEUM OF HUMAN SUFFERING) about obsession, religious fanaticism, body horror, betrayal and moral corruption, where the audience isn't sure whom to root for, and sells dark, witchy clothes and objects. Write what these people talk about: dark premises of their own that make them think 'what would I do', dread hiding in ordinary places, monsters they secretly side with, curses and bargains, the witchy and goth life. Never a take on a film, show or book, never a familiar story retold as horror, never cults. 30% hating it and 70% obsessed beats everyone mildly interested.",
- "voice": [
-  "Name the one style the search asks for and what the tee or hoodie shows, never a row of styles.",
-  "The shop sells only the tee or hoodie, so the words name no other clothes, shoes, bags or jewellery.",
-  "Dry and dark, never gory, never about real victims. Never the word witch or witchy, in a hashtag either."
- ],
  "formats": {
   "outfit": {
    "template": "outfit",
@@ -190,216 +184,181 @@
    "saves": 872.5,
    "best": 4251,
    "pins": 18,
-   "top": [
-    "Must-Have gothic fashion shirts",
-    "ootd",
-    "Gig look",
-    "Aesthetic outfits",
-    "DAYYYMMM😘 OUTFIT"
-   ]
+   "title": "Men’s goth outfit with a {} graphic tee",
+   "says": "A men’s goth outfit built around a black graphic tee.",
+   "tags": "#mensgoth #gothoutfit #graphictee"
   },
   "graphic hoodie outfit alt": {
    "saves": 1293.5,
    "best": 15317,
    "pins": 18,
-   "top": [
-    "Calm luh fit",
-    "dream outfit frrrr",
-    "Dark Y2K Grunge Streetwear Outfit",
-    "cool red outfit",
-    "Dark grunge starcore aesthetic outfit | oversized cargo streetwear vibe"
-   ]
+   "title": "Alt outfit with a {} graphic hoodie",
+   "says": "An alt outfit built around a black graphic hoodie.",
+   "tags": "#altoutfit #graphichoodie #altfashion"
   },
   "alt outfits graphic tee": {
    "saves": 318,
    "best": 17932,
    "pins": 17,
-   "top": [
-    "cozy fit",
-    "2-Layer Streetwear Fit 🖤 | Graphic Tee + Wide-Leg Jeans",
-    "Men's Black Grunge Graphic Tee | Punk Y2K Streetwear Outfit",
-    "Effortless Streetwear: Graphic Tee & Cargo Pants Look | Aesthetic Men | streetwe",
-    "Dark Streetwear"
-   ]
+   "title": "Alt outfit with a {} graphic tee",
+   "says": "An alt outfit built around a black graphic tee.",
+   "tags": "#altoutfits #graphictee #altfashion"
   },
   "graphic tee outfit with skirt": {
    "saves": 483.5,
    "best": 8249,
    "pins": 18,
-   "top": [
-    "Grunge Glam: Rock-Inspired Street Chic",
-    "19 Baddie Outfits Ideas 2026 For Women Who Want Style, Confidence, And A Bit Of ",
-    "Graphic Tee Outfit Ideas for Women 2026: Oversized Graphic Tee with Skirt Street",
-    "skirt outfit inspo",
-    "Easy Graphic Tee Outfits 2027 for Simple Style"
-   ]
+   "title": "Skirt outfit with a {} graphic tee",
+   "says": "A graphic tee outfit with a skirt.",
+   "tags": "#graphicteeoutfit #skirtoutfit #altfashion"
   },
   "grunge outfit graphic tee": {
    "saves": 174.5,
    "best": 17524,
    "pins": 18,
-   "top": [
-    "Dark Y2K Grunge Streetwear Outfit",
-    "Dark Grunge Streetwear Outfit Inspiration 🖤",
-    "2-Layer Streetwear Fit 🖤 | Graphic Tee + Wide-Leg Jeans",
-    "Grunge Streetwear Outfit for Men | Oversized Graphic Tee & Baggy Jeans Aesthetic",
-    "Dark grunge fit check ⚡︎ Oversized t-shirt + baggy cargos + Converse."
-   ]
+   "title": "Grunge outfit with a {} graphic tee",
+   "says": "A grunge outfit built around a black graphic tee.",
+   "tags": "#grungeoutfit #graphictee #grungestyle"
   },
   "goth clothes": {
    "saves": 295,
    "best": 2873,
    "pins": 17,
-   "top": [
-    "Dark Goth Girl Outfit 🖤❤️ | Gothic Grunge & Emo Punk Aesthetic",
-    "Y2K STREETWEAR OUTFIT",
-    "Gothic Y2K Baggy Cargo Jeans",
-    "Gothic Black Loose T-Shirtwith White Thorn Print&amp;Detachable Chain",
-    "Black Gothic Streetwear Set | Cyber Goth Cargo Outfit with Chains & Star Detail"
-   ]
+   "title": "Goth clothes to wear with a {} graphic tee",
+   "says": "Goth clothes laid out around a black graphic tee.",
+   "tags": "#gothclothes #gothstyle #graphictee"
   },
   "dark academia graphic tee outfit": {
    "saves": 473.0,
    "best": 22193,
    "pins": 18,
-   "top": [
-    "Dark Academia + Goblincore",
-    "Men's Black Layered T-Shirt with Plaid Sleeves | Skater Streetwear",
-    "40 Grunge Outfits to Channel Your Inner '90s Icon",
-    "Dark Academia Meets Summer Vintage Graphic Tee Layered Under Sheer Blouse + Oliv",
-    "brown"
-   ]
+   "title": "Dark academia outfit with a {} graphic tee",
+   "says": "A dark academia outfit built around a black graphic tee.",
+   "tags": "#darkacademia #darkacademiaoutfit #graphictee"
   },
   "goth outfit graphic tee": {
    "saves": 138,
    "best": 4036,
    "pins": 17,
-   "top": [
-    "looks!!",
-    "Dark Y2K Grunge Streetwear Outfit",
-    "DAYYYMMM😘 OUTFIT",
-    "Dark Grunge Outfit Inspo 🖤 Winged Cross Graphic Tee + Baggy Jeans |Summer inspo ",
-    "2-Layer Streetwear Fit 🖤 | Graphic Tee + Wide-Leg Jeans"
-   ]
+   "title": "Goth outfit with a {} graphic tee",
+   "says": "A goth outfit built around a black graphic tee.",
+   "tags": "#gothoutfit #graphictee #gothstyle"
   },
   "skeleton hoodie outfit": {
    "saves": 94.5,
    "best": 5567,
    "pins": 18,
-   "top": [
-    "bleached skeleton jacket style",
-    "Need the hoodieee",
-    "𝔱𝔥𝔲𝔤𝔟𝔟𝔶𝔰",
-    "Black baggy skeleton zip up hoodie outfit inspo - white shoes, silver jewellery",
-    "Men's Skeleton Hoodie Halloween Costume Idea 2026"
-   ]
+   "title": "Outfit with a {} hoodie in black and bone white",
+   "says": "A whole outfit built around a black skeleton hoodie.",
+   "tags": "#skeletonhoodie #hoodieoutfit #altfashion"
   },
   "whimsigoth outfit": {
    "saves": 18.5,
    "best": 16092,
    "pins": 18,
-   "top": [
-    "Whimsigoth Outfit Inspo 🌜✨️🔮",
-    "whimsigoth outfit ⛥🔮🐈‍⬛🌙",
-    "Casual Whimsigoth Outfit Amazon Finds",
-    "Whimsigothic outfits 🐈‍⬛",
-    "Whimsigoth Outfit 🔮🦢"
-   ]
+   "title": "Whimsigoth outfit with a {} graphic tee",
+   "says": "A whimsigoth outfit built around a black graphic tee.",
+   "tags": "#whimsigoth #whimsigothoutfit #graphictee"
   }
  },
  "art": {
   "moon": {
    "product": "the-moon-tee",
-   "shows": "The Moon tarot card: a sleeping moon face over two howling wolves",
+   "name": "Moon tarot",
+   "print": "The front is The Moon tarot card, with two wolves howling under a sleeping moon face.",
    "prop": "tarot"
   },
   "lovers": {
    "product": "the-lovers-tee",
-   "shows": "The Lovers tarot card: two skeletons kissing among red roses, one in a bridal veil",
+   "name": "Lovers tarot",
+   "print": "The front is The Lovers tarot card, with two skeletons kissing among red roses, one in a bridal veil.",
    "prop": "tarot"
   },
   "tower": {
    "product": "the-tower-tee",
-   "shows": "The Tower tarot card: lightning blasting a burning stone tower",
+   "name": "Tower tarot",
+   "print": "The front is The Tower tarot card, with lightning blasting a burning stone tower.",
    "prop": "candle"
   },
   "overthinker": {
    "product": "the-overthinker-tee",
-   "shows": "The Overthinker, a tarot card numbered III A.M.: a skeleton lying awake in bed",
+   "name": "sleepless skeleton",
+   "print": "The front is a tarot card called The Overthinker, with a skeleton lying awake at 3 a.m.",
    "prop": "book"
   },
   "demons": {
    "product": "my-demons-tee",
-   "shows": "Three small red devils on a thorn-wrapped heart: My demons think you’re cute",
+   "name": "red devils",
+   "print": "The front has three red devils on a heart wrapped in thorns and says “My demons think you’re cute”.",
    "prop": "lipstick"
   },
   "spite": {
    "product": "running-on-spite-tee",
-   "shows": "A skeleton hand holding a chipped mug: Running on spite and black coffee",
+   "name": "skeleton coffee",
+   "print": "The front has a skeleton hand holding a chipped mug and says “Running on spite and black coffee”.",
    "prop": "mug"
   },
   "quoth": {
    "product": "quoth-the-raven-tee",
-   "shows": "A raven on old books and a skull: Quoth the raven, absolutely not",
+   "name": "raven",
+   "print": "The front has a raven on old books and a skull and says “Quoth the raven, absolutely not”.",
    "prop": "book"
   },
   "blackcat": {
    "product": "bad-luck-club-tee",
-   "shows": "A black cat on a cracked mirror under a ladder: Bad Luck Club",
+   "name": "black cat",
+   "print": "The front has a black cat on a cracked mirror under a ladder and says “Bad Luck Club”.",
    "prop": "candle"
   },
   "cryptid": {
    "product": "cryptid-society-tee",
-   "shows": "Mothman over the Point Pleasant bridge at full moon: Cryptid Society",
+   "name": "Mothman",
+   "print": "The front has Mothman over the Point Pleasant bridge at full moon and says “Cryptid Society”.",
    "prop": "lantern"
   },
   "believe": {
    "product": "cryptids-dont-believe-in-you-tee",
-   "shows": "Bigfoot, Mothman and Nessie looking unimpressed: Cryptids don’t believe in you either",
+   "name": "Bigfoot",
+   "print": "The front has Bigfoot, Mothman and Nessie and says “Cryptids don’t believe in you either”.",
    "prop": "lantern"
   },
   "comfort": {
    "product": "my-comfort-show-tee",
-   "shows": "A skeleton in a blanket watching crime shows: My comfort show has a body count",
+   "name": "crime show",
+   "print": "The front has a skeleton under a blanket at the TV and says “My comfort show has a body count”.",
    "prop": "mug"
   },
   "podcast": {
    "product": "murder-podcasts-tee",
-   "shows": "A skeleton asleep in headphones: Falls asleep to murder podcasts",
+   "name": "sleeping skeleton",
+   "print": "The front has a skeleton asleep in headphones and says “Falls asleep to murder podcasts”.",
    "prop": "headphones"
   },
   "conspiracy": {
    "product": "its-all-connected-tee",
-   "shows": "A green alien in a bathrobe before a cork board: It’s all connected",
+   "name": "green alien",
+   "print": "The front has a green alien in a bathrobe at a cork board and says “It’s all connected”.",
    "prop": "mug"
   },
   "possum": {
    "product": "scream-at-the-moon-tee",
-   "shows": "An opossum on a trash can screaming at the full moon: Scream at the moon, it helps",
+   "name": "screaming possum",
+   "print": "The front has an opossum on a trash can and says “Scream at the moon, it helps”.",
    "prop": "lantern"
   },
   "board": {
    "product": "spirit-board-hoodie",
-   "shows": "A spirit board planchette with an open eye, letters down both sleeves",
+   "name": "spirit board",
+   "print": "The front has a spirit board planchette with an open eye, and the letters run down both sleeves.",
    "prop": "candle"
   },
   "bones": {
    "product": "bare-bones-hoodie",
-   "shows": "A full skeleton in bone white: ribs on the chest, arm bones down the sleeves",
+   "name": "skeleton",
+   "print": "Ribs cover the chest and arm bones run down the sleeves.",
    "prop": "gloves"
   }
  },
- "liked": [],
- "rejected": [
-  {
-   "text": "The shop's drawing alone on the pin",
-   "reason": "the owner turned these down on 2026-12-27: it does not sell the shirt"
-  },
-  {
-   "text": "The shirt alone, or worn on a cropped body",
-   "reason": "measured: hardly anybody saves it"
-  }
- ],
  "weak": [],
  "compared": 612,
  "styles": {
