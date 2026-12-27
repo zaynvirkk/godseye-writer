@@ -6,10 +6,10 @@
  ],
  "audience": "Adults in the US, UK, Canada and Australia learning Spanish or about to: the ones who studied for years and still freeze when it's their turn, people moving abroad, people whose partner's family speaks Spanish. fluenetic.com trains them to speak in months with hours of real speaking practice a day. They save posts that teach them something real and native speakers join the replies.",
  "criteria": [
-  "For people learning Spanish: the first words say it is about Spanish.",
-  "Teaches one real thing (a quirk, a pair of words, how native speakers really say something) so a learner saves it and a native speaker joins the replies; or a moment of speaking Spanish to a stranger.",
-  "No textbook words (subjunctive, conjugation, preterite, immersion, input) unless the line explains them in plain English.",
-  "Any Spanish is exactly what a native speaker says, translated, with the country named where it differs."
+  "For people learning Spanish, and for the native speakers who love to answer them: posts that learners see themselves in and natives can't resist replying to.",
+  "Real Spanish only, every word and meaning right; never a lesson, a grammar chart, a 'save this post' or a tip list.",
+  "A stranger who has studied a little Spanish gets it in one read.",
+  "Past the obvious: never the first example every app uses (hola, gracias, the embarrassed one everyone knows)."
  ],
  "musts": [
   "spanish (must): any Spanish is exactly right and explained in the line"
@@ -108,31 +108,7 @@
      0,
      0
     ],
-    "liked": [],
-    "from": "research 12-27: Threads search Top in the buyer's own niche; owner 12-27: aim at the people the site sells to",
-    "words": 40,
-    "most": 3,
-    "rules": [
-     "Two or three short lines: the quirk as a learner notices it, then the real reason.",
-     "The Spanish is shown and translated: el problema, estoy cansado, tengo hambre.",
-     "The reason is the true one (where the word came from, what the verb really means), never a made-up memory trick.",
-     "No textbook words unless explained in plain English."
-    ],
-    "gates": [
-     "Is every word of Spanish exactly right?",
-     "Would a learner have wondered about it?",
-     "Does the reason explain it in one read?"
-    ],
-    "models": [
-     {
-      "post": "Spanish speakers. Why is this Un and not una if problema appears to be a feminine noun?",
-      "likes": "4.7K likes, 1.1K replies, 53 reposts, Threads search Top 'spanish speakers', 12-27"
-     },
-     {
-      "post": "Soy muy cansado. Estoy muy cansado: estar for how you feel.",
-      "likes": "Fluenetic's own lesson"
-     }
-    ]
+    "liked": []
    },
    "how natives really say it": {
     "what": "An everyday English expression and how Spanish speakers really say it, country by country.",
@@ -140,29 +116,93 @@
      0,
      0
     ],
+    "liked": []
+   },
+   "the mix-up": {
+    "what": "One real mix-up between two Spanish words that learners make, and what it made someone say, for the replies to share theirs.",
+    "marks": [
+     0,
+     0
+    ],
     "liked": [],
-    "from": "research 12-27: Threads search Top in the buyer's own niche; owner 12-27: aim at the people the site sells to",
-    "words": 40,
-    "most": 5,
+    "from": "research 12-28: what shops and apps in this niche post on Threads and what gets their buyers to answer; owner 12-28",
+    "words": 35,
+    "most": 3,
     "rules": [
-     "A first line naming the English expression, then one short line per country with what people there really say.",
-     "Two to four countries, each named: Mexico, Spain, Argentina, Colombia and so on.",
-     "Only expressions native speakers there really use today, spelled right, with the accents.",
-     "Never a textbook phrase nobody says."
+     "Two real Spanish words, a letter or a sound apart, that learners swap, and what the swap made someone actually say, in English.",
+     "Told about someone else or as a fact: a waiter, a host family, a first date, a doctor.",
+     "It may end on one short question for the replies, asking for their own mix-up.",
+     "Never the one everyone knows (embarazada); both words are written right, with their meanings."
     ],
     "gates": [
-     "Is every expression what people in that country really say?",
-     "Is the English expression one people use every day?",
-     "Would a native speaker want to add their own country's in the replies?"
+     "Are both words real and their meanings right?",
+     "Is the consequence funny without being crude?",
+     "Would a learner and a native both want to answer it?"
     ],
     "models": [
      {
-      "post": "@ native Spanish speakers: is there a Spanish equivalent of “oh geez” ??",
-      "likes": "659 likes, 634 replies, Threads search Top 'spanish speakers', 12-27"
+      "post": "Spanish is humbling. One letter turns \"chicken\" into something you should never say to a waiter.\nWhat word did you mix up and never forget?",
+      "likes": "10 replies on a small account, Learn Spanish, @n.zdbz, 12-08"
+     }
+    ],
+    "asks": true
+   },
+   "what do you call it": {
+    "what": "One everyday thing with a different word in different Spanish-speaking countries, for natives to answer with theirs.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [],
+    "from": "research 12-28: what shops and apps in this niche post on Threads and what gets their buyers to answer; owner 12-28",
+    "words": 30,
+    "most": 6,
+    "rules": [
+     "One everyday object or act (a straw, a bus, a cool thing, a kid, a hangover) and its word in three or four countries, a country and its word a line.",
+     "Every word is really used for it in that country.",
+     "It ends on one short question asking what it is where the reader is from.",
+     "Never a thing already posted; never the famous ones (popote) unless the list surprises."
+    ],
+    "gates": [
+     "Is every word really used in the country named?",
+     "Would a native speaker from a country not listed reply at once?",
+     "Is the thing one everybody uses every day?"
+    ],
+    "models": [
+     {
+      "post": "If you don't speak Spanish or weren't even born Hispanic, you can't tell me how to speak my language, I won't say Latinx, it's not a spanish word.",
+      "likes": "1.8K likes, 508 replies: native speakers answer for their own Spanish, Threads search Top 'spanish word', 12-28"
+     }
+    ],
+    "asks": true
+   },
+   "the learner's moment": {
+    "what": "One moment every Spanish learner has lived, said so they see themselves in it.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [],
+    "from": "research 12-28: what shops and apps in this niche post on Threads and what gets their buyers to answer; owner 12-28",
+    "words": 25,
+    "most": 2,
+    "rules": [
+     "One moment of learning Spanish everyone who tries has lived: understanding a whole podcast and freezing at a waiter, a native slowing down, dreaming in Spanish once.",
+     "Specific: a place, a word, what happened.",
+     "A plain statement, no lesson, no advice."
+    ],
+    "gates": [
+     "Would every learner say 'this is exactly it'?",
+     "Is it one moment, never a tip?"
+    ],
+    "models": [
+     {
+      "post": "Duolingo saw a 35% increase in Spanish learners last night.\nBetter late than never.",
+      "likes": "8.8K likes, 249 reposts, the night of a Spanish-language Super Bowl show, @duolingo, 02-09"
      },
      {
-      "post": "Fluent spanish speakers. Whats the difference between Rezar and Orar? Mentira and Embuste? Is it just a country thing?",
-      "likes": "258 likes, 190 replies, Threads search Top 'spanish speakers', 12-27"
+      "post": "Learning Spanish is understanding an entire podcast and then forgetting how to say \"fork\" at dinner.",
+      "likes": "a learner's moment, @pinspanish, 12-28"
      }
     ]
    }
@@ -171,7 +211,8 @@
    "Short and confident, a little funny; it makes the reader want to try speaking.",
    "Each line makes its own point; a line that repeats one already posted is caught in code, so judge only whether the owner would like it.",
    "12-23 owner: most people reading have no context; none of the trial posts felt right.",
-   "12-27 owner (2): bring people who are learning Spanish; a post may teach one real thing."
+   "12-27 owner (2): bring people who are learning Spanish; a post may teach one real thing.",
+   "12-28 owner: research how language learning platforms use Threads to get customers; the old Fluenetic posts were not good enough."
   ],
   "rejected": [
    {

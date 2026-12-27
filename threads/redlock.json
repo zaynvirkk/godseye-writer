@@ -132,27 +132,7 @@
      0,
      0
     ],
-    "liked": [],
-    "from": "research 12-27: Threads search Top in the buyer's own niche; owner 12-27: aim at the people the site sells to",
-    "words": 25,
-    "most": 2,
-    "rules": [
-     "One or two short sentences about a lifter and their own past: the logbook, last week's sets, the one extra rep, the PR nobody else noticed.",
-     "Told about a lifter or lifters, never I or you.",
-     "No numbers: no weights, reps or minutes.",
-     "The turn lands in the last words."
-    ],
-    "gates": [
-     "Would a lifter who writes down every set recognise the moment?",
-     "Is it about beating their own past, not other people?",
-     "Does it leave the reader prouder of an ordinary session?"
-    ],
-    "models": [
-     {
-      "post": "to my 38 followers, I hit a PR tonight. 105lbs. that's about 95% of my BW. I am proud",
-      "likes": "6.4K likes, 205 replies, Threads search Top 'bench press bodyweight', 12-27"
-     }
-    ]
+    "liked": []
    },
    "pound for pound": {
     "what": "Who is really strong for their size, and the silent race with the lifter on the next rack who has no idea they are in it.",
@@ -160,25 +140,64 @@
      0,
      0
     ],
+    "liked": []
+   },
+   "the plateau": {
+    "what": "The stuck-for-weeks moment every regular lifter knows, for the replies to say what got them moving again.",
+    "marks": [
+     0,
+     0
+    ],
     "liked": [],
-    "from": "research 12-27: Threads search Top in the buyer's own niche; owner 12-27: aim at the people the site sells to",
-    "words": 25,
-    "most": 2,
+    "from": "research 12-28: what shops and apps in this niche post on Threads and what gets their buyers to answer; owner 12-28",
+    "words": 35,
+    "most": 3,
     "rules": [
-     "One or two short sentences about strength for a lifter's size, or the unspoken race with another lifter.",
-     "Respects every body: the small lifter and the big one both come out with something.",
-     "No numbers: no weights, reps or minutes.",
-     "The turn lands in the last words."
+     "One specific plateau moment: the same weight for weeks, a lift that went backwards, a log that will not move.",
+     "Told about a lifter or as the moment itself, never advice.",
+     "It may end on one short question to lifters.",
+     "No numbers."
     ],
     "gates": [
-     "Would lifters argue about it or tag a gym friend?",
-     "Does it respect every body size?",
-     "Is it free of numbers?"
+     "Would every regular lifter recognise it?",
+     "Would lifters reply with what worked for them?",
+     "Is it free of numbers and advice?"
     ],
     "models": [
      {
-      "post": "All those 'men should be able to do 20 pull ups' posts, suggest to me that those people have no idea how hard pull ups actually are.",
-      "likes": "492 likes, 275 replies, Threads search Top 'strength standards', 12-27"
+      "post": "Do you guys ever go through a phase in the gym where you're stuck lifting the same weights for weeks and can't figure out why you're not getting stronger?",
+      "likes": "267 likes, 67 replies, Fitness Threads, @alex.johnathon_, 12-06"
+     }
+    ],
+    "asks": true
+   },
+   "gym life": {
+    "what": "One small truth of gym life every regular has lived, said so they send it to their gym friend.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [],
+    "from": "research 12-28: what shops and apps in this niche post on Threads and what gets their buyers to answer; owner 12-28",
+    "words": 22,
+    "most": 2,
+    "rules": [
+     "One moment from the gym floor: between sets, the rack, the mirror, the playlist, the regulars.",
+     "Specific and a little absurd; the turn in the last words.",
+     "No numbers, never advice, never a slogan."
+    ],
+    "gates": [
+     "Would a regular send it to a gym friend?",
+     "Is it a moment, never a slogan?"
+    ],
+    "models": [
+     {
+      "post": "No gym crush in sight, what am I supposed to look at between sets",
+      "likes": "280 likes, 26 replies, Threads search Top 'gym progress', 12-08"
+     },
+     {
+      "post": "Being a lifter is spending the entire day dreading leg day and then getting mildly offended when someone suggests skipping it.",
+      "likes": "19 likes on 162K followers: the same shape, too familiar, @rpstrength, 12-27"
      }
     ]
    }
@@ -187,7 +206,8 @@
    "Kept: blunt truths with a turn and exact gym moments. The turn lands in the last words.",
    "Rejected as basic: lists of hard truths, plain advice, food data and myths as Threads lines, gym crush and gym villain jokes, rest timer jokes.",
    "One plain sentence, maybe two. No lesson, no coach voice.",
-   "12-27 owner (2): bring the lifters who want to beat last week and the lifters their size; still no numbers."
+   "12-27 owner (2): bring the lifters who want to beat last week and the lifters their size; still no numbers.",
+   "12-28 owner: research what brings the right people to redlock.club; app accounts posting slogan lines get about one like."
   ],
   "rejected": [
    {

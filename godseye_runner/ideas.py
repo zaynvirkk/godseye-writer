@@ -12,8 +12,7 @@ posts it was learned from, and yes/no questions a post in it must pass. Nothing 
 
 1. Pitch: the writers in turn draft twice (`PITCHERS`) in each format, until `DRAFT_BY`, the best of twenty subjects,
    from its rules, its top posts, the owner's kept lines in it and their reasons for what they turned down. A format
-   with Wikipedia categories (`wiki`) writes only about DRAWN articles drawn from them, never from a model's memory,
-   naming the article each post is about.
+   with `designs` writes each post for one of the shop's designs, the design's picture going out beside it.
 2. Check: code cuts what breaks a rule (length past the format's, more sentences than its `most`, two unless it says,
    a semicolon, I/me, you, asks, links, repeats, banned words).
 3. Taste: every kept and rejected line of the owner is embedded (bge-small on GodsEye's own Workers AI, cached) and a ridge model learns
@@ -21,7 +20,7 @@ posts it was learned from, and yes/no questions a post in it must pass. Nothing 
 4. Punch-up: the best writer rewrites the drafts just under the bar, and they are scored again.
 5. Edit: the finalists are read by a fact-checker, by a gatekeeper holding each to its format's questions and twice by
    a stranger who sorts them by point and says what each means, and every named fact the fact-checker believes is
-   proved on Wikipedia, a post about a drawn article against that article; a false, unconfirmed or unproved claim, a
+   proved on Wikipedia; a false, unconfirmed or unproved claim, a
    post failing its format, a post the stranger had to guess at or would scroll past, and a post both strangers say
    makes an earlier one's point are cut. A worn turn of phrase appears once a
    batch, and no format fills more than PER_ANGLE of a trial.
@@ -30,7 +29,6 @@ posts it was learned from, and yes/no questions a post in it must pass. Nothing 
    (PROVEN) is no longer written in."""
 from __future__ import annotations
 
-import functools
 import hashlib
 import json
 import random
@@ -102,10 +100,7 @@ EDIT_BY = 160 * 60  # seconds into a job after which the editor starts no new re
 # five trials ran past the writer's 150 minutes and every post was lost)
 BAR = 12  # the owner's newest rejected lines, with their reasons, the stranger is shown as the account's bar
 POSTED = 30  # and the lines it already posted, so a post saying one again is cut (12-23: "the recording shows a limp", then "a spasm")
-INTRO = 1000  # characters of a drawn article's intro: what the writer writes from and the post is proved against
-DRAWN = 12  # Wikipedia articles a pitch in a format with `wiki` categories writes about, drawn at random from them (12-27, the
-# owner: Empyr's McDonald's land, Michelin guide and Nike posts were "too obvious and well known"; a model's memory holds
-# the famous stories, so the subjects come from the categories, not from the writer)
+DESIGNS = 6  # designs a pitch in a format with `designs` is handed, so each pitch sells different ones
 MAX_WORDS = 45  # the posts that travel are one line, a short list or a moment told in two lines (12-25: the top posts in each niche run to 40 words)
 SAME = 0.835  # a draft this close to a line the owner kept is that line reworded (12-22: on bge-small this marks as many of the owner's 554 lines as Nemotron's 0.83 did, where copies sat at 0.83-0.88)
 TURNS_WAITED = 60  # rounds a piece of work waits while its writers are only busy, at most WAIT_MAX_S apart: about an hour
@@ -159,7 +154,7 @@ def craft(kit: dict, a: dict | None = None) -> str:
     shape = (f"One post of at most {cap} words in short lines, one sentence a line, inside {T.MAX} characters. Never a list." if most > 2
              else f"One line of at most {MAX_WORDS} words, or an opening line and a list (each entry at most {ENTRY_WORDS} words), all inside {T.MAX} characters."
              if kit["lists"] else f"One line of at most {MAX_WORDS} words, inside {T.MAX} characters. Never a list.")
-    ask = ("A statement, or a puzzle that ends on one short question for the replies; never a request" if (a or {}).get("asks")
+    ask = ("A statement, or one that ends on one short question for the replies; never a request" if (a or {}).get("asks")
            else "A plain statement, never a question or a request")
     return f"""- {shape}
 - {ask} ("recommend me", "is it just me", "anyone else").
@@ -275,11 +270,11 @@ def lessons_for(lessons: list[str], k: int) -> list[str]:
     return [lessons[(k * LESSONS + i) % len(lessons)] for i in range(min(LESSONS, len(lessons)))]
 
 
-def write_prompt(kit: dict, angle: str, avoid: list[str], lately: list[str], n: int, lessons: list[str], subjects=()) -> str:
+def write_prompt(kit: dict, angle: str, avoid: list[str], lately: list[str], n: int, lessons: list[str], designs=()) -> str:
     a, ideas = kit["ideas"]["angles"][angle], kit["ideas"]
     late = f"\nWhat this audience answered to lately:\n{bullets(lately)}\n" if lately else ""
-    drawn_ = (f"\nThe subjects: write each post about one of these Wikipedia articles, from what it says, one post an article at most. "
-              f"A post about anything not in this list is thrown away:\n{bullets(subjects)}\n" if subjects else "")
+    shop_ = (f"\nThe shop's designs: write each post for one of these, the one whose picture goes out beside it, one post a design at most. "
+              f"A post for anything not in this list is thrown away:\n{bullets(designs)}\n" if designs else "")
     return f"""You write Threads posts for {kit['project']}. The words you return are the whole post, posted exactly as written.
 
 Who reads them:
@@ -291,7 +286,7 @@ The format: {angle}. {a['what']}
 
 {fmt(a)}
 {examples(kit, a)}
-{drawn_ or taught(lessons)}
+{shop_ or taught(lessons)}
 What the owner wants:
 {bullets(ideas['taste'])}
 
@@ -309,14 +304,14 @@ Already posted or made, so never again:
 {json.dumps(avoid[:80], ensure_ascii=False)}
 
 First plan 20 posts in this format, each with a different subject, every one following its rules; then write only the {n} strongest, the ones that pass every question above and would sit beside its top posts. Count the words: a post, or a list's opening line, over {longest(kit, angle)} words is thrown away, however good. Return only a JSON array of objects:
-{{"id": "short_snake_id", "feeling": "what the reader feels", "shared_by": "who passes it on, and why", {'"subject": "the title of the article it is about", ' if subjects else ''}{fields(kit, a)}}}"""
+{{"id": "short_snake_id", "feeling": "what the reader feels", "shared_by": "who passes it on, and why", {'"design": "the name of the design it is for", ' if designs else ''}{fields(kit, a)}}}"""
 
 
 def fields(kit: dict, a: dict | None = None) -> str:
     """The post's fields in a writer's JSON. An account that posts no lists gets no list field (12-27: handed one, the
     writers put the lines of Dreadr's longer facts in it and every one was cut as a list). A puzzle carries its answer,
     never posted (12-28: the fact-checker called 7 of Wayfindr's puzzles unsure, having no answer to check)."""
-    answer = ', "answer": "the one answer and the rule that gives it; never posted"' if (a or {}).get("asks") else ""
+    answer = ', "answer": "the one answer and the rule that gives it; never posted"' if (a or {}).get("answer") else ""
     if kit["lists"]:
         return '"observation": "the post, or a list\'s opening line", "list": ["one entry each, for a list; empty otherwise"]' + answer
     return '"observation": "the post, its lines split by a new line"' + answer
@@ -406,7 +401,7 @@ The near misses:
 {near}
 
 Rewrite each one twice so it sits beside the kept lines: shorter, the turn sharper and in the last words, the same subject or a better one in the same format, every rule of its format kept and every one of its questions passed. Return only a JSON array of objects:
-{{"from": the near miss's number, {fields(kit, {"asks": any(kit["ideas"]["angles"][c["angle"]].get("asks") for c in misses)})}}}"""
+{{"from": the near miss's number, {fields(kit, {"answer": any(kit["ideas"]["angles"][c["angle"]].get("answer") for c in misses)})}}}"""
 
 
 def sentences(line: str) -> int:
@@ -441,8 +436,6 @@ def problems(kit: dict, card: dict, avoid: list[str]) -> list[str]:
     if ";" in said:
         out.append("has a semicolon")
     a = ideas["angles"][card["angle"]]
-    if a.get("wiki") and not card.get("source"):
-        out.append("not about one of the articles handed over")
     got, want, most = sentences(card["observation"]), a.get("sentences"), a.get("most", 2)
     if want and got != want:
         out.append(f"is {got} sentences; this format is {want}")
@@ -458,9 +451,11 @@ def problems(kit: dict, card: dict, avoid: list[str]) -> list[str]:
     for s in ideas.get("sets", []):  # Stellr: a list for every house or sign names each one, in order
         if re.search(s["when"], card["observation"], re.I) and [e.split(":")[0].strip() for e in entries(card)] != s["starts"]:
             out.append(f"must list {', '.join(s['starts'])}, in that order, one line each")
-    if a.get("asks") and not str(card.get("answer", "")).strip():
+    if a.get("designs") and not card.get("picture"):
+        out.append("not for one of the shop's designs")
+    if a.get("answer") and not str(card.get("answer", "")).strip():
         out.append("a puzzle without its answer")
-    same = (lambda x, y: x.split() == str(y).split()) if a.get("asks") else close  # 12-28: "Number series: ... What comes next?" shares most words
+    same = (lambda x, y: x.split() == str(y).split()) if a.get("answer") else close  # 12-28: "Number series: ... What comes next?" shares most words
     if hit := next((y for y in avoid if same(card["observation"], y)), None):
         out.append(f"repeats: {hit[:80]}")
     return out
@@ -542,7 +537,7 @@ def checked(kit: dict, drafted: list[dict], avoid: list[str], seen: list[str]) -
 
 
 def ideas(kit: dict, avoid: list[str], ask, writers: list[str], lessons: list[str], seed: int = 0, lately=(), log=print,
-          until: float = float("inf"), draw=None) -> dict:
+          until: float = float("inf")) -> dict:
     """Pitch in each format the kit writes in, check, score on the owner's taste, punch up the drafts just under the bar,
     score again. Every draft comes back with its checks, score and verdict (kept first, best first), and how well the
     taste model predicts the owner. No pitch or punch-up starts or waits for a writer after `until`."""
@@ -554,12 +549,11 @@ def ideas(kit: dict, avoid: list[str], ask, writers: list[str], lessons: list[st
         w, a = call
         order = writers[writers.index(w):] + writers[:writers.index(w)]  # its own writer first, then whoever is free
         try:
-            cats = kit["ideas"]["angles"][a].get("wiki")
-            subjects = (draw or drawn)(cats, DRAWN, seed + k) if cats else []
-            w, got = first(ask, order, write_prompt(kit, a, avoid, list(lately), PER_CALL, lessons_for(lessons, k), subjects), drafts_in, log, until=until)
-            article = {x.split(": ", 1)[0]: x for x in subjects}
-            return [{**{k_: v for k_, v in c.items() if k_ != "subject"}, "id": f"{M.lab(w)}{writers.index(w)}_{k}_{i}", "angle": a, "writer": w,
-                     **({"source": article.get(str(c.get("subject", "")).strip(), "")} if subjects else {})} for i, c in enumerate(got)]
+            shop = shown_designs(kit, a, seed + k)
+            w, got = first(ask, order, write_prompt(kit, a, avoid, list(lately), PER_CALL, lessons_for(lessons, k), [said(d) for d in shop]),
+                           drafts_in, log, until=until)
+            return [{**{k_: v for k_, v in c.items() if k_ != "design"}, "id": f"{M.lab(w)}{writers.index(w)}_{k}_{i}", "angle": a, "writer": w,
+                     **worn(shop, c)} for i, c in enumerate(got)]
         except Exception as e:
             return [{"id": f"pitch {k}", "angle": a, "writer": w, "verdict": "failed", "why": [str(e)[:300]]}]
 
@@ -577,7 +571,7 @@ def ideas(kit: dict, avoid: list[str], ask, writers: list[str], lessons: list[st
         try:
             w, got = first(ask, writers, punch_prompt(kit, misses, avoid), rewrites, log, "punch-up", until)
             punched = [{**c, "id": f"punch_{i}", "angle": misses[int(c["from"]) - 1]["angle"], "writer": w,
-                        "from": text(misses[int(c["from"]) - 1]), **({"source": misses[int(c["from"]) - 1]["source"]} if "source" in misses[int(c["from"]) - 1] else {})}
+                        "from": text(misses[int(c["from"]) - 1]), **{f: misses[int(c["from"]) - 1][f] for f in ("design", "picture") if f in misses[int(c["from"]) - 1]}}
                        for i, c in enumerate(got)]
         except RuntimeError:
             punched = []
@@ -588,6 +582,27 @@ def ideas(kit: dict, avoid: list[str], ask, writers: list[str], lessons: list[st
     rank = {"kept": 0, "unjudged": 1, "cut": 2, "failed": 3}
     return {"ideas": sorted(cards, key=lambda c: (rank[c["verdict"]], -c.get("score", -99))),
             "calibration": {"agree": model["agree"], "of": model["of"]} if model else None}
+
+
+def shown_designs(kit: dict, angle: str, seed: int) -> list[dict]:
+    """A format with `designs` writes each post for one of the shop's designs (all of them, or the ones it names), the
+    design's picture going out beside it (12-28, the owner: "research how ecommerce merch stores use threads to get the
+    traffic to their shop": the shirt's own line next to its picture is what they post)."""
+    want = kit["ideas"]["angles"][angle].get("designs")
+    if not want:
+        return []
+    pool = [d for d in kit["designs"] if want is True or d["name"] in want]
+    return random.Random(seed).sample(pool, min(DESIGNS, len(pool)))
+
+
+def said(design: dict) -> str:
+    return f"{design['name']}: {design['shows']}"
+
+
+def worn(shop: list[dict], card: dict) -> dict:
+    """The design a draft is for and its picture; a draft naming none of the designs it was handed gets neither."""
+    d = next((d for d in shop if d["name"].casefold() == str(card.get("design", "")).strip().casefold()), None)
+    return {"design": d["name"], "picture": d["picture"]} if d else ({"design": ""} if shop else {})
 
 
 def proven(angle: dict) -> bool:
@@ -790,27 +805,6 @@ def wiki(params: dict) -> dict:
         return json.load(r)
 
 
-@functools.lru_cache(maxsize=None)
-def members(category: str) -> tuple[str, ...]:
-    """A Wikipedia category's own articles: never its lists, bibliographies or the article on the category itself."""
-    got = wiki({"action": "query", "list": "categorymembers", "cmtitle": f"Category:{category}", "cmtype": "page", "cmlimit": 500})
-    own = category.lower().rstrip("s")
-    return tuple(t for m in got["query"]["categorymembers"] if not (t := m["title"]).startswith(("List of", "Lists of", "Bibliography"))
-                 and t.lower().rstrip("s") != own and t.lower() not in own)
-
-
-def drawn(categories: list[str], n: int, seed: int) -> list[str]:
-    """n articles drawn at random from the categories, each category as likely as the next however many articles it
-    holds, each article its title and the opening of its Wikipedia intro."""
-    rng, pools, titles = random.Random(seed), {c: list(members(c)) for c in categories}, []
-    while len(titles) < n and (left := [c for c, ts in pools.items() if ts]):
-        ts = pools[rng.choice(left)]
-        titles.append(ts.pop(rng.randrange(len(ts))))
-        pools = {c: [t for t in xs if t not in titles] for c, xs in pools.items()}
-    pages = wiki({"action": "query", "prop": "extracts", "exintro": 1, "explaintext": 1, "exlimit": 20, "redirects": 1, "titles": "|".join(titles)})["query"]["pages"]
-    return [f"{p['title']}: {' '.join(p.get('extract', '').split())[:INTRO]}" for p in pages.values() if p.get("extract")]
-
-
 def evidence(query: str, post: str) -> str:
     """The Wikipedia passages that share most words with a post, from the articles its search finds first."""
     def search(q: str) -> list[str]:
@@ -879,15 +873,10 @@ def edit(ask, writers: list[str], cards: list[dict], log=print, look=evidence, b
         gate = {i: got[k] for k, i in enumerate(gated, 1)}
     r = {i: r[i + b] for i in range(1, len(cards) + 1)}
     r2 = {i: r2[i + b] for i in range(1, len(cards) + 1)}
-    # a post about a drawn article is proved against that article, never the fact-checker's memory (12-27: it called
-    # most of the articles' own facts unsure, being written about what few people know)
-    named = [i for i in range(1, len(cards) + 1) if cards[i - 1].get("source") or (f[i]["check"] == "true" and str(f[i].get("look_up") or "").strip())]
+    named = [i for i in range(1, len(cards) + 1) if f[i]["check"] == "true" and str(f[i].get("look_up") or "").strip()]
     proof, pw, found = {}, "", []
     if named:
         for i in named:
-            if cards[i - 1].get("source"):
-                found.append(cards[i - 1]["source"])
-                continue
             try:
                 found.append(look(str(f[i]["look_up"]), text(cards[i - 1])))
             except Exception as e:  # unproved is not shown
@@ -900,10 +889,7 @@ def edit(ask, writers: list[str], cards: list[dict], log=print, look=evidence, b
     dup = {i: r[i]["same_as"] if r[i]["same_as"] and r2[i]["same_as"] else 0 for i in r}
     for i, c in enumerate(cards, 1):
         why = []
-        if c.get("source"):
-            if proof[i]["check"] != "backed":
-                why.append((f"edit, {proof[i]['check']} in its article: {proof[i].get('why') or 'the article does not say it'}", pw))
-        elif f[i]["check"] != "true":
+        if f[i]["check"] != "true":
             why.append((f"edit, {f[i]['check']}: {f[i].get('why') or 'a claim is untrue'}", fw))
         elif i in proof and proof[i]["check"] != "backed":
             why.append((f"edit, {proof[i]['check']} on Wikipedia: {proof[i].get('why') or f[i]['look_up']}", pw))
@@ -923,7 +909,7 @@ def edit(ask, writers: list[str], cards: list[dict], log=print, look=evidence, b
                     break
         c["read"] = "cut" if why else "kept"
         # what each reader said, on a kept post too (12-25: two untrue posts were shown and nothing told which check passed them)
-        c["said"] = {"facts": f[i]["check"], **({"look_up": f[i].get("look_up") or c["source"].split(": ", 1)[0], "proof": proof[i]["check"]} if i in proof else {}),
+        c["said"] = {"facts": f[i]["check"], **({"look_up": f[i]["look_up"], "proof": proof[i]["check"]} if i in proof else {}),
                      "readers": [r[i]["check"], r2[i]["check"]], **({"again": said_again[i]["check"]} if i in said_again else {}),
                      **({"gates": gate[i]["check"]} if i in gate else {})}
         if why:

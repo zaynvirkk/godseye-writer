@@ -7,10 +7,10 @@
  ],
  "audience": "People aged 18 to 34, mostly women in the US and UK, who wear their dark side: tarot readers, cryptid believers, true-crime podcast listeners, people who love skeletons, ravens and the moon, and a dark joke about bad luck, spite and overthinking. dreadr.com sells them dark graphic tees and hoodies: tarot cards (the Moon, the Tower, the Lovers), skeletons, cryptids, a raven, a spirit board and dark jokes (Running on Spite, Bad Luck Club, Murder Podcasts: My Comfort Show, The Overthinker). They follow an account that talks like one of them.",
  "criteria": [
-  "Talks the way tarot readers, cryptid fans and dark-humour people talk to each other: a card, a creature, a superstition, a death custom or a dark joke they would repost to their own followers.",
-  "Someone who has never heard of Dreadr gets it in one read: the card, creature or custom is named and the situation is an everyday one.",
-  "Dark and funny, or eerie and true. Never a short horror story, never gore, never cruel, never a real crime or its victims.",
-  "Past the obvious: if the second half is the first thing anyone would think of, it fails."
+  "Every post is for one of the shop's designs and goes out beside its picture: the line names the person or the moment the design is for, and the picture is the answer.",
+  "Talks the way tarot readers, cryptid fans, true-crime listeners and dark-humour people talk to each other: something they would repost or send to the friend it describes.",
+  "Never sells: no shirt, tee, hoodie, shop, price, link or 'available now' in the words. The picture does that.",
+  "Never repeats the words printed on the design; the line sets up what the print pays off. Never a short horror story, gore, cruelty or a real crime."
  ],
  "musts": [
   "restraint (must): dread and dark humour, not gore; nothing cruel, nothing about real crimes"
@@ -81,71 +81,23 @@
      0,
      0
     ],
-    "liked": [],
-    "from": "research 12-27: Threads search Top in the buyer's own niche; owner 12-27: aim at the people the site sells to",
-    "words": 60,
-    "most": 4,
-    "wiki": [
-     "Cryptids",
-     "American legendary creatures",
-     "Superstitions",
-     "Death customs",
-     "Ghosts",
-     "Moon myths",
-     "Memento mori",
-     "Ossuaries",
-     "Mummies",
-     "Spiritualism"
-    ],
-    "rules": [
-     "One true fact from the subjects handed over, told in two to four short lines.",
-     "The first line is the fact itself in everyday words, never a term of art or a definition (12-27: \"A monothematic delusion is a state where...\" was lost on a stranger); the last line holds the detail that makes it unsettling.",
-     "Only what the article says: no speculation, nothing added, no gore detail.",
-     "Never told as a story or fiction; never I or you."
-    ],
-    "gates": [
-     "Would most people never have heard of it?",
-     "Does the last line leave the reader uneasy?",
-     "Does a stranger follow it without having heard of the thing before?"
-    ],
-    "models": [
-     {
-      "post": "When a crow dies, other crows gather to investigate what happened and why the crow died.",
-      "likes": "4.4K likes, 168 replies, 123 reposts, Threads search Top 'murder podcast', 12-27"
-     },
-     {
-      "post": "Surgeons put a tooth in a blind person's eye to restore sight. The procedure dates to the 1960s and is still done today.",
-      "likes": "209 points, Bored Panda, 99 Scary Facts That Will Give You The Heebie-Jeebies (readers' points)"
-     },
-     {
-      "post": "Bodies of over 150 dead hikers are on Mount Everest, and they are used as landmarks.",
-      "likes": "159 points, Bored Panda, 99 Scary Facts That Will Give You The Heebie-Jeebies (readers' points)"
-     },
-     {
-      "post": "A radio station in Russia has broadcast a dull, monotonous tone 24 hours a day for about three and a half decades.",
-      "likes": "153 points, Bored Panda, 99 Scary Facts That Will Give You The Heebie-Jeebies (readers' points)"
-     },
-     {
-      "post": "Crows can recognize and remember human faces.",
-      "likes": "219 points, Bored Panda, 99 Scary Facts That Will Give You The Heebie-Jeebies (readers' points)"
-     }
-    ]
+    "liked": []
    },
    "the card for it": {
-    "what": "One tarot card named as the exact vibe of an everyday situation, so tarot people repost it and everyone else still gets the situation.",
+    "what": "One of the shop's tarot designs named as the exact vibe of an everyday situation, so tarot people repost it beside the card's picture.",
     "marks": [
      0,
      0
     ],
     "liked": [],
-    "from": "research 12-27: Threads search Top in the buyer's own niche; owner 12-27: aim at the people the site sells to",
+    "from": "research 12-28: what shops and apps in this niche post on Threads and what gets their buyers to answer; owner 12-28",
     "words": 22,
     "most": 2,
     "rules": [
-     "One line: an everyday situation, then the one tarot card it is.",
-     "The card is real (a Major Arcana card, or a well-known minor such as the Ten of Swords or the Three of Swords) and its real meaning is what makes it land: the Tower is sudden collapse, the Moon is confusion and worry, the Hanged Man is stuck waiting, the Ten of Swords is rock bottom with drama, the Devil is the thing nobody can quit, the Fool is a start with no plan.",
+     "One line: an everyday situation, then the shop's card it is (the Moon, the Tower, the Lovers, the Overthinker).",
+     "The card's real meaning makes it land: the Tower is sudden collapse, the Moon is confusion and worry, the Lovers is a bond and a choice, the Overthinker is the 3 a.m. replay.",
      "The situation is one nearly everyone has lived this year: work, a group chat, money, dating, a family dinner, a Monday.",
-     "The card or the twist on it is the joke; never explain the card."
+     "Never explain the card; never a word about clothes or the shop."
     ],
     "gates": [
      "Is the card's real meaning what makes it funny?",
@@ -157,6 +109,12 @@
       "post": "The collective vibe right now feels like the Tower card took Adderall.",
       "likes": "2.7K likes, 69 replies, 394 reposts, Threads search Top 'tower card', 12-27"
      }
+    ],
+    "designs": [
+     "The Moon",
+     "The Tower",
+     "The Lovers",
+     "The Overthinker"
     ]
    },
    "dark-joke people": {
@@ -165,35 +123,73 @@
      0,
      0
     ],
+    "liked": []
+   },
+   "the moment it's for": {
+    "what": "The exact everyday moment one design is for, so the people who live it see the picture and want it.",
+    "marks": [
+     0,
+     0
+    ],
     "liked": [],
-    "from": "research 12-27: Threads search Top in the buyer's own niche; owner 12-27: aim at the people the site sells to",
-    "words": 22,
+    "from": "research 12-28: what shops and apps in this niche post on Threads and what gets their buyers to answer; owner 12-28",
+    "words": 20,
     "most": 2,
     "rules": [
-     "One line about a kind of person, told in the third person: people who, the friend who, or a name for the type.",
-     "Dark and dry: death, bad luck, spite, a murder podcast, a curse, a skeleton or a crow, played for a laugh the type recognises in themselves.",
-     "The turn lands in the last words and goes one step past the obvious.",
-     "Never cruel, never about a real crime or its victims."
+     "One or two short lines naming one moment the people this design is for live all the time: falling asleep to a murder podcast, a 3 a.m. replay of a conversation from 2019, the bad-luck day where everything goes wrong, the coffee that keeps the spite going.",
+     "The design's own joke is the punchline, and the picture delivers it: the words stop just before it.",
+     "Specific and lived, never a slogan: a time, a place, an object, something somebody did.",
+     "Never the design's printed words, never a word about clothes or the shop."
     ],
     "gates": [
-     "Would the kind of person it describes send it to a friend as their own portrait?",
-     "Is it dark and funny at once?",
-     "Is the last part unexpected?"
+     "With the design's picture beside it, does the picture finish the joke the line starts?",
+     "Would the person it describes send it to a friend who is exactly this?",
+     "Is it a moment, never a slogan or a fact?"
     ],
     "models": [
      {
-      "post": "Not every chemistry joke gets a reaction, so it's best to tell them periodically.",
-      "likes": "2.6K likes, 57 replies, 56 reposts, Threads search Top 'dark humor', 12-27"
+      "post": "Not a phase, Grandma…",
+      "likes": "86 likes, 10 reposts, 9 shares, posted with the tee's photo, @blackcraftcult (262K followers), 12-10"
      },
      {
-      "post": "Running on Spite",
-      "likes": "a Dreadr tee: the shop's own kind of joke"
-     },
-     {
-      "post": "Murder Podcasts: My Comfort Show",
-      "likes": "a Dreadr tee: the shop's own kind of joke"
+      "post": "Forever mood☕️🔪🩸",
+      "likes": "20 likes with the tee photo and the shop link in the words: a slogan and a link do worse than a line, @blackcraftcult, 12-15"
      }
-    ]
+    ],
+    "designs": true
+   },
+   "who wears it": {
+    "what": "A line of belonging the people one design is for would repost as their own, the design's picture beside it.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [],
+    "from": "research 12-28: what shops and apps in this niche post on Threads and what gets their buyers to answer; owner 12-28",
+    "words": 14,
+    "most": 2,
+    "rules": [
+     "One short line that says who these people are in their own words: a taste, a habit, a stance, said with total confidence.",
+     "It sounds like the reader talking about themselves to their own followers, never like a brand.",
+     "Dark and funny, never mean: it laughs with them, at the rest of the world.",
+     "Never the design's printed words, never a word about clothes or the shop."
+    ],
+    "gates": [
+     "Would the people this design is for repost it as their own?",
+     "Is it said with confidence, never a question or a wish?",
+     "Does the design's picture beside it make it truer?"
+    ],
+    "models": [
+     {
+      "post": "Horror really is the best genre.",
+      "likes": "363 likes, 44 reposts, @blackcraftcult, 12-19"
+     },
+     {
+      "post": "Love me like my demons do 🖤🥀",
+      "likes": "156 likes, 25 replies, @blackcraftcult, 12-17"
+     }
+    ],
+    "designs": true
    }
   },
   "taste": [
@@ -201,7 +197,8 @@
    "Dread by implication, never gore.",
    "12-23 owner: one line, never a list; no cults; no films or familiar stories seen through a horror lens. (12-27: a true unsettling fact runs to a few short lines.)",
    "12-27 owner: never a short horror story (two-sentence horror, a flip, one beat of horror in ordinary life): that is not how Threads or its audience works.",
-   "12-27 owner (2): dreadr.com is a shop of dark graphic tees and hoodies; every post should bring the people who would wear them (tarot, cryptids, skeletons, ravens, dark jokes)."
+   "12-27 owner (2): dreadr.com is a shop of dark graphic tees and hoodies; every post should bring the people who would wear them (tarot, cryptids, skeletons, ravens, dark jokes).",
+   "12-28 owner: dreadr.com is a merch store; every post must bring relevant traffic to the shop, the way merch shops use Threads."
   ],
   "rejected": [
    {
@@ -1472,5 +1469,87 @@
    "the real monster was"
   ]
  },
- "lists": false
+ "lists": false,
+ "designs": [
+  {
+   "name": "The Moon",
+   "shows": "an engraved Moon tarot card, numbered XVIII. Its line: for people who pull the Moon card and take it personally",
+   "picture": "https://dreadr-com--shop.us-east.modal.run/img/moon-wear.webp"
+  },
+  {
+   "name": "My Demons",
+   "shows": "three cute red demons peeking round a thorny red heart, lettered My Demons Think You're Cute",
+   "picture": "https://dreadr-com--shop.us-east.modal.run/img/demons-wear.webp"
+  },
+  {
+   "name": "Running on Spite",
+   "shows": "a skeleton hand holding a mug of black coffee, the steam shaped like a skull, reading Running on Spite & Black Coffee",
+   "picture": "https://dreadr-com--shop.us-east.modal.run/img/spite-wear.webp"
+  },
+  {
+   "name": "Quoth the Raven",
+   "shows": "an engraved raven on a skull and old books, lettered Quoth the Raven, Absolutely Not",
+   "picture": "https://dreadr-com--shop.us-east.modal.run/img/quoth-wear.webp"
+  },
+  {
+   "name": "Bad Luck Club",
+   "shows": "a smug black cat on a cracked mirror under a ladder, spilled salt, an upside-down horseshoe, lettered Bad Luck Club",
+   "picture": "https://dreadr-com--shop.us-east.modal.run/img/blackcat-wear.webp"
+  },
+  {
+   "name": "The Lovers",
+   "shows": "an engraved Lovers tarot card: two skeletons kissing under a crescent moon, wrapped in red roses. Its line: till death, and then some",
+   "picture": "https://dreadr-com--shop.us-east.modal.run/img/lovers-wear.webp"
+  },
+  {
+   "name": "Cryptid Society",
+   "shows": "a retro souvenir badge of the Mothman on a bridge under a full moon, reading Cryptid Society, Point Pleasant Chapter",
+   "picture": "https://dreadr-com--shop.us-east.modal.run/img/cryptid-wear.webp"
+  },
+  {
+   "name": "The Overthinker",
+   "shows": "a parody tarot card of a skeleton awake in bed at 3 a.m., lettered The Overthinker. Its line: replays everything",
+   "picture": "https://dreadr-com--shop.us-east.modal.run/img/overthinker-wear.webp"
+  },
+  {
+   "name": "The Tower",
+   "shows": "an engraved Tower tarot card: a stone tower struck by lightning, flames in its windows, two skeletons falling. Its line: for when everything falls apart at once",
+   "picture": "https://dreadr-com--shop.us-east.modal.run/img/tower-wear.webp"
+  },
+  {
+   "name": "Spirit Board",
+   "shows": "a hoodie with a spirit board planchette on the front and the alphabet down both sleeves",
+   "picture": "https://dreadr-com--shop.us-east.modal.run/img/board-hoodie-wear.webp"
+  },
+  {
+   "name": "My Comfort Show",
+   "shows": "a skeleton in a blanket in an armchair with tea watching a crime scene on TV, lettered My Comfort Show Has a Body Count",
+   "picture": "https://dreadr-com--shop.us-east.modal.run/img/comfort-wear.webp"
+  },
+  {
+   "name": "Murder Podcasts",
+   "shows": "a smiling skeleton asleep in bed in headphones beside a sleeping black cat, reading Falls Asleep to Murder Podcasts",
+   "picture": "https://dreadr-com--shop.us-east.modal.run/img/podcast-wear.webp"
+  },
+  {
+   "name": "It's All Connected",
+   "shows": "a grey alien in a bathrobe with a coffee mug in front of a cork board of UFO, Bigfoot and Mothman photos joined by red string, lettered It's All Connected",
+   "picture": "https://dreadr-com--shop.us-east.modal.run/img/conspiracy-wear.webp"
+  },
+  {
+   "name": "Bare Bones",
+   "shows": "a skeleton print, the wearer's own skeleton worn on the outside",
+   "picture": "https://dreadr-com--shop.us-east.modal.run/img/bones-wear.webp"
+  },
+  {
+   "name": "Cryptids Don't Believe in You",
+   "shows": "Bigfoot, the Mothman and the Loch Ness Monster staring unimpressed in a moonlit forest, lettered Cryptids Don't Believe in You Either",
+   "picture": "https://dreadr-com--shop.us-east.modal.run/img/believe-wear.webp"
+  },
+  {
+   "name": "Scream at the Moon",
+   "shows": "an opossum on a trash can screaming at a full moon, reading Scream at the Moon, It Helps",
+   "picture": "https://dreadr-com--shop.us-east.modal.run/img/possum-wear.webp"
+  }
+ ]
 }

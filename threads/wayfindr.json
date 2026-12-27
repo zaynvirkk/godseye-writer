@@ -114,7 +114,8 @@
       "likes": "a question from iq.wayfindr.life's own test"
      }
     ],
-    "asks": true
+    "asks": true,
+    "answer": true
    },
    "signs of real intelligence": {
     "what": "A sign of real intelligence, or a belief about smart people turned around, that the reader checks against themselves or someone they know.",
@@ -122,31 +123,7 @@
      0,
      0
     ],
-    "liked": [],
-    "from": "research 12-27: Threads search Top in the buyer's own niche; owner 12-27: aim at the people the site sells to",
-    "words": 40,
-    "most": 3,
-    "rules": [
-     "Two or three short lines: a sign of intelligence, or a common belief about smart people turned around, then what it looks like in a real person (12-27, the owner: never just a sentence).",
-     "Something the reader can check against themselves or someone they know.",
-     "True to what is known about intelligence; never an invented study.",
-     "Never you; about people, smart people, the smartest person in a room."
-    ],
-    "gates": [
-     "Would the reader check themselves or a friend against it?",
-     "Would people argue about it in the replies?",
-     "Is it true to what is known about intelligence?"
-    ],
-    "models": [
-     {
-      "post": "I've noticed a pattern: the smarter someone is, the more often they say \"I don't know.\"",
-      "likes": "8.3K likes, 200 replies, 405 reposts, Threads search Top 'only smart people', 12-27"
-     },
-     {
-      "post": "hey you're really smart but imagine if you were consistent.",
-      "likes": "72.5K likes, 627 replies, 6K reposts, Threads search Top 'only smart people', 12-27"
-     }
-    ]
+    "liked": []
    },
    "IQ score truths": {
     "what": "One true thing about IQ scores, IQ tests, gifted programs or Mensa that most people get wrong.",
@@ -179,12 +156,42 @@
       "likes": "3.8K likes, 384 replies, Threads search Top 'iq test', 12-27"
      }
     ]
+   },
+   "the trick question": {
+    "what": "One short question whose quick answer is wrong, so the replies fill with both and readers want to test themselves.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [],
+    "from": "research 12-28: what shops and apps in this niche post on Threads and what gets their buyers to answer; owner 12-28",
+    "words": 40,
+    "most": 3,
+    "rules": [
+     "One short question in plain words whose first answer most people give is wrong, and whose right answer follows from careful reading or simple arithmetic.",
+     "Never a known one (the bat and the ball, the lily pads, the widgets); a fresh one in that shape.",
+     "It ends on the question; the answer, and why the quick one is wrong, goes in the answer field only."
+    ],
+    "gates": [
+     "Does the quick answer feel right and turn out wrong?",
+     "Is there exactly one right answer?",
+     "Is it fresh, not a famous one?"
+    ],
+    "models": [
+     {
+      "post": "I Q test",
+      "likes": "17 likes, 103 replies: a test question gets six replies for every like, @02_math, 03-26"
+     }
+    ],
+    "asks": true,
+    "answer": true
    }
   },
   "taste": [
    "The reveal lands in the last line.",
    "12-27 owner (2): get people interested in taking an IQ test; a puzzle may leave its answer to the replies.",
-   "12-27 owner: a thread, never just one sentence."
+   "12-27 owner: a thread, never just one sentence.",
+   "12-28 owner: iq.wayfindr.life is an IQ test; every post should make people want to take one."
   ],
   "rejected": [
    {
