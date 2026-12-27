@@ -1,0 +1,43 @@
+# The Empyr press (pdflab empyr_reels/press): each job is a branch holding everything it needs; this runs work.py on it, a share
+# a machine, then joins the film. Published to GodsEye's public repo by GodsEye's scripts/publish-writer.sh.
+name: press
+on:
+  workflow_dispatch:
+    inputs:
+      branch: {description: "the job's branch", required: true}
+      ks: {description: "the shares, as 0,1,2", required: true}
+      film: {description: "yes to join the pieces into the film", required: true, default: "no"}
+run-name: ${{ inputs.branch }}
+permissions:
+  contents: read
+jobs:
+  work:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: true
+      matrix:
+        k: ${{ fromJSON(format('[{0}]', inputs.ks)) }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: "${{ inputs.branch }}"}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: python3 work.py ${{ matrix.k }}
+        env: {VOICE_KEY: "${{ secrets.VOICE_KEY }}"}   # the lessons' voices (pdflab/voice.py): this repo is public and the lessons are not
+      - uses: actions/upload-artifact@v4
+        with: {name: "out-${{ matrix.k }}", path: out, retention-days: 2, if-no-files-found: error, compression-level: 0}
+  film:
+    needs: work
+    if: inputs.film == 'yes'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: "${{ inputs.branch }}"}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - uses: actions/download-artifact@v4
+        with: {pattern: "out-*", path: out, merge-multiple: true}
+      - run: python3 work.py film
+      - uses: actions/upload-artifact@v4
+        with: {name: film, path: film, retention-days: 2, compression-level: 0}

@@ -8,6 +8,7 @@ control plane asks for it, and stops when nothing is left to write.
 - `godseye_runner/pin_trials.py` makes a Pinterest trial and `pin_pages.py` draws each pin; `pins/<account>.json` holds
   what measured pins showed for each account. Icons are Lucide's (ISC licence).
 - `godseye_runner/films.py` makes a short film with an engine it fetches from the control plane.
+- `.github/workflows/press.yml` renders films a frame range per machine; each job is a short-lived `press-*` branch holding what it needs.
 - `threads/<account>.json` holds each account's angles, kept lines and rejections.
 
 This repository is published from a private one; changes made here are overwritten.

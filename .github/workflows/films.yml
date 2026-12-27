@@ -1,5 +1,6 @@
-# GodsEye's TikTok films: story, drawings, voices, sound and checks. GodsEye's control plane starts a run when a film is wanted and nobody makes one.
-# The engine is private: the run fetches it from GodsEye. Published from GodsEye (scripts/publish-writer.sh).
+# GodsEye's TikTok films: story, pictures, voices, sound and checks. GodsEye's control plane starts a run when a film is wanted and nobody makes one.
+# The engines are private: the run fetches the job's from GodsEye. Empyr's renders on the press (press.yml, this repository), which this run
+# starts with its own token. Published from GodsEye (scripts/publish-writer.sh).
 name: Films
 on:
   workflow_dispatch:
@@ -7,7 +8,8 @@ concurrency:
   group: films
   cancel-in-progress: false
 permissions:
-  contents: read
+  contents: write   # the press's job branches
+  actions: write    # starting and reading the press
 jobs:
   film:
     runs-on: ubuntu-latest
@@ -18,7 +20,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: sudo apt-get install -y -qq ffmpeg
-      - run: pip install -q numpy==2.4.6 scipy==1.18.0 librosa==0.11.0 soundfile==0.14.0 faster-whisper==1.2.1 pillow==12.3.0 playwright==1.61.0 modal==1.6.4 sentry-sdk==2.19.2
+      - run: pip install -q numpy==2.4.6 scipy==1.18.0 librosa==0.11.0 soundfile==0.14.0 faster-whisper==1.2.1 pillow==12.3.0 fonttools==4.63.0 playwright==1.61.0 modal==1.6.4 sentry-sdk==2.19.2
       - run: playwright install --with-deps --only-shell chromium
       # the stages a film has reached, so the next try goes on from there
       - uses: actions/cache/restore@v6
@@ -30,7 +32,9 @@ jobs:
           restore-keys: films-
       - run: python3 -m godseye_runner.films
         env:
-          DREADR: ${{ github.workspace }}/engine
+          ENGINE: ${{ github.workspace }}/engine
+          EMPYR_OUT: ${{ github.workspace }}/engine/out/empyr
+          GH_TOKEN: ${{ github.token }}
           RUNNER_SECRET: ${{ secrets.RUNNER_SECRET }}
           GODSEYE_URL: ${{ secrets.GODSEYE_URL }}
           RUNNER_ID: github-films
@@ -38,7 +42,7 @@ jobs:
           MODAL_TOKEN_SECRET: ${{ secrets.MODAL_TOKEN_SECRET }}
           PYTHONUNBUFFERED: "1"
           SENTRY_DSN: https://bb9f4b454e5d019e8fe8e826deb58123@o4511443865829376.ingest.us.sentry.io/4512602175242240
-      - run: rm -f engine/out/paper/*.mp4
+      - run: rm -f engine/out/paper/*.mp4 engine/out/empyr/*.mp4
         if: always()
       - uses: actions/cache/save@v6
         if: always()
