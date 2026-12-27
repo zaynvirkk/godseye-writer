@@ -144,10 +144,10 @@ def _nim(key: str, model: str, prompt: str, timeout: float, temperature: float =
     return "".join(parts)
 
 
-def _gemini(key: str, model: str, prompt: str, timeout: float, temperature: float = 1.0, images: tuple = ()) -> str:
+def _gemini(key: str, model: str, prompt: str, timeout: float, temperature: float = 1.0, images: tuple = (), thinking: str | None = None) -> str:
     seen = [{"inline_data": {"mime_type": "image/jpeg", "data": base64.b64encode(i).decode()}} for i in images]
-    d = _gemini_post(key, model, GEMINI.format(model), {"contents": [{"parts": [{"text": prompt}, *seen]}], "generationConfig": {"temperature": temperature}}, timeout)
-    return "".join(p.get("text", "") for p in d["candidates"][0]["content"]["parts"] if not p.get("thought"))
+    d = _gemini_post(key, model, GEMINI.format(model), {"contents": [{"parts": [{"text": prompt}, *seen]}], "generationConfig": {"temperature": temperature, **({"thinkingConfig": {"thinkingLevel": thinking}} if thinking else {})}}, timeout)
+    return "".join(p.get("text", "") for p in d["candidates"][0].get("content", {}).get("parts", []) if not p.get("thought"))
 
 
 def _gemini_post(key: str, model: str, url: str, body: dict, timeout: float) -> dict:
@@ -246,7 +246,8 @@ class Models:
     def __call__(self, model: str, prompt: str, rounds: int = BUSY_ROUNDS, until: float = float("inf"), **how) -> str:
         """`until`: the monotonic time after which the call stops waiting, for a slot or out a busy model, and raises
         Busy (12-26: forty pitches queued for Gemini's eight slots and drafting ran 184 minutes of its 80). `how`: a
-        temperature, a timeout for each attempt, and for Gemini the pictures (JPEG bytes) the prompt talks about."""
+        temperature, a timeout for each attempt, and for Gemini the pictures (JPEG bytes) the prompt talks about and how long
+        it may think ("low")."""
         timeout = how.pop("timeout", self.timeout)
         provider, name = model.split(":", 1)
         fn = {"nim": _nim, "gemini": _gemini, "cloudflare": _cloudflare, "groq": _groq, "requesty": _requesty}[provider]
