@@ -28,7 +28,7 @@
     {
      "id": "1139410774493482583",
      "does": "the money words an owner meets every week, each in one plain line",
-     "title": "money|financ|number|business",
+     "title": "money|finance|number|business",
      "saves": 2079,
      "days": 273
     },
@@ -71,14 +71,14 @@
     {
      "id": "1142577367999458281",
      "does": "ways a price changes what people decide, each with what to do",
-     "title": "pric",
+     "title": "price|pricing",
      "saves": 1355,
      "days": 143
     },
     {
      "id": "273664114850280681",
      "does": "why people buy, one named effect at a time, each in a plain sentence",
-     "title": "psycholog|buy|people",
+     "title": "psychology|buy|people",
      "saves": 4253,
      "days": 1060
     },
@@ -141,7 +141,7 @@
     {
      "id": "1019150590697156700",
      "does": "how to work out a price, one step at a time",
-     "title": "how to|step|pric",
+     "title": "how to|step|price|pricing",
      "saves": 451,
      "days": 85
     }

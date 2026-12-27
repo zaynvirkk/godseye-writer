@@ -32,7 +32,7 @@
     {
      "id": "139330182218003979",
      "does": "short replies people say all day, ready to use: Of course, Not yet, I'm on my way",
-     "title": "phrase|say|repl|answer|reaction",
+     "title": "phrase|say|reply|replies|answer|reaction",
      "saves": 466,
      "days": 68
     },
@@ -60,7 +60,7 @@
     {
      "id": "198791771041496792",
      "does": "Mexican slang with what a Mexican means by it",
-     "title": "mexic",
+     "title": "mexico|mexican",
      "saves": 777,
      "days": 2033
     }

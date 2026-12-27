@@ -5,7 +5,8 @@
   "Vedic astrology only: the nine planets are Sun, Moon, Mars, Mercury, Jupiter, Venus, Saturn, Rahu and Ketu. Never Pluto, Neptune, Uranus, aspects or a yearly horoscope.",
   "Every sign, house or planet gets its own line that fits no other one.",
   "Plain words a stranger feels at once: love, marriage, money, family, career, moods.",
-  "Never predict death, illness, divorce or doom."
+  "Never predict death, illness, divorce or doom.",
+  "Never match a real person, living or dead, to a sign, house, planet or star: nobody has checked their chart."
  ],
  "formats": {
   "all 12 signs": {
@@ -61,7 +62,7 @@
     },
     {
      "id": "889883207665129576",
-     "does": "matches every sign with one figure everybody knows and says why they are alike",
+     "does": "matches every sign with one character everybody knows from myth or a story and says why they are alike",
      "title": "sign",
      "saves": 1375,
      "days": 158
