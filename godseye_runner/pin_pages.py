@@ -12,7 +12,7 @@ DATA = Path(__file__).resolve().parents[1] / "pins"
 MOVES = json.loads((DATA / "moves.json").read_text())
 ICONS = json.loads((DATA / "icons.json").read_text())
 MOVE_ART = "https://www.redlock.club/redlock/art/moves/{}.webp"
-SHOP_ART = "https://dreadr-com--shop.us-east.modal.run/img/{}-art.webp"
+WARDROBE = "https://raw.githubusercontent.com/zaynvirkk/godseye-writer/main/pins/wardrobe/{}.webp"  # what an outfit is laid out from
 FONTS = ("https://fonts.googleapis.com/css2?family=Archivo:wght@400..900&family=Onest:wght@400..900&family=Anton"
          "&family=Fraunces:opsz,wght@9..144,500..900&family=Noto+Sans+Symbols:wght@500&display=block")
 SMALLEST = 0.8  # the least of its size the text may shrink to and still read on a phone
@@ -24,7 +24,7 @@ LOOKS = {
     "redlock": [("#ffffff", "#121010", "#d41f27", "#1c1c1c", "#ffffff"), ("#ffffff", "#121010", "#1f4fb5", "#d41f27", "#ffffff"), ("#ffffff", "#121010", "#17784a", "#d41f27", "#ffffff")],
     "wayfindr": [("#ffffff", "#15130f", "#e0301e", "#15130f", "#ffffff"), ("#fff8e8", "#15130f", "#1d5fd1", "#15130f", "#ffffff"), ("#ffffff", "#15130f", "#0b8457", "#15130f", "#ffffff")],
     "empyr": [("#fbf5ea", "#1d1712", "#c8481a", "#1d1712", "#fffdf8"), ("#f1f5fb", "#141a24", "#1f55b5", "#141a24", "#ffffff"), ("#f2f7ef", "#152018", "#22733f", "#152018", "#ffffff")],
-    "dreadr": [("#000000", "#f6ecd2", "#c8201f", "#f6ecd2", "#000000")],
+    "dreadr": [(p, "#161413", "#c8201f", "#161413", p) for p in ("#efece8", "#e9ebea", "#f1eee9", "#ececec", "#efeae0", "#e8e8ea")],
 }
 HEAD = {"stellr": "font-family:Fraunces;font-weight:800;letter-spacing:-.03em", "fluenetic": "font-family:Archivo;font-weight:900;letter-spacing:-.035em",
         "redlock": "font-family:Anton;font-weight:400;text-transform:uppercase", "wayfindr": "font-family:Onest;font-weight:900;letter-spacing:-.045em",
@@ -176,11 +176,30 @@ def sums(project: str, pin: dict, look: int) -> str:
 s{display:block;width:158px;height:158px;text-decoration:none}s svg{width:100%;height:100%}q{quotes:none;font-size:84px;font-weight:900}main b{font-size:112px;font-weight:900;letter-spacing:-.05em;min-width:140px;text-align:center}main b.x{background:var(--c);color:#fff;border-radius:26px;line-height:1.35}""", _head(pin) + f"<main>{out}</main><footer>Answer: {E(pin['answer'])}</footer>")
 
 
-def art(project: str, pin: dict, look: int) -> str:
-    return _page(project, look, "img{width:1000px;height:1500px;object-fit:contain}", f"<img src='{SHOP_ART.format(pin['art'])}' alt=''>")
+SHORT = {"plaid", "mini"}  # skirts short enough for the shoes to stand under them
 
 
-TEMPLATES = {f.__name__: f for f in (cards, rows, icons, plan, moves, answers, rebus, sums, art)}
+def outfit(project: str, pin: dict, look: int) -> str:
+    """One outfit laid out the way the most saved ones are: the shop's garment large in the middle, what goes with it round it."""
+    w, short, hoodie = pin["wears"], pin["wears"]["bottom"] in SHORT, pin["wears"]["top"].endswith("-hoodie")
+    put = lambda name, x, y, wide, high, z: f"<img class='{'top' if name == w['top'] else ''}' src='{WARDROBE.format(name)}' alt='' style='left:{x}px;top:{y}px;width:{wide}px;height:{high}px;z-index:{z}'>"  # noqa: E731
+    out = put(w["top"], *((190, 40, 570, 730) if hoodie else (150, 40, 640, 760)), 5)
+    side = 165 if hoodie else 190  # a hoodie's sleeves hang down beside the small things
+    left, right = [(14, 60, 165, 190), (14, 480, side, 150), (14, 660, side, 150)], [(780, 60, 206, 200)]
+    if short:
+        out += put(w["bottom"], 170, 690, 600, 420, 3) + put(w["shoes"], 255, 1130, 440, 340, 4) + put(w["bag"], 770, 450, 220, 370, 4)
+        left += [(14, 1050, 205, 190), (14, 1275, 205, 190)]
+        right += [(775, 880, 210, 180), (775, 1090, 210, 180), (775, 1290, 210, 180)]
+    else:
+        out += put(w["bottom"], 170, 660, 560, 810, 3) + put(w["shoes"], 700, 1190, 290, 280, 4) + put(w["bag"], 765, 480, 225, 380, 6)
+        left += [(14, 900, 190, 190), (14, 1200, 190, 230)]
+        right += [(780, 930, 206, 200)]
+    order = [left[0], right[0], *left[1:3], right[1], *left[3:], *right[2:]]
+    out += "".join(put(name, *box, 4) for name, box in zip(w["small"], order))
+    return _page(project, look, "img{position:absolute;object-fit:contain;mix-blend-mode:multiply}img.top{mix-blend-mode:normal;filter:drop-shadow(0 10px 14px #0005)}", out)
+
+
+TEMPLATES = {f.__name__: f for f in (cards, rows, icons, plan, moves, answers, rebus, sums, outfit)}
 
 _FIT = """async least => { await document.fonts.ready; await Promise.all([...document.images].map(i => i.decode().catch(() => { throw new Error('no picture ' + i.src) })));
  const root = document.documentElement, over = s => [...document.querySelectorAll(s)].filter(e => e.scrollWidth > e.clientWidth + 1 || e.scrollHeight > e.clientHeight + 1), wide = () => [...document.querySelectorAll('[data-word]')].filter(e => e.scrollWidth > e.clientWidth + 1);

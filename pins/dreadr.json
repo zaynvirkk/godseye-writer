@@ -1,132 +1,405 @@
 {
- "measured": "2026-12-25",
+ "measured": "2026-12-27",
  "audience": "People aged 18 to 34, mostly in the US and UK, who love dark things: horror films, dark anime and manga (Junji Ito, Berserk, Devilman), and the goth and witchy look (a mostly black wardrobe, tarot, moths, candles, a black cat). Dreadr makes free dark anime serials (EVERYONE GETS ONE MURDER, THE SMILE, GOD IS IN THE BASEMENT, THE MUSEUM OF HUMAN SUFFERING) about obsession, religious fanaticism, body horror, betrayal and moral corruption, where the audience isn't sure whom to root for, and sells dark, witchy clothes and objects. Write what these people talk about: dark premises of their own that make them think 'what would I do', dread hiding in ordinary places, monsters they secretly side with, curses and bargains, the witchy and goth life. Never a take on a film, show or book, never a familiar story retold as horror, never cults. 30% hating it and 70% obsessed beats everyone mildly interested.",
  "voice": [
-  "Name exactly what the picture shows, the creature or scene first, then the mood.",
+  "Say the style of the outfit and what the shirt shows, in words people search: goth, alt, grunge, whimsigoth, dark academia.",
+  "The shop sells only the shirt or hoodie. Never say or hint that it sells the rest.",
   "Dry and dark, never gory, never about real victims."
  ],
  "formats": {
-  "artwork": {
-   "template": "art",
-   "what": "One of the shop’s own drawings, alone, filling the pin.",
+  "outfit": {
+   "template": "outfit",
+   "what": "One whole outfit laid out around a shirt or hoodie the shop sells: the garment in the middle, trousers or a skirt under it, shoes, a bag and small things around it. No words on the picture.",
    "evidence": {
-    "times": 1.75,
-    "low": 1.05,
-    "high": 2.91,
-    "pins": 43,
-    "best": 8909
+    "times": 2.92,
+    "low": 1.67,
+    "high": 5.31,
+    "pins": 51,
+    "best": 17524
    },
    "searches": [
-    "cryptid art",
-    "skeleton art design",
-    "vintage graphic tee design",
-    "funny dark humor shirt"
+    "men goth outfit graphic tee",
+    "graphic hoodie outfit alt",
+    "alt outfits graphic tee",
+    "graphic tee outfit with skirt",
+    "grunge outfit graphic tee",
+    "goth clothes",
+    "dark academia graphic tee outfit",
+    "goth outfit graphic tee",
+    "skeleton hoodie outfit",
+    "whimsigoth outfit"
    ],
-   "models": []
+   "models": [
+    {
+     "id": "1083256516654370858",
+     "does": "lays a dark graphic tee over baggy washed jeans, with a cap, headphones, a bag, a belt and silver rings around them",
+     "title": "outfit|look|fit|wear|style|dressed",
+     "saves": 6621,
+     "days": 157,
+     "wears": {
+      "bottoms": [
+       "blue",
+       "grey"
+      ],
+      "shoes": [
+       "skate",
+       "docs"
+      ],
+      "bags": [
+       "tote",
+       "backpack"
+      ],
+      "small": [
+       "cap",
+       "headphones",
+       "belt",
+       "rings",
+       "bracelet",
+       "glasses",
+       "choker"
+      ]
+     }
+    },
+    {
+     "id": "1143773636649351653",
+     "does": "lays a black graphic tee over black cargo trousers with chains, and every black piece that goes with them: choker, cap, bag, trainers, rings",
+     "title": "outfit|look|fit|wear|style|dressed",
+     "saves": 2873,
+     "days": 66,
+     "wears": {
+      "bottoms": [
+       "cargo",
+       "jeans"
+      ],
+      "shoes": [
+       "docs",
+       "skate"
+      ],
+      "bags": [
+       "bag",
+       "backpack"
+      ],
+      "small": [
+       "choker",
+       "studbelt",
+       "rings",
+       "bracelet",
+       "glasses",
+       "beanie",
+       "headphones"
+      ]
+     }
+    },
+    {
+     "id": "676173331587650963",
+     "does": "sets a long skirt with moon jewellery, a small bag and chunky shoes",
+     "title": "outfit|look|fit|wear|style|dressed",
+     "saves": 16092,
+     "days": 817,
+     "wears": {
+      "bottoms": [
+       "velvet",
+       "maxi"
+      ],
+      "shoes": [
+       "mary",
+       "docs"
+      ],
+      "bags": [
+       "bag",
+       "tote"
+      ],
+      "small": [
+       "moonneck",
+       "choker",
+       "rings",
+       "lipstick",
+       "glasses",
+       "candle",
+       "tarot"
+      ]
+     }
+    },
+    {
+     "id": "951315121297177627",
+     "does": "lays a printed black hoodie over wide trousers with headphones, a belt and heavy shoes",
+     "title": "outfit|look|fit|wear|style|dressed",
+     "saves": 10741,
+     "days": 512,
+     "wears": {
+      "bottoms": [
+       "olive",
+       "jeans"
+      ],
+      "shoes": [
+       "docs",
+       "skate"
+      ],
+      "bags": [
+       "backpack",
+       "tote"
+      ],
+      "small": [
+       "headphones",
+       "beanie",
+       "rings",
+       "studbelt",
+       "glasses",
+       "gloves",
+       "bracelet"
+      ]
+     }
+    },
+    {
+     "id": "1106759677219448447",
+     "does": "dresses a short black skirt with a belt, chains and a cross necklace",
+     "title": "outfit|look|fit|wear|style|dressed",
+     "saves": 2156,
+     "days": 25,
+     "wears": {
+      "bottoms": [
+       "plaid",
+       "mini"
+      ],
+      "shoes": [
+       "docs",
+       "mary"
+      ],
+      "bags": [
+       "bag",
+       "tote"
+      ],
+      "small": [
+       "crossneck",
+       "choker",
+       "studbelt",
+       "rings",
+       "lipstick",
+       "glasses",
+       "gloves",
+       "moonneck",
+       "candle"
+      ]
+     }
+    }
+   ]
   }
  },
  "searches": {
-  "cryptid art": {
-   "saves": 685,
-   "best": 8101,
-   "pins": 17,
-   "top": [
-    "Cryptid Poster",
-    "Cryptid Poster",
-    "Watercolor Painting, Loch Ness monster",
-    "The Yowie: Australian Bigfoot Cryptid Art and Free Dark Phone Wallpaper",
-    "Bigfoot: Pacific Northwest Sasquatch Cryptid Art and Free Dark Phone Wallpaper"
-   ],
-   "demand": 4.42
-  },
-  "skeleton art design": {
-   "saves": 333.0,
-   "best": 7365,
+  "men goth outfit graphic tee": {
+   "saves": 872.5,
+   "best": 4251,
    "pins": 18,
    "top": [
-    "Rebellious Urban Skeleton Hoodie Gesture Wallpaper",
-    "My Friend Skeleton",
-    "flower sticker wall art | Petals of Life - No Frame / Premium (48 Colors)",
-    "Skeleton cover eyes by hands",
-    "Skeleton Holding Flowers SVG for Creative Halloween Decor"
-   ],
-   "demand": 4.11
+    "Must-Have gothic fashion shirts",
+    "ootd",
+    "Gig look",
+    "Aesthetic outfits",
+    "DAYYYMMM😘 OUTFIT"
+   ]
   },
-  "vintage graphic tee design": {
-   "saves": 20.5,
-   "best": 8909,
-   "pins": 14,
+  "graphic hoodie outfit alt": {
+   "saves": 1293.5,
+   "best": 15317,
+   "pins": 18,
    "top": [
-    "T‑shirts graphiques & fun : designs uniques vintage et modernes",
-    "Ignore The World and Live in Peace | Vintage Aesthetic Typography T-Shirt Design",
-    "Tokyo Underground Oversized Tee Vintage Street Style | Y2K Fashion Supercar Grap",
-    "Entertainment \"Treaty Oak Revival\": Featuring Distressed Vintage Finish",
-    "Japanese Whale Graphic T-Shirt | Ocean Marine Life Nature Lover Gift Vintage Cas"
-   ],
-   "demand": 0.73
+    "Calm luh fit",
+    "dream outfit frrrr",
+    "Dark Y2K Grunge Streetwear Outfit",
+    "cool red outfit",
+    "Dark grunge starcore aesthetic outfit | oversized cargo streetwear vibe"
+   ]
   },
-  "funny dark humor shirt": {
-   "saves": 7.5,
-   "best": 5244,
-   "pins": 16,
+  "alt outfits graphic tee": {
+   "saves": 318,
+   "best": 17932,
+   "pins": 17,
    "top": [
-    "I Am Not The Bogger Person Funny Shirt",
-    "This is A Very Old Picture of Me T-shirt Funny Tshirt Sperm Tshirt Gifts for",
-    "If They Talk Behind Yo Back Fart Wolf Literally Me Funny Meme Emo T-Shirt Clothi",
-    "Don't Follow Me I'm Lost Too But With Confidence Funny Quote Black T-Shirt",
-    "Fun Fact I Really Don't Care Funny Sarcastic Graphic Tee"
-   ],
-   "demand": 0.8
+    "cozy fit",
+    "2-Layer Streetwear Fit 🖤 | Graphic Tee + Wide-Leg Jeans",
+    "Men's Black Grunge Graphic Tee | Punk Y2K Streetwear Outfit",
+    "Effortless Streetwear: Graphic Tee & Cargo Pants Look | Aesthetic Men | streetwe",
+    "Dark Streetwear"
+   ]
+  },
+  "graphic tee outfit with skirt": {
+   "saves": 483.5,
+   "best": 8249,
+   "pins": 18,
+   "top": [
+    "Grunge Glam: Rock-Inspired Street Chic",
+    "19 Baddie Outfits Ideas 2026 For Women Who Want Style, Confidence, And A Bit Of ",
+    "Graphic Tee Outfit Ideas for Women 2026: Oversized Graphic Tee with Skirt Street",
+    "skirt outfit inspo",
+    "Easy Graphic Tee Outfits 2027 for Simple Style"
+   ]
+  },
+  "grunge outfit graphic tee": {
+   "saves": 174.5,
+   "best": 17524,
+   "pins": 18,
+   "top": [
+    "Dark Y2K Grunge Streetwear Outfit",
+    "Dark Grunge Streetwear Outfit Inspiration 🖤",
+    "2-Layer Streetwear Fit 🖤 | Graphic Tee + Wide-Leg Jeans",
+    "Grunge Streetwear Outfit for Men | Oversized Graphic Tee & Baggy Jeans Aesthetic",
+    "Dark grunge fit check ⚡︎ Oversized t-shirt + baggy cargos + Converse."
+   ]
+  },
+  "goth clothes": {
+   "saves": 295,
+   "best": 2873,
+   "pins": 17,
+   "top": [
+    "Dark Goth Girl Outfit 🖤❤️ | Gothic Grunge & Emo Punk Aesthetic",
+    "Y2K STREETWEAR OUTFIT",
+    "Gothic Y2K Baggy Cargo Jeans",
+    "Gothic Black Loose T-Shirtwith White Thorn Print&amp;Detachable Chain",
+    "Black Gothic Streetwear Set | Cyber Goth Cargo Outfit with Chains & Star Detail"
+   ]
+  },
+  "dark academia graphic tee outfit": {
+   "saves": 473.0,
+   "best": 22193,
+   "pins": 18,
+   "top": [
+    "Dark Academia + Goblincore",
+    "Men's Black Layered T-Shirt with Plaid Sleeves | Skater Streetwear",
+    "40 Grunge Outfits to Channel Your Inner '90s Icon",
+    "Dark Academia Meets Summer Vintage Graphic Tee Layered Under Sheer Blouse + Oliv",
+    "brown"
+   ]
+  },
+  "goth outfit graphic tee": {
+   "saves": 138,
+   "best": 4036,
+   "pins": 17,
+   "top": [
+    "looks!!",
+    "Dark Y2K Grunge Streetwear Outfit",
+    "DAYYYMMM😘 OUTFIT",
+    "Dark Grunge Outfit Inspo 🖤 Winged Cross Graphic Tee + Baggy Jeans |Summer inspo ",
+    "2-Layer Streetwear Fit 🖤 | Graphic Tee + Wide-Leg Jeans"
+   ]
+  },
+  "skeleton hoodie outfit": {
+   "saves": 94.5,
+   "best": 5567,
+   "pins": 18,
+   "top": [
+    "bleached skeleton jacket style",
+    "Need the hoodieee",
+    "𝔱𝔥𝔲𝔤𝔟𝔟𝔶𝔰",
+    "Black baggy skeleton zip up hoodie outfit inspo - white shoes, silver jewellery",
+    "Men's Skeleton Hoodie Halloween Costume Idea 2026"
+   ]
+  },
+  "whimsigoth outfit": {
+   "saves": 18.5,
+   "best": 16092,
+   "pins": 18,
+   "top": [
+    "Whimsigoth Outfit Inspo 🌜✨️🔮",
+    "whimsigoth outfit ⛥🔮🐈‍⬛🌙",
+    "Casual Whimsigoth Outfit Amazon Finds",
+    "Whimsigothic outfits 🐈‍⬛",
+    "Whimsigoth Outfit 🔮🦢"
+   ]
   }
  },
  "art": {
-  "demons": {
-   "product": "my-demons-tee",
-   "shows": "Three small red devils grinning on a thorn-wrapped heart: My demons think you’re cute",
-   "search": "funny dark humor shirt"
-  },
-  "spite": {
-   "product": "running-on-spite-tee",
-   "shows": "A skeleton hand holding a chipped mug, a skull in the steam: Running on spite and black coffee",
-   "search": "skeleton art design"
-  },
-  "quoth": {
-   "product": "quoth-the-raven-tee",
-   "shows": "A raven from Poe’s poem",
-   "search": "vintage graphic tee design"
-  },
-  "blackcat": {
-   "product": "bad-luck-club-tee",
-   "shows": "A black cat, Bad Luck Club",
-   "search": "funny dark humor shirt"
+  "moon": {
+   "product": "the-moon-tee",
+   "shows": "The Moon tarot card: a sleeping moon face over two howling wolves",
+   "prop": "tarot"
   },
   "lovers": {
    "product": "the-lovers-tee",
-   "shows": "Two skeletons kissing among red roses, one in a bridal veil: The Lovers tarot card",
-   "search": "skeleton art design"
+   "shows": "The Lovers tarot card: two skeletons kissing among red roses, one in a bridal veil",
+   "prop": "tarot"
+  },
+  "tower": {
+   "product": "the-tower-tee",
+   "shows": "The Tower tarot card: lightning blasting a burning stone tower",
+   "prop": "candle"
+  },
+  "overthinker": {
+   "product": "the-overthinker-tee",
+   "shows": "The Overthinker, a tarot card numbered III A.M.: a skeleton lying awake in bed",
+   "prop": "book"
+  },
+  "demons": {
+   "product": "my-demons-tee",
+   "shows": "Three small red devils on a thorn-wrapped heart: My demons think you’re cute",
+   "prop": "lipstick"
+  },
+  "spite": {
+   "product": "running-on-spite-tee",
+   "shows": "A skeleton hand holding a chipped mug: Running on spite and black coffee",
+   "prop": "mug"
+  },
+  "quoth": {
+   "product": "quoth-the-raven-tee",
+   "shows": "A raven on old books and a skull: Quoth the raven, absolutely not",
+   "prop": "book"
+  },
+  "blackcat": {
+   "product": "bad-luck-club-tee",
+   "shows": "A black cat on a cracked mirror under a ladder: Bad Luck Club",
+   "prop": "candle"
   },
   "cryptid": {
    "product": "cryptid-society-tee",
    "shows": "Mothman over the Point Pleasant bridge at full moon: Cryptid Society",
-   "search": "cryptid art"
-  },
-  "overthinker": {
-   "product": "the-overthinker-tee",
-   "shows": "A skeleton lying awake in bed at 3 a.m., clocks, letters and a phone in the smoke: The Overthinker",
-   "search": "skeleton art design"
+   "prop": "lantern"
   },
   "believe": {
    "product": "cryptids-dont-believe-in-you-tee",
    "shows": "Bigfoot, Mothman and Nessie looking unimpressed: Cryptids don’t believe in you either",
-   "search": "cryptid art"
+   "prop": "lantern"
+  },
+  "comfort": {
+   "product": "my-comfort-show-tee",
+   "shows": "A skeleton in a blanket watching crime shows: My comfort show has a body count",
+   "prop": "mug"
+  },
+  "podcast": {
+   "product": "murder-podcasts-tee",
+   "shows": "A skeleton asleep in headphones: Falls asleep to murder podcasts",
+   "prop": "headphones"
+  },
+  "conspiracy": {
+   "product": "its-all-connected-tee",
+   "shows": "A grey alien in a bathrobe before a cork board: It’s all connected",
+   "prop": "mug"
+  },
+  "possum": {
+   "product": "scream-at-the-moon-tee",
+   "shows": "An opossum on a trash can screaming at the full moon: Scream at the moon, it helps",
+   "prop": "lantern"
+  },
+  "board": {
+   "product": "spirit-board-hoodie",
+   "shows": "A spirit board planchette with an open eye, letters down both sleeves",
+   "prop": "candle"
+  },
+  "bones": {
+   "product": "bare-bones-hoodie",
+   "shows": "A full skeleton in bone white: ribs on the chest, arm bones down the sleeves",
+   "prop": "gloves"
   }
  },
  "liked": [],
  "rejected": [
   {
-   "text": "Four tarot cards in one grid",
-   "reason": "measured: in tarot searches artwork ranks below shirts"
+   "text": "The shop's drawing alone on the pin",
+   "reason": "the owner turned these down on 2026-12-27: it does not sell the shirt"
+  },
+  {
+   "text": "The shirt alone, or worn on a cropped body",
+   "reason": "measured: hardly anybody saves it"
   }
  ],
- "weak": []
+ "weak": [],
+ "compared": 612
 }

@@ -2,7 +2,8 @@
 
 What a pin may be is learned, not guessed (12-26). review/pinterest-stills-3/src/learn.py compared 1,079 real pins with
 others of the same age in the same search, and wrote pins/gates.json (the rules, each with its figure) and, in each
-project's kit, its kinds, its searches, the topics that did badly and the proven pins an idea may be modelled on.
+project's kit, its kinds, its searches, the topics that did badly and the proven pins an idea may be modelled on. Dreadr's
+kit comes from outfits.py beside it (12-27): 640 pins from the searches people who buy dark shirts type.
 Pinterest shows nobody else's clicks, so saves stand in for them until GodsEye's own pins have visits.
 
 1. Ideas: a writer proposes ideas, each modelled on one proven pin. Code refuses any that breaks a rule.
@@ -74,6 +75,17 @@ PARTS = {
 }
 
 
+SKIRTS = {"velvet", "maxi", "plaid", "mini"}
+OTHER_CLOTHES = re.compile(r"\b(jeans|denim|cargos?|trousers|pants|boots|shoes|sneakers|bag|jacket|coat|dress|tights|layers|layered)\b", re.I)
+# Everything in pins/wardrobe an outfit is laid out from, in the words the writer and the reader are given.
+PIECES = {"blue": "baggy blue jeans", "grey": "baggy light grey ripped jeans", "jeans": "baggy washed black jeans", "cargo": "baggy black cargo trousers with a chain", "olive": "baggy olive cargo trousers",
+          "velvet": "a long burgundy velvet skirt", "maxi": "a long black tiered skirt", "plaid": "a short black and red plaid skirt with chains", "mini": "a short black pleated skirt",
+          "docs": "black combat boots", "skate": "black canvas sneakers", "mary": "platform mary janes", "bag": "a black shoulder bag with a moon charm", "tote": "a slouchy black bag", "backpack": "a black backpack",
+          "studbelt": "a studded belt", "belt": "a black belt", "headphones": "black headphones", "glasses": "black sunglasses", "moonneck": "a moon necklace", "crossneck": "a cross necklace", "choker": "a velvet choker",
+          "rings": "skull rings", "bracelet": "a spiked cuff", "gloves": "striped arm warmers", "beanie": "a black beanie", "cap": "a black cap", "candle": "a black candle", "tarot": "tarot cards", "mug": "a mug of black coffee",
+          "lantern": "an old lantern", "book": "an old black book", "lipstick": "dark red lipstick"}
+
+
 def load_kit(project: str) -> dict:
     f = P.DATA / f"{project}.json"
     if not re.fullmatch(r"[a-z]+", project) or not f.is_file():
@@ -108,7 +120,7 @@ def ideas_prompt(kit: dict, avoid: list[str], marks: list[dict], full: list[str]
     proven = lambda k: "".join(f"\n    {n}: {m['does']}. {m['saves']:,} saves in {m['days']} days. The title keeps one of: {m['title'].replace('|', ', ').replace(' ?', ' ')}" for n, m in models(kit, k).items())  # noqa: E731
     kinds = "\n".join(f"- \"{k}\": {f['what']} {f['evidence']['times']} times the saves of other pins. Searches it answers: {', '.join(f['searches'])}{'. Proven pins:' + proven(k) if f.get('models') else ''}" for k, f in kit["formats"].items() if k not in full)
     found = "\n".join(f"- \"{q}\": a typical pin has {s['saves']:g} saves, the best {s['best']:,}. Most saved titles: {' | '.join(s['top'])}" for q, s in kit["searches"].items())
-    drawings = "\nThe drawings, by id. Each idea uses one, each drawing at most once:\n" + "\n".join(f"- {k}: {a['shows']} (search: {a['search']})" for k, a in kit["art"].items()) + "\n" if "art" in kit else ""
+    drawings = "\nWhat the shop sells, by id. Each idea dresses one, each at most once. A hoodie answers the hoodie searches and is modelled on the proven hoodie pin; a tee does neither. The title is the Pinterest search said as a phrase, about the style of the outfit and what the garment shows; it never names the trousers, shoes or bag, and says skirt only when the proven pin wears one:\n" + "\n".join(f"- {k}: {a['product'].split('-')[-1]}. {a['shows']}" for k, a in kit["art"].items()) + "\n" if "art" in kit else ""
     pictures = f', "pictures": "for picture sums only: exactly one of these words, {", ".join(SUM_SETS)}"' if any(f["template"] == "sums" for f in kit["formats"].values()) else ""
     drawn = f"\nA pin of picture words can only show these, so its topic is one that 20 of them belong to: {', '.join(P.ICONS['things'])}\n" if any(f.get("icons") == "things" for f in kit["formats"].values()) else ""
     model = ', "model": "the short name of the proven pin it is modelled on, like ' + next(iter(models(kit, next(iter(kit["formats"])))), "") + '"' if any(f.get("models") for f in kit["formats"].values()) else ""
@@ -117,7 +129,7 @@ def ideas_prompt(kit: dict, avoid: list[str], marks: list[dict], full: list[str]
 Who sees them:
 {kit['audience']}
 
-The kinds of pin you may use, with how each did among 1,079 real pins of the same age, and the proven pins of that kind:
+The kinds of pin you may use, with how each did among {kit['compared']:,} real pins of the same age, and the proven pins of that kind:
 {kinds}
 
 Rules learned from those pins. An idea that breaks one is thrown away:
@@ -143,7 +155,7 @@ What makes someone stop, save and tap:
 - Every entry can keep the title's promise. A theme too narrow to fill the whole pin well is no theme.
 
 Propose {IDEAS} ideas, strongest first, spread over the kinds and the searches. Return only a JSON array of objects:
-{{"kind": "one of the kinds, exactly", "search": "one of the searches that kind answers, exactly"{model}, "title": "the heading on the picture, 2 to {HEADING_WORDS} words, never over {TITLE} characters", "subtitle": "a second line of at most 6 words that adds something, or empty", "reader": "who types this search and why they stop at this pin"{', "art": "the drawing id"' if 'art' in kit else ''}{pictures}}}"""
+{{"kind": "one of the kinds, exactly", "search": "one of the searches that kind answers, exactly"{model}, "title": "the heading on the picture, 2 to {HEADING_WORDS} words, never over {TITLE} characters", "subtitle": "a second line of at most 6 words that adds something, or empty", "reader": "who types this search and why they stop at this pin"{', "art": "the id of what the shop sells"' if 'art' in kit else ''}{pictures}}}"""
 
 
 def idea_problem(kit: dict, idea: dict, avoid: list[str]) -> str | None:
@@ -164,7 +176,9 @@ def idea_problem(kit: dict, idea: dict, avoid: list[str]) -> str | None:
         if not re.search(known[idea["model"]]["title"], title, re.I):
             return "not about what its proven pin is about"
     if "art" in kit and idea.get("art") not in kit["art"]:
-        return "no such drawing"
+        return "the shop has no such thing"
+    if "art" in kit and (why := clash(kit, idea)):
+        return why
     if kit["formats"][kind]["template"] == "sums" and idea.get("pictures") not in SUM_SETS:
         return "no such pictures"
     if kit["formats"][kind]["template"] == "moves" and re.search(r"dumbbell|home|bodyweight|equipment", f"{title} {sub}", re.I):
@@ -181,6 +195,33 @@ def idea_problem(kit: dict, idea: dict, avoid: list[str]) -> str | None:
     if any(close(title, a) for a in avoid):
         return "already made"
     return None
+
+
+def clash(kit: dict, idea: dict) -> str | None:
+    """Why an outfit does not answer its own search: hoodie, skirt and men's searches want exactly that."""
+    wears = models(kit, idea["kind"])[idea["model"]]["wears"]
+    hoodie, skirt = kit["art"][idea["art"]]["product"].endswith("-hoodie"), bool(SKIRTS & set(wears["bottoms"]))
+    said = f"{idea['title']} {idea.get('subtitle') or ''}"
+    if hoodie != ("hoodie" in idea["search"]) or hoodie != ("hoodie" in models(kit, idea["kind"])[idea["model"]]["does"]):
+        return "a hoodie goes with the hoodie searches and the proven hoodie pin, a tee with neither"
+    if "skirt" in idea["search"] and not skirt or re.search(r"\bmen\b", idea["search"]) and skirt:
+        return "the proven pin does not wear what the search asks for"
+    if re.search(r"\bskirts?\b", said, re.I) and not skirt or OTHER_CLOTHES.search(said):
+        return "names clothes the picture may not show"
+    return None
+
+
+def dress(kit: dict, idea: dict) -> dict:
+    """What lies beside the garment: the pieces its proven pin wears, and first the one thing that belongs to this garment."""
+    a, wears = kit["art"][idea["art"]], models(kit, idea["kind"])[idea["model"]]["wears"]
+    n, rng = idea.get("nth", 0) % 2, random.Random(idea["art"])
+    small = [x for x in wears["small"] if x != a["prop"]]
+    small = [a["prop"], *rng.sample(small, len(small))][:9 if wears["bottoms"][n] in P.SHORT else 7]  # as many as the page has places for
+    return {"top": f"{idea['art']}-{a['product'].split('-')[-1]}", "bottom": wears["bottoms"][n], "shoes": wears["shoes"][n], "bag": wears["bags"][n], "small": small}
+
+
+def worn(wears: dict) -> str:
+    return ", ".join(PIECES[x] for x in (wears["bottom"], wears["shoes"], wears["bag"], *wears["small"]))
 
 
 def subject(kit: dict, idea: dict) -> str | None:
@@ -285,7 +326,7 @@ def moves_list() -> str:
 
 def write_prompt(kit: dict, idea: dict, marks: list[dict], last: dict | None, wrong: list[str]) -> str:
     again = f"\nYour last version:\n{json.dumps(last, ensure_ascii=False)}\n\nFix all of this and keep the rest:\n{bullets(wrong)}\n" if wrong else ""
-    shows = f"\nThe picture is this drawing alone: {kit['art'][idea['art']]['shows']}. It is printed on a tee and a hoodie in the shop.\n" if "art" in idea else ""
+    shows = f"\nThe picture is one outfit laid out. In the middle, the only thing the shop sells: a black {kit['art'][idea['art']]['product'].split('-')[-1]} with {kit['art'][idea['art']]['shows']}. Around it: {worn(dress(kit, idea))}. Name what the {kit['art'][idea['art']]['product'].split('-')[-1]} shows in the title or the description.\n" if "art" in idea else ""
     like = models(kit, idea["kind"]).get(idea.get("model"))
     return f"""You write one Pinterest pin for {kit['project']}.
 
@@ -521,7 +562,7 @@ def read(ask, kit: dict, idea: dict, got: dict, wrote: str, log=print) -> list[s
     """What a second reader, never the pin's own writer, finds wrong. Spare entries let a failed one simply go."""
     f, fails, said = kit["formats"][idea["kind"]], {}, lines(kit, idea, got)
     entries = len(said)
-    shown = f" The picture: {kit['art'][idea['art']]['shows']}." if "art" in idea else "" if said else f" The picture: {f['what']}"
+    shown = f" The picture: one outfit laid out, a black {kit['art'][idea['art']]['product'].split('-')[-1]} with {kit['art'][idea['art']]['shows']}, and around it {worn(dress(kit, idea))}." if "art" in idea else "" if said else f" The picture: {f['what']}"
     said += [f"The sheet as a whole, under its title: {idea['title']}{' / ' + idea['subtitle'] if idea.get('subtitle') else ''}.{shown}", f"The words on Pinterest: {got['pin']['title']}. {got['pin']['description']}"]
     if f["template"] == "answers":
         rows = got["rows"]
@@ -587,8 +628,8 @@ def make_pin(ask, kit: dict, idea: dict, marks: list[dict], look: int, draw, tak
     """One finished pin, or why its idea was given up. `draw` sizes a page's words and names what spills."""
     f = kit["formats"][idea["kind"]]
     t, fixed = f["template"], {}
-    if t == "art":
-        fixed = {"art": idea["art"]}
+    if t == "outfit":
+        fixed = {"wears": dress(kit, idea)}
         if not on_sale(f"https://www.dreadr.com/products/{kit['art'][idea['art']]['product']}"):
             raise ValueError("the shop is not selling it")
     elif t == "sums":
@@ -607,7 +648,7 @@ def make_pin(ask, kit: dict, idea: dict, marks: list[dict], look: int, draw, tak
         if not spills and not (wrong := taken.claim(own(kit, idea, got), True)):
             got["pin"]["title"] = upper(got["pin"]["title"])
             return {"title": pin["title"], "subtitle": pin["subtitle"], "pin": {k: got["pin"][k].strip() for k in ("title", "description")}, "why": str(idea.get("reader") or ""),
-                    "evidence": evidence(kit, idea["kind"], idea["search"], idea.get("model")), "html": html, **({"answer": str(fixed["answer"])} if "answer" in fixed else {}), **({"art": idea["art"]} if t == "art" else {})}
+                    "evidence": evidence(kit, idea["kind"], idea["search"], idea.get("model")), "html": html, **({"answer": str(fixed["answer"])} if "answer" in fixed else {}), **({"art": idea["art"]} if t == "outfit" else {})}
         wrong = wrong or [f"too long for its box: {s}" for s in spills]
     raise ValueError("; ".join(wrong)[:400])
 
@@ -637,7 +678,7 @@ def make_pins(client, job: dict, log=print) -> dict:
             for i in drafts_in(text, "title"):
                 why = idea_problem(kit, i, seen)
                 if not why and i.get("art") in arts:
-                    why = "drawing used twice"
+                    why = "garment used twice"
                 if not why and i.get("model") and lent[i["model"]] == TWICE:
                     why = "its proven pin has lent its shape twice"
                 about = None if why else subject(kit, i)
@@ -649,6 +690,7 @@ def make_pins(client, job: dict, log=print) -> dict:
                 seen.append(i["title"])
                 if about:
                     subjects.add(about)
+                i["nth"] = lent[i.get("model")]  # the second outfit of a proven pin wears its other trousers or skirt
                 lent[i.get("model")] += 1
                 if "art" in kit:
                     arts.add(i["art"])
