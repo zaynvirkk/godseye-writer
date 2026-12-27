@@ -9,7 +9,7 @@
  "formats": {
   "weekly plan": {
    "template": "plan",
-   "what": "A full training week, one row a day, each move drawn with its sets and reps.",
+   "what": "A full training week, one row a day, each move drawn with its sets and reps. The plans of a set are different splits: push pull legs, upper and lower, one body part a day, full body, dumbbells only. A beginner trains 3 or 4 days.",
    "evidence": {
     "times": 1.53,
     "low": 0.94,
@@ -94,7 +94,7 @@
     },
     {
      "id": "876864989946637485",
-     "does": "one muscle, one simple rule for sets and reps, all the moves drawn",
+     "does": "one muscle, the same sets and reps for every move, all the moves drawn",
      "title": "chest|back|shoulder|delt|arm|leg|glute|core|ab",
      "saves": 22735,
      "days": 783

@@ -176,9 +176,19 @@ def idea_problem(kit: dict, idea: dict, avoid: list[str]) -> str | None:
             return "promises one word where a card gives three answers"
         if other := next((x for x in ("sign", "house", "planet") if x not in kind and re.search(rf"\b{x}s?\b", f"{title} {sub}", re.I)), None):
             return f"promises {other}s on a sheet of {kind}"
+    if kit["formats"][kind]["template"] == "moves" and re.search(r"\b(rules?|laws?|methods?|tricks?|formula)\b", f"{title} {sub}", re.I):
+        return "promises a rule on a sheet of moves"
     if any(close(title, a) for a in avoid):
         return "already made"
     return None
+
+
+def subject(kit: dict, idea: dict) -> str | None:
+    """What a workout idea is about, as its heading says it: no two pins of a set are about the same."""
+    t, said = kit["formats"][idea["kind"]]["template"], f"{idea['title']} {idea.get('subtitle') or ''}".lower()
+    if t == "moves":
+        return next((m for m, words in {"chest": "chest", "back": "back", "shoulders": "shoulder|delt", "arms": r"\barm|bicep|tricep", "legs": r"\bleg|glute|quad", "core": r"\bcore|\bab"}.items() if re.search(words, said)), None)
+    return "push pull legs" if t == "plan" and re.search(r"push|\bppl\b", said) else None
 
 
 def pick(kit: dict, ideas: list[dict]) -> list[dict]:
@@ -232,6 +242,9 @@ SAME_WAY = 3
 HOLDS = {"plank", "side-plank"}  # held for seconds, not counted
 SMALL = re.compile(r"\b(a|an|the|of|on|in|for|with|to|and|at|by|from|that|who|what|how|when|where|which|your|you|each|is|are)\b", re.I)
 upper = lambda s: str(s).strip()[:1].upper() + str(s).strip()[1:]  # noqa: E731
+
+
+PHRASES = ["Push pull legs plan for six gym days", "Moon sign traits and what each one needs"]  # how a Pinterest title reads
 
 
 def strung(title: str) -> str | None:
@@ -296,7 +309,7 @@ Every entry is specific, true and useful by itself. None could be swapped with a
 
 Also return "pin", the words Pinterest shows and searches{f" (the picture shows the best {kit['formats'][idea['kind']]['count']}, so any count you give is {kit['formats'][idea['kind']]['count']})" if "count" in kit['formats'][idea['kind']] else ''}:
 {RULES}
-- Here the title is one natural phrase, like "Cryptid art of Mothman on the old bridge", never search words in a row and no word twice. It stops at {PIN_TITLE} characters and never says must, essential, best, top or ultimate.
+- Here the title says the search inside one phrase a person would say aloud, with a joining word such as for, with, of or in: "{PHRASES[0]}" or "{PHRASES[1]}", never "push pull legs workout plan six day split". No word twice. It stops at {PIN_TITLE} characters and never says must, essential, best, top or ultimate.
 {again}
 Return only one JSON object with those fields: {{"pin": {{"title": "...", "description": "..."}}, ...}}"""
 
@@ -349,7 +362,7 @@ def check(kit: dict, idea: dict, got: dict) -> list[str]:
         bad.append(f"the pin's title has at most {PIN_TITLE} characters, no hype word (must, essential, best, top) and {'nothing on ' + kit['weak'][0]['measured'] if kit['weak'] else 'plain words'}")
     of = lambda name: [x for x in got[name] if isinstance(x, dict)] if isinstance(got.get(name), list) else []  # noqa: E731
     if why := strung(name):
-        bad.append(f"the pin's title \"{name}\" is search words in a row, because {why}: write one natural phrase, like \"Cryptid art of Mothman on the old bridge\"")
+        bad.append(f"the pin's title \"{name}\" is search words in a row, because {why}: say it as \"{PHRASES[0]}\" does")
     rows = of("rows")
     if not re.search(r"^[^#]*(#\w+\s*)+$", str(got["pin"].get("description") or "").strip()):
         bad.append("hashtags come last, each one word with no space inside, like #businessterms")
@@ -428,6 +441,8 @@ def check(kit: dict, idea: dict, got: dict) -> list[str]:
             d["day"] = d["day"][:3].title()
             bad += _moves(d["moves"], TRAINS[name], f"{d['day']} {name}")
         names = [str(d.get("name", "")).lower() for d in days]
+        if len(days) > 4 and re.search(r"beginner|new lifter|first (week|month)|starter", f"{idea['title']} {idea.get('subtitle', '')} {got['pin'].get('title')} {got['pin'].get('description')}", re.I):
+            bad.append("a beginner trains 3 or 4 days, not more")
         if ONE_A_DAY.search(f"{idea['title']}. {idea.get('subtitle', '')}. {got['pin'].get('title')}. {got['pin'].get('description')}") and (len(set(names)) < len(names) or set(names) - set(SINGLE)):
             bad.append(f"one muscle a day is promised, so every day has a different name out of {', '.join(SINGLE)}; if the heading does not promise it, take it out of the pin's words")
         missing = WEEK - {P.MOVES[m["move"]]["muscle"] for d in days for m in d["moves"] if m.get("move") in P.MOVES}
@@ -477,7 +492,7 @@ What always holds:
 The entries:
 {chr(10).join(f'{i + 1}. {x}' for i, x in enumerate(said))}
 {spare}
-Read each as an expert in the subject and as the person who searched for "{idea['search']}". An entry fails when it is false or a wrong translation, when the English or the Spanish is not something a native speaker would say (a missing article counts), when it does not deliver what the title promises, when it breaks something that always holds, when it says nothing a stranger could use, or when it says the same as an earlier entry. A definition that leaves out what sets the term apart from its nearest neighbour is false: recall the exact definition of each first, then compare. On a card, read each label with its answer: the two must make sense together ("What breaks it: Needs to lead" does not) and the answer must say something definite. Every label must be something the title raises: one that is not (what a sign buys, under a title about stress) fails the entry. If the title names a theme, an entry that is not plainly about it fails, however good it is. A picture must show the thing named. A training day may also train the muscles that help its main one: triceps with chest, biceps with back. A move named under a part of a muscle must be one that works that part most. A phrase drawn in letters must be one that nearly everybody knows, and never crude. Do not fail an entry over taste or wording you would only prefer.
+Read each as an expert in the subject and as the person who searched for "{idea['search']}". An entry fails when it is false or a wrong translation, when the English or the Spanish is not something a native speaker would say (a missing article counts), when it does not deliver what the title promises, when it breaks something that always holds, when it says nothing a stranger could use, or when it says the same as an earlier entry. A definition that leaves out what sets the term apart from its nearest neighbour is false: recall the exact definition of each first, then compare. On a card, read each label with its answer: the two must make sense together ("What breaks it: Needs to lead" does not) and the answer must say something definite. Every label must be something the title raises: one that is not (what a sign buys, under a title about stress) fails the entry. If the title or its second line promises a match for each (a character, a myth, a figure), every card must name one, not describe the reader. If the title names a theme, an entry that is not plainly about it fails, however good it is. A picture must show the thing named. A training day may also train the muscles that help its main one: triceps with chest, biceps with back. A move named under a part of a muscle must be one that works that part most. A phrase drawn in letters must be one that nearly everybody knows, and never crude. Do not fail an entry over taste or wording you would only prefer.
 The last two lines are not entries but the sheet as a whole and the words Pinterest shows with it. The sheet fails only when most of its entries are not the thing its title names (definitions under a title about laws, moves done without a machine under a title about machines), when its title or second line has a misspelt word, names something the sheet does not show or claims to hold every one of something and it does not, or when its steps stand in an order nobody would do them in. The words fail when the title is search words strung together instead of a natural phrase, or when they promise something the sheet does not show.
 
 Return only a JSON array, one object for every entry: {{"n": 1, "verdict": "ok" or "fails", "why": "empty, or what is wrong and the right version, in one short sentence"}}"""
@@ -615,6 +630,8 @@ def make_pins(client, job: dict, log=print) -> dict:
     def body(ask) -> dict:
         seen, arts, pins, given_up, queue, asked, looks, lent, taken = list(avoid), set(), [], [], [], 0, 0, collections.Counter(), Taken()
 
+        subjects: set[str] = set()
+
         def ideas(text: str) -> list[dict]:
             out = []
             for i in drafts_in(text, "title"):
@@ -623,10 +640,15 @@ def make_pins(client, job: dict, log=print) -> dict:
                     why = "drawing used twice"
                 if not why and i.get("model") and lent[i["model"]] == TWICE:
                     why = "its proven pin has lent its shape twice"
+                about = None if why else subject(kit, i)
+                if about in subjects:
+                    why = f"another pin of the set is about {about}"
                 if why:
                     log(f"idea out ({why}): {i.get('title')}")
                     continue
                 seen.append(i["title"])
+                if about:
+                    subjects.add(about)
                 lent[i.get("model")] += 1
                 if "art" in kit:
                     arts.add(i["art"])
@@ -638,7 +660,8 @@ def make_pins(client, job: dict, log=print) -> dict:
                 return make_pin(ask, kit, idea, marks, look, draw, taken, log)
             except Exception as e:
                 given_up.append({"title": idea["title"], "why": f"{type(e).__name__}: {e}"[:400]})
-                lent[idea.get("model")] -= 1  # its shape is free for another idea
+                lent[idea.get("model")] -= 1  # its shape and its subject are free for another idea
+                subjects.discard(subject(kit, idea))
                 log(f"{kit['project']}: gave up {idea['title']}: {e}")
                 return None
 
