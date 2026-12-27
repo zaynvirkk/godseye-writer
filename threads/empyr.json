@@ -118,14 +118,14 @@
     ],
     "rules": [
      "One real case from the subjects handed over, in two to four short sentences.",
-     "Name the company or person and the move; the last sentence shows what the move reveals about money, deals or power.",
+     "Name the company or person and the move; the last sentence is what the move led to, as the article tells it: never a lesson, a moral or a guess at why (12-27: every closing lesson was cut as a guess stated as fact).",
      "Only what the article says, with its real names and years.",
      "Never a famous case (McDonald's, Michelin, Nike, Apple, Amazon, Coca-Cola, Microsoft, Enron), and nothing a stranger outside one country wouldn't get."
     ],
     "gates": [
      "Would most people in business never have heard of this case?",
      "Does it show a move or a structure, not only that a fraud or failure happened?",
-     "Does a stranger get it with no context?"
+     "Does a stranger follow it without having heard of the company or person before?"
     ],
     "models": [
      {

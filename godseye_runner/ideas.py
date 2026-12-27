@@ -12,7 +12,8 @@ posts it was learned from, and yes/no questions a post in it must pass. Nothing 
 
 1. Pitch: the writers in turn draft twice (`PITCHERS`) in each format, until `DRAFT_BY`, the best of twenty subjects,
    from its rules, its top posts, the owner's kept lines in it and their reasons for what they turned down. A format
-   with Wikipedia categories (`wiki`) writes only about DRAWN articles drawn from them, never from a model's memory.
+   with Wikipedia categories (`wiki`) writes only about DRAWN articles drawn from them, never from a model's memory,
+   naming the article each post is about.
 2. Check: code cuts what breaks a rule (length past the format's, more sentences than its `most`, two unless it says,
    a semicolon, I/me, you, asks, links, repeats, banned words).
 3. Taste: every kept and rejected line of the owner is embedded (bge-small on GodsEye's own Workers AI, cached) and a ridge model learns
@@ -20,8 +21,9 @@ posts it was learned from, and yes/no questions a post in it must pass. Nothing 
 4. Punch-up: the best writer rewrites the drafts just under the bar, and they are scored again.
 5. Edit: the finalists are read by a fact-checker, by a gatekeeper holding each to its format's questions and twice by
    a stranger who sorts them by point and says what each means, and every named fact the fact-checker believes is
-   proved on Wikipedia; a false, unconfirmed or unproved claim, a post failing its format, a post the stranger had to
-   guess at or would scroll past, and a second post making the same point are cut. A worn turn of phrase appears once a
+   proved on Wikipedia, a post about a drawn article against that article; a false, unconfirmed or unproved claim, a
+   post failing its format, a post the stranger had to guess at or would scroll past, and a post both strangers say
+   makes an earlier one's point are cut. A worn turn of phrase appears once a
    batch, and no format fills more than PER_ANGLE of a trial.
 6. Book: make.threads writes and books in the formats, in turn. trial.ideas shows the SHOWN best drafts, kept or not;
    each mark of the owner's trains the taste model and the format's record, and a format the marks stop holding up
@@ -100,6 +102,7 @@ EDIT_BY = 160 * 60  # seconds into a job after which the editor starts no new re
 # five trials ran past the writer's 150 minutes and every post was lost)
 BAR = 12  # the owner's newest rejected lines, with their reasons, the stranger is shown as the account's bar
 POSTED = 30  # and the lines it already posted, so a post saying one again is cut (12-23: "the recording shows a limp", then "a spasm")
+INTRO = 1000  # characters of a drawn article's intro: what the writer writes from and the post is proved against
 DRAWN = 12  # Wikipedia articles a pitch in a format with `wiki` categories writes about, drawn at random from them (12-27, the
 # owner: Empyr's McDonald's land, Michelin guide and Nike posts were "too obvious and well known"; a model's memory holds
 # the famous stories, so the subjects come from the categories, not from the writer)
@@ -109,10 +112,9 @@ TURNS_WAITED = 60  # rounds a piece of work waits while its writers are only bus
 WAIT_MAX_S = 60.0
 LENGTHS = 4  # kept lines an angle needs before they set its length
 ENTRY_WORDS = 14  # one entry of a list: "Moon in the 8th: reads the room before anyone speaks"
-NAME = r"[A-Z][a-z\u00df-\u024f'’-]+"
-NAMED = re.compile(rf"\b{NAME}(?:\s+(?:{NAME}|[A-Z]\.))*")  # a name in a post: Paul Erdős, Edward O. Thorp
 QUOTED = re.compile(r"'[^']*'|\"[^\"]*\"|“[^”]*”|‘[^’]*’")  # quoted speech: words said, not the post's voice
 LETTERS = re.compile(r"\b(?:[A-Z],\s*){2,}[A-Z]\b")  # a puzzle's letter run (R, O, Y, G, B, I) is not the word I
+ROMAN = re.compile(r"\bWorld War I\b|\b[A-Z][a-z]+ I(?= of\b)")  # 12-27: "the front lines of World War I" was cut as saying I
 # 12-26, measured on the owner's verdicts: "you" is in 26-69% of the lines they turned down in every project and in 0-13%
 # of the lines they kept (none of Stellr's 37); a semicolon and a third sentence are in none they kept.
 YOU = re.compile(r"\b(you|you're|youre|you've|you'd|you'll|your|yours|yourself|yourselves)\b", re.I)
@@ -303,7 +305,15 @@ Already posted or made, so never again:
 {json.dumps(avoid[:80], ensure_ascii=False)}
 
 First plan 20 posts in this format, each with a different subject, every one following its rules; then write only the {n} strongest, the ones that pass every question above and would sit beside its top posts. Count the words: a post, or a list's opening line, over {longest(kit, angle)} words is thrown away, however good. Return only a JSON array of objects:
-{{"id": "short_snake_id", "feeling": "what the reader feels", "shared_by": "who passes it on, and why", "observation": "{'the post, or a list' + chr(39) + 's opening line' if kit['lists'] else 'the post'}", "list": [{'"one entry each, for a list; empty otherwise"' if kit['lists'] else ''}]}}"""
+{{"id": "short_snake_id", "feeling": "what the reader feels", "shared_by": "who passes it on, and why", {'"subject": "the title of the article it is about", ' if subjects else ''}{fields(kit)}}}"""
+
+
+def fields(kit: dict) -> str:
+    """The post's fields in a writer's JSON. An account that posts no lists gets no list field (12-27: handed one, the
+    writers put the lines of Dreadr's longer facts in it and every one was cut as a list)."""
+    if kit["lists"]:
+        return '"observation": "the post, or a list\'s opening line", "list": ["one entry each, for a list; empty otherwise"]'
+    return '"observation": "the post, its lines split by a new line"'
 
 
 def examples(kit: dict, a: dict) -> str:
@@ -390,7 +400,7 @@ The near misses:
 {near}
 
 Rewrite each one twice so it sits beside the kept lines: shorter, the turn sharper and in the last words, the same subject or a better one in the same format, every rule of its format kept and every one of its questions passed. Return only a JSON array of objects:
-{{"from": the near miss's number, "observation": "the post, or a list's opening line", "list": ["one entry each, for a list; empty otherwise"]}}"""
+{{"from": the near miss's number, {fields(kit)}}}"""
 
 
 def sentences(line: str) -> int:
@@ -417,13 +427,15 @@ def problems(kit: dict, card: dict, avoid: list[str]) -> list[str]:
     cap = longest_entry(ideas["angles"][card["angle"]])
     if long := [e for e in entries(card) if len(e.split()) > cap]:
         out.append(f"a list entry is over {cap} words: {long[0][:60]}")
-    if FIRST_PERSON.search(LETTERS.sub(" ", said)):  # quoted speech too (12-25, the owner: "no I, me or anything like that")
+    if FIRST_PERSON.search(ROMAN.sub(" ", LETTERS.sub(" ", said))):  # quoted speech too (12-25, the owner: "no I, me or anything like that")
         out.append("says I, me or my")
     if YOU.search(said):
         out.append("says you or your")
     if ";" in said:
         out.append("has a semicolon")
     a = ideas["angles"][card["angle"]]
+    if a.get("wiki") and not card.get("source"):
+        out.append("not about one of the articles handed over")
     got, want, most = sentences(card["observation"]), a.get("sentences"), a.get("most", 2)
     if want and got != want:
         out.append(f"is {got} sentences; this format is {want}")
@@ -534,7 +546,9 @@ def ideas(kit: dict, avoid: list[str], ask, writers: list[str], lessons: list[st
             cats = kit["ideas"]["angles"][a].get("wiki")
             subjects = (draw or drawn)(cats, DRAWN, seed + k) if cats else []
             w, got = first(ask, order, write_prompt(kit, a, avoid, list(lately), PER_CALL, lessons_for(lessons, k), subjects), drafts_in, log, until=until)
-            return [{**c, "id": f"{M.lab(w)}{writers.index(w)}_{k}_{i}", "angle": a, "writer": w} for i, c in enumerate(got)]
+            article = {x.split(": ", 1)[0]: x for x in subjects}
+            return [{**{k_: v for k_, v in c.items() if k_ != "subject"}, "id": f"{M.lab(w)}{writers.index(w)}_{k}_{i}", "angle": a, "writer": w,
+                     **({"source": article.get(str(c.get("subject", "")).strip(), "")} if subjects else {})} for i, c in enumerate(got)]
         except Exception as e:
             return [{"id": f"pitch {k}", "angle": a, "writer": w, "verdict": "failed", "why": [str(e)[:300]]}]
 
@@ -552,7 +566,7 @@ def ideas(kit: dict, avoid: list[str], ask, writers: list[str], lessons: list[st
         try:
             w, got = first(ask, writers, punch_prompt(kit, misses, avoid), rewrites, log, "punch-up", until)
             punched = [{**c, "id": f"punch_{i}", "angle": misses[int(c["from"]) - 1]["angle"], "writer": w,
-                        "from": text(misses[int(c["from"]) - 1])}
+                        "from": text(misses[int(c["from"]) - 1]), **({"source": misses[int(c["from"]) - 1]["source"]} if "source" in misses[int(c["from"]) - 1] else {})}
                        for i, c in enumerate(got)]
         except RuntimeError:
             punched = []
@@ -679,7 +693,7 @@ def reader_prompt(cards: list[dict], kit: dict | None = None) -> str:
 
 {numbered(cards)}{bar(kit)}
 
-First sort the posts by the point they make: posts that make the same claim or the same joke, even in other words or about another example, share one point. A point is one claim, never a topic: two posts about the same situation that say different things are two points. Then, for each post, say in plain words what it means and decide:
+First sort the posts by the point they make: posts that make the same claim or the same joke, even in other words or about another example, share one point. A point is one claim, never a topic: two posts about the same situation that say different things are two points, and a true story or fact about a different person, event, place or thing is its own point, whatever its shape. Then, for each post, say in plain words what it means and decide:
 - "clear": you knew at once what it means, and it made you stop: a surprise, a laugh, a wince or dread.
 - "lost": you had to guess or read it twice: it leans on a term of art the post doesn't explain (from finance, law, deals, science or language learning: EBITDA, add-back, peg, pro-rata, subjunctive), a coined term, a word in another language, a show, game, book, person or situation you weren't told about; a metaphor you have to decode; or its parts don't add up once read (who does what, and why it follows).
 - "flat": you got it and would scroll on: a slogan or poster line, something everyone already knows, a pun, a second half that is the first thing anyone would think of, or the point of a line this account already posted (below), in other words.
@@ -741,7 +755,7 @@ def fix_prompt(cards: list[dict], found: list[str], why: list[str]) -> str:
 
 {each}
 
-Rewrite each post so every specific fact it states is in its passages: correct or drop what they don't back. Keep its voice, its turn and its length, one line in plain words, no I or me, no dashes. If nothing worth posting is left, leave it empty.
+Rewrite each post so every specific fact it states is in its passages: correct or drop what they don't back. Keep its voice, its turn, its lines and its length, in plain words, no I or me, no dashes. If nothing worth posting is left, leave it empty.
 Return only a JSON array with one object per post, in order:
 {{"n": the post's number, "observation": "the corrected post, or empty"}}"""
 
@@ -770,7 +784,7 @@ def drawn(categories: list[str], n: int, seed: int) -> list[str]:
         titles.append(ts.pop(rng.randrange(len(ts))))
         pools = {c: [t for t in xs if t not in titles] for c, xs in pools.items()}
     pages = wiki({"action": "query", "prop": "extracts", "exintro": 1, "explaintext": 1, "exlimit": 20, "redirects": 1, "titles": "|".join(titles)})["query"]["pages"]
-    return [f"{p['title']}: {' '.join(p.get('extract', '').split())[:600]}" for p in pages.values() if p.get("extract")]
+    return [f"{p['title']}: {' '.join(p.get('extract', '').split())[:INTRO]}" for p in pages.values() if p.get("extract")]
 
 
 def evidence(query: str, post: str) -> str:
@@ -778,8 +792,11 @@ def evidence(query: str, post: str) -> str:
     def search(q: str) -> list[str]:
         return [h["title"] for h in wiki({"action": "query", "list": "search", "srsearch": q, "srlimit": ARTICLES})["query"]["search"]]
 
-    # 12-23: a long search ("Paul Erdős homeless mathematician 1500 papers") finds nothing, where the name alone finds him
-    titles = search(query) or list(dict.fromkeys(t for n in dict.fromkeys(NAMED.findall(post)) if n.lower() not in STOP for t in search(n)[:1]))
+    # 12-23: a long search ("Paul Erdős homeless mathematician 1500 papers") finds nothing, where the name alone finds him;
+    # 12-27: "Mozart Allegri Miserere transcription Sistine Chapel" finds nothing, where its first three words find the piece
+    terms, titles = query.split(), []
+    while terms and not (titles := search(" ".join(terms))):
+        terms.pop()
     paras = []
     for t in titles:
         page = next(iter(wiki({"action": "query", "prop": "extracts", "explaintext": 1, "redirects": 1, "titles": t})["query"]["pages"].values()))
@@ -836,10 +853,15 @@ def edit(ask, writers: list[str], cards: list[dict], log=print, look=evidence, b
         gate = {i: got[k] for k, i in enumerate(gated, 1)}
     r = {i: r[i + b] for i in range(1, len(cards) + 1)}
     r2 = {i: r2[i + b] for i in range(1, len(cards) + 1)}
-    named = [i for i in range(1, len(cards) + 1) if f[i]["check"] == "true" and str(f[i].get("look_up") or "").strip()]
+    # a post about a drawn article is proved against that article, never the fact-checker's memory (12-27: it called
+    # most of the articles' own facts unsure, being written about what few people know)
+    named = [i for i in range(1, len(cards) + 1) if cards[i - 1].get("source") or (f[i]["check"] == "true" and str(f[i].get("look_up") or "").strip())]
     proof, pw, found = {}, "", []
     if named:
         for i in named:
+            if cards[i - 1].get("source"):
+                found.append(cards[i - 1]["source"])
+                continue
             try:
                 found.append(look(str(f[i]["look_up"]), text(cards[i - 1])))
             except Exception as e:  # unproved is not shown
@@ -847,9 +869,15 @@ def edit(ask, writers: list[str], cards: list[dict], log=print, look=evidence, b
                 found.append("")
         pw, got = reading(ask, writers, proof_prompt([cards[i - 1] for i in named], found), len(named), ("backed", "wrong", "not found"), log, "proof")
         proof = {i: got[k] for k, i in enumerate(named, 1)}
+    # a post shares an earlier one's point only when both strangers say so (12-27: one reader put Kant's daily walk under
+    # Darwin and Lincoln's shared birth year, and every new fact in a format under its first)
+    dup = {i: r[i]["same_as"] if r[i]["same_as"] and r2[i]["same_as"] else 0 for i in r}
     for i, c in enumerate(cards, 1):
         why = []
-        if f[i]["check"] != "true":
+        if c.get("source"):
+            if proof[i]["check"] != "backed":
+                why.append((f"edit, {proof[i]['check']} in its article: {proof[i].get('why') or 'the article does not say it'}", pw))
+        elif f[i]["check"] != "true":
             why.append((f"edit, {f[i]['check']}: {f[i].get('why') or 'a claim is untrue'}", fw))
         elif i in proof and proof[i]["check"] != "backed":
             why.append((f"edit, {proof[i]['check']} on Wikipedia: {proof[i].get('why') or f[i]['look_up']}", pw))
@@ -857,8 +885,8 @@ def edit(ask, writers: list[str], cards: list[dict], log=print, look=evidence, b
             why.append((f"edit, fails its format: {str(gate[i].get('failed') or 'a question of its format')[:120]}", gw))
         if i in said_again and said_again[i]["check"] == "same":
             why.append((f"edit, says again: {str(said_again[i].get('as') or 'a line already posted')[:80]}", aw))
-        if r[i]["same_as"]:
-            why.append((f"edit, same point as: {one(text(everything[r[i]['same_as'] - 1]))[:80]}", rw))
+        if dup[i]:
+            why.append((f"edit, same point as: {one(text(everything[dup[i] - 1]))[:80]}", rw))
         else:
             for x, xw in ((r[i], rw), (r2[i], rw2)):
                 if x["check"] == "lost":
@@ -869,7 +897,7 @@ def edit(ask, writers: list[str], cards: list[dict], log=print, look=evidence, b
                     break
         c["read"] = "cut" if why else "kept"
         # what each reader said, on a kept post too (12-25: two untrue posts were shown and nothing told which check passed them)
-        c["said"] = {"facts": f[i]["check"], **({"look_up": f[i]["look_up"], "proof": proof[i]["check"]} if i in proof else {}),
+        c["said"] = {"facts": f[i]["check"], **({"look_up": f[i].get("look_up") or c["source"].split(": ", 1)[0], "proof": proof[i]["check"]} if i in proof else {}),
                      "readers": [r[i]["check"], r2[i]["check"]], **({"again": said_again[i]["check"]} if i in said_again else {}),
                      **({"gates": gate[i]["check"]} if i in gate else {})}
         if why:
@@ -878,7 +906,7 @@ def edit(ask, writers: list[str], cards: list[dict], log=print, look=evidence, b
     # 12-23: a true story with one clause Wikipedia doesn't state (Perelman "moved back in with his mother") was lost
     # whole; the passages are in hand, so it is rewritten from them and read again
     wrong = [(k, i) for k, i in enumerate(named) if proof[i]["check"] != "backed" and found[k] and cards[i - 1]["read"] == "cut"
-             and not r[i]["same_as"] and r[i]["check"] == r2[i]["check"] == "clear" and not cards[i - 1].get("fixed")
+             and not dup[i] and r[i]["check"] == r2[i]["check"] == "clear" and not cards[i - 1].get("fixed")
              and gate.get(i, {}).get("check", "pass") == "pass"]
     if not wrong:
         return []

@@ -115,14 +115,14 @@
     ],
     "rules": [
      "One true fact from the subjects handed over, told in two to four short lines.",
-     "The first line names the thing plainly; the last line holds the detail that makes it unsettling.",
+     "The first line is the fact itself in everyday words, never a term of art or a definition (12-27: \"A monothematic delusion is a state where...\" was lost on a stranger); the last line holds the detail that makes it unsettling.",
      "Only what the article says: no speculation, nothing added, no gore detail.",
      "Never told as a story or fiction; never I or you."
     ],
     "gates": [
      "Would most people never have heard of it?",
      "Does the last line leave the reader uneasy?",
-     "Does a stranger get it with no context?"
+     "Does a stranger follow it without having heard of the thing before?"
     ],
     "models": [
      {
