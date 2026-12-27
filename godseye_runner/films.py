@@ -131,12 +131,12 @@ def make_film(client: Client, job: dict, make, models: list[str], tags: str, log
 
 def told(work, notes: Path, progress: Path):
     """`work`, whose failure says how far the film got: the notes are out of reach once the run ends. A crowded model that
-    left the film further on than it was is no failed try: GodsEye reads GOES_ON and starts another run (jobs.ts failJob)."""
+    left the film further on than it was is no failed try, nor is a free allowance that hasn't come back yet: GodsEye reads GOES_ON and starts another run (jobs.ts failJob)."""
     stood = progress.read_bytes() if progress.exists() else b""
     try:
         return work()
     except RuntimeError as e:
-        further = crowded(e) and progress.exists() and progress.read_bytes() != stood
+        further = "quota" in str(e) or crowded(e) and progress.exists() and progress.read_bytes() != stood
         lines = [x[:160] for x in notes.read_text().splitlines() if "waiting for" not in x] if notes.exists() else []
         e.args = (f"{GOES_ON if further else ''}{str(e)[:300]} | got to: {' / '.join(lines[-4:]) or 'nothing yet'}",)
         raise

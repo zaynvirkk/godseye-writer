@@ -13,7 +13,6 @@ Pinterest shows nobody else's clicks, so saves stand in for them until GodsEye's
 5. Read: a second model answers every riddle blind and reads every other line for anything false, vague or said twice;
    what it names goes back to the writer. A puzzle is made and solved by code, never by a model.
 6. Fit: a browser sizes the words to the page, and what still spills goes back to be shortened.
-Code writes each pin's title from its search and heading. Dreadr's pins are outfits, picked, laid out and worded by code alone.
 The pins still missing are made side by side, and when the ideas run out before six pins pass, more are asked for.
 The figures shown under a pin come from the kit, never from a model."""
 from __future__ import annotations
@@ -81,6 +80,8 @@ PARTS = {
 
 LONG_SKIRTS = {"velvet", "maxi"}
 SKIRTS = LONG_SKIRTS | P.SHORT
+STYLES = re.compile(r"\b(goth|alt|grunge|whimsigoth|dark academia|emo|punk|y2k|streetwear)\b", re.I)
+OTHER_CLOTHES = re.compile(r"\b(jeans|denim|cargos?|trousers|pants|boots|shoes|sneakers|bag|jacket|coat|dress|tights|layers|layered|belts?|chokers?|necklaces?|jewell?ery|rings|cuffs?|beanie|sunglasses|backpack|mary janes|arm warmers|witch\w*)\b", re.I)
 
 
 def load_kit(project: str) -> dict:
@@ -117,6 +118,7 @@ def ideas_prompt(kit: dict, avoid: list[str], marks: list[dict], full: list[str]
     proven = lambda k: "".join(f"\n    {n}: {m['does']}. {m['saves']:,} saves in {m['days']} days. The title keeps one of: {m['title'].replace('|', ', ').replace(' ?', ' ')}" for n, m in models(kit, k).items())  # noqa: E731
     kinds = "\n".join(f"- \"{k}\": {f['what']} {f['evidence']['times']} times the saves of other pins. Searches it answers: {', '.join(f['searches'])}{'. Proven pins:' + proven(k) if f.get('models') else ''}" for k, f in kit["formats"].items() if k not in full)
     found = "\n".join(f"- \"{q}\": a typical pin has {s['saves']:g} saves, the best {s['best']:,}. Most saved titles: {' | '.join(s['top'])}" for q, s in kit["searches"].items())
+    drawings = "\nWhat the shop sells, by id. Each idea dresses one, each at most once. A hoodie answers the hoodie searches and is modelled on the proven hoodie pin; a tee does neither. The title is the Pinterest search said as a phrase, about the style of the outfit and what the garment shows; it never names the trousers, shoes or bag, and says skirt only when the proven pin wears one:\n" + "\n".join(f"- {k}: {a['product'].split('-')[-1]}. {a['shows']}" for k, a in kit["art"].items()) + "\n" if "art" in kit else ""
     pictures = f', "pictures": "for picture sums only: exactly one of these words, and the title fits what it shows: {"; ".join(f"{k} ({chr(44).join(v)})" for k, v in SUM_SETS.items())}"' if any(f["template"] == "sums" for f in kit["formats"].values()) else ""
     drawn = f"\nA pin of picture words can only show these, so its topic is one that 20 of them belong to: {', '.join(P.ICONS['things'])}\n" if any(f.get("icons") == "things" for f in kit["formats"].values()) else ""
     model = ', "model": "the short name of the proven pin it is modelled on, like ' + next(iter(models(kit, next(iter(kit["formats"])))), "") + '"' if any(f.get("models") for f in kit["formats"].values()) else ""
@@ -133,7 +135,7 @@ Rules learned from those pins. An idea that breaks one is thrown away:
 
 The searches, with what people save there:
 {found}
-{drawn}
+{drawings}{drawn}
 What always holds here:
 {bullets(kit['voice'])}
 
@@ -147,11 +149,11 @@ What makes someone stop, save and tap:
 - The reader looks for themselves in it at once: their sign, their level, their goal, the trip they are taking.
 - It does for a new subject exactly what one proven pin above did for its own: the same promise, the same kind of entry. Never copy a title or make the same pin again.
 - Every entry will be worth reading by itself, and someone would keep it to use again.
-- The title says exactly what they get in plain words, as one natural phrase a stranger understands by itself: "What each Moon sign needs in love", never "Where each house stops". No hype. On Pinterest it follows its search, "Moon sign traits: what each one needs", so it must be true of that search.
+- The title says exactly what they get in plain words, close to what they typed, as one natural phrase: "What each Moon sign needs in love", never two halves joined by a colon. No hype.
 - Every entry can keep the title's promise. A theme too narrow to fill the whole pin well is no theme.
 
 Propose {IDEAS} ideas, strongest first, spread over the kinds and the searches. Return only a JSON array of objects:
-{{"kind": "one of the kinds, exactly", "search": "one of the searches that kind answers, exactly"{model}, "title": "the heading on the picture, 2 to {HEADING_WORDS} words, never over {TITLE} characters", "subtitle": "a second line of at most 6 words that adds something, or empty", "reader": "who types this search and why they stop at this pin"{pictures}}}"""
+{{"kind": "one of the kinds, exactly", "search": "one of the searches that kind answers, exactly"{model}, "title": "the heading on the picture, 2 to {HEADING_WORDS} words, never over {TITLE} characters", "subtitle": "a second line of at most 6 words that adds something, or empty", "reader": "who types this search and why they stop at this pin"{', "art": "the id of what the shop sells"' if 'art' in kit else ''}{pictures}}}"""
 
 
 def idea_problem(kit: dict, idea: dict, avoid: list[str]) -> str | None:
@@ -171,7 +173,9 @@ def idea_problem(kit: dict, idea: dict, avoid: list[str]) -> str | None:
             return "modelled on no proven pin of its kind"
         if not re.search(known[idea["model"]]["title"], title, re.I):
             return "not about what its proven pin is about"
-    if why := unasked(kit, idea):
+    if "art" in kit and idea.get("art") not in kit["art"]:
+        return "the shop has no such thing"
+    if "art" in kit and (why := clash(kit, idea)):
         return why
     if kit["formats"][kind]["template"] == "sums" and idea.get("pictures") not in SUM_SETS:
         return "no such pictures"
@@ -191,66 +195,39 @@ def idea_problem(kit: dict, idea: dict, avoid: list[str]) -> str | None:
     return None
 
 
-# What a search asks for by name, and the words of a heading that answer it.
-ASKS = {"verbs": "verb", "slang": "slang", "mexican": "mexic", "questions": "question|ask", "grammar": "grammar|tense|pronoun|preposition|conjug|connect", "rising": "rising|ascendant", "dumbbell": "dumbbell", "push pull": r"push|\bppl\b"}
-SAYS = {"zodiac signs as": "Zodiac signs", "iq test": "IQ test puzzles"}  # searches that are no phrase by themselves
-
-
-def unasked(kit: dict, idea: dict) -> str | None:
-    """Why a heading does not answer the search its Pinterest title starts with."""
-    said, moves = f"{idea['title']} {idea.get('subtitle') or ''}", kit["formats"][idea["kind"]]["template"] == "moves"
-    if moves and not subject(kit, idea):
-        return "names no muscle"
-    if not moves and (word := next((w for w, words in ASKS.items() if w in idea["search"] and not re.search(words, said, re.I)), None)):
-        return f"the search asks for {word} and the heading does not"
-    if word := next((w for w in ("rising", "dumbbell") if w not in idea["search"] and re.search(ASKS[w], said, re.I)), None):
-        return f"about {word}, which its search does not ask for"
-    return "too long after its search" if len(named(kit, idea)) > PIN_TITLE else None
-
-
-def named(kit: dict, idea: dict) -> str:
-    """The title on Pinterest: what was typed, then the heading; the heading alone when it already says most of it.
-    Code writes it (12-27): two models in a row had let titles through that were search words in a row."""
-    title = upper(idea["title"])
-    if kit["formats"][idea["kind"]]["template"] == "moves":
-        muscle = subject(kit, idea)
-        said = f"{muscle.rstrip('s').capitalize()} workout for the gym"
-    else:
-        said = SAYS.get(idea["search"]) or re.sub(r"\b(spanish|mexican)\b", lambda m: m[0].capitalize(), upper(idea["search"]))
-    words = lambda s: {w.rstrip("s") for w in re.findall(r"[^\W\d_]{3,}", s.lower())} - {"the", "for", "how", "with", "and"}  # noqa: E731
-    asked = words(said)
-    return title if len(asked & words(title)) * 2 >= len(asked) and len(title) >= 20 else f"{said}: {title}"
-
-
-def outfits(kit: dict, avoid: list[str], worn: set[str], rng: random.Random) -> list[dict]:
-    """A set of outfits, all of it chosen by code: garments the last set did not wear, each search and garment once, each
-    proven pin twice at most, and only pieces that answer the search."""
-    kind = next(iter(kit["formats"]))
-    every = [{"kind": kind, "search": q, "model": m, "art": a, "title": s["title"].format(kit["art"][a]["name"])} for q, s in kit["searches"].items() for m in models(kit, kind) for a in kit["art"] if a not in worn]
-    every = [i for i in every if not clash(kit, i) and i["title"] not in avoid]
-    rng.shuffle(every)
-    out, lent = [], collections.Counter()
-    while len(out) < SHOWN and (left := [i for i in every if lent[i["model"]] < TWICE and not {i["art"], i["search"]} & {x[k] for x in out for k in ("art", "search")}]):
-        i = min(left, key=lambda i: (lent[i["model"]], sum(j["search"] == i["search"] for j in left)))  # the search with the fewest garments goes first
-        out.append({**i, "nth": lent[i["model"]]})
-        lent[i["model"]] += 1
-    return out
-
-
 def clash(kit: dict, idea: dict) -> str | None:
-    """Why an outfit does not answer its own search: hoodie, skirt, skeleton and men's searches want exactly that."""
-    wears, a, q = models(kit, idea["kind"])[idea["model"]]["wears"], kit["art"][idea["art"]], idea["search"]
-    hoodie, skirt = a["product"].endswith("-hoodie"), bool(SKIRTS & set(wears["bottoms"]))
-    if hoodie != ("hoodie" in q) or hoodie != ("hoodie" in models(kit, idea["kind"])[idea["model"]]["does"]):
+    """Why an outfit does not answer its own search: hoodie, skirt and men's searches want exactly that."""
+    wears = models(kit, idea["kind"])[idea["model"]]["wears"]
+    hoodie, skirt = kit["art"][idea["art"]]["product"].endswith("-hoodie"), bool(SKIRTS & set(wears["bottoms"]))
+    said = f"{idea['title']} {idea.get('subtitle') or ''}"
+    if hoodie != ("hoodie" in idea["search"]) or hoodie != ("hoodie" in models(kit, idea["kind"])[idea["model"]]["does"]):
         return "a hoodie goes with the hoodie searches and the proven hoodie pin, a tee with neither"
-    if "skeleton" in q and "skeleton" not in a["name"]:
-        return "the garment shows no skeleton"
-    if "skirt" in q and not skirt or re.search(r"\bmen\b", q) and skirt:
+    if "skirt" in idea["search"] and not skirt or re.search(r"\bmen\b", idea["search"]) and skirt:
         return "the proven pin does not wear what the search asks for"
+    if re.search(r"\bskirts?\b", said, re.I) and not skirt or OTHER_CLOTHES.search(said):
+        return "names clothes the shop does not sell"
     for style, arts in kit["styles"].items():
-        if style in q and (idea["art"] not in arts or not LONG_SKIRTS & set(wears["bottoms"])):
+        if style in f"{idea['search']} {said}".lower() and (idea["art"] not in arts or not LONG_SKIRTS & set(wears["bottoms"])):
             return f"{style} is a long skirt with one of: {', '.join(arts)}"
     return None
+
+
+def mislabels(kit: dict, idea: dict, pin: dict) -> list[str]:
+    """What the words of an outfit pin get wrong: they sell one garment, in one style."""
+    title, text = str(pin.get("title") or ""), str(pin.get("description") or "")
+    said, bad, garment = f"{title}. {text}", [], kit["art"][idea["art"]]["product"].split("-")[-1]
+    if m := OTHER_CLOTHES.search(said):
+        bad.append(f"it names \"{m[0]}\", which the shop does not sell: name only the {garment} and what it shows")
+    if "skirt" in said.lower() and "skirt" not in idea["search"]:
+        bad.append("it names a skirt, which neither the search nor the shop offers")
+    if not re.search(rf"\b{garment}s?\b", text.split("#")[0], re.I):
+        bad.append(f"the description never uses the word {garment}: say the {garment} and what it shows")
+    if len({m.lower() for m in STYLES.findall(text.split("#")[0])}) > 2:
+        bad.append("the description is a row of styles: keep the one the search asks for")
+    for style in kit["styles"]:
+        if style.replace(" ", "") in said.lower().replace(" ", "") and style not in idea["search"]:
+            bad.append(f"this outfit is not {style}")
+    return bad
 
 
 def dress(kit: dict, idea: dict) -> dict:
@@ -292,7 +269,7 @@ def shape(kit: dict, idea: dict) -> str:
     f = kit["formats"][idea["kind"]]
     t = f["template"]
     if t == "cards":
-        return f"""One card for each of: {', '.join(f['keys'])}. Return "labels": exactly three labels, each a few words that its answer completes, about what this title itself raises (at most 14 characters each; a sheet on what unsettles people says what sets it off, what they do then and what calms them), never Who, Where, Which or Why, and "rows": one object per card in that order, {{"key": "the name, exactly", "values": ["one answer per label, at most 26 characters"]}}. An answer is something a person does, says or lives through, like \"Being ignored\", \"Overworks\" or \"Clings too much\", never a bare idea like \"Peace\" or \"Order\"; few are a single word. Every answer under one label has the same form, so the label reads on into each: \"What stops it: Saying no first\", never \"What stops it: Finishes a project\"."""
+        return f"""One card for each of: {', '.join(f['keys'])}. Return "labels": exactly three labels, each a few words that its answer completes, about what this title itself raises (at most 14 characters each; a sheet on what unsettles people says what sets it off, what they do then and what calms them), never Who, Where, Which or Why, and "rows": one object per card in that order, {{"key": "the name, exactly", "values": ["one answer per label, at most 26 characters"]}}. An answer is something a person does, says or lives through, like \"Being ignored\", \"Overworks\" or \"Clings too much\", never a bare idea like \"Peace\" or \"Order\"; few are a single word."""
     if t == "rows" and "keys" in f:
         return f"""Return "rows": one object for each of these, in this order: {', '.join(f['keys'])}. Each is {{"a": "the name, exactly", "b": "at most 30 characters"}}."""
     if t == "rows":
@@ -319,7 +296,19 @@ Ways: {'; '.join(f'"{k}": {v[0]}' for k, v in WAYS.items())}"""
 
 SAME_WAY = 3
 HOLDS = {"plank", "side-plank"}  # held for seconds, not counted
+SMALL = re.compile(r"\b(a|an|the|of|on|in|for|with|to|and|at|by|from|that|who|what|how|when|where|which|your|you|each|is|are)\b", re.I)
 upper = lambda s: str(s).strip()[:1].upper() + str(s).strip()[1:]  # noqa: E731
+
+
+PHRASES = ["Push pull legs plan for six gym days", "Moon sign traits and what each one needs"]  # how a Pinterest title reads
+
+
+def strung(title: str) -> str | None:
+    """What makes a Pinterest title search words in a row: a long one with no small word, or one that says a word twice."""
+    words = [w.lower().rstrip("s") for w in re.findall(r"[^\W\d_]{4,}", title)]
+    if twice := next((w for w in words if words.count(w) > 1), None):
+        return f"it says \"{twice}\" twice"
+    return "it has no joining word like for, with, of or in" if len(title.split()) > 5 and not SMALL.search(title) else None
 
 
 _w = lambda s: re.sub(r"[^a-z]", "", str(s).lower())  # noqa: E731
@@ -352,6 +341,7 @@ def moves_list() -> str:
 
 def write_prompt(kit: dict, idea: dict, marks: list[dict], last: dict | None, wrong: list[str]) -> str:
     again = f"\nYour last version:\n{json.dumps(last, ensure_ascii=False)}\n\nFix all of this and keep the rest:\n{bullets(wrong)}\n" if wrong else ""
+    shows = f"\nThe picture is one outfit laid out. In the middle, the only thing the shop sells: a black {kit['art'][idea['art']]['product'].split('-')[-1]} with {kit['art'][idea['art']]['shows']}. Around it lie other clothes the shop does not sell, so the words never name them. The description is one sentence before its hashtags. Name what the {kit['art'][idea['art']]['product'].split('-')[-1]} shows in the title or the description.\n" if "art" in idea else ""
     like = models(kit, idea["kind"]).get(idea.get("model"))
     return f"""You write one Pinterest pin for {kit['project']}.
 
@@ -363,7 +353,7 @@ What it is: {kit['formats'][idea['kind']]['what']}{f"""
 A real pin with {like['saves']:,} saves did this: it {'has ' if not re.match(r'(gives|shows|matches|sets|names|teaches|puts|says|tells|lists|answers)', like['does']) else ''}{like['does']}. Do the same for this pin's own subject, with entries as short, concrete and personal as that. Never copy it.""" if like else ''}
 The search it answers: {idea['search']}
 Why they stop: {idea.get('reader', '')}
-
+{shows}
 What always holds:
 {bullets(kit['voice'])}
 
@@ -373,10 +363,11 @@ Every entry is specific, true and useful by itself. None could be swapped with a
 
 {shape(kit, idea)}
 
-Also return "pin", the description Pinterest shows under the title "{named(kit, idea)}"{f" (the picture shows the best {kit['formats'][idea['kind']]['count']}, so any count you give is {kit['formats'][idea['kind']]['count']})" if "count" in kit['formats'][idea['kind']] else ''}:
-{RULES[RULES.index('- description'):]}
+Also return "pin", the words Pinterest shows and searches{f" (the picture shows the best {kit['formats'][idea['kind']]['count']}, so any count you give is {kit['formats'][idea['kind']]['count']})" if "count" in kit['formats'][idea['kind']] else ''}:
+{RULES}
+- Here the title says the search inside one phrase a person would say aloud, with a joining word such as for, with, of or in: "{PHRASES[0]}" or "{PHRASES[1]}", never "push pull legs workout plan six day split". No word twice. It stops at {PIN_TITLE} characters and never says must, essential, best, top or ultimate.
 {again}
-Return only one JSON object with those fields: {{"pin": {{"description": "..."}}, ...}}"""
+Return only one JSON object with those fields: {{"pin": {{"title": "...", "description": "..."}}, ...}}"""
 
 
 def answer(text: str) -> dict:
@@ -433,7 +424,14 @@ def check(kit: dict, idea: dict, got: dict) -> list[str]:
     t, bad = f["template"], []
     if why := problem(got["pin"]):
         bad.append(f"pin {why} breaks its rules")
+    name = str(got["pin"].get("title") or "")
+    if len(name) > PIN_TITLE or WORN.search(name) or weak(kit, name):
+        bad.append(f"the pin's title has at most {PIN_TITLE} characters, no hype word (must, essential, best, top) and {'nothing on ' + kit['weak'][0]['measured'] if kit['weak'] else 'plain words'}")
+    if t == "outfit":
+        bad += mislabels(kit, idea, got["pin"])
     of = lambda name: [x for x in got[name] if isinstance(x, dict)] if isinstance(got.get(name), list) else []  # noqa: E731
+    if why := strung(name):
+        bad.append(f"the pin's title \"{name}\" is search words in a row, because {why}: say it as \"{PHRASES[0]}\" does")
     rows = of("rows")
     if not re.search(r"^[^#]*(#\w+\s*)+$", str(got["pin"].get("description") or "").strip()):
         bad.append("hashtags come last, each one word with no space inside, like #businessterms")
@@ -532,8 +530,6 @@ def check(kit: dict, idea: dict, got: dict) -> list[str]:
     elif t == "moves":
         parts = of("parts")
         mine = PARTS.get(got.get("muscle"), {})
-        if got.get("muscle") != subject(kit, idea):
-            return [*bad, f"the heading is about {subject(kit, idea)}, so that is the muscle"]
         if len(parts) != 3 or len({p.get("part") for p in parts} & set(mine)) != 3 or any(not isinstance(p.get("moves"), list) or len(p["moves"]) != 3 for p in parts):
             return [*bad, "a muscle from the list and exactly 3 of its parts, each with exactly 3 moves"]
         for p in parts:
@@ -565,51 +561,54 @@ def lines(kit: dict, idea: dict, got: dict) -> list[str]:
 
 
 def edit_prompt(kit: dict, idea: dict, got: dict, said: list[str]) -> str:
-    f = kit["formats"][idea["kind"]]
+    f, a = kit["formats"][idea["kind"]], kit.get("art", {}).get(idea.get("art"))
     spanish = kit["project"] == "fluenetic"
+    shows = f"One outfit laid out around a black {a['product'].split('-')[-1]} printed with this: {a['shows']}. The pin sells only that and names no other clothes." if a else f["what"]
+    heading = "" if a else f"\nHeading: {idea['title']}\nSecond line: {idea.get('subtitle') or ''}"
     like = models(kit, idea["kind"]).get(idea.get("model"))
-    keeps = f", and it keeps one of these words: {like['title'].replace('|', ', ').replace(' ?', ' ')}" if like else ""
+    keeps = f", and it keeps one of these words: {like['title'].replace('|', ', ').replace(' ?', ' ')}" if like and not a else ""
     numbered = "\n".join(f"{i + 1}. {x}" for i, x in enumerate(said))
     judge = f"""
 Then the lines. For each write what it plainly says, then whether it can be printed. It cannot when a word is misspelt or missing, when a label and its answer do not make sense read together, {'when the Spanish is not what a native would write or does not say the English beside it (No tengo llave is not "I lost my key"; postponer is not a word, posponer is), ' if spanish else ''}or when it is not the kind of thing the heading names. Never over taste.
 """ if said else ""
+    head = "" if a else '"title": "the heading", "subtitle": "the second line, or empty", '
     tail = ', "lines": [{"n": 1, "says": "...", "print": true, "why": "empty, or what is wrong"}]' if said else ""
     return f"""You are the copy editor of {kit['project']}'s Pinterest pins, the last to touch the words. You are a native speaker of English{' and of Spanish' if spanish else ''}.
 
-The picture: {f['what']}
-Heading: {idea['title']}
-Second line: {idea.get('subtitle') or ''}
+The picture: {shows}{heading}
+Pinterest title: {got['pin']['title']}
 Description: {got['pin']['description']}
 {'The lines on the picture:' if said else ''}
 {numbered}
 
 First the words. Return each as it should be printed, unchanged when nothing is wrong:
-- They read like a person wrote them: a whole natural phrase, with its articles, commas and joining words. "Career love money" becomes "Career, love and money".
-- A stranger understands the heading by itself: "Where each house stops" says nothing, "Where each house gets you stuck" does.
+- They read like a person wrote them: a whole natural phrase, with its articles and joining words. "Goth outfit graphic tee with skeletons" becomes "Goth outfit with a skeleton graphic tee"; "Moon sign traits with public face private need" becomes "Moon sign traits: public face and private need".
 - They are true of this picture and name what the lines really are. Terms are not skills, a seller's tactics are not ways people buy, a cat is not a zoo animal, and slang from one country says which.
-- The heading has at most {HEADING_WORDS} words and {TITLE} characters{keeps}. It answers the search "{idea['search']}". {'There is no second line.' if f['template'] == 'cards' else f'The second line has at most {SUBTITLE} characters.'} The description is one or two sentences, then its hashtags as they are.
+- The Pinterest title keeps the search "{idea['search']}" recognisable and stops at {PIN_TITLE} characters. The description is one or two sentences, then its hashtags as they are.{'' if a else f' The heading has at most {HEADING_WORDS} words and {TITLE} characters, the second line at most {SUBTITLE} characters{keeps}.'}
 - No new claim, no hype word (must, essential, best, top, ultimate), no emoji.
 {judge}
-Return only one JSON object: {{"title": "the heading", "subtitle": "the second line, or empty", "pin": {{"description": "..."}}{tail}}}"""
+Return only one JSON object: {{{head}"pin": {{"title": "...", "description": "..."}}{tail}}}"""
 
 
 def edit(ask, kit: dict, idea: dict, got: dict, wrote: str, log=print) -> tuple[dict, list[str]]:
-    """The idea with its heading as the copy editor left it, and the lines that cannot be printed. The description
-    is changed in place. A heading that breaks a rule is put to another editor."""
+    """The idea with its heading as the copy editor left it, and the lines that cannot be printed. The Pinterest words
+    are changed in place. A heading that breaks a rule is put to another editor."""
     f, said = kit["formats"][idea["kind"]], lines(kit, idea, got)
 
     def parse(text: str) -> dict:
         r = answer(text)
         if said and {int(x["n"]) for x in r.get("lines") or []} != set(range(1, len(said) + 1)):
             raise ValueError("not every line was read")
-        r["idea"] = {**idea, "title": str(r.get("title") or idea["title"]).strip(), "subtitle": "" if f["template"] == "cards" else str(r.get("subtitle") or "").strip()}
-        if why := idea_problem(kit, r["idea"], []):
-            raise ValueError(f"the heading \"{r['idea']['title']} / {r['idea']['subtitle']}\": {why}")
+        if "art" not in idea:
+            new = {**idea, "title": str(r.get("title") or idea["title"]).strip(), "subtitle": str(r.get("subtitle") or "").strip()}
+            if why := idea_problem(kit, new, []):
+                raise ValueError(f"the heading \"{new['title']} / {new['subtitle']}\": {why}")
+            r["idea"] = new
         return r
 
     _, r = first(ask, [m for m in EDITORS if m != wrote], edit_prompt(kit, idea, got, said), parse, log, "editor")
-    idea = r["idea"]
-    got["pin"] = {"title": named(kit, idea), "description": str(r["pin"].get("description") or got["pin"]["description"]).strip()}
+    got["pin"] = {k: str(r["pin"].get(k) or got["pin"][k]).strip() for k in ("title", "description")}
+    idea = r.get("idea", idea)
     fails = {int(x["n"]) - 1: f"{said[int(x['n']) - 1]}: {x.get('why') or 'does not read right'}" for x in r.get("lines") or [] if x.get("print") is False}
     if "count" in f and len(got["rows"]) - len(fails) >= f["count"]:
         got["rows"], fails = [x for i, x in enumerate(got["rows"]) if i not in fails], {}
@@ -628,9 +627,22 @@ The entries:
 {chr(10).join(f'{i + 1}. {x}' for i, x in enumerate(said))}
 {spare}
 Read each as an expert in the subject and as the person who searched for "{idea['search']}". An entry fails when it is false or a wrong translation, when the English or the Spanish is not something a native speaker would say (a missing article counts), when it does not deliver what the title promises, when it breaks something that always holds, when it says nothing a stranger could use, or when it says the same as an earlier entry. A definition that leaves out what sets the term apart from its nearest neighbour is false: recall the exact definition of each first, then compare. On a card, read each label with its answer: the two must make sense together ("What breaks it: Needs to lead" does not) and the answer must say something definite. Every label must be something the title raises: one that is not (what a sign buys, under a title about stress) fails the entry. If the title or its second line promises a match for each (a character, a myth, a figure), every card must name one, not describe the reader. If the title names a theme, an entry that is not plainly about it fails, however good it is. A picture must show the thing named. A training day may also train the muscles that help its main one: triceps with chest, biceps with back. A move named under a part of a muscle must be one that works that part most. A phrase drawn in letters must be one that nearly everybody knows, and never crude. Do not fail an entry over taste or wording you would only prefer.
-The last two lines are not entries but the sheet as a whole and the words Pinterest shows with it. The sheet fails only when most of its entries are not the thing its title names (definitions under a title about laws, moves done without a machine under a title about machines), when its title or second line has a misspelt word, names something the sheet does not show or claims to hold every one of something and it does not, or when its steps stand in an order nobody would do them in. The words fail when they promise something the sheet does not show.
+The last two lines are not entries but the sheet as a whole and the words Pinterest shows with it. The sheet fails only when most of its entries are not the thing its title names (definitions under a title about laws, moves done without a machine under a title about machines), when its title or second line has a misspelt word, names something the sheet does not show or claims to hold every one of something and it does not, or when its steps stand in an order nobody would do them in. The words fail when the title is search words strung together instead of a natural phrase, or when they promise something the sheet does not show.
 
 Return only a JSON array, one object for every entry: {{"n": 1, "verdict": "ok" or "fails", "why": "empty, or what is wrong and the right version, in one short sentence"}}"""
+
+
+def words_prompt(kit: dict, idea: dict, pin: dict) -> str:
+    """An outfit is laid out by code from pictures that exist, so only its Pinterest words are read."""
+    a = kit["art"][idea["art"]]
+    return f"""You check the words of a Pinterest pin before it goes out for {kit['project']}. Its picture is an outfit around a black {a['product'].split('-')[-1]} printed with this: {a['shows']}. The pin sells only the {a['product'].split('-')[-1]}.
+
+Title: {pin['title']}
+Description: {pin['description']}
+
+They fail when the English is not something a native speaker would say, when the title is search words strung together instead of a natural phrase, when they say something about the print that is not so, or when a word is misspelt. Hashtags may be plain search words. Do not fail them over taste or wording you would only prefer.
+
+Return only a JSON array with one object: [{{"n": 1, "verdict": "ok" or "fails", "why": "empty, or what is wrong and the right version, in one short sentence"}}]"""
 
 
 def solve_prompt(rows: list[dict]) -> str:
@@ -655,6 +667,9 @@ plain = lambda s: {w.rstrip("s") for w in re.findall(r"[a-z0-9]+", str(s).lower(
 def read(ask, kit: dict, idea: dict, got: dict, wrote: str, log=print) -> list[str]:
     """What a second reader, never the pin's own writer, finds wrong. Spare entries let a failed one simply go."""
     f, fails, said = kit["formats"][idea["kind"]], {}, lines(kit, idea, got)
+    if f["template"] == "outfit":
+        _, seen = first(ask, [r for r in READERS if r != wrote], words_prompt(kit, idea, got["pin"]), lambda t: reading(t, 1), log, "reader")
+        return [] if str(seen[1]["verdict"]).lower() == "ok" else [f"the words on Pinterest: {seen[1].get('why') or 'fail'}"]
     entries = len(said)
     shown = "" if said else f" The picture: {f['what']}"
     said += [f"The sheet as a whole, under its title: {idea['title']}{' / ' + idea['subtitle'] if idea.get('subtitle') else ''}.{shown}", f"The words on Pinterest: {got['pin']['title']}. {got['pin']['description']}"]
@@ -728,12 +743,15 @@ def make_pin(ask, kit: dict, idea: dict, marks: list[dict], look: int, draw, tak
     """One finished pin, or why its idea was given up. `draw` sizes a page's words and names what spills."""
     f = kit["formats"][idea["kind"]]
     t, fixed = f["template"], {}
-    if t == "sums":
+    if t == "outfit":
+        fixed = {"wears": dress(kit, idea)}
+        if not on_sale(f"https://www.dreadr.com/products/{kit['art'][idea['art']]['product']}"):
+            raise ValueError("the shop is not selling it")
+    elif t == "sums":
         fixed = picture_sums(random.Random(idea["title"]), idea["pictures"])
     got, wrong, asked = None, [], idea
     for _ in range(TRIES):
         wrote, got = first(ask, WRITERS, write_prompt(kit, asked, marks, got, wrong), answer, log, "pin")
-        got["pin"] = {"title": named(kit, asked), "description": got["pin"].get("description")}
         wrong = check(kit, asked, got) or taken.claim(own(kit, asked, got), False)
         if wrong:
             continue
@@ -745,27 +763,15 @@ def make_pin(ask, kit: dict, idea: dict, marks: list[dict], look: int, draw, tak
         body = {k: got[k] for k in ("rows", "labels", "days", "parts") if k in got}
         if "count" in f:
             body["rows"] = body["rows"][:f["count"]]
-        pin = {"title": upper(idea["title"]), "subtitle": upper(idea.get("subtitle") or ""), "columns": f.get("columns"), "icons": f.get("icons"), "steps": f.get("steps"), **body, **fixed}
+        pin = {"title": upper(idea["title"]), "subtitle": "" if t == "outfit" else upper(idea.get("subtitle") or ""), "columns": f.get("columns"), "icons": f.get("icons"), "steps": f.get("steps"), **body, **fixed}
         html, spills = draw(P.TEMPLATES[t](kit["project"], pin, look))
         if not spills and not (wrong := taken.claim(own(kit, idea, got), True)):
             got["pin"]["title"] = upper(got["pin"]["title"])
             return {"title": pin["title"], "subtitle": pin["subtitle"], "pin": {k: got["pin"][k].strip() for k in ("title", "description")}, "why": str(idea.get("reader") or ""),
-                    "evidence": evidence(kit, idea["kind"], idea["search"], idea.get("model")), "html": html, **({"answer": str(fixed["answer"])} if "answer" in fixed else {}),
-                    "shows": [next(str(r[k]) for k in ("answer", "name", "a") if r.get(k)) for r in own(kit, idea, got)]}
+                    "evidence": evidence(kit, idea["kind"], idea["search"], idea.get("model")), "html": html, **({"answer": str(fixed["answer"])} if "answer" in fixed else {}), **({"art": idea["art"]} if t == "outfit" else {}),
+                    "shows": [idea["art"]] if t == "outfit" else [next(str(r[k]) for k in ("answer", "name", "a") if r.get(k)) for r in own(kit, idea, got)]}
         wrong = wrong or [f"too long for its box: {s}" for s in spills]
     raise ValueError("; ".join(wrong)[:400])
-
-
-def make_outfit(kit: dict, idea: dict, look: int, draw) -> dict:
-    """One outfit pin. Its picture is laid out from pieces that exist and its words are the shop's facts, so no model is asked."""
-    a, q = kit["art"][idea["art"]], kit["searches"][idea["search"]]
-    if not on_sale(f"https://www.dreadr.com/products/{a['product']}"):
-        raise ValueError("the shop is not selling it")
-    html, _ = draw(P.outfit(kit["project"], {"wears": dress(kit, idea)}, look))
-    pin = {"title": idea["title"], "description": f"{q['says']} {a['print']} {q['tags']}"}
-    if why := problem(pin):
-        raise ValueError(f"pin {why} breaks its rules")
-    return {"title": idea["title"], "subtitle": "", "pin": pin, "why": f"Someone who searches “{idea['search']}” and wants a whole outfit to copy", "evidence": evidence(kit, idea["kind"], idea["search"], idea["model"]), "html": html, "art": idea["art"], "shows": [idea["art"]]}
 
 
 def make_pins(client, job: dict, log=print) -> dict:
@@ -783,31 +789,17 @@ def make_pins(client, job: dict, log=print) -> dict:
             finally:
                 browser.close()
 
-    def result(pins: list[dict], given_up: list[dict]) -> dict:
-        if not pins:
-            raise RuntimeError(f"no pin passed: {given_up[-1]['why'] if given_up else 'no ideas'}")
-        return {"pins": [{"id": f"p{n + 1}", **p} for n, p in enumerate(pins)], "given_up": given_up, "rules": [*GATES, *({"rule": f"Nothing on this: {w['measured']}.", **{k: w[k] for k in ("measured", "times", "low", "high", "pins")}} for w in kit["weak"])]}
-
-    if "art" in kit:
-        pins, given_up = [], []
-        for look, idea in enumerate(outfits(kit, avoid, {x for b in before for x in b}, random.Random(job["id"]))):
-            try:
-                pins.append(make_outfit(kit, idea, look, draw))
-            except Exception as e:
-                given_up.append({"title": idea["title"], "why": f"{type(e).__name__}: {e}"[:400]})
-        return result(pins, given_up)
-
     def body(ask) -> dict:
-        seen, pins, given_up, queue, asked, looks, lent, taken = list(avoid), [], [], [], 0, 0, collections.Counter(), Taken(before)
+        seen, arts, pins, given_up, queue, asked, looks, lent, taken = list(avoid), {x for b in before for x in b if x in kit.get("art", {})}, [], [], [], 0, 0, collections.Counter(), Taken(before)
 
         subjects: set[str] = set()
 
         def ideas(text: str) -> list[dict]:
             out = []
             for i in drafts_in(text, "title"):
-                if kit["formats"].get(i.get("kind"), {}).get("template") == "cards":
-                    i["subtitle"] = ""  # the labels say what a card holds; a second line promised what they did not (12-27)
                 why = idea_problem(kit, i, seen)
+                if not why and i.get("art") in arts:
+                    why = "garment used twice"
                 if not why and i.get("model") and lent[i["model"]] == TWICE:
                     why = "its proven pin has lent its shape twice"
                 about = None if why else subject(kit, i)
@@ -819,7 +811,10 @@ def make_pins(client, job: dict, log=print) -> dict:
                 seen.append(i["title"])
                 if about:
                     subjects.add(about)
+                i["nth"] = lent[i.get("model")]  # the second outfit of a proven pin wears its other trousers or skirt
                 lent[i.get("model")] += 1
+                if "art" in kit:
+                    arts.add(i["art"])
                 out.append(i)
             return out
 
@@ -857,6 +852,8 @@ def make_pins(client, job: dict, log=print) -> dict:
             with ThreadPoolExecutor(len(now)) as ex:
                 pins += [p for p in ex.map(one, now, range(looks, looks + len(now))) if p]
             looks += len(now)
-        return result(pins, given_up)
+        if not pins:
+            raise RuntimeError(f"no pin passed: {given_up[-1]['why'] if given_up else 'no ideas'}")
+        return {"pins": [{"id": f"p{n + 1}", **p} for n, p in enumerate(pins)], "given_up": given_up, "rules": [*GATES, *({"rule": f"Nothing on this: {w['measured']}.", **{k: w[k] for k in ("measured", "times", "low", "high", "pins")}} for w in kit["weak"])]}
 
     return with_keys(client, job, list(dict.fromkeys([*WRITERS, *READERS])), body, log)
