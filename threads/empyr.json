@@ -80,7 +80,7 @@
     "liked": [],
     "from": "research 12-27: Threads search Top in the buyer's own niche; owner 12-27: aim at the people the site sells to",
     "words": 40,
-    "most": 2,
+    "most": 3,
     "rules": [
      "Two lines. The first is what the other side says, word for word, after a role (Recruiter:, Client:, The boss:, The buyer:).",
      "The second is the reply that wins, after a role (The reply:, The answer:), in words a person would really say.",
@@ -90,7 +90,8 @@
     "gates": [
      "Would someone use this reply this week?",
      "Is the reply better than what most people say?",
-     "Does a stranger see why it works without being told?"
+     "Does a stranger see why it works without being told?",
+     "Is it a conversation someone in an ordinary job or a small business has (pay, a price, a discount, an invoice), never a boardroom?"
     ],
     "models": [
      {
@@ -122,7 +123,8 @@
     "gates": [
      "Does every number add up exactly?",
      "Would most people get it wrong before reading it?",
-     "Would a first-jobber meet this decision?"
+     "Would a first-jobber meet this decision?",
+     "Is it a decision someone in an ordinary job or a small business makes, never a company's accounts?"
     ],
     "models": [
      {
@@ -144,7 +146,7 @@
     "liked": [],
     "from": "research 12-27: Threads search Top in the buyer's own niche; owner 12-27: aim at the people the site sells to",
     "words": 30,
-    "most": 2,
+    "most": 3,
     "rules": [
      "One or two short lines with a firm take on pay, raises, job changes, prices or what a boss owes.",
      "True to how pay works, and defensible with a fact a reader can check.",

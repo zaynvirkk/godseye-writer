@@ -84,25 +84,7 @@
      0,
      0
     ],
-    "liked": [],
-    "from": "research 12-26: from the niche's top posts; kept 12-27: a moment of speaking Spanish to a stranger",
-    "words": 40,
-    "rules": [
-     "Someone assumed nobody near them spoke Spanish: on a train, in a shop, at work, at a family dinner, at a hairdresser.",
-     "They said something they shouldn't have, in Spanish or about someone who turned out to speak it.",
-     "The reveal is what the other person said or did, in the last words, never explained.",
-     "Told about them, in the past tense, never I or you."
-    ],
-    "gates": [
-     "Is there a person who assumed they would not be understood?",
-     "Is the reveal shown by what someone said or did, in the last words?"
-    ],
-    "models": [
-     {
-      "post": "Never gossip about strangers in another language, because more people speak a second one than anyone assumes.",
-      "likes": "26K likes on Threads, the niche's top post"
-     }
-    ]
+    "liked": []
    },
    "what a second language does to a mind": {
     "what": "A true, on-the-record thing speaking Spanish as a second language does to a person (swearing hurts less, counting stays in the first language, childhood memories feel further away), said so a stranger stops and checks it on themselves.",

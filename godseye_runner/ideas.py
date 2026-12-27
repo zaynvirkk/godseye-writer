@@ -114,6 +114,8 @@ LENGTHS = 4  # kept lines an angle needs before they set its length
 ENTRY_WORDS = 14  # one entry of a list: "Moon in the 8th: reads the room before anyone speaks"
 QUOTED = re.compile(r"'[^']*'|\"[^\"]*\"|“[^”]*”|‘[^’]*’")  # quoted speech: words said, not the post's voice
 LETTERS = re.compile(r"\b(?:[A-Z],\s*){2,}[A-Z]\b")  # a puzzle's letter run (R, O, Y, G, B, I) is not the word I
+# 12-28: "Me gusta (to be pleasing) flips the logic." was cut as saying me: Spanish shown with its gloss is not the post's voice
+GLOSSED = re.compile(r"(?:[\w¡¿áéíóúñü']+\s+){0,3}[\w¡¿áéíóúñü']+[!?]?\s*\([^)]*\)")
 ROMAN = re.compile(r"\bWorld War I\b|\b[A-Z][a-z]+ I(?= of\b)")  # 12-27: "the front lines of World War I" was cut as saying I
 # 12-26, measured on the owner's verdicts: "you" is in 26-69% of the lines they turned down in every project and in 0-13%
 # of the lines they kept (none of Stellr's 37); a semicolon and a third sentence are in none they kept.
@@ -307,15 +309,17 @@ Already posted or made, so never again:
 {json.dumps(avoid[:80], ensure_ascii=False)}
 
 First plan 20 posts in this format, each with a different subject, every one following its rules; then write only the {n} strongest, the ones that pass every question above and would sit beside its top posts. Count the words: a post, or a list's opening line, over {longest(kit, angle)} words is thrown away, however good. Return only a JSON array of objects:
-{{"id": "short_snake_id", "feeling": "what the reader feels", "shared_by": "who passes it on, and why", {'"subject": "the title of the article it is about", ' if subjects else ''}{fields(kit)}}}"""
+{{"id": "short_snake_id", "feeling": "what the reader feels", "shared_by": "who passes it on, and why", {'"subject": "the title of the article it is about", ' if subjects else ''}{fields(kit, a)}}}"""
 
 
-def fields(kit: dict) -> str:
+def fields(kit: dict, a: dict | None = None) -> str:
     """The post's fields in a writer's JSON. An account that posts no lists gets no list field (12-27: handed one, the
-    writers put the lines of Dreadr's longer facts in it and every one was cut as a list)."""
+    writers put the lines of Dreadr's longer facts in it and every one was cut as a list). A puzzle carries its answer,
+    never posted (12-28: the fact-checker called 7 of Wayfindr's puzzles unsure, having no answer to check)."""
+    answer = ', "answer": "the one answer and the rule that gives it; never posted"' if (a or {}).get("asks") else ""
     if kit["lists"]:
-        return '"observation": "the post, or a list\'s opening line", "list": ["one entry each, for a list; empty otherwise"]'
-    return '"observation": "the post, its lines split by a new line"'
+        return '"observation": "the post, or a list\'s opening line", "list": ["one entry each, for a list; empty otherwise"]' + answer
+    return '"observation": "the post, its lines split by a new line"' + answer
 
 
 def examples(kit: dict, a: dict) -> str:
@@ -402,7 +406,7 @@ The near misses:
 {near}
 
 Rewrite each one twice so it sits beside the kept lines: shorter, the turn sharper and in the last words, the same subject or a better one in the same format, every rule of its format kept and every one of its questions passed. Return only a JSON array of objects:
-{{"from": the near miss's number, {fields(kit)}}}"""
+{{"from": the near miss's number, {fields(kit, {"asks": any(kit["ideas"]["angles"][c["angle"]].get("asks") for c in misses)})}}}"""
 
 
 def sentences(line: str) -> int:
@@ -429,7 +433,8 @@ def problems(kit: dict, card: dict, avoid: list[str]) -> list[str]:
     cap = longest_entry(ideas["angles"][card["angle"]])
     if long := [e for e in entries(card) if len(e.split()) > cap]:
         out.append(f"a list entry is over {cap} words: {long[0][:60]}")
-    if FIRST_PERSON.search(ROMAN.sub(" ", LETTERS.sub(" ", said))):  # quoted speech too (12-25, the owner: "no I, me or anything like that")
+    voiced = GLOSSED.sub(" ", said) if "spanish" in ideas.get("fields", {}) else said
+    if FIRST_PERSON.search(ROMAN.sub(" ", LETTERS.sub(" ", voiced))):  # quoted speech too (12-25, the owner: "no I, me or anything like that")
         out.append("says I, me or my")
     if YOU.search(said):
         out.append("says you or your")
@@ -453,7 +458,10 @@ def problems(kit: dict, card: dict, avoid: list[str]) -> list[str]:
     for s in ideas.get("sets", []):  # Stellr: a list for every house or sign names each one, in order
         if re.search(s["when"], card["observation"], re.I) and [e.split(":")[0].strip() for e in entries(card)] != s["starts"]:
             out.append(f"must list {', '.join(s['starts'])}, in that order, one line each")
-    if hit := next((a for a in avoid if close(card["observation"], a)), None):
+    if a.get("asks") and not str(card.get("answer", "")).strip():
+        out.append("a puzzle without its answer")
+    same = (lambda x, y: x.split() == str(y).split()) if a.get("asks") else close  # 12-28: "Number series: ... What comes next?" shares most words
+    if hit := next((y for y in avoid if same(card["observation"], y)), None):
         out.append(f"repeats: {hit[:80]}")
     return out
 
@@ -659,20 +667,27 @@ def best(cards: list[dict], n: int, verdicts=("kept",), cap: int | None = None, 
     return out
 
 
-def numbered(cards: list[dict]) -> str:
-    return "\n".join(f"{i}. {one(text(c))}" for i, c in enumerate(cards, 1))
+def numbered(cards: list[dict], answers: bool = False) -> str:
+    return "\n".join(f"{i}. {one(text(c))}{hidden(c) if answers else ''}" for i, c in enumerate(cards, 1))
+
+
+def hidden(card: dict) -> str:
+    """A puzzle's answer, for the fact-checker and the gatekeeper; the readers see only the post."""
+    return f"\n   (its answer, never posted: {card['answer']})" if card.get("answer") else ""
 
 
 def facts_prompt(cards: list[dict]) -> str:
     return f"""You fact-check a Threads account before it posts. These are its next posts, numbered, best first:
 
-{numbered(cards)}
+{numbered(cards, answers=True)}
 
 Read every claim word for word: who did what to whom, which way round, in which work, how many. For each post decide:
 - "true": every claim of fact in it is right, or it is plainly a joke, a what-if, an opinion or a rule told about roles,
+  or it is a puzzle whose hidden answer follows from one clean rule that no other answer fits as well,
   never a named one (12-27: "A buyer acquires a division. The parent charges a fee to keep its payroll running." is how
   deals work, not a news story; every Empyr rule was called unsure for naming no company).
-- "false": a claim in it is wrong, or it states a guess about a real person's or company's motive as fact. Say what is right.
+- "false": a claim in it is wrong, or it states a guess about a real person's or company's motive as fact, or it is a
+  puzzle whose hidden answer is wrong or shares its rule with another answer. Say what is right.
 - "unsure": it states a specific fact (a person, company, deal, date, number, plot or event) you can't confirm, or tells a
   real event as true without naming who or where it was (12-25: "the twin applied for a passport in his brother's name").
 Then, for a post you call true that names a real person, company, event, study, law, place or number, give the words to
@@ -694,13 +709,17 @@ def bar(kit: dict | None) -> str:
 
 
 def reader_prompt(cards: list[dict], kit: dict | None = None) -> str:
-    return f"""You are a stranger scrolling Threads: a sharp 22-year-old in a first job, who has never worked in this account's field and never studied it. You have never seen this account. These are its next posts, numbered, best first:
+    """The stranger is one of the people the account's site sells to, never anyone at all (12-28: 14 of Dreadr's tarot-card
+    posts were lost on a reader who had never seen a deck, and every Spanish expression was flat to one learning none)."""
+    who = (f"one of the people this account is for, scrolling Threads: {kit['audience']} You have never seen this account, and you know only what someone like that knows."
+           if kit else "a stranger scrolling Threads: a sharp 22-year-old in a first job. You have never seen this account.")
+    return f"""You are {who} These are its next posts, numbered, best first:
 
 {numbered(cards)}{bar(kit)}
 
 First sort the posts by the point they make: posts that make the same claim or the same joke, even in other words or about another example, share one point. A point is one claim, never a topic: two posts about the same situation that say different things are two points, and a true story or fact about a different person, event, place or thing is its own point, whatever its shape. Then, for each post, say in plain words what it means and decide:
 - "clear": you knew at once what it means, and it made you stop: a surprise, a laugh, a wince or dread.
-- "lost": you had to guess or read it twice: it leans on a term of art the post doesn't explain (from finance, law, deals, science or language learning: EBITDA, add-back, peg, pro-rata, subjunctive), a coined term, a word in another language, a show, game, book, person or situation you weren't told about; a metaphor you have to decode; or its parts don't add up once read (who does what, and why it follows).
+- "lost": you had to guess or read it twice: it leans on something someone like you wouldn't know and the post doesn't explain (a term of art from finance, law, deals or science: EBITDA, add-back, peg, pro-rata; a coined term; a show, game, book, person or situation you weren't told about); a metaphor you have to decode; or its parts don't add up once read (who does what, and why it follows).
 - "flat": you got it and would scroll on: a slogan or poster line, something everyone already knows, a pun, a second half that is the first thing anyone would think of, or the point of a line this account already posted (below), in other words.
 Return only a JSON array with one object per point, every post in exactly one point, points in the order of their first post:
 {{"point": "the point in plain words", "posts": [{{"n": a post's number, "means": "what it means, in plain words", "check": "clear" or "lost" or "flat", "why": "one short sentence; empty when clear"}}]}}"""
@@ -729,7 +748,7 @@ Return only a JSON array with one object per new post, in the posts' number orde
 
 
 def gates_prompt(cards: list[dict], kit: dict) -> str:
-    each = "\n\n".join(f"{i}. {one(text(c))}\nIts questions:\n" + "\n".join(f"- {q}" for q in kit["ideas"]["angles"][c["angle"]]["gates"])
+    each = "\n\n".join(f"{i}. {one(text(c))}{hidden(c)}\nIts questions:\n" + "\n".join(f"- {q}" for q in kit["ideas"]["angles"][c["angle"]]["gates"])
                         for i, c in enumerate(cards, 1))
     return f"""You hold a Threads account's posts to the rules of their format before they go out. Under each post are the questions every post in its format must pass.
 
