@@ -63,7 +63,7 @@
   },
   "one muscle": {
    "template": "moves",
-   "what": "One muscle group in three parts, three drawn moves for each part, with sets and reps and no other words. Always for a full gym, never for dumbbells only or home.",
+   "what": "One muscle group (chest, back, shoulders, arms, legs or core) as nine drawn moves in three columns, with sets and reps and no other words. Always for a full gym, never for one kind of equipment or home, and never said to be every move.",
    "evidence": {
     "times": 1.86,
     "low": 1.0,
@@ -87,7 +87,7 @@
     },
     {
      "id": "1074671529826038298",
-     "does": "every machine and bench move for one muscle, drawn",
+     "does": "the bench and machine moves for one muscle, all drawn on one sheet",
      "title": "chest|back|shoulder|delt|arm|leg|glute|core|ab",
      "saves": 27036,
      "days": 834
