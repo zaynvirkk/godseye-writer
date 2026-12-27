@@ -79,6 +79,13 @@ LONG_SKIRTS = {"velvet", "maxi"}
 SKIRTS = LONG_SKIRTS | P.SHORT
 STYLES = re.compile(r"\b(goth|alt|grunge|whimsigoth|dark academia|emo|punk|y2k|streetwear)\b", re.I)
 OTHER_CLOTHES = re.compile(r"\b(jeans|denim|cargos?|trousers|pants|boots|shoes|sneakers|bag|jacket|coat|dress|tights|layers|layered|belts?|chokers?|necklaces?|jewell?ery|rings|cuffs?|beanie|sunglasses|backpack|mary janes|arm warmers|witch\w*)\b", re.I)
+# Everything in pins/wardrobe an outfit is laid out from, in the words the writer and the reader are given.
+PIECES = {"blue": "baggy blue jeans", "grey": "baggy light grey ripped jeans", "jeans": "baggy washed black jeans", "cargo": "baggy black cargo trousers with a chain", "olive": "baggy olive cargo trousers",
+          "velvet": "a long burgundy velvet skirt", "maxi": "a long black tiered skirt", "plaid": "a short black and red plaid skirt with chains", "mini": "a short black pleated skirt",
+          "docs": "black combat boots", "skate": "black canvas sneakers", "mary": "platform mary janes", "bag": "a black shoulder bag with a moon charm", "tote": "a slouchy black bag", "backpack": "a black backpack",
+          "studbelt": "a studded belt", "belt": "a black belt", "headphones": "black headphones", "glasses": "black sunglasses", "moonneck": "a moon necklace", "crossneck": "a cross necklace", "choker": "a velvet choker",
+          "rings": "skull rings", "bracelet": "a spiked cuff", "gloves": "striped arm warmers", "beanie": "a black beanie", "cap": "a black cap", "candle": "a black candle", "tarot": "tarot cards", "mug": "a mug of black coffee",
+          "lantern": "an old lantern", "book": "an old black book", "lipstick": "dark red lipstick"}
 
 
 def load_kit(project: str) -> dict:
@@ -218,7 +225,7 @@ def mislabels(kit: dict, idea: dict, pin: dict) -> list[str]:
     if "skirt" in said.lower() and "skirt" not in idea["search"]:
         bad.append("it names a skirt, which neither the search nor the shop offers")
     if not re.search(rf"\b{garment}s?\b", text.split("#")[0], re.I):
-        bad.append(f"the description never uses the word {garment}: say the {garment} and what it shows")
+        bad.append(f"the description says it is a {garment}")
     if len({m.lower() for m in STYLES.findall(text.split("#")[0])}) > 2:
         bad.append("the description is a row of styles: keep the one the search asks for")
     for style in kit["styles"]:
@@ -234,6 +241,10 @@ def dress(kit: dict, idea: dict) -> dict:
     small = [x for x in wears["small"] if x != a["prop"]]
     small = [a["prop"], *rng.sample(small, len(small))][:9 if wears["bottoms"][n] in P.SHORT else 7]  # as many as the page has places for
     return {"top": f"{idea['art']}-{a['product'].split('-')[-1]}", "bottom": wears["bottoms"][n], "shoes": wears["shoes"][n], "bag": wears["bags"][n], "small": small}
+
+
+def worn(wears: dict) -> str:
+    return ", ".join(PIECES[x] for x in (wears["bottom"], wears["shoes"], wears["bag"], *wears["small"]))
 
 
 def subject(kit: dict, idea: dict) -> str | None:
@@ -553,19 +564,6 @@ The last two lines are not entries but the sheet as a whole and the words Pinter
 Return only a JSON array, one object for every entry: {{"n": 1, "verdict": "ok" or "fails", "why": "empty, or what is wrong and the right version, in one short sentence"}}"""
 
 
-def words_prompt(kit: dict, idea: dict, pin: dict) -> str:
-    """An outfit is laid out by code from pictures that exist, so only its Pinterest words are read."""
-    a = kit["art"][idea["art"]]
-    return f"""You check the words of a Pinterest pin before it goes out for {kit['project']}. Its picture is an outfit around a black {a['product'].split('-')[-1]} printed with this: {a['shows']}. The pin sells only the {a['product'].split('-')[-1]}.
-
-Title: {pin['title']}
-Description: {pin['description']}
-
-They fail when the English is not something a native speaker would say, when the title is search words strung together instead of a natural phrase, when they say something about the print that is not so, or when a word is misspelt. Hashtags may be plain search words. Do not fail them over taste or wording you would only prefer.
-
-Return only a JSON array with one object: [{{"n": 1, "verdict": "ok" or "fails", "why": "empty, or what is wrong and the right version, in one short sentence"}}]"""
-
-
 def solve_prompt(rows: list[dict]) -> str:
     return f"""Solve each riddle. Give the one answer you are surest of, in as few words as you can.
 
@@ -588,11 +586,8 @@ plain = lambda s: {w.rstrip("s") for w in re.findall(r"[a-z0-9]+", str(s).lower(
 def read(ask, kit: dict, idea: dict, got: dict, wrote: str, log=print) -> list[str]:
     """What a second reader, never the pin's own writer, finds wrong. Spare entries let a failed one simply go."""
     f, fails, said = kit["formats"][idea["kind"]], {}, lines(kit, idea, got)
-    if f["template"] == "outfit":
-        _, seen = first(ask, [r for r in READERS if r != wrote], words_prompt(kit, idea, got["pin"]), lambda t: reading(t, 1), log, "reader")
-        return [] if str(seen[1]["verdict"]).lower() == "ok" else [f"the words on Pinterest: {seen[1].get('why') or 'fail'}"]
     entries = len(said)
-    shown = "" if said else f" The picture: {f['what']}"
+    shown = f" The picture: one outfit laid out, a black {kit['art'][idea['art']]['product'].split('-')[-1]} with {kit['art'][idea['art']]['shows']}, and around it {worn(dress(kit, idea))}." if "art" in idea else "" if said else f" The picture: {f['what']}"
     said += [f"The sheet as a whole, under its title: {idea['title']}{' / ' + idea['subtitle'] if idea.get('subtitle') else ''}.{shown}", f"The words on Pinterest: {got['pin']['title']}. {got['pin']['description']}"]
     if f["template"] == "answers":
         rows = got["rows"]
@@ -673,7 +668,7 @@ def make_pin(ask, kit: dict, idea: dict, marks: list[dict], look: int, draw, tak
         body = {k: got[k] for k in ("rows", "labels", "days", "parts") if k in got}
         if "count" in f:
             body["rows"] = body["rows"][:f["count"]]
-        pin = {"title": upper(idea["title"]), "subtitle": "" if t == "outfit" else upper(idea.get("subtitle") or ""), "columns": f.get("columns"), "icons": f.get("icons"), "steps": f.get("steps"), **body, **fixed}
+        pin = {"title": upper(idea["title"]), "subtitle": upper(idea.get("subtitle") or ""), "columns": f.get("columns"), "icons": f.get("icons"), "steps": f.get("steps"), **body, **fixed}
         html, spills = draw(P.TEMPLATES[t](kit["project"], pin, look))
         if not spills and not (wrong := taken.claim(own(kit, idea, got), True)):
             got["pin"]["title"] = upper(got["pin"]["title"])

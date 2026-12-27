@@ -4,7 +4,7 @@
  "voice": [
   "Name the one style the search asks for and what the tee or hoodie shows, never a row of styles.",
   "The shop sells only the tee or hoodie, so the words name no other clothes, shoes, bags or jewellery.",
-  "Dry and dark, never gory, never about real victims. Never the word witch or witchy, in a hashtag either."
+  "Dry and dark, never gory, never about real victims."
  ],
  "formats": {
   "outfit": {
@@ -33,7 +33,7 @@
     {
      "id": "1083256516654370858",
      "does": "lays a dark graphic tee over baggy washed jeans, with a cap, headphones, a bag, a belt and silver rings around them",
-     "title": "outfit|look|fit|wear|style|dressed|clothes|tee|hoodie",
+     "title": "outfit|look|fit|wear|style|dressed",
      "saves": 6621,
      "days": 157,
      "wears": {
@@ -63,7 +63,7 @@
     {
      "id": "1143773636649351653",
      "does": "lays a black graphic tee over black cargo trousers with chains, and every black piece that goes with them: choker, cap, bag, trainers, rings",
-     "title": "outfit|look|fit|wear|style|dressed|clothes|tee|hoodie",
+     "title": "outfit|look|fit|wear|style|dressed",
      "saves": 2873,
      "days": 66,
      "wears": {
@@ -93,7 +93,7 @@
     {
      "id": "676173331587650963",
      "does": "sets a long skirt with moon jewellery, a small bag and chunky shoes",
-     "title": "outfit|look|fit|wear|style|dressed|clothes|tee|hoodie",
+     "title": "outfit|look|fit|wear|style|dressed",
      "saves": 16092,
      "days": 817,
      "wears": {
@@ -123,7 +123,7 @@
     {
      "id": "951315121297177627",
      "does": "lays a printed black hoodie over wide trousers with headphones, a belt and heavy shoes",
-     "title": "outfit|look|fit|wear|style|dressed|clothes|tee|hoodie",
+     "title": "outfit|look|fit|wear|style|dressed",
      "saves": 10741,
      "days": 512,
      "wears": {
@@ -153,7 +153,7 @@
     {
      "id": "1106759677219448447",
      "does": "dresses a short black skirt with a belt, chains and a cross necklace",
-     "title": "outfit|look|fit|wear|style|dressed|clothes|tee|hoodie",
+     "title": "outfit|look|fit|wear|style|dressed",
      "saves": 2156,
      "days": 25,
      "wears": {

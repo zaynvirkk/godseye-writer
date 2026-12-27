@@ -4,13 +4,12 @@
   "duolingo",
   "fluent in"
  ],
- "audience": "Adults in the US, UK, Canada and Australia who have decided to speak Spanish: the ones who studied for years and still freeze when it's their turn, people moving abroad, people whose partner's family speaks Spanish, anyone who wants the fastest route. They are done with apps and want to actually talk.",
+ "audience": "Adults in the US, UK, Canada and Australia learning Spanish or about to: the ones who studied for years and still freeze when it's their turn, people moving abroad, people whose partner's family speaks Spanish. fluenetic.com trains them to speak in months with hours of real speaking practice a day. They save posts that teach them something real and native speakers join the replies.",
  "criteria": [
-  "A stranger who has never studied Spanish gets it at once: the first words say it is about speaking Spanish, and nothing needs a learner's words (subjunctive, conjugation, tenses, immersion, input, drills, streaks, levels), a coined term or a situation the reader wasn't told.",
-  "It makes someone who freezes, or speaks no Spanish at all, want to try saying something today.",
-  "About the feeling and the moment of speaking, in English. It teaches no phrase, word or grammar rule.",
-  "A scene any learner can picture: the phone call, the follow-up question, the joke that lands. Never a tip for a shop, a bill or a repair.",
-  "It takes the side of the person speaking badly over the person studying perfectly."
+  "For people learning Spanish: the first words say it is about Spanish.",
+  "Teaches one real thing (a quirk, a pair of words, how native speakers really say something) so a learner saves it and a native speaker joins the replies; or a moment of speaking Spanish to a stranger.",
+  "No textbook words (subjunctive, conjugation, preterite, immersion, input) unless the line explains them in plain English.",
+  "Any Spanish is exactly what a native speaker says, translated, with the country named where it differs."
  ],
  "musts": [
   "spanish (must): any Spanish is exactly right and explained in the line"
@@ -86,7 +85,7 @@
      0
     ],
     "liked": [],
-    "from": "research 12-26: from the niche's top posts",
+    "from": "research 12-26: from the niche's top posts; kept 12-27: a moment of speaking Spanish to a stranger",
     "words": 40,
     "rules": [
      "Someone assumed nobody near them spoke Spanish: on a train, in a shop, at work, at a family dinner, at a hairdresser.",
@@ -111,24 +110,7 @@
      0,
      0
     ],
-    "liked": [],
-    "from": "research 12-26: from the niche's top posts",
-    "words": 35,
-    "rules": [
-     "One true effect of living in a second language that bilingual people report: swearing hurts less, sums stay in the first language, memories feel further away, a different personality, dreams switching language.",
-     "Said as a plain claim about people, the surprising part last.",
-     "No study, figure or 'research shows'."
-    ],
-    "gates": [
-     "Is the effect real and widely reported by people who speak two languages?",
-     "Would someone who speaks two languages recognise it in themselves?"
-    ],
-    "models": [
-     {
-      "post": "Speaking a second language every day can make childhood memories feel out of reach, because they were made in the first one.",
-      "likes": "21K likes on Threads"
-     }
-    ]
+    "liked": []
    },
    "the follow-up question": {
     "what": "The learner's plan works until the one thing nobody rehearsed (the follow-up question, the phone call, the joke, the fast reply), in a real everyday place.",
@@ -136,31 +118,69 @@
      0,
      0
     ],
+    "liked": []
+   },
+   "why Spanish does that": {
+    "what": "One Spanish quirk every learner trips on, and the real reason behind it in plain words.",
+    "marks": [
+     0,
+     0
+    ],
     "liked": [],
-    "words": 35,
-    "from": "research 12-26: from the niche's top posts",
+    "from": "research 12-27: Threads search Top in the buyer's own niche; owner 12-27: aim at the people the site sells to",
+    "words": 40,
+    "most": 3,
     "rules": [
-     "A real, everyday place where Spanish is spoken: a café, a barber, a taxi, a landlord, a partner's family, a phone call.",
-     "The rehearsed part goes fine; the last words are the moment something unrehearsed arrives.",
-     "Funny and kind to the learner, never mocking anyone.",
-     "Never I or you: a learner, someone, a man, a woman, everyone who has tried."
+     "Two or three short lines: the quirk as a learner notices it, then the real reason.",
+     "The Spanish is shown and translated: el problema, estoy cansado, tengo hambre.",
+     "The reason is the true one (where the word came from, what the verb really means), never a made-up memory trick.",
+     "No textbook words unless explained in plain English."
     ],
     "gates": [
-     "Is it a real, everyday situation where Spanish is spoken?",
-     "Does it end on the moment the rehearsed plan meets something unrehearsed?"
+     "Is every word of Spanish exactly right?",
+     "Would a learner have wondered about it?",
+     "Does the reason explain it in one read?"
     ],
     "models": [
      {
-      "post": "Rehearsing the order the whole time in the queue, then the cashier asks one follow-up question.",
-      "likes": "the strongest pattern in language-learning posts (Virlo)"
+      "post": "Spanish speakers. Why is this Un and not una if problema appears to be a feminine noun?",
+      "likes": "4.7K likes, 1.1K replies, 53 reposts, Threads search Top 'spanish speakers', 12-27"
      },
      {
-      "post": "The moment a Spanish-speaking barber asks a follow-up question is the moment the haircut becomes a surprise.",
-      "likes": "kept by the owner"
+      "post": "Soy muy cansado. Estoy muy cansado: estar for how you feel.",
+      "likes": "Fluenetic's own lesson"
+     }
+    ]
+   },
+   "how natives really say it": {
+    "what": "An everyday English expression and how Spanish speakers really say it, country by country.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [],
+    "from": "research 12-27: Threads search Top in the buyer's own niche; owner 12-27: aim at the people the site sells to",
+    "words": 40,
+    "most": 5,
+    "rules": [
+     "A first line naming the English expression, then one short line per country with what people there really say.",
+     "Two to four countries, each named: Mexico, Spain, Argentina, Colombia and so on.",
+     "Only expressions native speakers there really use today, spelled right, with the accents.",
+     "Never a textbook phrase nobody says."
+    ],
+    "gates": [
+     "Is every expression what people in that country really say?",
+     "Is the English expression one people use every day?",
+     "Would a native speaker want to add their own country's in the replies?"
+    ],
+    "models": [
+     {
+      "post": "@ native Spanish speakers: is there a Spanish equivalent of “oh geez” ??",
+      "likes": "659 likes, 634 replies, Threads search Top 'spanish speakers', 12-27"
      },
      {
-      "post": "Most Spanish learners can order a coffee, and nothing that happens after the coffee arrives.",
-      "likes": "kept by the owner"
+      "post": "Fluent spanish speakers. Whats the difference between Rezar and Orar? Mentira and Embuste? Is it just a country thing?",
+      "likes": "258 likes, 190 replies, Threads search Top 'spanish speakers', 12-27"
      }
     ]
    }
@@ -168,7 +188,8 @@
   "taste": [
    "Short and confident, a little funny; it makes the reader want to try speaking.",
    "Each line makes its own point; a line that repeats one already posted is caught in code, so judge only whether the owner would like it.",
-   "12-23 owner: most people reading have no context; none of the trial posts felt right."
+   "12-23 owner: most people reading have no context; none of the trial posts felt right.",
+   "12-27 owner (2): bring people who are learning Spanish; a post may teach one real thing."
   ],
   "rejected": [
    {

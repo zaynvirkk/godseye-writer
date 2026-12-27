@@ -5,13 +5,12 @@
   "gore",
   "suicide"
  ],
- "audience": "People aged 18 to 34, mostly in the US and UK, who love dark things: horror films, dark anime and manga (Junji Ito, Berserk, Devilman), and the goth and witchy look (a mostly black wardrobe, tarot, moths, candles, a black cat). Dreadr makes free dark anime serials (EVERYONE GETS ONE MURDER, THE SMILE, GOD IS IN THE BASEMENT, THE MUSEUM OF HUMAN SUFFERING) about obsession, religious fanaticism, body horror, betrayal and moral corruption, where the audience isn't sure whom to root for, and sells dark, witchy clothes and objects. Write what these people talk about: dark premises of their own that make them think 'what would I do', dread hiding in ordinary places, monsters they secretly side with, curses and bargains, the witchy and goth life. Never a take on a film, show or book, never a familiar story retold as horror, never cults. 30% hating it and 70% obsessed beats everyone mildly interested.",
+ "audience": "People aged 18 to 34, mostly women in the US and UK, who wear their dark side: tarot readers, cryptid believers, true-crime podcast listeners, people who love skeletons, ravens and the moon, and a dark joke about bad luck, spite and overthinking. dreadr.com sells them dark graphic tees and hoodies: tarot cards (the Moon, the Tower, the Lovers), skeletons, cryptids, a raven, a spirit board and dark jokes (Running on Spite, Bad Luck Club, Murder Podcasts: My Comfort Show, The Overthinker). They follow an account that talks like one of them.",
  "criteria": [
-  "It starts from a dark premise of its own (a what-if, a curse or a bargain, a monster worth siding with) or a true, checkable fact that unsettles. Never about a real film, show, book or story, never a familiar story retold as horror, never cults or con artists. Bleak wisdom about people, beauty, money or God with no dark premise belongs to any account, not this one.",
-  "Someone who has never heard of Dreadr gets it in one read: the dark thing is named or everyone knows it.",
-  "The reader asks themselves what they would do, whose side they are on, or how this is real.",
-  "Past the obvious: if the second half is the first thing anyone would think of, it fails.",
-  "Plain words for a concrete, unsettling thing; never a riddle or a poem."
+  "Talks the way tarot readers, cryptid fans and dark-humour people talk to each other: a card, a creature, a superstition, a death custom or a dark joke they would repost to their own followers.",
+  "Someone who has never heard of Dreadr gets it in one read: the card, creature or custom is named and the situation is an everyday one.",
+  "Dark and funny, or eerie and true. Never a short horror story, never gore, never cruel, never a real crime or its victims.",
+  "Past the obvious: if the second half is the first thing anyone would think of, it fails."
  ],
  "musts": [
   "restraint (must): dread and dark humour, not gore; nothing cruel, nothing about real crimes"
@@ -74,21 +73,7 @@
      "If dreams could be recorded, the police would want them first.",
      "If the last person someone thought of before dying got a notification, phones would buzz at 3am and nobody would ever say why.",
      "If everyone could pause time for one hour a year, nobody would ever find out what the neighbours did with theirs."
-    ],
-    "from": "owner 12-27: chose dark what-ifs; the lines are the ones the owner kept",
-    "words": 30,
-    "rules": [
-     "One sentence: a dark premise as if it were real (the dead, souls, curses, a monster, one legal murder, years of life for sale), then what it would do to ordinary life.",
-     "The second half is mundane and practical: drivers, landlords, first dates, customer service, a black market, a job.",
-     "Pushed one step further than the first thing anyone would think of.",
-     "No gore, no ghost story, no scene; never I or you."
-    ],
-    "gates": [
-     "Is the premise dark: death, the dead, souls, curses, monsters or murder?",
-     "Is the consequence an everyday part of life, not more horror?",
-     "Would a reader not have guessed the second half?"
-    ],
-    "models": []
+    ]
    },
    "unsettling true facts": {
     "what": "A real, checkable fact that leaves the reader uneasy, told plainly in a few short lines.",
@@ -97,21 +82,20 @@
      0
     ],
     "liked": [],
-    "from": "research 12-27: Threads' own communities (Top), and the owner's choice",
+    "from": "research 12-27: Threads search Top in the buyer's own niche; owner 12-27: aim at the people the site sells to",
     "words": 60,
     "most": 4,
     "wiki": [
-     "Mass psychogenic illness",
-     "Delusional disorders",
-     "Ghost ships",
-     "Mummies",
+     "Cryptids",
+     "American legendary creatures",
+     "Superstitions",
+     "Death customs",
+     "Ghosts",
+     "Moon myths",
+     "Memento mori",
      "Ossuaries",
-     "Body snatching",
-     "Prions",
-     "Parasites of humans",
-     "Feral children",
-     "Unexplained disappearances",
-     "Medical experimentation on prisoners"
+     "Mummies",
+     "Spiritualism"
     ],
     "rules": [
      "One true fact from the subjects handed over, told in two to four short lines.",
@@ -125,6 +109,10 @@
      "Does a stranger follow it without having heard of the thing before?"
     ],
     "models": [
+     {
+      "post": "When a crow dies, other crows gather to investigate what happened and why the crow died.",
+      "likes": "4.4K likes, 168 replies, 123 reposts, Threads search Top 'murder podcast', 12-27"
+     },
      {
       "post": "Surgeons put a tooth in a blind person's eye to restore sight. The procedure dates to the 1960s and is still done today.",
       "likes": "209 points, Bored Panda, 99 Scary Facts That Will Give You The Heebie-Jeebies (readers' points)"
@@ -142,13 +130,78 @@
       "likes": "219 points, Bored Panda, 99 Scary Facts That Will Give You The Heebie-Jeebies (readers' points)"
      }
     ]
+   },
+   "the card for it": {
+    "what": "One tarot card named as the exact vibe of an everyday situation, so tarot people repost it and everyone else still gets the situation.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [],
+    "from": "research 12-27: Threads search Top in the buyer's own niche; owner 12-27: aim at the people the site sells to",
+    "words": 22,
+    "most": 2,
+    "rules": [
+     "One line: an everyday situation, then the one tarot card it is.",
+     "The card is real (a Major Arcana card, or a well-known minor such as the Ten of Swords or the Three of Swords) and its real meaning is what makes it land: the Tower is sudden collapse, the Moon is confusion and worry, the Hanged Man is stuck waiting, the Ten of Swords is rock bottom with drama, the Devil is the thing nobody can quit, the Fool is a start with no plan.",
+     "The situation is one nearly everyone has lived this year: work, a group chat, money, dating, a family dinner, a Monday.",
+     "The card or the twist on it is the joke; never explain the card."
+    ],
+    "gates": [
+     "Is the card's real meaning what makes it funny?",
+     "Would someone who reads tarot repost it?",
+     "Does someone who has never touched a deck still get the situation?"
+    ],
+    "models": [
+     {
+      "post": "The collective vibe right now feels like the Tower card took Adderall.",
+      "likes": "2.7K likes, 69 replies, 394 reposts, Threads search Top 'tower card', 12-27"
+     }
+    ]
+   },
+   "dark-joke people": {
+    "what": "A dark, dry line about a kind of person this audience is: the one who falls asleep to murder podcasts, runs on spite, overthinks, attracts bad luck or befriends the crows.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [],
+    "from": "research 12-27: Threads search Top in the buyer's own niche; owner 12-27: aim at the people the site sells to",
+    "words": 22,
+    "most": 2,
+    "rules": [
+     "One line about a kind of person, told in the third person: people who, the friend who, or a name for the type.",
+     "Dark and dry: death, bad luck, spite, a murder podcast, a curse, a skeleton or a crow, played for a laugh the type recognises in themselves.",
+     "The turn lands in the last words and goes one step past the obvious.",
+     "Never cruel, never about a real crime or its victims."
+    ],
+    "gates": [
+     "Would the kind of person it describes send it to a friend as their own portrait?",
+     "Is it dark and funny at once?",
+     "Is the last part unexpected?"
+    ],
+    "models": [
+     {
+      "post": "Not every chemistry joke gets a reaction, so it's best to tell them periodically.",
+      "likes": "2.6K likes, 57 replies, 56 reposts, Threads search Top 'dark humor', 12-27"
+     },
+     {
+      "post": "Running on Spite",
+      "likes": "a Dreadr tee: the shop's own kind of joke"
+     },
+     {
+      "post": "Murder Podcasts: My Comfort Show",
+      "likes": "a Dreadr tee: the shop's own kind of joke"
+     }
+    ]
    }
   },
   "taste": [
    "Push the idea one step further than expected: the poor forget their children first, friendships end at 12:01, the police want the dreams first.",
    "Dread by implication, never gore.",
    "12-23 owner: one line, never a list; no cults; no films or familiar stories seen through a horror lens. (12-27: a true unsettling fact runs to a few short lines.)",
-   "12-27 owner: never a short horror story (two-sentence horror, a flip, one beat of horror in ordinary life): that is not how Threads or its audience works."
+   "12-27 owner: never a short horror story (two-sentence horror, a flip, one beat of horror in ordinary life): that is not how Threads or its audience works.",
+   "12-27 owner (2): dreadr.com is a shop of dark graphic tees and hoodies; every post should bring the people who would wear them (tarot, cryptids, skeletons, ravens, dark jokes)."
   ],
   "rejected": [
    {

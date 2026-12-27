@@ -157,8 +157,10 @@ def craft(kit: dict, a: dict | None = None) -> str:
     shape = (f"One post of at most {cap} words in short lines, one sentence a line, inside {T.MAX} characters. Never a list." if most > 2
              else f"One line of at most {MAX_WORDS} words, or an opening line and a list (each entry at most {ENTRY_WORDS} words), all inside {T.MAX} characters."
              if kit["lists"] else f"One line of at most {MAX_WORDS} words, inside {T.MAX} characters. Never a list.")
+    ask = ("A statement, or a puzzle that ends on one short question for the replies; never a request" if (a or {}).get("asks")
+           else "A plain statement, never a question or a request")
     return f"""- {shape}
-- A plain statement, never a question or a request ("recommend me", "is it just me", "anyone else").
+- {ask} ("recommend me", "is it just me", "anyone else").
 - At most {"two" if most == 2 else most} sentences, and never a semicolon.
 - Never I, me, my or we, and never you or your, not even inside quoted speech. A moment that happened to someone (a parent, a lifter, a roommate, someone's grandmother) is welcome, told about them; so is a short exchange between two people, reported without "I".
 - A stranger scrolling with zero context knows the world from the first words, and gets it without knowing any show, game, book or character this audience loves.
@@ -441,7 +443,8 @@ def problems(kit: dict, card: dict, avoid: list[str]) -> list[str]:
         out.append(f"is {got} sentences; this format is {want}")
     elif got > most:
         out.append(f"is {got} sentences; the most here is {most}")
-    if ASKS.search(QUOTED.sub(" ", card["observation"])) or card["observation"].strip().endswith("?"):
+    # 12-27, the owner: a format built on replies (an IQ puzzle) may end on a question; a request never
+    if ASKS.search(QUOTED.sub(" ", card["observation"])) or (card["observation"].strip().endswith("?") and not a.get("asks")):
         out.append("is an ask, not a statement")
     if hit := CITED.search(said):
         out.append(f"cites a figure or study: {hit[0]}")

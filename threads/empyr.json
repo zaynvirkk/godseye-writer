@@ -10,14 +10,12 @@
   "side hustle",
   "financial freedom"
  ],
- "audience": "Anyone at any level, from a first job to buying a company, who wants to think like the few operators who are ten moves ahead: the dealmaker who reads a term sheet and knows who really gets paid, the investor who sees the structure behind a famous fortune, the negotiator who has won before the meeting starts. They follow for what they can't get anywhere else: the mechanics of money, deals, ownership and power that most people, and most professionals, never learn.",
+ "audience": "Anyone with a job, a side business or a company who wants to come out ahead when money is on the table: the salary talk, the raise, the client who asks for a discount, the contract, the invoice that is late. Empyr teaches the money, the bargaining power and the fine print under every deal in plain English, for any level.",
  "criteria": [
-  "Something most people, even most people in business, have never heard. If a smart reader could have guessed it, or has seen it in a business book, a viral thread or office-politics advice, it fails.",
-  "Ten moves ahead: the structure under the deal, the clause or number that decides who really wins, the second and third move behind the obvious first one.",
-  "The reader feels they just saw how the game is really played and follows for more. Cool and certain, like a dealmaker talking off the record; never a motivational poster, a hustle slogan or a promise of getting rich.",
-  "Plain words a first-jobber can follow: the one term it needs is explained in the line.",
-  "True to how business really works: a real company, deal or person named only when what is said about them is on the record.",
-  "12-23 Claude, owner-endorsed: concrete. A real, named case, or a moment the reader can picture (the founder signing, the payout day, the buyer's lawyer reading one line); never an abstract rule about 'the partner', 'the deal' or 'the platform'."
+  "Useful this week to someone in their first job or running their own business: a reply to say, a number to check, a trap to see coming.",
+  "Plain words a first-jobber follows with no business vocabulary; a term it needs is explained in the line.",
+  "Cool and certain, like the friend who negotiates for a living; never a motivational poster, a hustle slogan or a promise of getting rich.",
+  "True to how pay, prices and contracts really work, and every number adds up."
  ],
  "musts": [
   "true (must): any company, deal, person or figure named is on the record and checkable",
@@ -63,39 +61,7 @@
      0,
      0
     ],
-    "liked": [],
-    "from": "research 12-27: Threads' own communities (Top), and the owner's choice",
-    "words": 40,
-    "most": 4,
-    "rules": [
-     "One line, or a short labelled rule ('Money rule:') of up to four short sentences that set roles or cases side by side.",
-     "About how deals and companies really work: who holds the money, who signs, who waits, who is paid first, who holds the leverage.",
-     "Never motivation, hustle or mindset, never a saying from a famous business book, never a social media marketing tip.",
-     "Never you or your: name who it is about (the buyer, the founder, the one who signs)."
-    ],
-    "gates": [
-     "Would an experienced dealmaker nod while most people in their first job have never thought of it?",
-     "Is it about money, deals, negotiation or power, not motivation or mindset?",
-     "Is it something not seen on a poster, in a famous business book or in a viral thread?"
-    ],
-    "models": [
-     {
-      "post": "Marketing Tip: If you're selling to CEOs, talk revenue. If you're selling to managers, talk efficiency. If you're selling to employees, talk simplicity. Different roles care about different wins.",
-      "likes": "12.8K likes, Business Threads, Top, 12-27"
-     },
-     {
-      "post": "Never make your best employees compensate for your worst ones.",
-      "likes": "3.7K likes, Business Threads, Top, 12-27"
-     },
-     {
-      "post": "Money Rule: The person who gives the money, not the person who takes it, is in control.",
-      "likes": "582 likes, Business Threads, Top, 12-27"
-     },
-     {
-      "post": "Attention allocation predicts business outcomes better than capital allocation.",
-      "likes": "106 likes, Business Threads, Top, 12-27"
-     }
-    ]
+    "liked": []
    },
    "lesser-known cases": {
     "what": "A real case few people know: the company or person, the move, and what it shows about how the game is played.",
@@ -103,38 +69,100 @@
      0,
      0
     ],
-    "liked": [],
-    "from": "owner 12-27: lesser-known real cases, drawn from Wikipedia, never the famous ones",
-    "words": 60,
-    "most": 4,
-    "wiki": [
-     "Corporate scandals",
-     "Accounting scandals",
-     "Corporate raiders",
-     "Pyramid and Ponzi schemes",
-     "Business ethics cases",
-     "Trademark disputes",
-     "Economic bubbles"
+    "liked": []
+   },
+   "the reply that wins": {
+    "what": "A money moment and the reply that keeps the money: the salary question, the raise, the client's discount, the lowball offer.",
+    "marks": [
+     0,
+     0
     ],
+    "liked": [],
+    "from": "research 12-27: Threads search Top in the buyer's own niche; owner 12-27: aim at the people the site sells to",
+    "words": 40,
+    "most": 2,
     "rules": [
-     "One real case from the subjects handed over, in two to four short sentences.",
-     "Name the company or person and the move; the last sentence is what the move led to, as the article tells it: never a lesson, a moral or a guess at why (12-27: every closing lesson was cut as a guess stated as fact).",
-     "Only what the article says, with its real names and years.",
-     "Never a famous case (McDonald's, Michelin, Nike, Apple, Amazon, Coca-Cola, Microsoft, Enron), and nothing a stranger outside one country wouldn't get."
+     "Two lines. The first is what the other side says, word for word, after a role (Recruiter:, Client:, The boss:, The buyer:).",
+     "The second is the reply that wins, after a role (The reply:, The answer:), in words a person would really say.",
+     "The reply is a real move from negotiation: ask for their number first, trade instead of cutting, name a range, let silence work, put it in writing.",
+     "Never I, me or my, not even as a role; never a lie, a bluff or pressure."
     ],
     "gates": [
-     "Would most people in business never have heard of this case?",
-     "Does it show a move or a structure, not only that a fraud or failure happened?",
-     "Does a stranger follow it without having heard of the company or person before?"
+     "Would someone use this reply this week?",
+     "Is the reply better than what most people say?",
+     "Does a stranger see why it works without being told?"
     ],
     "models": [
      {
-      "post": "George Lucas took a smaller fee to direct Star Wars in exchange for the merchandising rights, which the studio thought were worthless.",
-      "likes": "one of the most retold business stories on X and Threads"
+      "post": "If you're asked what your salary expectations are.",
+      "likes": "4.1K likes, 300 reposts, 2.3K shares, Threads search Top 'negotiation', 12-27"
      },
      {
-      "post": "Microsoft sold IBM the operating system for its first PC but kept the right to sell it to every other computer maker.",
-      "likes": "one of the most retold business stories on X and Threads"
+      "post": "HR: What's your expected salary? Me: What's the budget for this role? Let's not waste each other's time.",
+      "likes": "2K likes, 65 replies, 154 reposts, Threads search Top 'salary expectations', 12-27"
+     }
+    ]
+   },
+   "the money math": {
+    "what": "One everyday money decision with the arithmetic that shows the trap most people walk into.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [],
+    "from": "research 12-27: Threads search Top in the buyer's own niche; owner 12-27: aim at the people the site sells to",
+    "words": 50,
+    "most": 4,
+    "rules": [
+     "Two to four short lines: the everyday decision, the numbers, then the one number that surprises.",
+     "An everyday decision: a discount, a raise against a new job, payment terms, a price rise, a loan, a subscription.",
+     "Every number is plain and adds up exactly; round numbers a reader can check in their head.",
+     "Never a lesson or a moral after the number."
+    ],
+    "gates": [
+     "Does every number add up exactly?",
+     "Would most people get it wrong before reading it?",
+     "Would a first-jobber meet this decision?"
+    ],
+    "models": [
+     {
+      "post": "82% of adults in the US make less than $100k per year. Don't let the internet fool you. Making $100,000 or more per year is still a great achievement.",
+      "likes": "3.2K likes, 118 replies, 113 reposts, Threads search Top 'salary expectations', 12-27"
+     },
+     {
+      "post": "A 20% discount can cost 44% of your profit. On a 100,000 job that costs 55,000 to deliver, 20% off cuts the profit from 45,000 to 25,000.",
+      "likes": "Empyr's own free lesson"
+     }
+    ]
+   },
+   "pay takes people argue over": {
+    "what": "A firm, true take on pay, raises, prices or bosses that half the readers will argue with in the replies.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [],
+    "from": "research 12-27: Threads search Top in the buyer's own niche; owner 12-27: aim at the people the site sells to",
+    "words": 30,
+    "most": 2,
+    "rules": [
+     "One or two short lines with a firm take on pay, raises, job changes, prices or what a boss owes.",
+     "True to how pay works, and defensible with a fact a reader can check.",
+     "Never insults the reader or a group of workers."
+    ],
+    "gates": [
+     "Would people split on it in the replies?",
+     "Is it true and defensible?",
+     "Does it respect the reader?"
+    ],
+    "models": [
+     {
+      "post": "Salary doesn't grow automatically, you need to change jobs.",
+      "likes": "4.4K likes, 100 replies, 1.1K shares, Threads search Top 'salary expectations', 12-27"
+     },
+     {
+      "post": "Idk who needs to hear this but making over 100k is a good salary. Social media ruined yall.",
+      "likes": "4.5K likes, 801 replies, 212 reposts, Threads search Top 'salary expectations', 12-27"
      }
     ]
    }
@@ -144,7 +172,8 @@
    "For anyone at any level; never only for founders, freelancers or shop owners.",
    "Evokes the sharp operator from fiction without ever naming a character or a show.",
    "12-23 owner: never basic. A mastermind's view, ten moves ahead, that the reader can only find on this account.",
-   "12-27 owner: the famous stories (McDonald's land, the Michelin guide, Nike and Tiger) are too obvious and well known."
+   "12-27 owner: the famous stories (McDonald's land, the Michelin guide, Nike and Tiger) are too obvious and well known.",
+   "12-27 owner (2): the trial posts were not good at all; write only in the formats learned from the money posts that do best on Threads."
   ],
   "rejected": [
    {

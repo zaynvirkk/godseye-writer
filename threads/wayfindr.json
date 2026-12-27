@@ -6,12 +6,12 @@
   "only 1%",
   "98%"
  ],
- "audience": "Curious adults aged 20 to 45 who love a good mind: the quick one at school, the former gifted kid, anyone who wonders where they'd land on a real IQ test. They stop for true stories of people who outthought everyone around them, the hidden methods and strange habits of brilliant people, and what intelligence really is: things they've never heard, read out of pure curiosity and retold the same day.",
+ "audience": "Adults aged 20 to 45 who wonder how smart they really are: the quick one at school, the former gifted kid, anyone who has wondered where they'd land on a real IQ test. iq.wayfindr.life gives them a hard 50-question test in five rounds: patterns, number series, 3D shapes, logic and words. They stop for a puzzle to beat, a sign of intelligence to check themselves against, or a truth about IQ scores.",
  "criteria": [
-  "The first words open a gap a stranger has to close: a true story, a person or a fact they've never heard, so they read on with no context at all.",
-  "Something people don't know: if a curious reader has seen it in a viral thread, a TED talk or a pop-science book, it fails.",
-  "About minds that outthink: the move, the method or the strange habit behind it. Never a roast of overthinkers or former gifted kids, never a puzzle.",
-  "True and on the record: every person, event, date and number is real and checkable, and a story is never invented or embellished."
+  "Makes the reader want to test themselves: a puzzle to beat, a sign of intelligence to check against, a truth about IQ to place themselves by.",
+  "True and on the record: every fact about intelligence, tests or scores is real and checkable, and a puzzle has exactly one answer.",
+  "Plain words; a stranger with no context gets it at once.",
+  "Never insults the reader; never 'only 1%' or 'genius' bait."
  ],
  "musts": [
   "true (must): any fact about the brain or intelligence is on the record"
@@ -72,28 +72,7 @@
      0,
      0
     ],
-    "liked": [],
-    "from": "owner 12-27: a thread, never just one sentence; research 12-26: from the niche's top posts",
-    "words": 80,
-    "most": 5,
-    "rules": [
-     "A longer post in three to five short lines, one sentence a line.",
-     "The first line is the hook: the two things side by side in time, so a stranger stops (12-27: under a one-person hook the writer told one life story in all 11 drafts, and every one failed the gate on two eras).",
-     "The middle lines give each side's dates from the record.",
-     "The last line lands what it means, without a moral.",
-     "Two true things that overlapped in time, or came in an order nobody expects, at least one of them a famous thinker, inventor, scientist or artist.",
-     "Both sides famous enough that a stranger knows them, and both checkable."
-    ],
-    "gates": [
-     "Are both sides real, famous and checkable?",
-     "Would most people have placed the two in different eras?"
-    ],
-    "models": [
-     {
-      "post": "Niche strongly held opinion- inflation calculators are basically bullshit over anything more than 100 years and arguably much less. Money doesn't work like that. Saying that \"Mr Darcy's income was £10,000 in the early 19th century, and that calculates to XYZ today\" misses everything important about…",
-      "likes": "915 likes, 54 replies, History Threads, Top, 12-27 (a longer post, several lines)"
-     }
-    ]
+    "liked": []
    },
    "a famous mind nobody pictures, told in full": {
     "what": "A famous thinker, inventor or artist and one true, little-known thing they did that clashes with how people picture them. Told in full: a hook line, then the story in short lines.",
@@ -101,33 +80,110 @@
      0,
      0
     ],
+    "liked": []
+   },
+   "one hard puzzle": {
+    "what": "One hard puzzle of the kind an IQ test asks, written out in text, with the answer left for the replies.",
+    "marks": [
+     0,
+     0
+    ],
     "liked": [],
-    "from": "owner 12-27: a thread, never just one sentence; research 12-26: from the niche's top posts",
-    "words": 80,
-    "most": 5,
+    "from": "research 12-27: Threads search Top in the buyer's own niche; owner 12-27: aim at the people the site sells to",
+    "words": 40,
+    "most": 3,
     "rules": [
-     "A longer post in three to five short lines, one sentence a line.",
-     "The first line is the hook: the person and the surprising fact, so a stranger stops.",
-     "The middle lines give the real detail from the record: dates, places, what happened, what was said.",
-     "The last line lands what it means, without a moral.",
-     "A person a stranger knows by name: a scientist, inventor, artist, writer or leader."
+     "A short first line that says what kind of puzzle it is; then the puzzle; then one short question such as 'What comes next?'",
+     "One of the test's kinds: a number series, a letter series, a word analogy or a short logic deduction.",
+     "Exactly one answer, found by one clean rule a sharp adult can spot in under a minute; never a trick of wording, never a famous puzzle.",
+     "Hard: the first answer most people give is wrong.",
+     "The answer is never in the post."
     ],
     "gates": [
-     "Is the person famous enough that a stranger knows the name?",
-     "Does the fact clash with how people picture them?",
-     "Is it a fact most people have not heard?"
+     "Is there exactly one answer, by a rule that is clean and fair?",
+     "Is the first answer most people give wrong?",
+     "Is it new, not a famous puzzle?"
     ],
     "models": [
      {
-      "post": "Niche strongly held opinion- inflation calculators are basically bullshit over anything more than 100 years and arguably much less. Money doesn't work like that. Saying that \"Mr Darcy's income was £10,000 in the early 19th century, and that calculates to XYZ today\" misses everything important about…",
-      "likes": "915 likes, 54 replies, History Threads, Top, 12-27 (a longer post, several lines)"
+      "post": "How old is she? (a riddle picture)",
+      "likes": "2.5K likes, 3K replies, Threads search Top 'riddle', 12-27"
+     },
+     {
+      "post": "Numbers: 5, 6, 4, 8, ?",
+      "likes": "a question from iq.wayfindr.life's own test"
+     }
+    ],
+    "asks": true
+   },
+   "signs of real intelligence": {
+    "what": "A sign of real intelligence, or a belief about smart people turned around, that the reader checks against themselves or someone they know.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [],
+    "from": "research 12-27: Threads search Top in the buyer's own niche; owner 12-27: aim at the people the site sells to",
+    "words": 40,
+    "most": 3,
+    "rules": [
+     "Two or three short lines: a sign of intelligence, or a common belief about smart people turned around, then what it looks like in a real person (12-27, the owner: never just a sentence).",
+     "Something the reader can check against themselves or someone they know.",
+     "True to what is known about intelligence; never an invented study.",
+     "Never you; about people, smart people, the smartest person in a room."
+    ],
+    "gates": [
+     "Would the reader check themselves or a friend against it?",
+     "Would people argue about it in the replies?",
+     "Is it true to what is known about intelligence?"
+    ],
+    "models": [
+     {
+      "post": "I've noticed a pattern: the smarter someone is, the more often they say \"I don't know.\"",
+      "likes": "8.3K likes, 200 replies, 405 reposts, Threads search Top 'only smart people', 12-27"
+     },
+     {
+      "post": "hey you're really smart but imagine if you were consistent.",
+      "likes": "72.5K likes, 627 replies, 6K reposts, Threads search Top 'only smart people', 12-27"
+     }
+    ]
+   },
+   "IQ score truths": {
+    "what": "One true thing about IQ scores, IQ tests, gifted programs or Mensa that most people get wrong.",
+    "marks": [
+     0,
+     0
+    ],
+    "liked": [],
+    "from": "research 12-27: Threads search Top in the buyer's own niche; owner 12-27: aim at the people the site sells to",
+    "words": 45,
+    "most": 3,
+    "rules": [
+     "Two or three short lines: one true, specific thing about IQ scores, IQ tests, gifted programs or Mensa.",
+     "Something most people get wrong: how a score is set, what a number really means, where a test came from.",
+     "A reader can place themselves or someone they know by it.",
+     "Every number is on the record."
+    ],
+    "gates": [
+     "Is it true and on the record?",
+     "Would most people have it wrong?",
+     "Does it make the reader wonder about their own score?"
+    ],
+    "models": [
+     {
+      "post": "I took the Mensa IQ test and scored 132. All that really gets you is an invitation to pay a fee and join groups full of aging men who radiate unchecked narcissism.",
+      "likes": "5.1K likes, 831 replies, Threads search Top 'iq test', 12-27"
+     },
+     {
+      "post": "People who were educators in the '80s and '90s, was the Gifted and Talented program just a euphemism for the neurodivergent club?",
+      "likes": "3.8K likes, 384 replies, Threads search Top 'iq test', 12-27"
      }
     ]
    }
   },
   "taste": [
    "The reveal lands in the last line.",
-   "12-23 owner: a completely different angle. Outthinking stories, masterminds, what people don't know about smart people and intelligence: the reader stops out of curiosity and reads it with no context.",
+   "12-27 owner (2): get people interested in taking an IQ test; a puzzle may leave its answer to the replies.",
    "12-27 owner: a thread, never just one sentence."
   ],
   "rejected": [
