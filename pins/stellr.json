@@ -10,7 +10,7 @@
  "formats": {
   "all 12 signs": {
    "template": "cards",
-   "what": "One card for each of the 12 signs, answering the same three questions about it (what it needs, what hurts it, how it spends). Say whose sign: Moon sign or rising sign.",
+   "what": "One card for each of the 12 signs, answering the same three questions about it. Say whose sign: Moon sign or rising sign.",
    "evidence": {
     "times": 1.99,
     "low": 1.33,

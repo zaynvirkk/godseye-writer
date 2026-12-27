@@ -182,7 +182,7 @@ def shape(kit: dict, idea: dict) -> str:
     f = kit["formats"][idea["kind"]]
     t = f["template"]
     if t == "cards":
-        return f"""One card for each of: {', '.join(f['keys'])}. Return "labels": exactly three short questions every card answers (at most 14 characters each, like "Needs" or "Hurt by"), and "rows": one object per card in that order, {{"key": "the name, exactly", "values": ["one answer per label, at most 26 characters"]}}."""
+        return f"""One card for each of: {', '.join(f['keys'])}. Return "labels": exactly three labels, each a question this title itself raises (at most 14 characters each; a sheet on what unsettles people says what sets it off, what they do then and what calms them), and "rows": one object per card in that order, {{"key": "the name, exactly", "values": ["one answer per label, at most 26 characters"]}}. An answer is something a person does, says or lives through, like \"Being ignored\", \"Overworks\" or \"Clings too much\", never a bare idea like \"Peace\" or \"Order\"; few are a single word."""
     if t == "rows" and "keys" in f:
         return f"""Return "rows": one object for each of these, in this order: {', '.join(f['keys'])}. Each is {{"a": "the name, exactly", "b": "at most 30 characters"}}."""
     if t == "rows":
@@ -322,6 +322,9 @@ def check(kit: dict, idea: dict, got: dict) -> list[str]:
         if [r.get("key") for r in rows] != f["keys"]:
             bad.append("one card for each name, in the order given")
         most, seen = 26, set()
+        said = [str(v) for r in rows for v in r.get("values") or []]
+        if sum(len(v.split()) == 1 for v in said) * 4 > len(said):
+            bad.append("over a quarter of the answers are one bare word: say what the person does or lives through")
         for r in rows:
             vs = [str(v) for v in r.get("values") or []]
             if len(vs) != len(labels) or any(len(v) > most or not v.strip() for v in vs):
@@ -416,7 +419,7 @@ What always holds:
 The entries:
 {chr(10).join(f'{i + 1}. {x}' for i, x in enumerate(said))}
 
-Read each as an expert in the subject and as the person who searched for "{idea['search']}". An entry fails when it is false or a wrong translation or pronunciation, when it does not deliver what the title promises, when it breaks something that always holds, when it says nothing a stranger could use, or when it says the same as an earlier entry. A definition that leaves out what sets the term apart from its nearest neighbour is false: recall the exact definition of each first, then compare. If the title names a theme, an entry that is not plainly about it fails, however good it is. A picture must show the thing named. A training day may also train the muscles that help its main one: triceps with chest, biceps with back. A move named under a part of a muscle must be one that works that part most. A phrase drawn in letters must be one that nearly everybody knows, and never crude. Do not fail an entry over taste or wording you would only prefer.
+Read each as an expert in the subject and as the person who searched for "{idea['search']}". An entry fails when it is false or a wrong translation or pronunciation, when it does not deliver what the title promises, when it breaks something that always holds, when it says nothing a stranger could use, or when it says the same as an earlier entry. A definition that leaves out what sets the term apart from its nearest neighbour is false: recall the exact definition of each first, then compare. On a card, every label must be a question the title raises: one that is not (what a sign buys, under a title about stress) fails the entry. If the title names a theme, an entry that is not plainly about it fails, however good it is. A picture must show the thing named. A training day may also train the muscles that help its main one: triceps with chest, biceps with back. A move named under a part of a muscle must be one that works that part most. A phrase drawn in letters must be one that nearly everybody knows, and never crude. Do not fail an entry over taste or wording you would only prefer.
 
 Return only a JSON array, one object for every entry: {{"n": 1, "verdict": "ok" or "fails", "why": "empty, or what is wrong and the right version, in one short sentence"}}"""
 
