@@ -34,9 +34,7 @@ jobs:
             engine/films
             engine/out
           key: films-${{ inputs.project }}-${{ github.run_id }}
-          restore-keys: |
-            films-${{ inputs.project }}-
-            films-
+          restore-keys: films-${{ inputs.project }}-
       - run: python3 -m godseye_runner.films
         env:
           ENGINE: ${{ github.workspace }}/engine
