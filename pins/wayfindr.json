@@ -49,7 +49,7 @@
   },
   "picture sums": {
    "template": "sums",
-   "what": "Four sums made of pictures; work out what each picture is worth, then the last sum. The title and second line name no picture but the theme chosen for it, and call the rest pictures.",
+   "what": "Four sums made of pictures; work out what each picture is worth, then the last sum. The last answer alone is printed upside down at the foot. The title and second line name no picture but the theme chosen for it, and call the rest pictures.",
    "evidence": {
     "times": 1.18,
     "low": 0.72,

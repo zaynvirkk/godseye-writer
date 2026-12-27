@@ -196,7 +196,7 @@ def shape(kit: dict, idea: dict) -> str:
     f = kit["formats"][idea["kind"]]
     t = f["template"]
     if t == "cards":
-        return f"""One card for each of: {', '.join(f['keys'])}. Return "labels": exactly three labels, each a question this title itself raises (at most 14 characters each; a sheet on what unsettles people says what sets it off, what they do then and what calms them), and "rows": one object per card in that order, {{"key": "the name, exactly", "values": ["one answer per label, at most 26 characters"]}}. An answer is something a person does, says or lives through, like \"Being ignored\", \"Overworks\" or \"Clings too much\", never a bare idea like \"Peace\" or \"Order\"; few are a single word."""
+        return f"""One card for each of: {', '.join(f['keys'])}. Return "labels": exactly three labels, each a few words that its answer completes, about what this title itself raises (at most 14 characters each; a sheet on what unsettles people says what sets it off, what they do then and what calms them), never Who, Where, Which or Why, and "rows": one object per card in that order, {{"key": "the name, exactly", "values": ["one answer per label, at most 26 characters"]}}. An answer is something a person does, says or lives through, like \"Being ignored\", \"Overworks\" or \"Clings too much\", never a bare idea like \"Peace\" or \"Order\"; few are a single word."""
     if t == "rows" and "keys" in f:
         return f"""Return "rows": one object for each of these, in this order: {', '.join(f['keys'])}. Each is {{"a": "the name, exactly", "b": "at most 30 characters"}}."""
     if t == "rows":
@@ -222,6 +222,17 @@ Ways: {'; '.join(f'"{k}": {v[0]}' for k, v in WAYS.items())}"""
 
 
 SAME_WAY = 3
+HOLDS = {"plank", "side-plank"}  # held for seconds, not counted
+SMALL = re.compile(r"\b(a|an|the|of|on|in|for|with|to|and|at|by|from|that|who|what|how|when|where|which|your|you|each|is|are)\b", re.I)
+upper = lambda s: str(s).strip()[:1].upper() + str(s).strip()[1:]  # noqa: E731
+
+
+def strung(title: str) -> bool:
+    """Whether a Pinterest title is search words in a row: a long one with no small word, or one that says a word twice."""
+    words = [w.lower().rstrip("s") for w in re.findall(r"[^\W\d_]{4,}", title)]
+    return len(title.split()) > 5 and not SMALL.search(title) or len(set(words)) < len(words)
+
+
 _w = lambda s: re.sub(r"[^a-z]", "", str(s).lower())  # noqa: E731
 # How a phrase can be hidden in the way its words are drawn, and what its answer must then say (letters only).
 WAYS = {
@@ -276,7 +287,7 @@ Every entry is specific, true and useful by itself. None could be swapped with a
 
 Also return "pin", the words Pinterest shows and searches{f" (the picture shows the best {kit['formats'][idea['kind']]['count']}, so any count you give is {kit['formats'][idea['kind']]['count']})" if "count" in kit['formats'][idea['kind']] else ''}:
 {RULES}
-- Here the title stops at {PIN_TITLE} characters and never says must, essential, best, top or ultimate.
+- Here the title is one natural phrase, like "Cryptid art of Mothman on the old bridge", never search words in a row and no word twice. It stops at {PIN_TITLE} characters and never says must, essential, best, top or ultimate.
 {again}
 Return only one JSON object with those fields: {{"pin": {{"title": "...", "description": "..."}}, ...}}"""
 
@@ -306,6 +317,8 @@ def _moves(moves: list, trains: set[str], where: str) -> list[str]:
         bad.append(f"{where}: a move appears twice")
     for m in moves:
         m["reps"] = str(m.get("reps", "")).replace("-", "–")
+        if m.get("move") in HOLDS and not m["reps"].endswith("s"):
+            m["reps"] += " s"
         known = P.MOVES.get(m.get("move"))
         if not known:
             bad.append(f"{where}: no move called {m.get('move')}")
@@ -326,6 +339,8 @@ def check(kit: dict, idea: dict, got: dict) -> list[str]:
     if len(name) > PIN_TITLE or WORN.search(name) or weak(kit, name):
         bad.append(f"the pin's title has at most {PIN_TITLE} characters, no hype word (must, essential, best, top) and {'nothing on ' + kit['weak'][0]['measured'] if kit['weak'] else 'plain words'}")
     of = lambda name: [x for x in got[name] if isinstance(x, dict)] if isinstance(got.get(name), list) else []  # noqa: E731
+    if strung(name):
+        bad.append("the pin's title is search words in a row: write one natural phrase that says no word twice, like \"Cryptid art of Mothman on the old bridge\"")
     rows = of("rows")
     if not re.search(r"^[^#]*(#\w+\s*)+$", str(got["pin"].get("description") or "").strip()):
         bad.append("hashtags come last, each one word with no space inside, like #businessterms")
@@ -335,6 +350,8 @@ def check(kit: dict, idea: dict, got: dict) -> list[str]:
         labels = [str(x) for x in got.get("labels") or []]
         if len(labels) != 3 or any(len(x) > 14 for x in labels):
             bad.append("exactly three labels of at most 14 characters")
+        if any("?" in x or re.match(r"(who|where|which|why|is|do|does)\b", x, re.I) for x in labels):
+            bad.append("a label is a few words its answer completes, like \"When hurt\", \"What helps\" or \"They hide\": no question mark, and never Who, Where, Which or Why")
         if [r.get("key") for r in rows] != f["keys"]:
             bad.append("one card for each name, in the order given")
         most, seen = 26, set()
@@ -346,6 +363,8 @@ def check(kit: dict, idea: dict, got: dict) -> list[str]:
             if len(vs) != len(labels) or any(len(v) > most or not v.strip() for v in vs):
                 bad.append(f"{r.get('key')}: one answer per label, at most {most} characters")
             for v in vs:
+                if re.search(r"\b(it|things?|stuff)$", v, re.I):
+                    bad.append(f"{r.get('key')}: \"{v}\" does not say what")
                 if v.lower() in seen:
                     bad.append(f"{r.get('key')}: \"{v}\" is already on another card")
                 seen.add(v.lower())
@@ -359,6 +378,8 @@ def check(kit: dict, idea: dict, got: dict) -> list[str]:
             names = [str(r.get(need[1] if t == "icons" else need[0], "")).lower(), str(r.get(need[-1] if t in ("icons", "rebus") else need[1], "")).lower()]
             if any(not str(r.get(k) or "").strip() or len(str(r[k])) > long[k] for k in need) or any(EMOJI.search(str(r[k])) for k in need):
                 dropped.append(f"{names[0]}: too long or empty")
+            elif f.get("say") and re.search(r"[()\d/]|\b[^\Waeiouáéíóúüy\d_]{2,}\b", r["a"], re.I):
+                dropped.append(f"{names[0]}: whole Spanish words only, no brackets, figures or initials")
             elif t == "icons" and (r["icon"] not in P.ICONS[f["icons"]] or r["icon"] in seen):
                 dropped.append(f"{names[0]}: icon {r['icon']} is not in the list or already used")
             elif t == "rebus" and not hides(r):
@@ -373,6 +394,10 @@ def check(kit: dict, idea: dict, got: dict) -> list[str]:
                 ways[r.get("how")] += 1
                 if t == "icons":
                     seen.add(r["icon"])
+        for r in keep:
+            r |= {k: upper(r[k]) for k in (("a",) if t == "answers" else ())}
+            if t == "rebus":
+                r["answer"] = upper(r["answer"].lower())
         got["rows"] = [{**r, "say": say(r["a"])} for r in keep] if f.get("say") else keep
         if fixed and [r["a"] for r in keep] != f["keys"]:
             bad += ["one row for each name, in the order given", *dropped]
@@ -438,7 +463,7 @@ What always holds:
 The entries:
 {chr(10).join(f'{i + 1}. {x}' for i, x in enumerate(said))}
 
-Read each as an expert in the subject and as the person who searched for "{idea['search']}". An entry fails when it is false or a wrong translation, when the English or the Spanish is not something a native speaker would say (a missing article counts), when it does not deliver what the title promises, when it breaks something that always holds, when it says nothing a stranger could use, or when it says the same as an earlier entry. A definition that leaves out what sets the term apart from its nearest neighbour is false: recall the exact definition of each first, then compare. On a card, every label must be a question the title raises: one that is not (what a sign buys, under a title about stress) fails the entry. If the title names a theme, an entry that is not plainly about it fails, however good it is. A picture must show the thing named. A training day may also train the muscles that help its main one: triceps with chest, biceps with back. A move named under a part of a muscle must be one that works that part most. A phrase drawn in letters must be one that nearly everybody knows, and never crude. Do not fail an entry over taste or wording you would only prefer.
+Read each as an expert in the subject and as the person who searched for "{idea['search']}". An entry fails when it is false or a wrong translation, when the English or the Spanish is not something a native speaker would say (a missing article counts), when it does not deliver what the title promises, when it breaks something that always holds, when it says nothing a stranger could use, or when it says the same as an earlier entry. A definition that leaves out what sets the term apart from its nearest neighbour is false: recall the exact definition of each first, then compare. On a card, read each label with its answer: the two must make sense together ("What breaks it: Needs to lead" does not) and the answer must say something definite. Every label must be something the title raises: one that is not (what a sign buys, under a title about stress) fails the entry. If the title names a theme, an entry that is not plainly about it fails, however good it is. A picture must show the thing named. A training day may also train the muscles that help its main one: triceps with chest, biceps with back. A move named under a part of a muscle must be one that works that part most. A phrase drawn in letters must be one that nearly everybody knows, and never crude. Do not fail an entry over taste or wording you would only prefer.
 The last two lines are not entries but the sheet as a whole and the words Pinterest shows with it. The sheet fails only when most of its entries are not the thing its title names (definitions under a title about laws, moves done without a machine under a title about machines), when its title claims to hold every one of something and it does not, or when its steps stand in an order nobody would do them in. The words fail when the title is search words strung together instead of a natural phrase, or when they promise something the sheet does not show.
 
 Return only a JSON array, one object for every entry: {{"n": 1, "verdict": "ok" or "fails", "why": "empty, or what is wrong and the right version, in one short sentence"}}"""
@@ -539,12 +564,11 @@ def make_pin(ask, kit: dict, idea: dict, marks: list[dict], look: int, draw, tak
         body = {k: got[k] for k in ("rows", "labels", "days", "parts") if k in got}
         if "count" in f:
             body["rows"] = body["rows"][:f["count"]]
-        pin = {"title": idea["title"], "subtitle": idea.get("subtitle") or "", "columns": f.get("columns"), "icons": f.get("icons"), "steps": f.get("steps"), **body, **fixed}
+        pin = {"title": upper(idea["title"]), "subtitle": upper(idea.get("subtitle") or ""), "columns": f.get("columns"), "icons": f.get("icons"), "steps": f.get("steps"), **body, **fixed}
         html, spills = draw(P.TEMPLATES[t](kit["project"], pin, look))
         if not spills and not (wrong := taken.claim(own(), True)):
-            name = got["pin"]["title"].strip()
-            got["pin"]["title"] = name[:1].upper() + name[1:]
-            return {"title": idea["title"], "subtitle": pin["subtitle"], "pin": {k: got["pin"][k].strip() for k in ("title", "description")}, "why": str(idea.get("reader") or ""),
+            got["pin"]["title"] = upper(got["pin"]["title"])
+            return {"title": pin["title"], "subtitle": pin["subtitle"], "pin": {k: got["pin"][k].strip() for k in ("title", "description")}, "why": str(idea.get("reader") or ""),
                     "evidence": evidence(kit, idea["kind"], idea["search"], idea.get("model")), "html": html, **({"answer": str(fixed["answer"])} if "answer" in fixed else {}), **({"art": idea["art"]} if t == "art" else {})}
         wrong = wrong or [f"too long for its box: {s}" for s in spills]
     raise ValueError("; ".join(wrong)[:400])

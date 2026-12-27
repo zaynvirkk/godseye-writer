@@ -167,12 +167,13 @@ main b{background:var(--ink);color:#fff;text-align:center;padding:13px 8px;font-
 
 
 def sums(project: str, pin: dict, look: int) -> str:
+    """The sums, with the last answer upside down at the foot, so the pin holds its whole answer."""
     colour = ["#d8392b", "#1d6fd1", "#138a55"]
     pic = lambda i: f"<s style='color:{colour[i]}'>{icon('things', pin['pictures'][i])}</s>"  # noqa: E731
     out = "".join(f"<div>{f'<q>{op}</q>'.join(pic(i) for i in ids) if isinstance(op, str) else pic(ids[0]) + f'<q>{op[0]}</q>' + pic(ids[1]) + f'<q>{op[1]}</q>' + pic(ids[2])}<q>=</q><b{' class=x' if total is None else ''}>{'?' if total is None else total}</b></div>"
                   for ids, op, total in pin["sums"])
-    return _page(project, look, """main{grid-auto-rows:minmax(0,1fr);gap:18px;left:40px;right:40px}main div{display:flex;align-items:center;justify-content:center;gap:20px;border:5px solid var(--ink);border-radius:30px;background:var(--tint)}
-s{display:block;width:158px;height:158px;text-decoration:none}s svg{width:100%;height:100%}q{quotes:none;font-size:84px;font-weight:900}main b{font-size:112px;font-weight:900;letter-spacing:-.05em;min-width:140px;text-align:center}main b.x{background:var(--c);color:#fff;border-radius:26px;line-height:1.35}""", _head(pin) + f"<main>{out}</main>")
+    return _page(project, look, """main{grid-auto-rows:minmax(0,1fr);gap:18px;left:40px;right:40px;bottom:84px}footer{position:absolute;left:0;right:0;bottom:24px;text-align:center;font-size:32px;font-weight:800;transform:rotate(180deg)}main div{display:flex;align-items:center;justify-content:center;gap:20px;border:5px solid var(--ink);border-radius:30px;background:var(--tint)}
+s{display:block;width:158px;height:158px;text-decoration:none}s svg{width:100%;height:100%}q{quotes:none;font-size:84px;font-weight:900}main b{font-size:112px;font-weight:900;letter-spacing:-.05em;min-width:140px;text-align:center}main b.x{background:var(--c);color:#fff;border-radius:26px;line-height:1.35}""", _head(pin) + f"<main>{out}</main><footer>Answer: {E(pin['answer'])}</footer>")
 
 
 def art(project: str, pin: dict, look: int) -> str:
