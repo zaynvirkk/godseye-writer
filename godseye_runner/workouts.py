@@ -6,6 +6,7 @@ heaviest first, and any move in a slot does that slot's job. What changes from p
 from __future__ import annotations
 
 import random
+import re
 
 from . import pin_pages as P
 
@@ -53,6 +54,15 @@ PARTS = {
 SEARCH = {"chest": "chest workout gym", "back": "back workout gym", "shoulder": "shoulder workout"}  # the others answer the search for a gym plan
 HEAVY = {"bench-press", "squat", "front-squat", "overhead-press", "barbell-row", "incline-bench", "leg-press", "hack-squat", "romanian-deadlift", "hip-thrust"}
 LIGHT = {"lateral-raise", "cable-lateral-raise", "rear-delt-fly", "reverse-pec-deck", "face-pull", "prone-y-raise", "wrist-curl", "reverse-wrist-curl", "leg-extension", "shrug", "push-up", "feet-up-push-up", "back-extension"}
+
+
+def slug(title: str) -> str:
+    """A workout's page on redlock.club/workouts, made by scripts/redlock-workouts.py, where its pin's link opens."""
+    return re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-")
+
+
+def sheet_title(muscle: str) -> str:
+    return f"{muscle.capitalize()} Workout for the Gym"
 
 
 def dose(move: str) -> dict:
@@ -103,7 +113,7 @@ def sheet(muscle: str, rng: random.Random) -> list[dict]:
 def workouts(before: set[str], rng: random.Random, many: int) -> list[dict]:
     """A set of pins, half weeks and half muscles, those the last set did not show first."""
     weeks = [{"title": t, "search": q, "kind": "weekly plan", "nth": n, "days": week(d, rng), "says": f"{says} Every move is drawn, with its sets and reps.", "tags": tags} for t, q, n, d, says, tags in WEEKS]
-    sheets = [{"title": f"{m.capitalize()} Workout for the Gym", "search": SEARCH.get(m, "gym workout plan"), "kind": "one muscle", "nth": 0, "parts": sheet(m, rng),
+    sheets = [{"title": sheet_title(m), "search": SEARCH.get(m, "gym workout plan"), "kind": "one muscle", "nth": 0, "parts": sheet(m, rng),
                "says": f"{'An' if m == 'arm' else 'A'} {m} workout for the gym: nine moves in three groups, {', '.join(x.lower() for x in list(p)[:2])}, and {list(p)[2].lower()}. Every move is drawn, with its sets and reps.", "tags": f"#{m}workout #{m}day #gymworkout #workoutplan"} for m, p in PARTS.items()]
     out = []
     for kind in (weeks, sheets):

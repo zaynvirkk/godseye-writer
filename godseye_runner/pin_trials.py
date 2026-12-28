@@ -22,7 +22,7 @@ from .client import BadJob
 from .pin_marks import mark
 from .pin_rules import problem
 from .sheets import SECOND, page, sheets, shows
-from .workouts import workouts
+from .workouts import slug, workouts
 
 TRIAL_PINS = "trial.pins"
 GATES = json.loads((P.DATA / "gates.json").read_text())["gates"]
@@ -125,7 +125,7 @@ def make_outfit(kit: dict, idea: dict, look: int, draw) -> dict:
 def make_workout(kit: dict, w: dict, look: int, draw) -> dict:
     idea = {**w, "model": list(models(kit, w["kind"]))[w["nth"]], "subtitle": "Every move, with sets and reps"}
     page = P.TEMPLATES[kit["formats"][w["kind"]]["template"]](kit["project"], idea, look)
-    return code_pin(kit, idea, {"title": w["title"], "description": f"{w['says']} {w['tags']}"}, page, draw, kit["page"], "a sheet to take to the gym", shows=[w["title"]])
+    return code_pin(kit, idea, {"title": w["title"], "description": f"{w['says']} {w['tags']}"}, page, draw, f"{kit['page']}workouts/{slug(w['title'])}", "a sheet to take to the gym", shows=[w["title"]])
 
 
 def make_sheet(kit: dict, s: dict, look: int, draw) -> dict:
