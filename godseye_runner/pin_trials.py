@@ -21,10 +21,12 @@ from . import pin_pages as P
 from .client import BadJob
 from .pin_marks import mark
 from .pin_rules import problem
-from .sheets import SECOND, page, sheets, shows
+from .sheets import SECOND, library, page, sheets, shows
 from .workouts import slug, workouts
 
 TRIAL_PINS = "trial.pins"
+MAKE_PINS = "make.pins"  # the same set for a pins line, whose good ones GodsEye books (control/src/pinline.ts)
+UPLOAD_PIN = "upload.pin"
 GATES = json.loads((P.DATA / "gates.json").read_text())["gates"]
 SHOWN = 6  # pins a trial shows for each project
 TWICE = 2  # outfits one proven pin may lend its shape to in a set
@@ -105,7 +107,7 @@ def on_sale(url: str) -> bool:
 
 
 def marked(kit: dict, lines: int, url: str, pin: dict) -> dict:
-    return {**pin, "mark": mark(kit, pin, lines, url)}
+    return {**pin, "link": url, "mark": mark(kit, pin, lines, url)}
 
 
 def code_pin(kit: dict, idea: dict, pin: dict, page: str, draw, url: str, wants: str, **more) -> dict:
@@ -132,10 +134,24 @@ def make_workout(kit: dict, w: dict, look: int, draw) -> dict:
     return code_pin(kit, idea, {"title": w["title"], "description": f"{w['says']} {w['tags']}"}, page, draw, f"{kit['page']}workouts/{slug(w['title'])}", "a sheet to take to the gym", shows=[w["title"]])
 
 
+def opens(kit: dict, search: str) -> str:
+    """The page that gives a person their own answer to what they searched: the first whose words are in the search."""
+    return next((url for words, url in kit.get("pages", {}).items() if words in search), kit["page"])
+
+
 def make_sheet(kit: dict, s: dict, look: int, draw) -> dict:
     idea = {**s, "model": list(models(kit, s["kind"]))[s["nth"]], "subtitle": SECOND.get(s["kind"], "")}
     html, answer = page(kit, s, random.Random(f"{s['title']}{look}"), look)
-    return code_pin(kit, idea, {"title": s["title"], "description": s["says"]}, html, draw, kit["page"], "a sheet to keep", shows=shows(kit, s), **answer)
+    return code_pin(kit, idea, {"title": s["title"], "description": s["says"]}, html, draw, opens(kit, s["search"]), "a sheet to keep", shows=shows(kit, s), **answer)
+
+
+def finished(kit: dict, s: dict, browser) -> str | None:
+    """Why a new sheet can't be a pin GodsEye would post; None when it can."""
+    try:
+        m = make_sheet(kit, s, 0, lambda html: P.fit(browser, html))["mark"]
+    except ValueError as e:
+        return str(e)
+    return None if m["post"] else f"{m['saves']} {m['page']}"
 
 
 def make_pins(client, job: dict, log=print) -> dict:
@@ -148,7 +164,7 @@ def make_pins(client, job: dict, log=print) -> dict:
     elif project == "redlock":
         ideas, make = workouts(last, rng, SHOWN), make_workout
     else:
-        ideas, make = sheets(kit, avoid, last, rng, SHOWN), make_sheet
+        ideas, make = sheets(kit, avoid, last, rng, SHOWN, job["payload"]["more"]), make_sheet
     pins, given_up = [], []
     with sync_playwright() as pw:
         browser = pw.chromium.launch()
@@ -164,4 +180,23 @@ def make_pins(client, job: dict, log=print) -> dict:
     if not pins:
         raise RuntimeError(f"no pin passed: {given_up[-1]['why'] if given_up else 'no ideas'}")
     weak = [{"rule": f"Nothing on this: {w['measured']}.", **{k: w[k] for k in ("measured", "times", "low", "high", "pins")}} for w in kit["weak"]]
-    return {"pins": pins, "given_up": given_up, "rules": [*GATES, *weak]}
+    unseen = None if "art" in kit or project == "redlock" else len({s["title"] for s in library(kit, job["payload"]["more"])} - set(avoid))
+    return {"pins": pins, "given_up": given_up, "rules": [*GATES, *weak], "unseen": unseen}
+
+
+def upload_pin(client, job: dict) -> dict:
+    """A booked pin's page as its picture, sent to the post waiting for it."""
+    from playwright.sync_api import sync_playwright
+
+    with sync_playwright() as pw:
+        browser = pw.chromium.launch()
+        try:
+            picture = P.picture(browser, job["payload"]["html"])
+        finally:
+            browser.close()
+    to = client.upload_target(job, job["payload"]["publication_id"], len(picture), "image/png")
+    if not to.get("ok"):
+        raise RuntimeError(f"no upload target: {to.get('error')}")
+    with urllib.request.urlopen(urllib.request.Request(to["upload_url"], data=picture, method=to["method"], headers=to["headers"]), timeout=300) as r:
+        r.read()
+    return {"publication_id": job["payload"]["publication_id"]}

@@ -214,6 +214,19 @@ _FIT = """async least => { await document.fonts.ready; await Promise.all([...doc
  return { lines: lines.length, style: root.getAttribute('style'), over: [...over('[data-fit]'), ...wide()].map(e => e.innerText.replace(/\\s+/g, ' ').slice(0, 90)) } }"""
 
 
+def picture(browser, html: str) -> bytes:
+    """The page as a PNG at twice its size, once its fonts and drawings are in."""
+    page = browser.new_page(viewport={"width": 1000, "height": 1500}, device_scale_factor=2)
+    try:
+        page.set_content(html, wait_until="networkidle", timeout=60_000)
+        page.evaluate("document.fonts.ready.then(() => 1)")
+        if page.evaluate("[...document.images].some(i => !i.naturalWidth)"):
+            raise RuntimeError("a drawing did not load")
+        return page.screenshot(type="png")
+    finally:
+        page.close()
+
+
 def fit(browser, html: str) -> tuple[str, list[str], int]:
     """The page with its text sized to its boxes, the words that still spill, and how many lines of text it shows."""
     page = browser.new_page(viewport={"width": 1000, "height": 1500})

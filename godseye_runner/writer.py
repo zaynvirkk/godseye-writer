@@ -1,5 +1,5 @@
 """python3 -m godseye_runner.writer  — GodsEye's writer: live Threads batches (make.threads), Threads trials (trial.ideas)
-and Pinterest trials (trial.pins). It needs no laptop: it runs on GitHub Actions in its own public repository, which
+and all Pinterest stills: trials (trial.pins), daily pins (make.pins, upload.pin) and new sheets (make.sheets). It needs no laptop: it runs on GitHub Actions in its own public repository, which
 scripts/publish-writer.sh fills from this one (the writer's modules, the Threads and Pinterest kits, its workflow). The
 control plane starts a run when such work waits and nobody writes it (control/src/textrunner.ts). WORKERS loops each
 lease one job at a time and keep it alive until done, and stop once none has had a job for IDLE_EXIT_S or the run is
@@ -18,10 +18,11 @@ import sentry_sdk
 
 from .client import Client, run_job, scrub
 from .ideas import EDIT_BY, TRIAL_IDEAS, make_ideas, make_threads
-from .pin_trials import TRIAL_PINS, make_pins
+from .pin_council import MAKE_SHEETS, make_sheets
+from .pin_trials import MAKE_PINS, TRIAL_PINS, UPLOAD_PIN, make_pins, upload_pin
 from .threads import MAKE_THREADS
 
-MAKERS = {MAKE_THREADS: make_threads, TRIAL_IDEAS: make_ideas, TRIAL_PINS: make_pins}
+MAKERS = {MAKE_THREADS: make_threads, TRIAL_IDEAS: make_ideas, TRIAL_PINS: make_pins, MAKE_PINS: make_pins, MAKE_SHEETS: make_sheets, UPLOAD_PIN: upload_pin}
 WORKERS = 6
 IDLE_EXIT_S = 60.0  # every minute of a run is an Actions minute
 IDLE_POLL_S = 20.0

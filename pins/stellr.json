@@ -1,6 +1,7 @@
 {
  "page": "https://stellr-app.com/",
- "about": "astrolog|birth chart",
+ "pages": {"moon sign": "https://stellr-app.com/en/tools/moon-sign-calculator", "rising sign": "https://stellr-app.com/en/tools/ascendant-calculator", "nakshatra": "https://stellr-app.com/en/tools/nakshatra-calculator", "": "https://stellr-app.com/en/tools/birth-chart-calculator"},
+ "about": "astrolog|birth chart|moon sign|rising sign|nakshatra",
  "measured": "2026-12-25",
  "compared": 1079,
  "formats": {

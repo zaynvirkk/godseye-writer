@@ -1,16 +1,19 @@
 """The pins of Stellr, Fluenetic, IQuest and Empyr: finished sheets of checked facts, chosen and laid out by code.
 
-A model wrote these until 12-28. Read again after two model readers, 8 of its last 19 pins still had a wrong or senseless
-line, while the most saved pins there are plain reference sheets of settled facts. So the facts are written down once in
-pins/sheets, tests hold them to the rules learned from real pins, and code only picks: `# title | kind | which proven pin
+Until 12-28 a model wrote each pin as it was made, and 8 of its last 19 still had a wrong or senseless line, while the
+most saved pins there are plain reference sheets of settled facts. So facts are checked once, before any pin: the first 54
+sheets are in pins/sheets, and the council (pin_council.py) adds more, which GodsEye keeps and hands to each job. All are held
+to the rules learned from real pins below, and code only picks: `# title | kind | which proven pin
 of that kind it is modelled on | search`, a line with the description and hashtags, then the entries. A sheet with more
 entries than its kind shows is a pool: each time another part of it is drawn, first what the last pins did not show."""
 from __future__ import annotations
 
 import collections
 import random
+import re
 
 from . import pin_pages as P
+from .pin_rules import problem
 from .spanish import say
 
 SAME_WAY = 3  # phrases hidden the same way on one sheet
@@ -20,9 +23,14 @@ SUM_SETS = {"fruit": ["apple", "banana", "cherry"], "snacks": ["pizza", "cookie"
 SECOND = {"phrase sheet": "With the English and how to say it", "word sheet": "40 to learn, with the English", "picture words": "20 words to learn", "riddle sheet": "18 riddles with answers",
           "picture sums": "The answer is upside down below", "word puzzles": "12 sayings hidden in words"}  # the line under a heading
 NAME = {"rows": "a", "icons": "name", "answers": "a", "rebus": "answer"}  # what an entry is known by
+WORN = r"\b(must|essentials?|best|top|powerful|secrets?|ultimate|hacks?|game.?changer|mind.?blowing|unlock|elevate|insane|genius)\b"
+ASKS = {"verbs": "verb", "slang": "slang", "mexican": "mexic", "questions": "question|ask", "rising": "rising", "moon": "moon", "nakshatra": "nakshatra", "riddles": "riddle"}  # a search that names one thing wants it in the heading
+SAYS = {"over": "{a}over(the)?{b}", "inside": "{a}inthe{b}", "between": "{a}betweenthe{b}s", "double": "double{a}", "broken": "(broken|split){a}", "down": "down{a}|{a}down", "up": "up{a}|{a}up",
+        "back": "back{a}|{a}back", "big": "big{a}", "small": "small{a}", **{c: c + "{a}" for c in P.INKS}}  # how a rebus is read
+_letters = lambda s: re.sub(r"[^a-z]", "", s.lower())  # noqa: E731
 
 
-def _entry(template: str, line: str) -> dict:
+def entry(template: str, line: str) -> dict:
     left, right = (x.strip() for x in line.rsplit(" = ", 1))
     if template == "cards":
         return {"key": left, "values": [v.strip() for v in right.split("|")]}
@@ -35,10 +43,10 @@ def _entry(template: str, line: str) -> dict:
     return dict(zip(("q", "a") if template == "answers" else ("a", "b"), (left, right)))
 
 
-def library(kit: dict) -> list[dict]:
-    """Every sheet of a project, whole."""
+def library(kit: dict, more: list[str] = ()) -> list[dict]:
+    """Every sheet of a project, whole: the first ones, then `more` from the council."""
     out = []
-    for block in (P.DATA / "sheets" / f"{kit['project']}.txt").read_text().removeprefix("# ").split("\n# "):
+    for block in "\n".join([(P.DATA / "sheets" / f"{kit['project']}.txt").read_text(), *more]).removeprefix("# ").split("\n# "):
         head, words, *lines = [x for x in block.split("\n") if x.strip()]
         title, kind, nth, search = (x.strip() for x in head.split("|"))
         template = kit["formats"][kind]["template"]
@@ -50,9 +58,79 @@ def library(kit: dict) -> list[dict]:
         else:
             if template == "rebus":
                 lines = (P.DATA / "sheets" / "rebus.txt").read_text().splitlines()
-            sheet["rows"] = [_entry(template, x) for x in lines]
+            sheet["rows"] = [entry(template, x) for x in lines]
         out.append(sheet)
     return out
+
+
+def text(kit: dict, sheet: dict) -> str:
+    """A sheet as library() reads it."""
+    left = {"cards": lambda r: f"{r['key']} = {' | '.join(r['values'])}", "icons": lambda r: f"{r['icon']} = {r['name']} | {r['text']}",
+            "answers": lambda r: f"{r['q']} = {r['a']}", "rows": lambda r: f"{r['a']} = {r['b']}"}[kit["formats"][sheet["kind"]]["template"]]
+    labels = [f"labels: {' | '.join(sheet['labels'])}"] if "labels" in sheet else []
+    return "\n".join([f"# {sheet['title']} | {sheet['kind']} | {sheet['nth'] + 1} | {sheet['search']}", sheet["says"], *labels, *map(left, sheet["rows"])]) + "\n"
+
+
+def name(kit: dict, kind: str) -> str:
+    return NAME.get(kit["formats"][kind]["template"], "key")
+
+
+def heading_fault(kit: dict, s: dict, taken: list[str]) -> str | None:
+    """Which learned rule a sheet's title, description or labels break."""
+    f, title, says = kit["formats"][s["kind"]], s["title"], s["says"]
+    words = lambda t: {w.rstrip("s") for w in re.findall(r"[^\W\d_]{3,}", t.lower())} - {"the", "for", "how", "with", "and"}  # noqa: E731
+    if not 8 <= len(title) <= 32 or len(title.split()) > 6 or "|" in title or title.lower() in {t.lower() for t in taken}:
+        return "8 to 32 characters, 6 words, and not another sheet's"
+    if worn := re.search(WORN, title, re.I):
+        return f"says {worn[0]}"
+    if not re.search(f["models"][s["nth"]]["title"], title, re.I):
+        return "does not match its proven pin"
+    if weak := next((w for w in kit["weak"] if re.search(w["words"], title, re.I)), None):
+        return f"{weak['measured']} did badly"
+    if not all(re.search(rx, title, re.I) for w, rx in ASKS.items() if w in s["search"]):
+        return "does not answer its search"
+    if s["search"] not in f["searches"] or words(s["search"]) - words(f"{title} {says}"):
+        return "the description leaves out what people type"
+    if problem({"title": title, "description": says}) or not re.search(r"^[^#\n]*[.?] (#\w+ ?){3,5}$", says):
+        return "the description is one or two sentences, then 3 to 5 hashtags"
+    if any(int(n) != len(f["keys"]) if "keys" in f else int(n) != f.get("count", int(n)) for n in re.findall(r"\b\d+\b(?! ?%)", title)):
+        return "counts what is not there"
+    if "labels" in s and not (2 <= len(s["labels"]) <= 3 and all(0 < len(x) <= 20 and "|" not in x for x in s["labels"])):
+        return "two or three labels of at most 20 characters"
+    return None
+
+
+def longest(kit: dict, kind: str, have: list[dict]) -> tuple[int, int]:
+    """The longest left and right side printed on a sheet of a kind so far: what is known to fit."""
+    rows = [r for s in have if s["kind"] == kind for r in s["rows"]]
+    pairs = [(r["key"], max(r["values"], key=len)) if "values" in r else (r["name"], r["text"]) if "name" in r else (r.get("q", r["a"]), r["a"] if "q" in r else r["b"]) for r in rows]
+    return max(len(a) for a, _ in pairs), max(len(b) for _, b in pairs)
+
+
+def row_fault(kit: dict, s: dict, r: dict, before: list[dict], have: list[dict] = ()) -> str | None:
+    """Which rule an entry breaks, beside the entries before it; with the library, its lengths too."""
+    f, key = kit["formats"][s["kind"]], name(kit, s["kind"])
+    parts = [str(v) for k, v in r.items() if k != "values" and not ("how" in r and k == "b")] + r.get("values", [])
+    if not all(x.strip() for x in parts) or any("|" in x or "\n" in x for x in parts):
+        return "an empty or broken line"
+    if r[key].lower() in {b[key].lower() for b in before} and f["template"] != "answers":
+        return "twice on one sheet"
+    if "keys" in f and r[key] not in f["keys"]:
+        return "not one of its names"
+    if "values" in r and len(r["values"]) != len(s["labels"]):
+        return "a value for each label"
+    if "icon" in r and (r["icon"] not in P.ICONS[f["icons"]] or r["icon"] in {b["icon"] for b in before}):
+        return "no such icon, or used twice"
+    if "how" in r and not re.fullmatch(SAYS[r["how"]].format(a=_letters(r["a"]), b=_letters(r["b"])), _letters(r["answer"])):
+        return "the picture says something else"
+    if f.get("say") and not ("?" in r["b"]) == ("¿" in r["a"]) == (r["a"].count("?") == 1):
+        return "a question on one side only"
+    if have:
+        a, b = longest(kit, s["kind"], have)
+        left, right = (r["key"], r["values"]) if "values" in r else (r["name"], [r["text"]]) if "name" in r else (r.get("q", r["a"]), [r["a"] if "q" in r else r["b"]])
+        if len(left) > a or any(len(x) > b for x in right):
+            return f"longer than {a} and {b} characters"
+    return None
 
 
 def shows(kit: dict, sheet: dict) -> list[str]:
@@ -81,10 +159,10 @@ def draw_from(kit: dict, sheet: dict, used: set[str], before: set[str], rng: ran
     return None if sum(r[name] in used for r in rows) * 4 > len(rows) else {**sheet, "rows": rows}
 
 
-def sheets(kit: dict, avoid: list[str], before: set[str], rng: random.Random, many: int) -> list[dict]:
+def sheets(kit: dict, avoid: list[str], before: set[str], rng: random.Random, many: int, more: list[str] = ()) -> list[dict]:
     """A set of pins: sheets not made yet, then those made longest ago; the kinds take turns, best measured first."""
     made = {t: -n for n, t in reversed(list(enumerate(avoid)))}  # `avoid` starts with the newest
-    left = library(kit)
+    left = library(kit, more)
     rng.shuffle(left)
     out, used, kinds = [], set(), collections.Counter()
     while len(out) < many and (left := [s for s in left if kinds[s["kind"]] < many // HALF]):
