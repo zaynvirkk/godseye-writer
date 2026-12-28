@@ -29,6 +29,7 @@ GATES = json.loads((P.DATA / "gates.json").read_text())["gates"]
 SHOWN = 6  # pins a trial shows for each project
 TWICE = 2  # outfits one proven pin may lend its shape to in a set
 LONG_SKIRTS = {"velvet", "maxi"}
+WOMENS, MENS = {"lipstick", "choker"}, ["beanie", "studbelt", "cap"]  # left off a men's outfit, and what fills the places
 SKIRTS = LONG_SKIRTS | P.SHORT
 upper = lambda s: str(s).strip()[:1].upper() + str(s).strip()[1:]  # noqa: E731
 
@@ -88,8 +89,11 @@ def dress(kit: dict, idea: dict) -> dict:
     a, wears = kit["art"][idea["art"]], models(kit, idea["kind"])[idea["model"]]["wears"]
     n, rng = idea.get("nth", 0) % 2, random.Random(idea["art"])
     small = [x for x in wears["small"] if x != a["prop"]]
-    small = [a["prop"], *rng.sample(small, len(small))][:9 if wears["bottoms"][n] in P.SHORT else 7]  # as many as the page has places for
-    return {"top": f"{idea['art']}-{a['product'].split('-')[-1]}", "bottom": wears["bottoms"][n], "shoes": wears["shoes"][n], "bag": "backpack" if re.search(r"\bmen\b", idea["search"]) else wears["bags"][n], "small": small}
+    small = [a["prop"], *rng.sample(small, len(small))]
+    if men := bool(re.search(r"\bmen\b", idea["search"])):
+        small = [x for x in dict.fromkeys([*small, *MENS]) if x not in WOMENS]
+    small = small[:9 if wears["bottoms"][n] in P.SHORT else 7]  # as many as the page has places for
+    return {"top": f"{idea['art']}-{a['product'].split('-')[-1]}", "bottom": wears["bottoms"][n], "shoes": wears["shoes"][n], "bag": "backpack" if men else wears["bags"][n], "small": small}
 
 
 def on_sale(url: str) -> bool:
