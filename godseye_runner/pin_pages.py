@@ -207,15 +207,19 @@ _FIT = """async least => { await document.fonts.ready; await Promise.all([...doc
  const spills = () => over('[data-fit]:not([data-fit=head])').length || wide().length;
  if (document.querySelector('[data-grow]')) while (!spills() && k < 1.4) root.style.setProperty('--k', (k += .03).toFixed(2));
  while (spills() && k - .03 >= least) root.style.setProperty('--k', (k -= .03).toFixed(2));
- return { style: root.getAttribute('style'), over: [...over('[data-fit]'), ...wide()].map(e => e.innerText.replace(/\\s+/g, ' ').slice(0, 90)) } }"""
+ const lines = []; for (const w = document.createTreeWalker(document.body, 4); w.nextNode();) if (/\\p{L}/u.test(w.currentNode.data)) {
+  const r = document.createRange(); r.selectNodeContents(w.currentNode); for (const b of r.getClientRects()) {
+   const high = b.height, on = lines.find(l => Math.abs(l.y - (b.top + b.bottom) / 2) < .4 * high && b.left >= l.left && b.left - l.right < high);
+   if (on) on.right = Math.max(on.right, b.right); else lines.push({ y: (b.top + b.bottom) / 2, left: b.left, right: b.right }); } }
+ return { lines: lines.length, style: root.getAttribute('style'), over: [...over('[data-fit]'), ...wide()].map(e => e.innerText.replace(/\\s+/g, ' ').slice(0, 90)) } }"""
 
 
-def fit(browser, html: str) -> tuple[str, list[str]]:
-    """The page with its text sized to its boxes, and the words that still spill."""
+def fit(browser, html: str) -> tuple[str, list[str], int]:
+    """The page with its text sized to its boxes, the words that still spill, and how many lines of text it shows."""
     page = browser.new_page(viewport={"width": 1000, "height": 1500})
     try:
         page.set_content(html, wait_until="networkidle", timeout=60_000)
         got = page.evaluate(_FIT, SMALLEST)
-        return html.replace('style="--h:1;--k:1"', f'style="{E(got["style"])}"', 1), got["over"]
+        return html.replace('style="--h:1;--k:1"', f'style="{E(got["style"])}"', 1), got["over"], got["lines"]
     finally:
         page.close()

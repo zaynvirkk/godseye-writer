@@ -1,4 +1,6 @@
 {
+ "page": "https://www.dreadr.com/",
+ "about": "\\b(tee|hoodie)\\b",
  "measured": "2026-12-27",
  "formats": {
   "outfit": {
@@ -184,7 +186,7 @@
    "saves": 872.5,
    "best": 4251,
    "pins": 18,
-   "title": "Men’s goth outfit with a {} graphic tee",
+   "title": "Men’s goth {} tee outfit",
    "says": "A men’s goth outfit built around a black graphic tee.",
    "tags": "#mensgoth #gothoutfit #graphictee"
   },
@@ -192,7 +194,7 @@
    "saves": 1293.5,
    "best": 15317,
    "pins": 18,
-   "title": "Alt outfit with a {} graphic hoodie",
+   "title": "Alt {} hoodie outfit",
    "says": "An alt outfit built around a black graphic hoodie.",
    "tags": "#altoutfit #graphichoodie #altfashion"
   },
@@ -200,7 +202,7 @@
    "saves": 318,
    "best": 17932,
    "pins": 17,
-   "title": "Alt outfit with a {} graphic tee",
+   "title": "Alt {} tee outfit",
    "says": "An alt outfit built around a black graphic tee.",
    "tags": "#altoutfits #graphictee #altfashion"
   },
@@ -208,7 +210,7 @@
    "saves": 483.5,
    "best": 8249,
    "pins": 18,
-   "title": "Skirt outfit with a {} graphic tee",
+   "title": "Skirt outfit, {} tee",
    "says": "A graphic tee outfit with a skirt.",
    "tags": "#graphicteeoutfit #skirtoutfit #altfashion"
   },
@@ -216,7 +218,7 @@
    "saves": 174.5,
    "best": 17524,
    "pins": 18,
-   "title": "Grunge outfit with a {} graphic tee",
+   "title": "Grunge {} tee outfit",
    "says": "A grunge outfit built around a black graphic tee.",
    "tags": "#grungeoutfit #graphictee #grungestyle"
   },
@@ -224,7 +226,7 @@
    "saves": 295,
    "best": 2873,
    "pins": 17,
-   "title": "Goth clothes to wear with a {} graphic tee",
+   "title": "Goth clothes, {} tee",
    "says": "Goth clothes laid out around a black graphic tee.",
    "tags": "#gothclothes #gothstyle #graphictee"
   },
@@ -232,7 +234,7 @@
    "saves": 473.0,
    "best": 22193,
    "pins": 18,
-   "title": "Dark academia outfit with a {} graphic tee",
+   "title": "Dark academia {} tee outfit",
    "says": "A dark academia outfit built around a black graphic tee.",
    "tags": "#darkacademia #darkacademiaoutfit #graphictee"
   },
@@ -240,7 +242,7 @@
    "saves": 138,
    "best": 4036,
    "pins": 17,
-   "title": "Goth outfit with a {} graphic tee",
+   "title": "Goth {} tee outfit",
    "says": "A goth outfit built around a black graphic tee.",
    "tags": "#gothoutfit #graphictee #gothstyle"
   },
@@ -248,7 +250,7 @@
    "saves": 94.5,
    "best": 5567,
    "pins": 18,
-   "title": "Outfit with a {} hoodie in black and bone white",
+   "title": "{} hoodie outfit",
    "says": "A whole outfit built around a black skeleton hoodie.",
    "tags": "#skeletonhoodie #hoodieoutfit #altfashion"
   },
@@ -256,7 +258,7 @@
    "saves": 18.5,
    "best": 16092,
    "pins": 18,
-   "title": "Whimsigoth outfit with a {} graphic tee",
+   "title": "Whimsigoth {} tee outfit",
    "says": "A whimsigoth outfit built around a black graphic tee.",
    "tags": "#whimsigoth #whimsigothoutfit #graphictee"
   }

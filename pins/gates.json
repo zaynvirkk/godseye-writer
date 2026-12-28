@@ -35,12 +35,12 @@
    "pins": 48
   },
   {
-   "rule": "The title on Pinterest has at most 60 characters.",
+   "rule": "The title on Pinterest has at most 32 characters.",
    "measured": "longer titles",
-   "times": 0.75,
-   "low": 0.58,
-   "high": 0.97,
-   "pins": 127
+   "times": 0.55,
+   "low": 0.37,
+   "high": 0.81,
+   "pins": 268
   },
   {
    "rule": "The background is light. Shop art keeps its own.",
