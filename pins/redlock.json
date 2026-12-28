@@ -3,16 +3,9 @@
  "about": "workout|exercise|training",
  "measured": "2026-12-25",
  "compared": 1079,
- "audience": "Lifters and people starting the gym, aged 18 to 34, mostly in the US. REDLOCK is a training app first (calories, macros, plans, logging, progress, gym friends); the clothes are one part of it. The lines they repeat to each other are blunt gym truths and the small moments every regular has lived.",
- "voice": [
-  "Every plan is one a good coach would sign: big lifts first, a sensible number of sets, muscles trained match the day.",
-  "Say who or what the plan is for: days a week, a goal, a body part, the equipment.",
-  "Never promise a result, a body or a time to get it. Never shame."
- ],
  "formats": {
   "weekly plan": {
    "template": "plan",
-   "what": "A full training week, one row a day, each move drawn with its sets and reps. The plans of a set are different splits: push pull legs, upper and lower, one body part a day, full body, dumbbells only. A beginner trains 3 or 4 days.",
    "evidence": {
     "times": 1.53,
     "low": 0.94,
@@ -66,7 +59,6 @@
   },
   "one muscle": {
    "template": "moves",
-   "what": "One muscle group (chest, back, shoulders, arms, legs or core) as nine drawn moves in three columns, with sets and reps and no other words. Always for a full gym, never for one kind of equipment or home, and never said to be every move.",
    "evidence": {
     "times": 1.86,
     "low": 1.0,
@@ -198,15 +190,6 @@
    "demand": 1.9
   }
  },
- "liked": [
-  "6-day push pull legs plan"
- ],
- "rejected": [
-  {
-   "text": "A workout plan in plain text",
-   "reason": "measured: text-only plans rank 28 of 100"
-  }
- ],
  "weak": [
   {
    "words": "\\bhome\\b",

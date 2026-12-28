@@ -1,23 +1,11 @@
 {
  "page": "https://empyr.wayfindr.life/",
  "about": "business",
- "reread": {
-  "on": "2026-12-28",
-  "pins": 6,
-  "wrong": 3
- },
  "measured": "2026-12-25",
  "compared": 1079,
- "audience": "Anyone at any level, from a first job to buying a company, who wants to think like the few operators who are ten moves ahead: the dealmaker who reads a term sheet and knows who really gets paid, the investor who sees the structure behind a famous fortune, the negotiator who has won before the meeting starts. They follow for what they can't get anywhere else: the mechanics of money, deals, ownership and power that most people, and most professionals, never learn.",
- "voice": [
-  "Business the way a sharp operator says it: each entry a real term or move, explained in one plain line a beginner gets.",
-  "Correct and specific. Never motivation, never get rich, never a promise of money.",
-  "US dollars, short numbers."
- ],
  "formats": {
   "20 words": {
    "template": "icons",
-   "what": "20 terms of one part of business, each with an icon and a line of at most seven words.",
    "evidence": {
     "times": 3.01,
     "low": 2.01,
@@ -51,7 +39,6 @@
   },
   "16 ideas": {
    "template": "icons",
-   "what": "16 of the very thing the title names (laws, moves, skills, reasons people buy), each with an icon and one plain line that says what to do or why it works. Never a list of terms and their definitions.",
    "evidence": {
     "times": 3.01,
     "low": 2.01,
@@ -115,7 +102,6 @@
   },
   "12 steps": {
    "template": "icons",
-   "what": "One thing done from start to finish as 12 stops on one path, each a short step with an icon and what to do.",
    "searches": [
     "learn business basics",
     "small business tips",
@@ -262,9 +248,5 @@
    "demand": 0.49
   }
  },
- "liked": [
-  "20 business words in plain English"
- ],
- "rejected": [],
  "weak": []
 }

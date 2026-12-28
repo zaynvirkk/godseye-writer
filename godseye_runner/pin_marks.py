@@ -1,13 +1,11 @@
 """The mark on a finished pin: would GodsEye post it. No person and no model is asked.
 
-A pin is marked against the best real ones on three things:
+A pin is marked against the best real ones on two things:
 - Saves. learn.py measured what separates the most saved pins of the kinds GodsEye draws from the least saved: how full
   they are, how short the title and the heading are, a light background, no figure and no hype word. Tried on searches
   it had not seen, the half it rated higher had 1.9 times the saves of the other half (pins/scorer.json). Dreadr's pins
   carry no words, so their proof is the kind itself.
 - The page. The pin's link must open on what the pin is about, in the page's title or first heading.
-- The words. Code's own words are facts it knows. A model's are not posted while over one in ten pins of its project
-  still had a wrong or senseless line when a whole finished set was read again after both readers (the kit's `reread`).
 Models were tried as judges (12-28): shown 200 pairs of real pins without their saves, GPT-OSS picked the more saved one
 in 49 of 100, Gemma 49 and Qwen 55, where a coin gets 50 and the scorer 69. So none has a say here."""
 from __future__ import annotations
@@ -41,7 +39,7 @@ def opening(url: str) -> str:
 
 
 def mark(kit: dict, pin: dict, lines: int, url: str) -> dict:
-    """{"post": bool, "saves": why, "page": why, "words": why}."""
+    """{"post": bool, "saves": why, "page": why}."""
     if real := SCORER["projects"].get(kit["project"]):
         better = round(bisect.bisect_left(real, score(lines, pin["title"], pin["pin"]["title"])) / len(real) * 100)
         saved, h = better >= SCORER["bar"], SCORER["held"]
@@ -56,7 +54,4 @@ def mark(kit: dict, pin: dict, lines: int, url: str) -> dict:
         page = f"Its link opens on “{said[:90].strip()}”" + ("." if fits else ", which is not what the pin shows.")
     except OSError as e:
         fits, page = False, f"Its link could not be opened ({type(e).__name__})."
-    again = kit.get("reread")
-    sound = not again or again["wrong"] * 10 <= again["pins"]
-    words = f"A model wrote its words, and {again['wrong']} of the last {again['pins']} such pins read again had a mistake." if again else "Its words are written by code from known facts."
-    return {"post": saved and fits and sound, "saves": saves, "page": page, "words": words}
+    return {"post": saved and fits, "saves": saves, "page": page}

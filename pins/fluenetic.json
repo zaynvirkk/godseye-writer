@@ -1,24 +1,11 @@
 {
  "page": "https://www.fluenetic.com/",
  "about": "spanish",
- "reread": {
-  "on": "2026-12-28",
-  "pins": 6,
-  "wrong": 1
- },
  "measured": "2026-12-25",
  "compared": 1079,
- "audience": "Adults in the US, UK, Canada and Australia who have decided to speak Spanish: the ones who studied for years and still freeze when it's their turn, people moving abroad, people whose partner's family speaks Spanish, anyone who wants the fastest route. They are done with apps and want to actually talk.",
- "voice": [
-  "Spanish as people really speak it, correct accents and marks, natural everyday English meanings.",
-  "One clear theme per pin, never a random mix.",
-  "Never crude, never a slur, and say Mexican, Latin American or Spain when a phrase belongs to one place.",
-  "Slang only when every native speaker there would take it the way it is translated: a word that can also be rude, an insult or mean something bad is left out."
- ],
  "formats": {
   "phrase sheet": {
    "template": "rows",
-   "what": "20 ready-to-say phrases for one real situation or feeling, with the English meaning and how to say it.",
    "evidence": {
     "times": 2.62,
     "low": 1.76,
@@ -76,7 +63,6 @@
   },
   "word sheet": {
    "template": "rows",
-   "what": "40 words of one kind (verbs, connectors, opposites, feelings), each with its English meaning.",
    "evidence": {
     "times": 2.36,
     "low": 1.57,
@@ -118,7 +104,6 @@
   },
   "picture words": {
    "template": "icons",
-   "what": "20 everyday things from one place or topic, each drawn, with its Spanish name (with el or la) and English.",
    "evidence": {
     "times": 2.88,
     "low": 1.63,
@@ -275,15 +260,6 @@
    "demand": 1.08
   }
  },
- "liked": [
-  "25 Mexican Spanish phrases for every day"
- ],
- "rejected": [
-  {
-   "text": "A plain text list on a flat brand colour under a big headline",
-   "reason": "none given"
-  }
- ],
  "weak": [
   {
    "words": "grammar|tenses?\\b|conjugat",

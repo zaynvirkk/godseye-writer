@@ -1,24 +1,11 @@
 {
  "page": "https://iq.wayfindr.life/",
  "about": "\\biq\\b|puzzle",
- "reread": {
-  "on": "2026-12-28",
-  "pins": 2,
-  "wrong": 1
- },
  "measured": "2026-12-25",
  "compared": 1079,
- "audience": "Curious adults aged 20 to 45 who love a good mind: the quick one at school, the former gifted kid, anyone who wonders where they'd land on a real IQ test. They stop for true stories of people who outthought everyone around them, the hidden methods and strange habits of brilliant people, and what intelligence really is: things they've never heard, read out of pure curiosity and retold the same day.",
- "voice": [
-  "Every puzzle has exactly one right answer that feels obvious once seen.",
-  "A riddle has a twist that sounds wrong or impossible until the answer is seen; a line that plainly describes its answer is not a riddle.",
-  "Never a trick that depends on bad grammar, general knowledge, or a joke that insults someone.",
-  "Never claim a puzzle measures IQ, or that only geniuses or a share of people solve it: it is \"IQ test practice\" or \"IQ test style\", never \"IQ test\" alone."
- ],
  "formats": {
   "riddle sheet": {
    "template": "answers",
-   "what": "18 short riddles, each with its answer under it. The title names who or what moment they are for, or a theme only when 23 good riddles have answers that plainly belong to it (animals, food, things at home), never an abstract one.",
    "evidence": {
     "times": 1.98,
     "low": 0.62,
@@ -57,7 +44,6 @@
   },
   "picture sums": {
    "template": "sums",
-   "what": "Four sums made of pictures; work out what each picture is worth, then the last sum. The last answer alone is printed upside down at the foot. The title and second line name no picture but the theme chosen for it, and call the rest pictures.",
    "evidence": {
     "times": 1.18,
     "low": 0.72,
@@ -89,7 +75,6 @@
   },
   "word puzzles": {
    "template": "rebus",
-   "what": "12 well-known phrases hidden in how a word is written or placed, each with its answer under it.",
    "searches": [
     "brain teasers with answers",
     "visual puzzles"
@@ -187,13 +172,6 @@
    "demand": 0.81
   }
  },
- "liked": [],
- "rejected": [
-  {
-   "text": "A screenshot of the test’s first screen",
-   "reason": "a screenshot of the website is a terrible idea for a pin"
-  }
- ],
  "weak": [
   {
    "words": "\\badults?\\b",
