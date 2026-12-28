@@ -5,7 +5,9 @@ stays only when both call it right; what falls out is asked for again, and a she
 
 Why it is built this way (12-29). 76 wrong lines, near misses of the kind models make, were hidden among 216 checked
 ones: Nemotron caught 73 (11 false alarms), Qwen 71 (17), and Gemma all 24 it was shown (none). Run as below, the pair
-caught 74, missing two riddles, and refused 20 true lines, which costs a rewrite. Panels share their mistakes (arXiv 2605.29800), so
+caught 74, missing two riddles, and refused 20 true lines, which costs a rewrite. True lines still made poor sheets: its first ten
+repeated themselves and wandered off their heading. So code refuses near-repeats and columns that say one thing, and
+one reader takes the finished sheet as a whole: Nemotron found 27 of 35 lines that did not belong, and 23 of 563 that did. Panels share their mistakes (arXiv 2605.29800), so
 no third is added; a Spanish word is looked up in a dictionary instead. No judge is asked whether people will like a
 sheet: on 200 pairs of real pins they were no better than a coin (pin_marks.py), so kinds, searches and headings come
 from what was measured."""
@@ -19,7 +21,6 @@ import re
 import urllib.error
 import urllib.parse
 import urllib.request
-from concurrent.futures import ThreadPoolExecutor
 
 from . import models as M
 from . import sheets as S
@@ -30,8 +31,9 @@ from .threads import with_keys
 MAKE_SHEETS = "make.sheets"
 WRITERS = ["groq:openai/gpt-oss-120b", "cloudflare:openai/gpt-oss-120b", "gemini:gemma-4-31b-it"]
 JUDGES = ["gemini:gemma-4-31b-it", "nim:nvidia/nemotron-3.5-super-vl-120b-a12b:instant", "groq:qwen/qwen3.8-27b"]  # the first two to answer that did not write the lines
+READERS = [JUDGES[1], JUDGES[2]]
 SHEETS = 3  # sheets a job tries; the line posts one a day and may ask once a day
-ROUNDS = 4  # times a sheet's missing lines are asked for
+ROUNDS = 5  # times a sheet's missing lines are asked for
 MORE = 1.4  # lines asked for against lines needed
 BY_CODE = {"sums", "rebus"}  # kinds code makes without end
 FACTS = {
@@ -143,6 +145,30 @@ def judged(ask, kit: dict, title: str, lines: list[str], writer: str = "", log=p
     return [next((str(j[i].get("know") or "wrong") for j in said if j[i]["check"] == "wrong"), None) for i in range(len(lines))]
 
 
+def whole_prompt(kit: dict, title: str, lines: list[str]) -> str:
+    return f"""You are the last reader of a reference sheet before it is printed and pinned up. Its heading is "{title}". Its subject: {FACTS[kit['project']]}
+
+The facts were checked already. Read the sheet as the person who saved it for that heading, and find lines that should not be on it. A line should go only for one of these reasons:
+- repeat: it says the same thing as another line, even in other words. Name the later one only.
+- off: the heading promised something else, so this person would wonder why it is here. A riddle is a trick of words or a surprise; a plain quiz question with a factual answer is not one.
+- empty: it tells a beginner nothing, or cannot be understood by itself.
+Most good sheets have none, so an empty list is a normal answer. Taste, wording and small gaps are no reason.
+
+{chr(10).join(f'{n}. {x}' for n, x in enumerate(lines, 1))}
+
+Return only a JSON array with one object for every line that should go: {{"n": 4, "why": "repeat", "of": 2}}. "of" is the line it repeats, or 0. Return [] when all belong."""
+
+
+def misplaced(ask, kit: dict, title: str, lines: list[str], writer: str, log=print) -> dict[int, str]:
+    """The lines a reader of the whole sheet would take off it, by place, each with why."""
+    def parse(answer: str) -> list[dict]:
+        if "[" not in answer:
+            raise ValueError("no list")
+        return [{int(x["n"]) - 1: str(x.get("why")) for x in objects(answer) if x.get("n")}]  # wrapped, since no fault is an answer too
+
+    return first(ask, [j for j in READERS if j != writer], whole_prompt(kit, title, lines), parse, log, "reader")[1][0]
+
+
 @functools.lru_cache(maxsize=4096)
 def meanings(word: str) -> str:
     """What an English dictionary of Spanish (Wiktionary) says a word means; empty when it has no entry."""
@@ -178,7 +204,8 @@ def make_sheet(ask, kit: dict, want: dict, have: list[dict], log=print) -> dict:
     """One finished sheet, or a ValueError with why there is none."""
     f, wrong, sheet = kit["formats"][want["kind"]], [], None
     full, name = len(f["keys"]) if "keys" in f else f["count"], S.name(kit, want["kind"])
-    printed = set() if "keys" in f else {r[name].lower() for s in have if s["kind"] == want["kind"] for r in s["rows"]}
+    others = [] if "keys" in f else [r for s in have if "keys" not in kit["formats"][s["kind"]] and "theme" not in s for r in s["rows"]]
+    printed = {str(r.get("q") or r.get("name") or r["a"]).lower() for r in others}
     for _ in range(ROUNDS):
         rows = sheet["rows"] if sheet else []
         need = [k for k in f["keys"] if k not in {r[name] for r in rows}] if "keys" in f else round((full - len(rows)) * MORE) + 2
@@ -199,7 +226,7 @@ def make_sheet(ask, kit: dict, want: dict, have: list[dict], log=print) -> dict:
             except ValueError:
                 continue
             why = S.row_fault(kit, sheet, row, [*rows, *fresh], have)
-            if not why and row[name].lower() in printed:
+            if not why and (str(row.get("q", row[name])).lower() in printed or f["template"] == "answers" and any("q" in o and S.alike("answers", row, o) for o in others)):
                 why = "already printed"
             if not why and kit["project"] == "fluenetic" and not in_dictionary(row[name], row.get("b", row.get("text"))):
                 why = "the dictionary gives another meaning"
@@ -219,8 +246,17 @@ def make_sheet(ask, kit: dict, want: dict, have: list[dict], log=print) -> dict:
                 else:
                     rows.append(row)
         if len(rows) >= full:
-            sheet["rows"] = sorted(rows, key=lambda r: f["keys"].index(r[name])) if "keys" in f else rows[:full]
-            return {**sheet, "refused": wrong}
+            sheet["rows"], spare = sorted(rows, key=lambda r: f["keys"].index(r[name])) if "keys" in f else rows[:full], rows[full:]
+            rows = sheet["rows"]
+            if why := S.column_fault(sheet):
+                wrong.append(f"the sheet “{sheet['title']}”: {why}")
+                sheet = None
+                continue
+            off = misplaced(ask, kit, sheet["title"], [line(kit, sheet, r) for r in rows], writer, log)
+            if not off:
+                return {**sheet, "refused": wrong}
+            wrong += [f"{line(kit, sheet, rows[n])} (on this sheet it is {why})" for n, why in off.items() if n < len(rows)]
+            sheet["rows"] = [r for n, r in enumerate(rows) if n not in off] + spare
     raise ValueError(f"{len(sheet['rows']) if sheet else 0} of {full} lines passed; last refused: {' / '.join(wrong[-3:])}")
 
 
@@ -234,14 +270,17 @@ def make_sheets(client, job: dict, log=print) -> dict:
     wants, rng = plan(kit, have, random.Random(job["id"]), SHEETS), random.Random(job["id"])
 
     def body(ask) -> dict:
-        def one(want: dict) -> dict:
+        def one(want: dict, known: list[dict]) -> dict:
             try:
-                return make_sheet(ask, kit, want, have, log)
+                return make_sheet(ask, kit, want, known, log)
             except Exception as e:
                 return {**want, "why": f"{type(e).__name__}: {e}"[:500]}
 
-        with ThreadPoolExecutor(3) as ex:
-            tried = list(ex.map(one, wants))
+        tried, known = [], list(have)
+        for want in wants:  # one after another, so none repeats the one before it
+            tried.append(one(want, known))
+            if "why" not in tried[-1]:
+                known.append({k: v for k, v in tried[-1].items() if k != "refused"})
         made, held, seen = [], [t for t in tried if "why" in t], {s["title"].lower() for s in have}
         with sync_playwright() as pw:
             browser = pw.chromium.launch()

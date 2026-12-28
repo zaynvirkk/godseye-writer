@@ -75,6 +75,31 @@ def name(kit: dict, kind: str) -> str:
     return NAME.get(kit["formats"][kind]["template"], "key")
 
 
+SAME = 0.7  # share of words two riddles may not have in common
+
+
+def _words(t: str) -> set[str]:
+    return {re.sub(r"(ability|icity|ing|es|e|s)$", "", w) for w in re.findall(r"[^\W\d_]{3,}", t.lower())} - {"the", "and", "for", "end", "your", "you", "what", "can", "that", "deal", "logic", "rate", "price", "pricing"}
+
+
+def alike(template: str, a: dict, b: dict) -> bool:
+    """Whether two entries are one thing twice, however worded (12-28: the council's first sheets had Bundling beside
+    Bundle Deal Logic, and one riddle three times)."""
+    if template == "answers":
+        x, y = _words(a["q"]), _words(b["q"])
+        return a["a"].lower() == b["a"].lower() and len(x & y) >= SAME * min(len(x), len(y))
+    x, y = (_words(e.get("name") or e.get("a") or "") for e in (a, b))
+    return template == "icons" and bool(x and y) and (x <= y or y <= x)
+
+
+def column_fault(sheet: dict) -> str | None:
+    """A column that says nearly the same in every row tells nobody anything; the thinnest good one has 4 values for 12 signs."""
+    for n, label in enumerate(sheet.get("labels", [])):
+        if len({r["values"][n] for r in sheet["rows"]}) * 3 < len(sheet["rows"]):
+            return f"{label} says the same in most rows"
+    return None
+
+
 def heading_fault(kit: dict, s: dict, taken: list[str]) -> str | None:
     """Which learned rule a sheet's title, description or labels break."""
     f, title, says = kit["formats"][s["kind"]], s["title"], s["says"]
@@ -115,6 +140,10 @@ def row_fault(kit: dict, s: dict, r: dict, before: list[dict], have: list[dict] 
         return "an empty or broken line"
     if r[key].lower() in {b[key].lower() for b in before} and f["template"] != "answers":
         return "twice on one sheet"
+    if twin := next((b for b in before if alike(f["template"], r, b)), None):
+        return f"says the same as {twin[key]}"
+    if f.get("icons") == "things" and not re.match(r"(el|la|los|las) ", r["name"]):
+        return "a Spanish noun without its article"
     if "keys" in f and r[key] not in f["keys"]:
         return "not one of its names"
     if "values" in r and len(r["values"]) != len(s["labels"]):
