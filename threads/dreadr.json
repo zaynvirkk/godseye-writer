@@ -103,7 +103,7 @@
     "designs": true
    },
    "ask the dark crowd": {
-    "what": "One open question to horror and dark-aesthetic fans about their own picks or experiences, specific enough that everyone has an answer and the replies are fun to read.",
+    "what": "One open question to horror and dark-aesthetic fans about their own picks or experiences, posted beside the shop design it fits, specific enough that everyone has an answer and the replies are fun to read.",
     "from": "12-28: the niche's top question posts on Threads search (605 posts with their numbers: questions to the reader were 53% of the top ones, 35% of the flops)",
     "words": 25,
     "most": 2,
@@ -112,12 +112,14 @@
      "A specific frame that makes the answers surprising (a film that is not horror but terrifying once the real story is known; the one tarot card for the whole year), never a broad one (a favourite horror film).",
      "Answerable from memory in a few words.",
      "It may open by naming who it is for: Horror fans, Tarot readers, True crime people.",
-     "Never asks for recommendations, never a request."
+     "Never asks for recommendations, never a request.",
+     "It asks about the thing the design beside it shows (its card, its creature, its mood), so the picture belongs to the question."
     ],
     "gates": [
      "Could every horror or dark-aesthetic fan answer it from their own life in a few words?",
      "Would other fans enjoy reading the answers?",
-     "Is the frame specific, not a question they have seen a hundred times?"
+     "Is the frame specific, not a question they have seen a hundred times?",
+     "Does the picture beside it belong to the question?"
     ],
     "models": [
      {
@@ -136,7 +138,8 @@
       "post": "What's one daily ritual you might recommend to new witches?",
       "likes": "124 likes, 41 replies, Threads search 12-28"
      }
-    ]
+    ],
+    "designs": true
    }
   },
   "taste": [
@@ -637,82 +640,82 @@
   {
    "name": "The Moon",
    "shows": "an engraved Moon tarot card, numbered XVIII. Its line: for people who pull the Moon card and take it personally",
-   "picture": "https://dreadr-com--shop.us-east.modal.run/img/moon-wear.webp"
+   "picture": "https://dreadr-com--shop.us-east.modal.run/img/moon-wear.jpg"
   },
   {
    "name": "My Demons",
    "shows": "three cute red demons peeking round a thorny red heart, lettered My Demons Think You're Cute",
-   "picture": "https://dreadr-com--shop.us-east.modal.run/img/demons-wear.webp"
+   "picture": "https://dreadr-com--shop.us-east.modal.run/img/demons-wear.jpg"
   },
   {
    "name": "Running on Spite",
    "shows": "a skeleton hand holding a mug of black coffee, the steam shaped like a skull, reading Running on Spite & Black Coffee",
-   "picture": "https://dreadr-com--shop.us-east.modal.run/img/spite-wear.webp"
+   "picture": "https://dreadr-com--shop.us-east.modal.run/img/spite-wear.jpg"
   },
   {
    "name": "Quoth the Raven",
    "shows": "an engraved raven on a skull and old books, lettered Quoth the Raven, Absolutely Not",
-   "picture": "https://dreadr-com--shop.us-east.modal.run/img/quoth-wear.webp"
+   "picture": "https://dreadr-com--shop.us-east.modal.run/img/quoth-wear.jpg"
   },
   {
    "name": "Bad Luck Club",
    "shows": "a smug black cat on a cracked mirror under a ladder, spilled salt, an upside-down horseshoe, lettered Bad Luck Club",
-   "picture": "https://dreadr-com--shop.us-east.modal.run/img/blackcat-wear.webp"
+   "picture": "https://dreadr-com--shop.us-east.modal.run/img/blackcat-wear.jpg"
   },
   {
    "name": "The Lovers",
    "shows": "an engraved Lovers tarot card: two skeletons kissing under a crescent moon, wrapped in red roses. Its line: till death, and then some",
-   "picture": "https://dreadr-com--shop.us-east.modal.run/img/lovers-wear.webp"
+   "picture": "https://dreadr-com--shop.us-east.modal.run/img/lovers-wear.jpg"
   },
   {
    "name": "Cryptid Society",
    "shows": "a retro souvenir badge of the Mothman on a bridge under a full moon, reading Cryptid Society, Point Pleasant Chapter",
-   "picture": "https://dreadr-com--shop.us-east.modal.run/img/cryptid-wear.webp"
+   "picture": "https://dreadr-com--shop.us-east.modal.run/img/cryptid-wear.jpg"
   },
   {
    "name": "The Overthinker",
    "shows": "a parody tarot card of a skeleton awake in bed at 3 a.m., lettered The Overthinker. Its line: replays everything",
-   "picture": "https://dreadr-com--shop.us-east.modal.run/img/overthinker-wear.webp"
+   "picture": "https://dreadr-com--shop.us-east.modal.run/img/overthinker-wear.jpg"
   },
   {
    "name": "The Tower",
    "shows": "an engraved Tower tarot card: a stone tower struck by lightning, flames in its windows, two skeletons falling. Its line: for when everything falls apart at once",
-   "picture": "https://dreadr-com--shop.us-east.modal.run/img/tower-wear.webp"
+   "picture": "https://dreadr-com--shop.us-east.modal.run/img/tower-wear.jpg"
   },
   {
    "name": "Spirit Board",
    "shows": "a hoodie with a spirit board planchette on the front and the alphabet down both sleeves",
-   "picture": "https://dreadr-com--shop.us-east.modal.run/img/board-hoodie-wear.webp"
+   "picture": "https://dreadr-com--shop.us-east.modal.run/img/board-hoodie-wear.jpg"
   },
   {
    "name": "My Comfort Show",
    "shows": "a skeleton in a blanket in an armchair with tea watching a crime scene on TV, lettered My Comfort Show Has a Body Count",
-   "picture": "https://dreadr-com--shop.us-east.modal.run/img/comfort-wear.webp"
+   "picture": "https://dreadr-com--shop.us-east.modal.run/img/comfort-wear.jpg"
   },
   {
    "name": "Murder Podcasts",
    "shows": "a smiling skeleton asleep in bed in headphones beside a sleeping black cat, reading Falls Asleep to Murder Podcasts",
-   "picture": "https://dreadr-com--shop.us-east.modal.run/img/podcast-wear.webp"
+   "picture": "https://dreadr-com--shop.us-east.modal.run/img/podcast-wear.jpg"
   },
   {
    "name": "It's All Connected",
    "shows": "a grey alien in a bathrobe with a coffee mug in front of a cork board of UFO, Bigfoot and Mothman photos joined by red string, lettered It's All Connected",
-   "picture": "https://dreadr-com--shop.us-east.modal.run/img/conspiracy-wear.webp"
+   "picture": "https://dreadr-com--shop.us-east.modal.run/img/conspiracy-wear.jpg"
   },
   {
    "name": "Bare Bones",
    "shows": "a skeleton print, the wearer's own skeleton worn on the outside",
-   "picture": "https://dreadr-com--shop.us-east.modal.run/img/bones-wear.webp"
+   "picture": "https://dreadr-com--shop.us-east.modal.run/img/bones-wear.jpg"
   },
   {
    "name": "Cryptids Don't Believe in You",
    "shows": "Bigfoot, the Mothman and the Loch Ness Monster staring unimpressed in a moonlit forest, lettered Cryptids Don't Believe in You Either",
-   "picture": "https://dreadr-com--shop.us-east.modal.run/img/believe-wear.webp"
+   "picture": "https://dreadr-com--shop.us-east.modal.run/img/believe-wear.jpg"
   },
   {
    "name": "Scream at the Moon",
    "shows": "an opossum on a trash can screaming at a full moon, reading Scream at the Moon, It Helps",
-   "picture": "https://dreadr-com--shop.us-east.modal.run/img/possum-wear.webp"
+   "picture": "https://dreadr-com--shop.us-east.modal.run/img/possum-wear.jpg"
   }
  ]
 }
