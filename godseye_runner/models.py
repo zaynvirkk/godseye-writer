@@ -1,6 +1,6 @@
 """The council's way out to models: `ask(model, prompt) -> text` over pool keys. Model names are "nim:<id>" (NVIDIA,
 OpenAI-style chat, streamed: long answers outlast the gateway's timeout otherwise), "gemini:<id>", "cloudflare:<id>"
-(Workers AI, the id without its "@cf/"), "groq:<id>" or "requesty:<id>". A busy model
+(Workers AI, the id without its "@cf/"), "groq:<id>", "requesty:<id>" or "openrouter:<id>:free". A busy model
 (an NVIDIA 429 or a Gemini per-minute 429) is tried on the next key; NVIDIA 503/504 or a stream silent for
 NIM_SILENCE_S is the model saturated for everyone, so the round ends there; and
 when every key is busy the call waits and tries the round again, up to `rounds` times (BUSY_ROUNDS unless the caller
@@ -25,7 +25,8 @@ NIM = "https://integrate.api.nvidia.com/v1/chat/completions"
 GEMINI = "https://generativelanguage.googleapis.com/v1beta/models/{}:generateContent"
 WORKERS_AI = "https://api.cloudflare.com/client/v4/accounts/{}/ai/run/@cf/{}"
 CHAT = {"groq": "https://api.groq.com/openai/v1/chat/completions",
-        "requesty": "https://router.requesty.ai/v1/chat/completions"}
+        "requesty": "https://router.requesty.ai/v1/chat/completions",
+        "openrouter": "https://openrouter.ai/api/v1/chat/completions"}
 
 
 # Calls in flight at once per provider, across every job in the process. A call waits for a slot instead of going out
@@ -34,7 +35,7 @@ CHAT = {"groq": "https://api.groq.com/openai/v1/chat/completions",
 # 5,000; NVIDIA's trial keys 40 a minute each. Requesty takes one call at a time per account (12-25: two at once on
 # each of the pool's four keys answered four, eight on one key answered one, the rest "reached its limit of concurrent
 # requests"), and the pool holds four.
-AT_ONCE = {"nim": 6, "gemini": 8, "groq": 2, "requesty": 4, "cloudflare": 4}
+AT_ONCE = {"nim": 6, "gemini": 8, "groq": 2, "requesty": 4, "cloudflare": 4, "openrouter": 2}
 _gates = {p: threading.Semaphore(n) for p, n in AT_ONCE.items()}
 BUSY_ROUNDS = 4
 BUSY_WAIT_S = 20.0
@@ -204,10 +205,12 @@ def _cloudflare(key: str, model: str, prompt: str, timeout: float, temperature: 
 
 
 def _chat(provider: str):
-    """Groq and Requesty: plain OpenAI-style chat. A 429 that names a daily or monthly allowance retires the key
+    """Groq, Requesty and OpenRouter: plain OpenAI-style chat. A 429 that names a daily or monthly allowance retires the key
     for the job; any other 429, or an upstream that is down, is busy; anything else says what the provider answered.
     The user agent is named: Groq's Cloudflare refuses Python's default one (error 1010)."""
     def call(key: str, model: str, prompt: str, timeout: float, temperature: float = 0.9) -> str:
+        if provider == "openrouter" and not model.endswith(":free"):  # the same model without this ending costs money
+            raise RuntimeError(f"openrouter {model}: only :free models")
         body = {"model": model, "messages": [{"role": "user", "content": prompt}], "temperature": temperature}
         req = urllib.request.Request(CHAT[provider], json.dumps(body).encode(), {"authorization": f"Bearer {key}", "content-type": "application/json",
                                                                                        "user-agent": "godseye-runner/1"})
@@ -225,7 +228,7 @@ def _chat(provider: str):
     return call
 
 
-_groq, _requesty = _chat("groq"), _chat("requesty")
+_groq, _requesty, _openrouter = _chat("groq"), _chat("requesty"), _chat("openrouter")
 
 
 class Models:
@@ -250,7 +253,7 @@ class Models:
         it may think ("low")."""
         timeout = how.pop("timeout", self.timeout)
         provider, name = model.split(":", 1)
-        fn = {"nim": _nim, "gemini": _gemini, "cloudflare": _cloudflare, "groq": _groq, "requesty": _requesty}[provider]
+        fn = {"nim": _nim, "gemini": _gemini, "cloudflare": _cloudflare, "groq": _groq, "requesty": _requesty, "openrouter": _openrouter}[provider]
         return self._try(model, lambda key: fn(key, name, prompt, timeout, **how), rounds, until)
 
     def embed(self, texts: list[str]) -> list[list[float]]:
