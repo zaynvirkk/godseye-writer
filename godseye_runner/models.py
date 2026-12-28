@@ -266,7 +266,7 @@ class Models:
         provider = model.split(":", 1)[0]
         keys = self.keys.setdefault(provider, [])
         if not keys and not self.top_up(provider, 0):
-            raise RuntimeError(f"no {provider} key")
+            raise RuntimeError(f"no {provider} key with room today: quota")   # the pool lent none: every key is spent, so a patient caller waits
         _turn(model, wait=rounds > 1, by=until)
         gate = _gates[provider]
         # a caller with another model to hand to (rounds 1) never queues for a slot (12-19: 160 drafts waited on
