@@ -222,7 +222,7 @@ def dress(kit: dict, idea: dict) -> dict:
     n, rng = idea.get("nth", 0) % 2, random.Random(idea["art"])
     small = [x for x in wears["small"] if x != a["prop"]]
     small = [a["prop"], *rng.sample(small, len(small))][:9 if wears["bottoms"][n] in P.SHORT else 7]  # as many as the page has places for
-    return {"top": f"{idea['art']}-{a['product'].split('-')[-1]}", "bottom": wears["bottoms"][n], "shoes": wears["shoes"][n], "bag": wears["bags"][n], "small": small}
+    return {"top": f"{idea['art']}-{a['product'].split('-')[-1]}", "bottom": wears["bottoms"][n], "shoes": wears["shoes"][n], "bag": "backpack" if re.search(r"\bmen\b", idea["search"]) else wears["bags"][n], "small": small}
 
 
 def pick(kit: dict, ideas: list[dict]) -> list[dict]:

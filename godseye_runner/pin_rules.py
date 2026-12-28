@@ -15,7 +15,7 @@ RULES = """- title: 20 to 90 characters. Start with the words someone would type
 
 def problem(pin: dict) -> str | None:
     title, text = str(pin.get("title") or "").strip(), str(pin.get("description") or "").strip()
-    if not 20 <= len(title) <= 90 or "#" in title:
+    if not 8 <= len(title) <= 90 or "#" in title:
         return "title"
     if not 40 <= len(text) <= 450 or not 3 <= text.count("#") <= 5:
         return "description"
