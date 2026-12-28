@@ -471,7 +471,9 @@ def problems(kit: dict, card: dict, avoid: list[str]) -> list[str]:
         out.append("not for one of the shop's designs")
     if a.get("answer") and not str(card.get("answer", "")).strip():
         out.append("a puzzle without its answer")
-    same = (lambda x, y: x.split() == str(y).split()) if a.get("answer") else close  # 12-28: "Number series: ... What comes next?" shares most words
+    # 12-28: "Number series: ... What comes next?" shares most words with every other series, so a puzzle repeats only when
+    # one holds the other word for word (the clock puzzle came back without the hook line it was posted under)
+    same = (lambda x, y: (u := " ".join(re.findall(r"[a-z0-9']+", x.lower()))) in (v := " ".join(re.findall(r"[a-z0-9']+", str(y).lower()))) or v in u) if a.get("answer") else close
     if hit := next((y for y in avoid if same(card["observation"], y)), None):
         out.append(f"repeats: {hit[:80]}")
     return out
