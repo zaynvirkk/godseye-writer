@@ -4,8 +4,8 @@ A model writes, code holds it to the learned rules, and two judges from other la
 stays only when both call it right; what falls out is asked for again, and a sheet that can't be filled is dropped.
 
 Why it is built this way (12-29). 76 wrong lines, near misses of the kind models make, were hidden among 216 checked
-ones: Nemotron caught 73 (11 false alarms), Qwen 71 (17), and Gemma all 24 it was shown (none). One judge alone misses
-some; of the lines two of them saw, only one riddle got past both. Panels share their mistakes (arXiv 2605.29800), so
+ones: Nemotron caught 73 (11 false alarms), Qwen 71 (17), and Gemma all 24 it was shown (none). Run as below, the pair
+caught 74, missing two riddles, and refused 20 true lines, which costs a rewrite. Panels share their mistakes (arXiv 2605.29800), so
 no third is added; a Spanish word is looked up in a dictionary instead. No judge is asked whether people will like a
 sheet: on 200 pairs of real pins they were no better than a coin (pin_marks.py), so kinds, searches and headings come
 from what was measured."""
@@ -30,7 +30,7 @@ from .threads import with_keys
 MAKE_SHEETS = "make.sheets"
 WRITERS = ["groq:openai/gpt-oss-120b", "cloudflare:openai/gpt-oss-120b", "gemini:gemma-4-31b-it"]
 JUDGES = ["gemini:gemma-4-31b-it", "nim:nvidia/nemotron-3.5-super-vl-120b-a12b:instant", "groq:qwen/qwen3.8-27b"]  # the first two to answer that did not write the lines
-SHEETS = 6  # sheets a job tries, a week of pins with what the code makes itself
+SHEETS = 3  # sheets a job tries; the line posts one a day and may ask once a day
 ROUNDS = 4  # times a sheet's missing lines are asked for
 MORE = 1.4  # lines asked for against lines needed
 BY_CODE = {"sums", "rebus"}  # kinds code makes without end
@@ -208,7 +208,12 @@ def make_sheet(ask, kit: dict, want: dict, have: list[dict], log=print) -> dict:
             else:
                 fresh.append(row)
         if fresh:
-            for row, why in zip(fresh, judged(ask, kit, sheet["title"], [line(kit, sheet, r) for r in fresh], writer, log)):
+            try:
+                said = judged(ask, kit, sheet["title"], [line(kit, sheet, r) for r in fresh], writer, log)
+            except RuntimeError as e:  # fewer than two judges answered: these lines are lost, the ones already passed are not
+                log(f"{sheet['title']}: {e}")
+                continue
+            for row, why in zip(fresh, said):
                 if why:
                     wrong.append(f"{line(kit, sheet, row)} (a judge: {why})")
                 else:
