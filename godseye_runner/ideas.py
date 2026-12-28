@@ -728,18 +728,20 @@ def facts_prompt(cards: list[dict], kit: dict | None = None) -> str:
 {numbered(cards, answers=True)}
 {must}
 Read every claim word for word: who did what to whom, which way round, in which work, how many. For each post decide:
-- "true": every claim of fact in it is right, or it is plainly a joke, a what-if, an opinion or a rule told about roles,
-  or it is a puzzle whose hidden answer follows from one clean rule that no other answer fits as well,
-  never a named one (12-27: "A buyer acquires a division. The parent charges a fee to keep its payroll running." is how
-  deals work, not a news story; every Empyr rule was called unsure for naming no company).
+- "true": every claim of fact in it is right, or it is plainly a joke, a what-if, an opinion, or a worked example told
+  about roles (you, a buyer, the lender, a founder) with round numbers: that is how deals work, not a news story, so judge
+  only whether the rule it shows is right and never ask who it happened to (12-27 and 12-28: every Empyr rule was called
+  unsure for naming no company); or it is a puzzle whose hidden answer follows from one clean rule that no other answer
+  fits as well: work the puzzle out yourself before you judge it.
 - "false": a claim in it is wrong, or it states a guess about a real person's or company's motive as fact, or it is a
   puzzle whose hidden answer is wrong or shares its rule with another answer. Say what is right.
 - "unsure": it states a specific fact (a person, company, deal, date, number, plot or event) you can't confirm, or tells a
   real event as true without naming who or where it was (12-25: "the twin applied for a passport in his brother's name").
-Then, for a post you call true that names a real person, company, event, study, law, place or number, or claims how something
-works (the brain, intelligence tests, a word's meaning, training, money), give the words to search Wikipedia for to prove it
-(12-28: "high IQ scores often come from the person who takes the longest to answer" named nothing and was never looked up);
-leave it empty for a joke, a what-if, an opinion or an everyday moment.
+Then, for a post you call true that names a real person, company, event, study, law, place or number, or claims how the
+brain, the body or intelligence tests work (12-28: "high IQ scores often come from the person who takes the longest to
+answer" named nothing and was never looked up), give the words to search Wikipedia for to prove it; leave it empty for a
+joke, a what-if, an opinion, an everyday moment, a puzzle, a word's meaning or a worked example of a deal (12-28: Wikipedia
+searches for deal terms found women's suffrage and database keys).
 Return only a JSON array with one object per post, in order:
 {{"n": the post's number, "check": "true" or "false" or "unsure", "why": "what is right, or what you can't confirm; empty when true", "look_up": "a Wikipedia search, or empty"}}"""
 
@@ -814,8 +816,8 @@ def proof_prompt(cards: list[dict], found: list[str]) -> str:
 
 For each post decide, reading every claim word for word (who, what, which way round, how many):
 - "backed": the passages state every specific fact the post claims.
-- "wrong": the passages contradict a claim. Say what they say.
-- "not found": the passages don't state it.
+- "wrong": the passages are about the same thing and contradict a claim. Say what they say.
+- "not found": the passages don't state it, or are about something else.
 Return only a JSON array with one object per post, in order:
 {{"n": the post's number, "check": "backed" or "wrong" or "not found", "why": "what the passages say; empty when backed"}}"""
 
