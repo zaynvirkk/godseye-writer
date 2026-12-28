@@ -134,7 +134,9 @@ Return only a JSON array with one object for every line, in order:
 def judged(ask, kit: dict, title: str, lines: list[str], writer: str = "", log=print) -> list[str | None]:
     """Why each line is wrong, None when two judges both call it right."""
     def parse(answer: str) -> list[dict]:
-        got = {int(x["n"]): x for x in objects(answer) if x.get("check") in ("right", "wrong")}
+        # read by its three fields, since a quotation mark inside the note breaks it as JSON
+        said = re.finditer(r'"n"\s*:\s*"?(\d+)"?\s*,\s*"know"\s*:\s*"(.*?)"\s*,\s*"check"\s*:\s*"(right|wrong)"', re.sub(r"(?s)<think>.*?</think>", "", answer), re.S)
+        got = {int(m[1]): {"know": m[2], "check": m[3]} for m in said}
         return [got[n] for n in range(1, len(lines) + 1)]  # a judge that skipped a line has not judged the sheet
 
     prompt, left, said = judge_prompt(kit, title, lines), [j for j in JUDGES if j != writer], []
