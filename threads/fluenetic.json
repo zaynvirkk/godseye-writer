@@ -16,115 +16,8 @@
  ],
  "ideas": {
   "angles": {
-   "how speaking is really learned": {
-    "what": "A short, confident truth about how people really get to speak a language, a different point every time, with a turn at the end.",
-    "marks": [
-     1,
-     15
-    ],
-    "liked": [
-     "Six hours a day for three months beats one lesson a week for ten years, and it isn't close.",
-     "A month of saying Spanish badly out loud does more than a year of reading it perfectly.",
-     "Native speakers don't mind a thick accent. They mind silence.",
-     "Fluency isn't knowing more words. It's needing less time to find the ones already there.",
-     "Kids aren't better at languages. They're just not embarrassed.",
-     "Nobody ever conjugated their way into a conversation. Grammar sticks by using it, not by studying it.",
-     "Being corrected is the fastest part of learning Spanish. Avoiding it is the slowest.",
-     "Nobody wakes up fluent. One day they just notice they stopped translating in their head.",
-     "Ten minutes of speaking beats an hour of flashcards, and everyone who has done both knows it.",
-     "Forgetting a word and describing it instead is what native speakers do all day too.",
-     "Spanish only sounds fast until the ear learns where one word ends and the next begins.",
-     "A single, messy sentence a day builds more confidence than a perfect paragraph studied in silence."
-    ]
-   },
-   "the moment Spanish gets real": {
-    "what": "The exact moment Spanish stops being a lesson: a phone call, a follow-up question, a taxi, the teacher's mother, the coffee that arrives.",
-    "marks": [
-     1,
-     12
-    ],
-    "liked": [
-     "A 900-day Spanish streak and one phone call to a dentist in Madrid are two very different levels.",
-     "The first Spanish joke that lands without translating it in the head first beats any streak.",
-     "The first real conversation in Spanish always goes badly. The second one is the one that counts.",
-     "Most Spanish learners can order a coffee, and nothing that happens after the coffee arrives.",
-     "The hardest Spanish there is happens on a phone call: no lips to read, no hands, no second chance.",
-     "Every Spanish learner understands their teacher perfectly and their teacher's mother not at all.",
-     "The moment a Spanish-speaking barber asks a follow-up question is the moment the haircut becomes a surprise.",
-     "A taxi in Mexico City is where Spanish gets tested properly: fast, no subtitles, and the driver has opinions.",
-     "The real test of Spanish is not ordering wine. It is explaining a leaking pipe to an impatient landlord."
-    ]
-   },
-   "textbook Spanish vs the Spanish people speak": {
-    "what": "The gap between the Spanish courses teach and what a learner actually meets: the phrasebook line nobody needs, the place that speaks another language, the country that speaks it fastest, and where Spanish is spoken more than anyone thinks.",
-    "marks": [
-     0,
-     13
-    ],
-    "liked": [
-     "Spanish courses teach '¿dónde está la biblioteca?' like the library is the first stop after landing in Madrid.",
-     "Chilean Spanish: same language, double the speed, half the consonants, and every sentence ends in 'po'.",
-     "Learning Spanish for a holiday in Barcelona, then landing and finding half the signs are in Catalan.",
-     "The US has more Spanish speakers than Spain, so 'when will anyone ever use it' is a bold thing to say in Texas."
-    ]
-   },
-   "speed-talk claim": {
-    "what": "A bold comparison between a few minutes of real speaking and a long stretch of studying, said flatly, so learners argue about it. Plainly an opinion: never a score, a study or a measurement.",
-    "marks": [
-     1,
-     5
-    ],
-    "liked": [
-     "Five minutes of role‑play with a native equals three months of textbook study."
-    ]
-   },
-   "when the stranger understood": {
-    "what": "A moment where someone found out a stranger spoke Spanish all along (the gossip on the train, the comment about the waiter, the grandmother who answered), told about them, with the social stakes in the last words.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": []
-   },
-   "what a second language does to a mind": {
-    "what": "A true, on-the-record thing speaking Spanish as a second language does to a person (swearing hurts less, counting stays in the first language, childhood memories feel further away), said so a stranger stops and checks it on themselves.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": []
-   },
-   "the follow-up question": {
-    "what": "The learner's plan works until the one thing nobody rehearsed (the follow-up question, the phone call, the joke, the fast reply), in a real everyday place.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": []
-   },
-   "why Spanish does that": {
-    "what": "One Spanish quirk every learner trips on, and the real reason behind it in plain words.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": []
-   },
-   "how natives really say it": {
-    "what": "An everyday English expression and how Spanish speakers really say it, country by country.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": []
-   },
    "the mix-up": {
     "what": "One real mix-up between two Spanish words that learners make, and what it made someone say, for the replies to share theirs.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [],
     "from": "research 12-28: what shops and apps in this niche post on Threads and what gets their buyers to answer; owner 12-28",
     "words": 35,
     "most": 4,
@@ -144,16 +37,10 @@
       "post": "Spanish is humbling. One letter turns \"chicken\" into something you should never say to a waiter.\nWhat word did you mix up and never forget?",
       "likes": "10 replies on a small account, Learn Spanish, @n.zdbz, 12-08"
      }
-    ],
-    "asks": true
+    ]
    },
    "what do you call it": {
     "what": "One everyday thing with a different word in different Spanish-speaking countries, for natives to answer with theirs.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [],
     "from": "research 12-28: what shops and apps in this niche post on Threads and what gets their buyers to answer; owner 12-28",
     "words": 30,
     "most": 6,
@@ -173,16 +60,10 @@
       "post": "If you don't speak Spanish or weren't even born Hispanic, you can't tell me how to speak my language, I won't say Latinx, it's not a spanish word.",
       "likes": "1.8K likes, 508 replies: native speakers answer for their own Spanish, Threads search Top 'spanish word', 12-28"
      }
-    ],
-    "asks": true
+    ]
    },
    "the learner's moment": {
     "what": "One moment every Spanish learner has lived, said so they see themselves in it.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [],
     "from": "research 12-28: what shops and apps in this niche post on Threads and what gets their buyers to answer; owner 12-28",
     "words": 25,
     "most": 2,
@@ -205,6 +86,42 @@
       "likes": "a learner's moment, @pinspanish, 12-28"
      }
     ]
+   },
+   "ask the learners": {
+    "what": "One open question to Spanish learners and speakers about their own experience of the language, which everyone learning it has an answer to.",
+    "from": "12-28: the niche's top question posts on Threads search (605 posts with their numbers: questions to the reader were 53% of the top ones, 35% of the flops)",
+    "words": 25,
+    "most": 2,
+    "rules": [
+     "One question about the reader's own Spanish: a word, a mix-up, a moment, the way speakers really talk.",
+     "A specific frame (a Spanish word that sounds rude but isn't; understanding Spanish but freezing when speaking it), never 'how do I learn Spanish'.",
+     "Answerable in a few words.",
+     "Any Spanish in it is followed by its meaning in brackets.",
+     "Never a request."
+    ],
+    "gates": [
+     "Could every Spanish learner or speaker answer it in a few words?",
+     "Would the answers teach other learners something or make them laugh?",
+     "Is the frame specific, not a question they have seen a hundred times?"
+    ],
+    "models": [
+     {
+      "post": "How are there people who can understand Spanish but can't speak it? You can recite the words you can hear?",
+      "likes": "2100 likes, 1100 replies, Threads search 12-28"
+     },
+     {
+      "post": "What's a Spanish word that sounds like a curse word but isn't?",
+      "likes": "554 likes, 299 replies, Threads search 12-28"
+     },
+     {
+      "post": "When did bilingual start automatically meaning English and Spanish?",
+      "likes": "397 likes, 501 replies, Threads search 12-28"
+     },
+     {
+      "post": "What is it called when you can no longer speak your first language?",
+      "likes": "382 likes, 103 replies, Threads search 12-28"
+     }
+    ]
    }
   },
   "taste": [
@@ -214,1181 +131,6 @@
    "12-27 owner (2): bring people who are learning Spanish; a post may teach one real thing.",
    "12-28 owner: research how language learning platforms use Threads to get customers; the old Fluenetic posts were not good enough."
   ],
-  "rejected": [
-   {
-    "text": "my spanish speakers, be honest: does saying \"i'm full\" ever...",
-    "why": "the owner did not like any Fluenetic post so far; an ask",
-    "reason": "an ask"
-   },
-   {
-    "text": "A rehearsed Spanish phone call can fall apart before the practised opening ends, because the receptionist's first question is which doctor the appointment is for.",
-    "why": "12-17 owner: too long and explained, not funny",
-    "reason": "too long and explained, not funny"
-   },
-   {
-    "text": "The perfect Spanish comeback arrives three seconds late, while the other person is already asking their next question.",
-    "why": "12-17 owner: not funny, wrong subject",
-    "reason": "not funny, wrong subject"
-   },
-   {
-    "text": "In Spain 'estoy constipado' means a cold, and learners usually find that out at the pharmacy counter, out loud.",
-    "why": "12-17 owner: a learner's in-joke: Fluenetic speaks to people who know no Spanish and makes them want to learn",
-    "reason": "a learner's in-joke: Fluenetic speaks to people who know no Spanish and makes them want to learn"
-   },
-   {
-    "text": "Two years of Mexican Spanish, then a week in Seville, and suddenly everyone is saying vosotros like it's normal.",
-    "why": "12-17 owner: a learner's in-joke: Fluenetic speaks to people who know no Spanish and makes them want to learn",
-    "reason": "a learner's in-joke: Fluenetic speaks to people who know no Spanish and makes them want to learn"
-   },
-   {
-    "text": "The quiet bilingual at the next table, hearing every word of a couple's argument about who pays for the paella.",
-    "why": "12-17 owner: a learner's in-joke: Fluenetic speaks to people who know no Spanish and makes them want to learn",
-    "reason": "a learner's in-joke: Fluenetic speaks to people who know no Spanish and makes them want to learn"
-   },
-   {
-    "text": "Rehearsing 'una mesa para dos' all the way to the restaurant, then the waiter just says 'dime' and the plan is gone.",
-    "why": "12-17 owner: a learner's in-joke: Fluenetic speaks to people who know no Spanish and makes them want to learn",
-    "reason": "a learner's in-joke: Fluenetic speaks to people who know no Spanish and makes them want to learn"
-   },
-   {
-    "text": "Bad Bunny has taught more people Spanish than any textbook, and almost none of it is in the textbook.",
-    "why": "12-17 owner: a learner's in-joke: Fluenetic speaks to people who know no Spanish and makes them want to learn",
-    "reason": "a learner's in-joke: Fluenetic speaks to people who know no Spanish and makes them want to learn"
-   },
-   {
-    "text": "In Spain you 'coger' the bus. In Mexico, please just take it.",
-    "why": "12-17 owner: a learner's in-joke: Fluenetic speaks to people who know no Spanish and makes them want to learn",
-    "reason": "a learner's in-joke: Fluenetic speaks to people who know no Spanish and makes them want to learn"
-   },
-   {
-    "text": "English speakers already know hundreds of Spanish words: most words ending in -tion become -ción. Nation, nación. Station, estación.",
-    "why": "12-18 owner: too basic",
-    "reason": "too basic"
-   },
-   {
-    "text": "Spanish has one word for the long talk at the table after a meal, when nobody wants to get up: sobremesa.",
-    "why": "12-17 owner: not picked: 'Spanish has a word for' and plain facts don't land",
-    "reason": "'Spanish has a word for' and plain facts don't land"
-   },
-   {
-    "text": "Spanish has a word for wearing something for the very first time: estrenar.",
-    "why": "12-17 owner: not picked: 'Spanish has a word for' and plain facts don't land",
-    "reason": "'Spanish has a word for' and plain facts don't land"
-   },
-   {
-    "text": "Madrugada: the hours after midnight and before sunrise. English needs a whole sentence for it.",
-    "why": "12-17 owner: not picked: 'Spanish has a word for' and plain facts don't land",
-    "reason": "'Spanish has a word for' and plain facts don't land"
-   },
-   {
-    "text": "Around 500 million people speak Spanish as a first language, and most of them light up at even a terrible attempt at it.",
-    "why": "12-17 owner: not picked: 'Spanish has a word for' and plain facts don't land",
-    "reason": "'Spanish has a word for' and plain facts don't land"
-   },
-   {
-    "text": "Spanish is spelled the way it sounds: read a word once and it can be said. English cannot say the same about 'colonel'.",
-    "why": "12-17 owner: not picked: 'Spanish has a word for' and plain facts don't land",
-    "reason": "'Spanish has a word for' and plain facts don't land"
-   },
-   {
-    "text": "Te quiero and te amo both mean 'I love you', but saying te amo to a friend makes for a very different afternoon.",
-    "why": "12-17 owner: not picked: 'Spanish has a word for' and plain facts don't land",
-    "reason": "'Spanish has a word for' and plain facts don't land"
-   },
-   {
-    "text": "Spanish has two verbs for 'to be'. Estar aburrido means bored. Ser aburrido means boring.",
-    "why": "12-17 owner: not picked: 'Spanish has a word for' and plain facts don't land",
-    "reason": "'Spanish has a word for' and plain facts don't land"
-   },
-   {
-    "text": "Spanish opens up 20 countries, every Bad Bunny lyric and whatever the waiters were saying about the table.",
-    "why": "12-17 owner: not picked: 'Spanish has a word for' and plain facts don't land",
-    "reason": "'Spanish has a word for' and plain facts don't land"
-   },
-   {
-    "text": "Words English quietly took from Spanish:\nmosquito\ntornado\npatio\ncanyon (cañón)\nplaza",
-    "why": "12-18 owner: picked at first, then dropped"
-   },
-   {
-    "text": "Spanish already in every English speaker's kitchen:\ntomato\nchocolate\navocado\nvanilla\npotato",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "Spanish already in every cowboy film:\nrodeo\nlasso\nranch\nbronco\nstampede\ncorral",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "Animals English named in Spanish:\nalligator (el lagarto)\ncockroach (cucaracha)\nmosquito\narmadillo\nllama",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "Spanish class: 'tengo un lápiz.' Spain: nobody has needed to announce owning a pencil since 1987.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "Argentine Spanish: same words, but 'll' sounds like 'sh', tú turns into vos, and every sentence is a small opera.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "Caribbean Spanish: the s at the end of a word is optional. The speed is not.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "A whole year on the app, and the first real sentence heard in Spain is too fast to catch a single word.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "Four years of high school Spanish, and all that's left is 'el baño' and the song about the days of the week.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "High school Spanish: 'Juan tiene un perro.' Adulthood: still no idea what happened to Juan's dog.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "Saying 'sí, sí' to a Spanish-speaking grandmother for ten minutes is how people end up with a second plate of food.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "The four stages of Spanish abroad:\n'hola'\nordering perfectly\nthe waiter replies\n'sorry, English?'",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "The green owl from the language app has been more consistent in some people's lives than any relationship they've had.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "Spanish at app speed: one word a second. Spanish at a real dinner table: one sentence, no breaths, everyone laughing.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "In Cuba and Puerto Rico a guagua is a bus. In Chile a guagua is a baby. Learners find out at the bus stop.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "In Madrid 'gracias' sounds like 'grathias', and it isn't a lisp: most of Spain says it that way on purpose.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "Colombians say usted to their mum, their kids and their dog, so learners who spent a month on tú arrive very confused.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "Learn Spanish from a Mexican app, move to Spain:\ncarro is coche\ncomputadora is ordenador\njugo is zumo\ncelular is móvil",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "In Puerto Rico an r can turn into an l, so the island is sometimes Puelto Lico, and nobody minds.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "Mexico City: every third word is 'güey', and no textbook mentions it once.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "Spain eats dinner at ten, so 'see you for dinner' in Madrid means it'll be midnight before anyone goes home.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "Most English speakers already speak three sentences of Spanish: hasta la vista, mi casa es su casa, and dos cervezas por favor.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "A 500-day streak can order a coffee in Spanish. It cannot survive a Spanish plumber explaining what went wrong.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "Learning Spanish for a trip to Peru, then meeting the tour guide's grandmother, who only speaks Quechua.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "Spanish speakers name a son Jesús and nobody blinks. An English speaker would need a family meeting.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "Bad Bunny is one of the most streamed artists on earth, and most of the people screaming his songs at concerts have no idea what they're saying.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "Spanish has a word for staying at the table after the meal just to keep talking: sobremesa. English never needed one.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "Spanish speakers say 'te quiero' to friends all the time and save 'te amo' for almost nobody, so the first 'te amo' lands like a ring.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "Learning Spanish is the only way to ever find out what the kitchen staff are laughing about.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "Watching a telenovela with no subtitles: no idea what's going on, crying anyway.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "Half the street names in Los Angeles are Spanish, and most people driving down them say every single one wrong.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "In Miami 'sorry, no Spanish' gets the same sympathetic look as 'sorry, no phone signal'.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "Spanish is official in 20 countries, so 'everyone speaks English anyway' has a lot of places to be wrong.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "Spanish classes spend weeks drilling 'vosotros', then all of Latin America just never uses it.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "A year of Spanish, then Buenos Aires, where 'tú' is 'vos' and every 'yo' sounds like 'sho'.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "In Mexico 'ahorita' can mean right now, in an hour or never, and only the person saying it knows which.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "Spanish learners spend a month trying to roll the r, and every four-year-old in Madrid does it with a mouth full of churro.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "The first dream in Spanish happens with no subtitles and nobody explaining, and it's the best day of the whole course.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "The day a waiter in Madrid hears the accent and stays in Spanish is worth more than any certificate.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "Understanding a Spanish song on the radio for the first time, and finding out it was never about what everyone thought.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "Counting change in Spanish in the head without noticing is the moment it stops being a subject and becomes a language.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "Two people gossiping in Spanish on the bus, and every single word landing, is a superpower nobody mentions.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "Thirty years on the Costa del Sol and still ordering by pointing is a choice, not a lifestyle.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "Spanish from a textbook makes learners sound like a grandmother writing a formal letter in 1974.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "Spanish is the one school subject every adult wishes they had paid attention to, usually halfway down a menu in Mexico.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "The most attractive thing anyone can do on holiday is switch into fluent Spanish and quietly fix the problem at the front desk.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "In bilingual homes the language switches to Spanish the second someone is in real trouble.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "Kids who grew up hearing Spanish at home and answering in English understand every word of the gossip about them.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "'Everyone there speaks English' stops being true about ten minutes outside the airport.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "Phrasebook Spanish works perfectly right up until the pharmacist asks a follow-up question.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "Spanish learners can conjugate 'to be' five different ways and still have no way to explain a declined card.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "A Spanish voicemail is the final exam nobody studies for.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "Giving a stranger directions in Spanish, and getting it right, deserves a small parade.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "Four years of school Spanish is about the hours a US diplomat gets. The diplomat does it in six months and comes out talking.",
-    "why": "12-18 owner: not liked (direction liked, too repetitive)",
-    "reason": "direction liked, too repetitive"
-   },
-   {
-    "text": "Understanding every word, then freezing the moment it's your turn to speak, is how most people 'know' Spanish.",
-    "why": "12-18 owner: not liked (direction liked, too repetitive)",
-    "reason": "direction liked, too repetitive"
-   },
-   {
-    "text": "A Spanish football commentator says more words during one goal than a whole year of Spanish class.",
-    "why": "12-18 owner: not liked (direction liked, too repetitive)",
-    "reason": "direction liked, too repetitive"
-   },
-   {
-    "text": "Dating someone whose family speaks Spanish turns every Christmas dinner into a six-hour listening exam with no answer key.",
-    "why": "12-18 owner: not liked (direction liked, too repetitive)",
-    "reason": "direction liked, too repetitive"
-   },
-   {
-    "text": "The fastest Spanish learners on earth aren't children. They're diplomats with a deadline.",
-    "why": "12-18 owner: not liked (direction liked, too repetitive)",
-    "reason": "direction liked, too repetitive"
-   },
-   {
-    "text": "Moving to Madrid means the flat, the bank and the doctor all happen in Spanish in week one, ready or not.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "Marrying into a Spanish-speaking family means the in-laws have had a nickname for you for two years, and nobody will translate it.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "Most people didn't forget their school Spanish. They never said it out loud enough to keep it.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "Spanish is won in the listening: nobody can answer a question they didn't catch.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "About a thousand words cover most of everyday Spanish. Most courses spend years everywhere else.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "Talking to yourself in Spanish in the car is the most patient practice partner there is.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "The quickest Spanish learners steal whole sentences from native speakers and reuse them everywhere.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "Spanish class spends a whole year on 'vosotros', a word most of Latin America never uses.",
-    "why": "12-18 owner: not liked (class vs real life)"
-   },
-   {
-    "text": "Native Spanish lives in the tiny words nobody teaches: pues, o sea, bueno, vale.",
-    "why": "12-18 owner: not liked (class vs real life)"
-   },
-   {
-    "text": "Every course teaches 'tengo hambre'. Real life needs 'no, gracias, ya comí' far more, usually to someone's grandmother.",
-    "why": "12-18 owner: not liked (class vs real life)"
-   },
-   {
-    "text": "Textbook Spanish asks where the library is. Real Spanish asks if everyone has eaten, three times, before anyone sits down.",
-    "why": "12-18 owner: not liked (class vs real life)"
-   },
-   {
-    "text": "Argentines say 'calle' like 'cashe', and every learner spends the first week sure they misheard.",
-    "why": "12-18 owner: not liked (every country's Spanish)"
-   },
-   {
-    "text": "In Puerto Rico an r at the end of a word can turn into an l, so 'amor' comes out 'amol'.",
-    "why": "12-18 owner: not liked (every country's Spanish)"
-   },
-   {
-    "text": "In Spain 'coger' the bus is perfectly normal. In Mexico nobody says that about a bus.",
-    "why": "12-18 owner: not liked (every country's Spanish)"
-   },
-   {
-    "text": "Canarians call a bus a 'guagua', and so do Cuba and Puerto Rico. The rest of Spain has no idea.",
-    "why": "12-18 owner: not liked (every country's Spanish)"
-   },
-   {
-    "text": "In Mexico 'ahorita' means right now, in a bit, or never, and only the tone says which.",
-    "why": "12-18 owner: not liked (every country's Spanish)"
-   },
-   {
-    "text": "Anyone who has dated a Spanish speaker learned the swear words first and the days of the week last.",
-    "why": "12-18 owner: not liked (the partner)"
-   },
-   {
-    "text": "In a Lima café, a native says ¿cómo? (how?) twice to buy thinking time. A learner says it twice and gets a slower repeat. Same words, opposite jobs.",
-    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
-    "reason": "too written, too long, no sharp turn"
-   },
-   {
-    "text": "In a fast Spanish group conversation, the half-second after a laugh is an opening; waiting for a polite gap can take all evening.",
-    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
-    "reason": "too written, too long, no sharp turn"
-   },
-   {
-    "text": "A native who switches to English in the third sentence is being kind, not testing you. Switch back and you find out how much Spanish you actually had.",
-    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
-    "reason": "too written, too long, no sharp turn"
-   },
-   {
-    "text": "In a one-hour language exchange, English can eat 55 minutes while everyone is being polite; Spanish needs the first half, not the leftovers.",
-    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
-    "reason": "too written, too long, no sharp turn"
-   },
-   {
-    "text": "A vet in Buenos Aires asks '¿está esterilizado?' (is he neutered?), and the dog's whole history has to fit in one Spanish sentence.",
-    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
-    "reason": "too written, too long, no sharp turn"
-   },
-   {
-    "text": "The third telling of the same two-minute story in Spanish is where the plot finally gets more attention than the panic.",
-    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
-    "reason": "too written, too long, no sharp turn"
-   },
-   {
-    "text": "Elevator small talk in Spanish ends after 'hace calor' (it's hot). Unfortunately, the elevator doesn't.",
-    "why": "12-19: the owner rejected TF1-TF3"
-   },
-   {
-    "text": "Nodding along at Spanish you didn't catch is a loan. The follow-up question always comes to collect, with interest.",
-    "why": "12-19: the owner rejected TF1-TF3"
-   },
-   {
-    "text": "Spanish turns real the first time you comfort someone in it. Feelings don't wait for the subjunctive.",
-    "why": "12-19: the owner rejected TF1-TF3"
-   },
-   {
-    "text": "Stumbling over a word signals you’re on the brink of using it, and that’s progress.",
-    "why": "12-19: the owner rejected TF1"
-   },
-   {
-    "text": "When the gym trainer shouts '¡Tres series!' the weights become conjugation drills.",
-    "why": "12-19: the owner rejected TF2"
-   },
-   {
-    "text": "Twelve years of Spanish and nobody teaches dos besos (two kisses). The handshake just hangs there.",
-    "why": "12-19: the owner rejected TF3"
-   },
-   {
-    "text": "Adding hand gestures while speaking speeds up vocabulary recall, because your body repeats what your mouth says.",
-    "why": "12-19: the owner rejected TF4"
-   },
-   {
-    "text": "The front desk's '¿Necesita despertador?' makes a hotel night feel like a language checkpoint.",
-    "why": "12-19: the owner rejected TF5"
-   },
-   {
-    "text": "Equatorial Guinea's official language is español (Spanish). The textbook map is missing a whole continent.",
-    "why": "12-19: the owner rejected TF6"
-   },
-   {
-    "text": "A Spanish sentence rehearsed a hundred times dies at the first real reply. Reflexes come from conversations, not rehearsals.",
-    "why": "12-19: the owner rejected TF7"
-   },
-   {
-    "text": "Describing a back pain to a doctor in Spanish turns the exam into a grammar test.",
-    "why": "12-19: the owner rejected TF8"
-   },
-   {
-    "text": "Every Spanish conversation pauses on 'pues', the universal bridge that turns a thought into a sentence without anyone noticing.",
-    "why": "12-19: the owner rejected TF9"
-   },
-   {
-    "text": "Repeating a phrase exactly as a native says it locks it in memory, like a safe with no combination.",
-    "why": "12-19: the owner rejected TF10"
-   },
-   {
-    "text": "The cashier's '¿Quiere bolsa?' turns a grocery run into a Spanish sprint.",
-    "why": "12-19: the owner rejected TF11"
-   },
-   {
-    "text": "Chileans sprinkle 'cachai' after every clause; it’s the verbal check‑in that tells you they’re still on the same page.",
-    "why": "12-19: the owner rejected TF12"
-   },
-   {
-    "text": "Asking for directions in Spanish is easy. The test begins the second they start pointing and don't stop.",
-    "why": "12-19: the owner rejected TF3: not good"
-   },
-   {
-    "text": "Calling out '¿nos cobra?' (will you charge us?) cuts ten minutes of awkward hand-waving for the bill down to three seconds.",
-    "why": "12-19: the owner rejected TF4: not good"
-   },
-   {
-    "text": "Lesson sheets use ‘¿Dónde está el baño?’ yet locals drop the verb: ‘¿Dónde queda el baño?’ (where’s the bathroom?).",
-    "why": "12-19: the owner rejected TF5: don't like"
-   },
-   {
-    "text": "Skip the textbook phrase; just point and ask '¿a cuánto?' for the price.",
-    "why": "12-19: the owner rejected TF6: not good"
-   },
-   {
-    "text": "When a native repeats your mistake back, the correction becomes a shortcut, not a roadblock.",
-    "why": "12-19: the owner rejected TF7: not good"
-   },
-   {
-    "text": "Saying 'estoy caliente' in summer until a native asks '¿no querías decir que tienes calor?' (warm) fixes that grammar rule instantly.",
-    "why": "12-19: the owner rejected TF8: don't like"
-   },
-   {
-    "text": "Five supermarket habits that flip errands into Spanish drills\nAsk ¿cuánto cuesta? before glancing at any price tag\nSay buenas to the cashier before your brain asks permission\nQuery ¿dónde está el arroz? instead of reading aisle signs\nAdd con permiso the moment someone blocks your aisle\nDecline a receipt with no gracias before they offer one",
-    "why": "12-19: the owner rejected TF10: not good"
-   },
-   {
-    "text": "Textbooks teach '¿cómo estás? Muy bien' (how are you? very well) like a robot script. Real Spanish conversations open straight with complaints.",
-    "why": "12-19: the owner rejected TF11: not good"
-   },
-   {
-    "text": "At the local bike repair shop, “¿Qué cadena está fallando?” instantly gets a Spanish conversation rolling.",
-    "why": "12-19: the owner rejected TF12: not good"
-   },
-   {
-    "text": "Building the perfect sentence in your head is just a polite way of staying silent.",
-    "reason": "12-23 owner: none feel right; a stranger with no context doesn't get it"
-   },
-   {
-    "text": "A child’s blunt ‘los libros, no las libros’ (the books, not the books) silences the inner critic.",
-    "reason": "12-23 owner: none feel right; a stranger with no context doesn't get it"
-   },
-   {
-    "text": "Surviving ten minutes of fast-paced party small talk beats six months of conjugation tables.",
-    "reason": "12-23 owner: none feel right; a stranger with no context doesn't get it"
-   },
-   {
-    "text": "Desperation is the only teacher that actually works. A ninety-day deadline beats a ten-year hobby every single time.",
-    "reason": "12-23 owner: none feel right; a stranger with no context doesn't get it"
-   },
-   {
-    "text": "Learning the subjunctive for a year only to find out natives ignore it half the time.",
-    "reason": "12-23 owner: none feel right; a stranger with no context doesn't get it"
-   },
-   {
-    "text": "The most satisfying silence is when your partner stops translating because you finally asked '¿qué dijo?' (what did he say?).",
-    "reason": "12-23 owner: none feel right; a stranger with no context doesn't get it"
-   },
-   {
-    "text": "The hardest part of Spanish isn't the verbs; it's the native speaker who doesn't stop to breathe.",
-    "reason": "12-23 owner: none feel right; a stranger with no context doesn't get it"
-   },
-   {
-    "text": "Barber asks \"¿degradado o tijera?\" \"¿línea?\" You want a fade. The vocabulary of haircuts lives in no app.",
-    "reason": "12-23 owner: none feel right; a stranger with no context doesn't get it"
-   },
-   {
-    "text": "Confidence isn't the result of fluency. Fluency is the result of being okay with not having it.",
-    "reason": "12-23 owner: none feel right; a stranger with no context doesn't get it"
-   },
-   {
-    "text": "Thumbs hovering over the call button is the most stressful part of learning Spanish. The conversation is usually easier.",
-    "reason": "12-23 owner: none feel right; a stranger with no context doesn't get it"
-   },
-   {
-    "text": "Ten minutes arguing with a taxi driver equals six months of app lessons.",
-    "reason": "12-23 owner: none feel right; a stranger with no context doesn't get it"
-   },
-   {
-    "text": "You give the taxi address, driver replies '¿a dónde?' (where to) and your mind goes blank.",
-    "reason": "12-23 owner: none feel right; a stranger with no context doesn't get it"
-   },
-   {
-    "text": "The first time you successfully interrupt a Spanish conversation is better than any certificate.",
-    "reason": "12-23 owner: none feel right; a stranger with no context doesn't get it"
-   },
-   {
-    "text": "The accent tax collects on rhythm, not grammar. Your drills bought silence.",
-    "reason": "12-23 owner: none feel right; a stranger with no context doesn't get it"
-   },
-   {
-    "text": "One night of brave mistakes beats a year of polite silence.",
-    "reason": "12-23 owner: none feel right; a stranger with no context doesn't get it"
-   },
-   {
-    "text": "Student: \"I'm not ready to speak.\" Immigrant: breaks tooth day three, explains it to a dentist in broken Spanish, learns \"molar\" before lunch.",
-    "reason": "12-23 owner: none feel right; a stranger with no context doesn't get it"
-   },
-   {
-    "text": "Two minutes ordering a café con leche in a busy Madrid bar beats a month of flashcards.",
-    "reason": "12-23 owner: none feel right; a stranger with no context doesn't get it"
-   },
-   {
-    "text": "Months on subjunctive. The taxi driver skips it entirely.",
-    "reason": "12-23 owner: none feel right; a stranger with no context doesn't get it"
-   },
-   {
-    "text": "Understanding a piece of gossip in a crowded bar is a higher level than any certificate.",
-    "reason": "12-23 owner: none feel right; a stranger with no context doesn't get it"
-   },
-   {
-    "text": "A messy conversation is just a successful one that sounds ugly.",
-    "reason": "12-23 owner: none feel right; a stranger with no context doesn't get it"
-   },
-   {
-    "text": "The gap between understanding a sentence and finding the courage to reply is where the panic lives.",
-    "reason": "12-23 owner: none feel right; a stranger with no context doesn't get it"
-   },
-   {
-    "text": "The moment a native switches to English to save you is the loudest silence in the room.",
-    "reason": "12-23 owner: none feel right; a stranger with no context doesn't get it"
-   },
-   {
-    "text": "Your brain knows the word. Your mouth just doesn't have the permit to say it.",
-    "reason": "12-23 owner: none feel right; a stranger with no context doesn't get it"
-   },
-   {
-    "text": "Three beers and you're fluent. Coffee next morning and you've forgotten everything.",
-    "reason": "12-23 owner: none feel right; a stranger with no context doesn't get it"
-   },
-   {
-    "text": "A native speaker’s \"¿Qué?\" is a faster correction than any textbook.",
-    "reason": "12-23 Claude, owner-endorsed (B): Gets it, but it's the first of three 'a reaction teaches faster than a teacher' posts (F7, F10)."
-   },
-   {
-    "text": "3 days until the flight. You've mastered the grammar, but the taxi driver's first question isn't in chapter one.",
-    "reason": "12-23 Claude, owner-endorsed (B): Clear and real; the ending is soft."
-   },
-   {
-    "text": "A ten‑year‑old reads the teacher’s informe (report); the parent smiles, envying the child’s unshaken español (Spanish).",
-    "reason": "12-23 Claude, owner-endorsed (C): Parenthetical translations, and the sentence is stiff."
-   },
-   {
-    "text": "Explaining a breakup in Spanish for ten minutes outweighs a semester of grammar drills.",
-    "reason": "12-23 Claude, owner-endorsed (B): True, but another 'X beats a semester of Y'.",
-    "angle": "speed-talk claim"
-   },
-   {
-    "text": "You don't need a teacher to tell you you're wrong. A confused look does it faster.",
-    "reason": "12-23 Claude, owner-endorsed (C): Same point as F1."
-   },
-   {
-    "text": "Giving a three-sentence toast in Spanish is a higher risk than any exam.",
-    "reason": "12-23 Claude, owner-endorsed (B): Fine, but low stakes."
-   },
-   {
-    "text": "A toddler fixes your 'el' to 'la' and you learn faster than any teacher.",
-    "reason": "12-23 Claude, owner-endorsed (C): Same point as F1, and 'el' to 'la' means nothing to a stranger."
-   },
-   {
-    "text": "Natives don't slow down for you. They just wait in comfortable silence.",
-    "reason": "12-23 Claude, owner-endorsed (B): Half true; 'comfortable silence' is not what most learners meet.",
-    "angle": "textbook Spanish vs the Spanish people speak"
-   },
-   {
-    "text": "Perfect silence teaches nothing. Wrong, loud, and fast teaches you how to sound like a human.",
-    "reason": "12-23 Claude, owner-endorsed (C): A slogan, not a moment.",
-    "angle": "The Kid Mirror"
-   },
-   {
-    "text": "The silence between your perfect sentences is louder than the accent in your messy ones.",
-    "reason": "12-23 Claude, owner-endorsed (B): The batch's third line about silence.",
-    "angle": "how speaking is really learned"
-   },
-   {
-    "text": "Five minutes of '¿qué?' and 'más despacio' beats six months of 'sí, sí, claro que sí.'",
-    "reason": "12-23 Claude, owner-endorsed (C): Spanish phrases a stranger can't read, and another 'X beats months of study'.",
-    "angle": "The 'No' That Opened Doors"
-   },
-   {
-    "text": "Understanding the neighbor's phone argument about the dog proves the ear works even when the mouth is silent.",
-    "reason": "12-23 Claude, owner-endorsed (B): True, but mild.",
-    "angle": "The Eavesdrop Win"
-   },
-   {
-    "text": "Five minutes trying to flirt in Spanish outweighs three months of study.",
-    "reason": "12-23 Claude, owner-endorsed (B): Funny premise, but the same 'minutes beat months' point as F4.",
-    "angle": "speed-talk claim"
-   },
-   {
-    "text": "The first Spanish dream you don't translate is the only fluency certificate that counts.",
-    "reason": "12-23 Claude, owner-endorsed (B): A nice idea, but 'fluency certificate' is a stock line.",
-    "angle": "speed-talk claim"
-   },
-   {
-    "text": "You don't learn Spanish to speak it. You speak it to learn it.",
-    "reason": "12-23 Claude, owner-endorsed (C): A slogan.",
-    "angle": "how speaking is really learned"
-   },
-   {
-    "text": "Listening to a three-minute voice note on repeat feels like studying. Replying is the real work.",
-    "reason": "12-23 Claude, owner-endorsed (B): True, but mild.",
-    "angle": "the moment Spanish gets real"
-   },
-   {
-    "text": "Translated Spanish reaches the screen. The voice note reaches the chest.",
-    "reason": "12-23 Claude, owner-endorsed (C): Sounds deep, says little.",
-    "angle": "The Midnight Text"
-   },
-   {
-    "text": "A Spanish-only rule in a car with no radio is the fastest way to find the words.",
-    "reason": "12-23 Claude, owner-endorsed (B): A tip, not a moment.",
-    "angle": "The ‘No English’ Rule"
-   },
-   {
-    "text": "You stop translating the joke. You just laugh. The language finally lives in you.",
-    "reason": "12-23 Claude, owner-endorsed (B): Sweet, but 'the language lives in you' is a poster ending.",
-    "angle": "how speaking is really learned"
-   },
-   {
-    "text": "Understanding a Spanish joke is easy. Saying the punchline before the room laughs is the hard part.",
-    "reason": "12-23 Claude, owner-endorsed (B): Real, but the turn is muddled.",
-    "angle": "the moment Spanish gets real"
-   },
-   {
-    "text": "The brain knows the word. The tongue is just too lazy to say it yet.",
-    "reason": "12-23 Claude, owner-endorsed (C): Same point as F10.",
-    "angle": "how speaking is really learned"
-   },
-   {
-    "text": "Your brain knows the Spanish word. Your tongue just hasn't met it yet.",
-    "reason": "12-23 Claude, owner-endorsed (C): Same point as F9.",
-    "angle": "the moment Spanish gets real"
-   },
-   {
-    "text": "Textbooks drill \"no entiendo.\" Natives just say \"¿qué?\" and the conversation keeps moving.",
-    "reason": "12-23 Claude, owner-endorsed (C): Spanish phrases a stranger can't read.",
-    "angle": "textbook Spanish vs the Spanish people speak"
-   },
-   {
-    "text": "Knowing a thousand words means nothing when you are stuck on 'the' and 'a'.",
-    "reason": "12-23 Claude, owner-endorsed (C): Learner grammar; a stranger doesn't get it.",
-    "angle": "how speaking is really learned"
-   },
-   {
-    "text": "The barber holds the scissors. You hold your breath. One nod saves the hair.",
-    "reason": "12-23 Claude, owner-endorsed (B): Last round's barber again, told in fragments.",
-    "angle": "textbook Spanish vs the Spanish people speak"
-   },
-   {
-    "text": "Kids don't fear ugly Spanish. They just say it, and the world learns to listen.",
-    "reason": "12-23 Claude, owner-endorsed (C): A slogan, and the 'don't X. They Y' shape.",
-    "angle": "The Ugly Noise Theory"
-   },
-   {
-    "text": "Texts give you time. Voice notes give you panic. Speak to the voice notes before you mute them.",
-    "reason": "12-23 Claude, owner-endorsed (B): Last round's voice-note panic, with advice tacked on.",
-    "angle": "how speaking is really learned"
-   },
-   {
-    "text": "Three minutes haggling at a market (regatear) beats a year of textbook dialogues.",
-    "reason": "12-23 Claude, owner-endorsed (C): A Spanish word, and the 'X beats a year of Y' template.",
-    "angle": "speed-talk claim"
-   },
-   {
-    "text": "A native speaker's smile doesn't always mean they understood you.",
-    "reason": "12-23 Claude, owner-endorsed (B): True, but mild.",
-    "angle": "how speaking is really learned"
-   },
-   {
-    "text": "You're doing great in Spanish until the native speaker says 'Wow, your English is amazing.'",
-    "reason": "12-23 Claude, owner-endorsed (B): The joke takes a second read.",
-    "angle": "textbook Spanish vs the Spanish people speak"
-   },
-   {
-    "text": "Spanish isn't fast. You're just pausing in places they don't.",
-    "reason": "12-23 Claude, owner-endorsed (B): An 'isn't X' turn that half lands.",
-    "angle": "how speaking is really learned"
-   },
-   {
-    "text": "Practicing in the mirror forces the face to make shapes English never asked for.",
-    "reason": "12-23 Claude, owner-endorsed (B): Mild.",
-    "angle": "The Invisible Homework"
-   },
-   {
-    "text": "When they talk down to you, it's not condescision. It's them trying to bridge the gap.",
-    "reason": "12-23 Claude, owner-endorsed (C): A typo, and the 'not X. It's Y' shape.",
-    "angle": "Ugly Spanish Works"
-   },
-   {
-    "text": "Reading the message is easy. Pressing record while the other person talks is a different sport.",
-    "reason": "12-23 Claude, owner-endorsed (C): Muddled: pressing record while they talk?",
-    "angle": "the moment Spanish gets real"
-   },
-   {
-    "text": "A thirty-second taxi ride in Spanish is more intense than a university final.",
-    "reason": "12-23 Claude, owner-endorsed (B): The first-date line again, as a taxi.",
-    "angle": "speed-talk claim"
-   },
-   {
-    "text": "When a native switches to English, it isn't kindness. It's mercy. And you need both.",
-    "reason": "12-23 Claude, owner-endorsed (C): A slogan.",
-    "angle": "speed-talk claim"
-   },
-   {
-    "text": "Spanish leaves your mouth before English forms in your head. The lag is gone.",
-    "reason": "12-23 Claude, owner-endorsed (B): Mild.",
-    "angle": "how speaking is really learned"
-   },
-   {
-    "text": "The first broken sentence that works feels like a superpower; the perfect one feels like homework.",
-    "reason": "12-23 Claude, owner-endorsed (B): Decent, but pat.",
-    "angle": "Ugly Spanish Works"
-   },
-   {
-    "text": "Reading the voice note takes ten seconds. Replying without a twenty-second pause takes courage.",
-    "reason": "12-23 Claude, owner-endorsed (B): The voice-note theme again.",
-    "angle": "The Invisible Homework"
-   },
-   {
-    "text": "Two minutes at customs in Spanish does the work of six months of classroom role-plays.",
-    "reason": "12-23 Claude, owner-endorsed (C): The 'X minutes beat Y months' template again.",
-    "angle": "speed-talk claim"
-   },
-   {
-    "text": "Leaving the Spanish radio on is just wallpaper until the news anchor mentions a city you recognize.",
-    "reason": "12-23 Claude, owner-endorsed (B): Real, but mild.",
-    "angle": "The Background Noise Threshold"
-   },
-   {
-    "text": "Grandma tells a story at double speed. You catch the ending. That is the exam.",
-    "reason": "12-23 Claude, owner-endorsed (B): Real, but mild.",
-    "angle": "The Invisible Homework"
-   },
-   {
-    "text": "Describing a cold is easy. Explaining a strange rash is the real work.",
-    "reason": "12-23 Claude, owner-endorsed (B): A half-landed joke.",
-    "angle": "the moment Spanish gets real"
-   },
-   {
-    "text": "You understand everything they say. Then they ask you a question and the world goes silent.",
-    "reason": "12-23 Claude, owner-endorsed (B): A familiar point.",
-    "angle": "how speaking is really learned"
-   },
-   {
-    "text": "Forgetting the English word for a second is the only real breakthrough.",
-    "reason": "12-23 Claude, owner-endorsed (B): Familiar.",
-    "angle": "speed-talk claim"
-   },
-   {
-    "text": "The toddler interrupts at full speed. The native slows down for you, then ignores you.",
-    "reason": "12-24 Claude, owner-endorsed (C): Muddled.",
-    "angle": "The 'Slow Down' Lie"
-   },
-   {
-    "text": "The moment they switch to English is the moment you realize you were understood.",
-    "reason": "12-24 Claude, owner-endorsed (C): Muddled.",
-    "angle": "The Voice Note Loop"
-   },
-   {
-    "text": "Reading a menu aloud to an empty room is the only time the accent can't be judged.",
-    "reason": "12-24 Claude, owner-endorsed (B): Mild.",
-    "angle": "The Invisible Homework"
-   },
-   {
-    "text": "The school call is in Spanish. You say enough. The child gets picked up.",
-    "reason": "12-24 Claude, owner-endorsed (B): The school call again.",
-    "angle": "The Emergency Room Intake"
-   },
-   {
-    "text": "The police officer speaks fast at the checkpoint. Your passport is ready but your Spanish is not.",
-    "reason": "12-24 Claude, owner-endorsed (B): Stakes again, mild.",
-    "angle": "The One-Way Door"
-   },
-   {
-    "text": "The voice note is a simple 'sí' (yes). The mental preparation takes the entire morning.",
-    "reason": "12-24 Claude, owner-endorsed (B): The voice-note theme again.",
-    "angle": "The Voice Note Loop"
-   },
-   {
-    "text": "The spreadsheet is perfect. The first hour is just panicked nods.",
-    "reason": "12-24 Claude, owner-endorsed (B): Mild.",
-    "angle": "The Landing Day Gap"
-   },
-   {
-    "text": "You never translated a word inside the dream. The language simply arrived and stayed understood.",
-    "reason": "12-24 Claude, owner-endorsed (B): Mild.",
-    "angle": "The Spanish Dream You Didn't Translate"
-   },
-   {
-    "text": "You follow the story perfectly. The punchline hits. The three-second translation lag is a social eternity.",
-    "reason": "12-24 Claude, owner-endorsed (B): The joke-delay line again.",
-    "angle": "The Joke Delay"
-   },
-   {
-    "text": "The slow speed is just the intro. The real conversation is a blur.",
-    "reason": "12-24 Claude, owner-endorsed (B): The slow-down line again.",
-    "angle": "The 'Slow Down' Lie"
-   },
-   {
-    "text": "They switch to English to save you. The room goes quiet and you know exactly why.",
-    "reason": "12-24 Claude, owner-endorsed (B): Mild.",
-    "angle": "speed-talk claim"
-   },
-   {
-    "text": "Racing the subtitles to say the line first is the only way to know the reflex is working.",
-    "reason": "12-24 Claude, owner-endorsed (B): Mild.",
-    "angle": "The Invisible Homework"
-   },
-   {
-    "text": "The mirror conversation is flawless. The real one is not.",
-    "reason": "12-24 Claude, owner-endorsed (B): The flawless-in-your-head line again.",
-    "angle": "speed-talk claim"
-   },
-   {
-    "text": "They switch to English halfway through your sentence. You know exactly why.",
-    "reason": "12-24 Claude, owner-endorsed (B): The switch-to-English line again.",
-    "angle": "the moment Spanish gets real"
-   },
-   {
-    "text": "They slow down for the question, then speed up for the answer they expect.",
-    "reason": "12-24 Claude, owner-endorsed (B): Last round's slow-then-fast line again.",
-    "angle": "The 'Slow Down' Lie"
-   },
-   {
-    "text": "Natives tell jokes at full speed. Your brain needs subtitles and time.",
-    "reason": "12-24 Claude, owner-endorsed (B): Mild.",
-    "angle": "The Joke Delay"
-   },
-   {
-    "text": "The toddler corrects you. You correct yourself. The dog barks. No one is crying today.",
-    "reason": "12-25 Claude, owner-endorsed (C): Muddled.",
-    "angle": "The Child Correction"
-   },
-   {
-    "text": "Counting pasta boxes in Spanish is the only time inventory feels like advanced vocabulary.",
-    "reason": "12-25 Claude, owner-endorsed (B): Mild.",
-    "angle": "The Invisible Homework"
-   },
-   {
-    "text": "Haggling for a five-dollar magnet is the only time a learner feels like a native.",
-    "reason": "12-25 Claude, owner-endorsed (B): Familiar.",
-    "angle": "the moment Spanish gets real"
-   },
-   {
-    "text": "You nod once and the native speaker assumes the rest of the conversation is solved.",
-    "reason": "12-25 Claude, owner-endorsed (B): Close, but 'solved' is the wrong word.",
-    "angle": "how speaking is really learned"
-   },
-   {
-    "text": "Dominican Spanish is a conversation where the consonants are optional and the speed is a suggestion.",
-    "reason": "12-25 Claude, owner-endorsed (B): A familiar joke about one country's accent.",
-    "angle": "textbook Spanish vs the Spanish people speak"
-   },
-   {
-    "text": "You say something in Spanish. They say your English is amazing. The room keeps moving.",
-    "reason": "12-25 Claude, owner-endorsed (C): Muddled: their answer about your English doesn't follow.",
-    "angle": "how speaking is really learned"
-   },
-   {
-    "text": "Face to face, you manage. On the phone, with no lips to read, your Spanish stops existing entirely.",
-    "reason": "12-25 Claude, owner-endorsed (B): The phone point again.",
-    "angle": "the moment Spanish gets real"
-   },
-   {
-    "text": "Prepared phrases cover the greeting. The native speaker keeps talking anyway.",
-    "reason": "12-25 Claude, owner-endorsed (B): The greeting-then-lost point again.",
-    "angle": "The Spreadsheet"
-   },
-   {
-    "text": "Waking up mid-sentence in Spanish is the only time the panic doesn't follow you into the morning.",
-    "reason": "12-25 Claude, owner-endorsed (C): Muddled.",
-    "angle": "The Invisible Homework"
-   },
-   {
-    "text": "Polished Spanish impresses teachers. Broken Spanish wins friends. The toddler already knows which one matters.",
-    "reason": "12-25 Claude, owner-endorsed (B): Muddled.",
-    "angle": "The 'No Sabo' Kid Reversal"
-   },
-   {
-    "text": "The new job starts without coffee. The manager expects answers in Spanish. The courage runs out before the first meeting ends.",
-    "reason": "12-25 Claude, owner-endorsed (B): Overwritten.",
-    "angle": "The One-Way Door"
-   },
-   {
-    "text": "The slow voice lasts until they realize you are still lost.",
-    "reason": "12-25 Claude, owner-endorsed (B): Mild.",
-    "angle": "The 'Slow Down' Lie"
-   },
-   {
-    "text": "Listening to your own voice in Spanish makes you sound like a different, braver person.",
-    "reason": "12-25 Claude, owner-endorsed (B): Mild.",
-    "angle": "The Voice Note Loop"
-   },
-   {
-    "text": "You understand your teacher perfectly. You understand your teacher’s mother about eleven percent. The rest is just smiling.",
-    "reason": "12-25 Claude, owner-endorsed (B): The teacher's-mother line again.",
-    "angle": "the moment Spanish gets real"
-   },
-   {
-    "text": "The internal debate over one verb is where most Spanish conversations go to die.",
-    "reason": "12-25 Claude, owner-endorsed (B): The ten-seconds-on-a-tense line again.",
-    "angle": "how speaking is really learned"
-   },
-   {
-    "text": "Your Spanish is perfect in Madrid. In Bogotá, you sound like a tourist who just landed with a guidebook.",
-    "reason": "12-25 Claude, owner-endorsed (B): Not true as said: Spain's Spanish doesn't sound like a tourist's in Bogotá.",
-    "angle": "the moment Spanish gets real"
-   },
-   {
-    "text": "Talking to the vacuum in Spanish is the only time the noise covers the mistakes.",
-    "reason": "12-25 Claude, owner-endorsed (B): Mild.",
-    "angle": "The Dog Rehearsal"
-   },
-   {
-    "text": "A native speaker laughs at your word choice, keeps talking like you understood, and you do.",
-    "reason": "12-25 Claude, owner-endorsed (B): The ending doesn't follow.",
-    "angle": "The Broken Sentence"
-   },
-   {
-    "text": "You stumble through the words and they just answer. The freeze is finally over.",
-    "reason": "12-25 Claude, owner-endorsed (B): Mild.",
-    "angle": "The Broken Sentence"
-   },
-   {
-    "text": "Cursing in Spanish is the only time the accent sounds natural.",
-    "reason": "12-25 Claude, owner-endorsed (B): Familiar.",
-    "angle": "speed-talk claim"
-   },
-   {
-    "text": "A child stops you mid-sentence to correct one word, then asks you to keep going.",
-    "reason": "12-25 Claude, owner-endorsed (B): Mild.",
-    "angle": "The Broken Sentence"
-   },
-   {
-    "text": "You rehearse the call for an hour. The toddler picks up the phone and starts.",
-    "reason": "12-25 Claude, owner-endorsed (B): The toddler-speaks-better joke again, in other words.",
-    "angle": "The 'No Sabo' Kid Reversal"
-   },
-   {
-    "text": "A Spanish ER intake is the only time the grammar doesn't matter as much as the scream.",
-    "reason": "12-25 Claude, owner-endorsed (B): Odd and grim.",
-    "angle": "The Emergency Room Intake"
-   },
-   {
-    "text": "You say what you do for work in Spanish. Then they ask what you actually do all day.",
-    "reason": "12-25 Claude, owner-endorsed (B): The follow-up-question wall again, in other words.",
-    "angle": "The Follow-Up Wall"
-   },
-   {
-    "text": "The silence after your perfect sentence is heavier than your broken one.",
-    "reason": "12-25 Claude, owner-endorsed (B): Muddled.",
-    "angle": "The Spreadsheet vs. The Taxi"
-   },
-   {
-    "text": "The customs form is a breeze. The officer's first question turns the brain into static.",
-    "reason": "12-25 Claude, owner-endorsed (B): The landing-day blank again, in other words.",
-    "angle": "The Landing Day Gap"
-   },
-   {
-    "text": "The cop asks where you were at midnight. \"Where is the library\" doesn't help you get home.",
-    "reason": "12-25 Claude, owner-endorsed (B): The library joke again.",
-    "angle": "The One-Way Door"
-   },
-   {
-    "text": "Answering a surprise question from a neighbor is a sudden-death round.",
-    "reason": "12-25 Claude, owner-endorsed (B): Mild.",
-    "angle": "speed-talk claim"
-   },
-   {
-    "text": "The toddler interrupts the native speaker. You wait for your turn until it is gone.",
-    "reason": "12-25 Claude, owner-endorsed (C): Muddled.",
-    "angle": "The 'No Sabo' Kid Reversal"
-   },
-   {
-    "text": "You say your line perfectly. The driver switches to English before you finish the second word.",
-    "reason": "12-25 Claude, owner-endorsed (B): Familiar.",
-    "angle": "The Broken Sentence"
-   },
-   {
-    "text": "The doctor speaks fast about the surgery. You translate for your partner. One wrong word changes the whole day.",
-    "reason": "12-25 Claude, owner-endorsed (B): The fast-speaking official again, in other words.",
-    "angle": "The One-Way Door"
-   },
-   {
-    "text": "One minute of speaking while the room is silent equals a month of apps.",
-    "reason": "12-25 Claude, owner-endorsed (B): Muddled.",
-    "angle": "speed-talk claim"
-   },
-   {
-    "text": "The courage to start a conversation in Spanish lasts exactly until the other person answers.",
-    "reason": "12-25 Claude, owner-endorsed (B): The follow-up wall again, in other words.",
-    "angle": "textbook Spanish vs the Spanish people speak"
-   },
-   {
-    "text": "In the clinic, you forget the anatomy. \"Pain! Here!\" and a finger point is the only translation needed.",
-    "reason": "12-25 Claude, owner-endorsed (B): Mild.",
-    "angle": "The Caveman Win"
-   },
-   {
-    "text": "Speaking Spanish is a workout for muscles English never asked to use.",
-    "reason": "12-25 Claude, owner-endorsed (B): Familiar.",
-    "angle": "how speaking is really learned"
-   },
-   {
-    "text": "The street food vendor's question is fast, loud, and requires an immediate answer.",
-    "reason": "12-25 Claude, owner-endorsed (B): No turn.",
-    "angle": "the moment Spanish gets real"
-   },
-   {
-    "text": "'I speak a little Spanish' is a safe bet. 'How long have you studied?' is a trap.",
-    "reason": "12-25 Claude, owner-endorsed (B): The follow-up wall again, in other words.",
-    "angle": "The Follow-Up Wall"
-   },
-   {
-    "text": "One minute of speaking while the room is silent equals a month of apps.",
-    "why": "owner 12-25: bad, even the ones Claude graded post it",
-    "reason": "owner 12-25: bad, even the ones Claude graded post it",
-    "angle": "speed-talk claim"
-   },
-   {
-    "text": "The internal grammar for \"where is the bathroom\" fails, but a bar phrase for \"no way\" is instant.",
-    "why": "owner 12-25: bad, even the ones Claude graded post it",
-    "reason": "owner 12-25: bad, even the ones Claude graded post it",
-    "angle": "The Survival Brain"
-   },
-   {
-    "text": "Narrating your teeth brushing in Spanish is the only time the foam justifies the stutter.",
-    "why": "owner 12-25: bad, even the ones Claude graded post it",
-    "reason": "owner 12-25: bad, even the ones Claude graded post it",
-    "angle": "Talking to the Dog"
-   },
-   {
-    "text": "You can read a Spanish novel. You can't handle a three-second interaction with a cashier.",
-    "why": "owner 12-25: bad, even the ones Claude graded post it",
-    "reason": "owner 12-25: bad, even the ones Claude graded post it",
-    "angle": "The Literary Ghost"
-   },
-   {
-    "text": "The courage to start a conversation in Spanish lasts exactly until the other person answers.",
-    "why": "owner 12-25: bad, even the ones Claude graded post it",
-    "reason": "owner 12-25: bad, even the ones Claude graded post it",
-    "angle": "textbook Spanish vs the Spanish people speak"
-   },
-   {
-    "text": "In the clinic, you forget the anatomy. \"Pain! Here!\" and a finger point is the only translation needed.",
-    "why": "owner 12-25: bad, even the ones Claude graded post it",
-    "reason": "owner 12-25: bad, even the ones Claude graded post it",
-    "angle": "The Caveman Win"
-   },
-   {
-    "text": "Speaking Spanish is a workout for muscles English never asked to use.",
-    "why": "owner 12-25: bad, even the ones Claude graded post it",
-    "reason": "owner 12-25: bad, even the ones Claude graded post it",
-    "angle": "how speaking is really learned"
-   },
-   {
-    "text": "The street food vendor's question is fast, loud, and requires an immediate answer.",
-    "why": "owner 12-25: bad, even the ones Claude graded post it",
-    "reason": "owner 12-25: bad, even the ones Claude graded post it",
-    "angle": "the moment Spanish gets real"
-   },
-   {
-    "text": "'I speak a little Spanish' is a safe bet. 'How long have you studied?' is a trap.",
-    "why": "owner 12-25: bad, even the ones Claude graded post it",
-    "reason": "owner 12-25: bad, even the ones Claude graded post it",
-    "angle": "The Follow-Up Wall"
-   },
-   {
-    "text": "Asking for the time and receiving a three-minute story about a broken clock is the real Spanish experience.",
-    "why": "owner 12-25: bad, even the ones Claude graded post it",
-    "reason": "owner 12-25: bad, even the ones Claude graded post it",
-    "angle": "textbook Spanish vs the Spanish people speak"
-   },
-   {
-    "text": "You order the steak in Spanish. You get the fish. The conversation was a success.",
-    "why": "owner 12-25: bad, even the ones Claude graded post it",
-    "reason": "owner 12-25: bad, even the ones Claude graded post it",
-    "angle": "how speaking is really learned"
-   },
-   {
-    "text": "The confidence of a new word lasts until the look on their face tells you it means something else.",
-    "why": "owner 12-25: bad, even the ones Claude graded post it",
-    "reason": "owner 12-25: bad, even the ones Claude graded post it",
-    "angle": "textbook Spanish vs the Spanish people speak"
-   }
-  ],
   "overused": [
    "embarrassed means pregnant",
    "embarazada",
@@ -1396,7 +138,478 @@
   ],
   "fields": {
    "spanish": "any Spanish in the idea, with its meaning and country, or empty"
-  }
+  },
+  "niche": [
+   {
+    "post": "Being bilingual is crazy because there’s a whole side of your personality that only exists in another language.",
+    "likes": 10200,
+    "replies": 180,
+    "reposts": 1100,
+    "shares": 125
+   },
+   {
+    "post": "My boyfriend is learning Mandarin on Duolingo so he can speak to my parents 🥹\nIt'll be really funny when he finds out they don't speak Mandarin.",
+    "likes": 7900,
+    "replies": 240,
+    "reposts": 82,
+    "shares": 125
+   },
+   {
+    "post": "15 IRL minutes, 15 NFL minutes and 15 Duolingo minutes are three very different sets of time",
+    "likes": 7700,
+    "replies": 50,
+    "reposts": 132,
+    "shares": 20
+   },
+   {
+    "post": "How are there ppl who can understand Spanish but cant speak it? wdym you cant recite the words you can…hear? or yall be lying?",
+    "likes": 2100,
+    "replies": 1100,
+    "reposts": 65,
+    "shares": 42
+   },
+   {
+    "post": "If you’re trying to learn multiple languages and you want to start USING those languages in your life, I hope you find this account! 💜",
+    "likes": 3600,
+    "replies": 349,
+    "reposts": 57,
+    "shares": 15
+   },
+   {
+    "post": "Me: <speaks Spanish in Spain>\nUS American: Why are you so rude?\n🙄🙄🙄\nNewsflash:\nSpeaking my own language in my own country is not rude.\nYou know what’s rude?\nRefusing to learn the language of the country where you live, and expecting everyone to speak English to you. That’s rude.",
+    "likes": 1900,
+    "replies": 147,
+    "reposts": 32,
+    "shares": 3
+   },
+   {
+    "post": "Being bilingual feels like having two personalities 😩can anyone relate?",
+    "likes": 1400,
+    "replies": 223,
+    "reposts": 119,
+    "shares": 20
+   },
+   {
+    "post": "People gotta stop using “Spanish” when they really mean “Hispanic” or “Latina.” Spanish = from Spain. That’s it. Just because someone speaks Spanish doesn’t mean they’re Spanish. A Dominican woman isn’t Spanish. A Colombian man isn’t Spanish. They’re Hispanic or Latino. Let’s stop mixing it all up.",
+    "likes": 1300,
+    "replies": 270,
+    "reposts": 96,
+    "shares": 22
+   },
+   {
+    "post": "Black people who have learned a new language as an adult, please share your experience. What were the best methods of learning & how long did it take you to feel confidently fluent?",
+    "likes": 1200,
+    "replies": 272,
+    "reposts": 59,
+    "shares": 51
+   },
+   {
+    "post": "Spanish Words with No English Equivalent\nThey’re full of culture, emotion, and meaning.",
+    "likes": 1000,
+    "replies": 340,
+    "reposts": 77,
+    "shares": 19
+   },
+   {
+    "post": "When did BILINGUAL start automatically meaning English and Spanish?",
+    "likes": 397,
+    "replies": 501,
+    "reposts": 9,
+    "shares": 2
+   },
+   {
+    "post": "What’s a Spanish word that sounds like a curse word but isn’t ?",
+    "likes": 554,
+    "replies": 299,
+    "reposts": 10,
+    "shares": 12
+   },
+   {
+    "post": "What's your favorite Spanish word with no good English translation?\nMine: sobremesa.",
+    "likes": 269,
+    "replies": 326,
+    "reposts": 4,
+    "shares": 4
+   },
+   {
+    "post": "Hola! Is it true that people who speak Spanish understand Portuguese??",
+    "likes": 165,
+    "replies": 251,
+    "reposts": 1,
+    "shares": 1
+   },
+   {
+    "post": "What is it called when you can no longer speak your first language?",
+    "likes": 382,
+    "replies": 103,
+    "reposts": 15,
+    "shares": 7
+   },
+   {
+    "post": "How are we learning Spanish? Yall got an app or YouTuber you trust?",
+    "likes": 182,
+    "replies": 164,
+    "reposts": 3,
+    "shares": 8
+   },
+   {
+    "post": "Hispanic People::\nNot to be in yall business or whatever but is there a country accent amongst Spanish speaking people?",
+    "likes": 139,
+    "replies": 171,
+    "reposts": 1,
+    "shares": 0
+   },
+   {
+    "post": "Where in the world do other JWs meet their mates? And I’m talking mid 30 year olds? I love seeing my peers get engaged but I’m like where the heck did yall find that man?! lol",
+    "likes": 228,
+    "replies": 103,
+    "reposts": 2,
+    "shares": 9
+   },
+   {
+    "post": "love how the spanish word for raccoons is mapache",
+    "likes": 370,
+    "replies": 20,
+    "reposts": 8,
+    "shares": 1
+   },
+   {
+    "post": "A funny Mexican saying/joke.\nI’ll go first:",
+    "likes": 201,
+    "replies": 71,
+    "reposts": 3,
+    "shares": 12
+   },
+   {
+    "post": "I was today years old when I learned that in the Eagle’s song Hotel California in the line “warm smell of colitas, rising up through the air” the word colitas is Spanish slang for the smell of weed, the buds specifically.",
+    "likes": 268,
+    "replies": 54,
+    "reposts": 4,
+    "shares": 0
+   },
+   {
+    "post": "my toddler, like most toddlers, loves to say the word no. my toddler is bilingual, and has recently learned the spanish word for “blueberries.”\nit’s fun over here 🫠",
+    "likes": 372,
+    "replies": 6,
+    "reposts": 0,
+    "shares": 1
+   },
+   {
+    "post": "I'm giving you permission to brag about raising bilingual or multilingual kids, especially if you live in the US. it IS a flex!",
+    "likes": 99,
+    "replies": 85,
+    "reposts": 8,
+    "shares": 0
+   },
+   {
+    "post": "I should really learn how to speak Spanish fluently. If you've learned a new language what helped you most?",
+    "likes": 68,
+    "replies": 90,
+    "reposts": 1,
+    "shares": 2
+   },
+   {
+    "post": "What’s the best way to learn a new language I want to speak Spanish so bad",
+    "likes": 80,
+    "replies": 58,
+    "reposts": 3,
+    "shares": 2
+   },
+   {
+    "post": "I want to speak Spanish fluently. Does anyone have any tips of advice I can use to learn the language effectively? I’ve tried Duolingo but it’s not really effective.",
+    "likes": 30,
+    "replies": 74,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "Yall. I reallyyyy want to learn to speak Spanish (fluently) what is the best way to do this quickly? I need hacks!",
+    "likes": 41,
+    "replies": 60,
+    "reposts": 0,
+    "shares": 1
+   },
+   {
+    "post": "I want to learn how to speak Spanish so bad but I am such a procrastinater 😩 any tips?",
+    "likes": 31,
+    "replies": 61,
+    "reposts": 1,
+    "shares": 2
+   },
+   {
+    "post": "You know.... I have dual citizenship in Mexico.\nHowever, I barely speak any Spanish. My Dad, who was born and raised in Mexico, never wanted to teach his kids.\nSomeone should be my Spanish speaking buddy.\nMessage me\nin Spanish only lmao 🤣🥴",
+    "likes": 91,
+    "replies": 35,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "Best Spanish learning apps that aren’t the dreaded green owl???",
+    "likes": 45,
+    "replies": 56,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "I’m done saying that I’m gonna learn Spanish and not actually doing it - any tips?\nNot doing Duolingo, wanna do more real world practical learning.",
+    "likes": 30,
+    "replies": 61,
+    "reposts": 0,
+    "shares": 1
+   },
+   {
+    "post": "As a Spanish student I think non-speakers who say they understand enough Spanish to get the gist of the conversation are lying. You need to have a huge vocabulary to do that bruh",
+    "likes": 64,
+    "replies": 37,
+    "reposts": 3,
+    "shares": 0
+   },
+   {
+    "post": "What is the best way for me to learn, improve, become proficient at Spanish? I know sole Spanish. I understand it better then I speak it. I think in English and then translate. I am motivated to learn it quickly.",
+    "likes": 20,
+    "replies": 59,
+    "reposts": 0,
+    "shares": 2
+   },
+   {
+    "post": "I really want to find a Spanish teacher or sign up for Spanish class or something",
+    "likes": 32,
+    "replies": 54,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "Bilingual parents, do you speak to your children in your native language or in the language spoken in the country you live in?\nI find it so difficult sometimes to be surrounded by English all day and then naturally switch to Spanish when speaking to my children. Does anyone else struggle with this?",
+    "likes": 14,
+    "replies": 57,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "damn can i just say i love being bilingual bc i can understand the interpreter 🤣",
+    "likes": 96,
+    "replies": 11,
+    "reposts": 2,
+    "shares": 0
+   },
+   {
+    "post": "I wonder if the Spanish speaking countries of the world get together and argue over which country speaks proper Spanish and whose slang and dialects are worse and who mispronounces things and make fun of each other's accents.\nOr is this something that is unique to the English speaking countires of t",
+    "likes": 11,
+    "replies": 51,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "Damn I really want to learn different languages and be fluent in them but the amount of time it takes as an adult feels unreal 😩😩 specifically wanna speak Hindi, Chinese and Japanese but that will probably not happen in this lifetime 🥲",
+    "likes": 29,
+    "replies": 39,
+    "reposts": 1,
+    "shares": 0
+   },
+   {
+    "post": "Hello, I'm looking for friends to practice English with. I live in Spain.",
+    "likes": 42,
+    "replies": 32,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "Anybody out here trying to learn a new language?? I been on Duolingo heavy for Español.",
+    "likes": 26,
+    "replies": 38,
+    "reposts": 1,
+    "shares": 0
+   },
+   {
+    "post": "I finally decided to give Japanese a shot on Duolingo. Two days in and still going strong! 😂 Wish me luck! 🍀",
+    "likes": 63,
+    "replies": 21,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "if you're learning a language, how do you grow your vocabulary?\ndo you keep your own list of words? what were the last few you added?",
+    "likes": 19,
+    "replies": 41,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "Can somebody teach me how to speak Spanish 👀 or where I go to learn?",
+    "likes": 18,
+    "replies": 38,
+    "reposts": 0,
+    "shares": 1
+   },
+   {
+    "post": "Hola~ I want to learn Spanish. Can share any word or phrase to start?",
+    "likes": 14,
+    "replies": 40,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "What’s The Best Way To Become Fluent In Spanish ? 👀",
+    "likes": 11,
+    "replies": 38,
+    "reposts": 1,
+    "shares": 0
+   },
+   {
+    "post": "Does anyone have any tips for learning Spanish? IM STUCK AF",
+    "likes": 32,
+    "replies": 24,
+    "reposts": 0,
+    "shares": 3
+   },
+   {
+    "post": "So how are y'all learning/teaching yourselves Spanish in these modern times?",
+    "likes": 16,
+    "replies": 29,
+    "reposts": 0,
+    "shares": 1
+   },
+   {
+    "post": "I wanna learn how to speak Spanish fluently ! It’s such a beautiful language 🥹",
+    "likes": 37,
+    "replies": 16,
+    "reposts": 2,
+    "shares": 0
+   },
+   {
+    "post": "So I’m learning Spanish right, and what I’ve realized is that they have so much slang in this language. I’m wondering if I’m learning the right version of it at this point. Same way English speaking Caribbean people got slangs, so do the Spanish speaking ones I’ve realized. This about to be a long r",
+    "likes": 20,
+    "replies": 26,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "Hello any recommendations on where I can enroll in a Spanish class? I'm a medical VA and would like to upskill.",
+    "likes": 19,
+    "replies": 23,
+    "reposts": 0,
+    "shares": 2
+   },
+   {
+    "post": "Can anyone recommend a good app for learning languages, specifically Italian (but others too)? One that has little daily exercises that are engaging and useful for learning conversation, but isn’t riddled with AI or tacky gimmicks? I’ve been using Duolingo but it’s increasingly annoying!",
+    "likes": 13,
+    "replies": 29,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "Do y’all have any app recommendations for learning Spanish??",
+    "likes": 8,
+    "replies": 29,
+    "reposts": 1,
+    "shares": 0
+   },
+   {
+    "post": "What is your favorite Spanish word for comfort or physical affection?\nMine: sana que sana colita de rana. Si sana ya, sanara mañana",
+    "likes": 16,
+    "replies": 23,
+    "reposts": 1,
+    "shares": 0
+   },
+   {
+    "post": "English should have a shorter catchier word for Mother in Law. In Spanish when you like someone romantically you address their mother as 'suegra' which is mother in law even if you've just met. Half jokingly but it shows interest ¿Cómo está mi suegra? 🤣",
+    "likes": 54,
+    "replies": 3,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "If learning Spanish is still important to you, what could you do differently next year?",
+    "likes": 0,
+    "replies": 1,
+    "reposts": 0,
+    "shares": 1
+   },
+   {
+    "post": "Anyone here subscribing to Duolingo Family and still have a spot left? I’d like to join please 😭",
+    "likes": 2,
+    "replies": 1,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "So far I've learned like basic A-1 3 languages I don't know what for...",
+    "likes": 1,
+    "replies": 1,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "Serious question for my bilinguals (Spanish and English), do you do your content in both ?",
+    "likes": 1,
+    "replies": 1,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "What I teach today I did not read in a book. I had to build it for my own Spanish first.",
+    "likes": 0,
+    "replies": 1,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "When I’m feeling really passionate, I write my sentences using Spanish grammar. Question marks FIRST. I need you to feel the confusion before you read what I say.",
+    "likes": 2,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "time to do my duolingo",
+    "likes": 0,
+    "replies": 1,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "What's the most beautiful word you've ever heard in a foreign language?\nIt doesn't have to be in a language you're learning. Maybe you just love the way it sounds!\nShare it below. 🌿",
+    "likes": 0,
+    "replies": 1,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "Am I tripping or did Duolingo add more leagues?",
+    "likes": 1,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "What’s the most beautiful word you’ve discovered while learning another language?",
+    "likes": 1,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "Learning a language is a part of growth.\nThe type of growth that says goodbye to the old you and welcomes the new you. 😀",
+    "likes": 1,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "finally put the spanish/bilingual keyboard on because wtf did i have it off in the first place?",
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "You know you're bilingual when you dream in the other language. 😆🤭",
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0
+   }
+  ]
  },
  "lists": false
 }

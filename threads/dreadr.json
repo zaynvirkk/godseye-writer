@@ -17,79 +17,8 @@
  ],
  "ideas": {
   "angles": {
-   "what-if worlds": {
-    "what": "One change to how the world works, said as a plain fact ('If...', 'A world where...'), and the second half lands on the darkest or funniest practical result for ordinary people.",
-    "marks": [
-     0,
-     9
-    ],
-    "liked": []
-   },
-   "daylight dread": {
-    "what": "Horror in full daylight and ordinary places: the picnic, the empty supermarket at 3pm, the neighbour waving at 4am. What fans really want from horror, said flat.",
-    "marks": [
-     0,
-     6
-    ],
-    "liked": [
-     "horror films where the phone works, the car starts and nobody does anything daft: competent people having an absolutely awful time",
-     "daylight horror is ruder than the dark: at night you can at least blame the lighting",
-     "a film can ruin a perfectly nice picnic: full sun, someone slicing watermelon, and suddenly the trees feel wrong",
-     "A completely empty supermarket at 3pm on a Tuesday is scarier than any haunted house ever built.",
-     "A neighbour waving from their window at 4am is a full horror film with no budget."
-    ]
-   },
-   "organic treason": {
-    "what": "Delivers a clinical, matter-of-fact observation about a biological reflex or bodily process where human flesh prioritizes its own base programming over the mind living inside it.",
-    "marks": [
-     1,
-     3
-    ],
-    "liked": [
-     "The pupils dilate the same way for the person you love and the thing that is about to kill you."
-    ]
-   },
-   "dark what-ifs": {
-    "what": "One sentence: a dark premise treated as real, then the ordinary part of daily life it would change.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [
-     "A country where every citizen gets one legal murder would have the politest drivers on earth.",
-     "A world where your soulmate is tied to you by a red thread would have a very busy black market for scissors.",
-     "If people could legally sell years of their life, the rich would never die and the poor would never retire.",
-     "If everyone could see how long everyone else had left, first dates would get a lot shorter.",
-     "If smiling spread like a virus, customer service would be the first job to go.",
-     "A world where every lie left a mark on the skin would turn turtlenecks into the most expensive thing anyone owns.",
-     "If the dead could leave reviews of their own funeral, nobody would volunteer for the eulogy.",
-     "If ghosts were real, landlords would charge extra for the haunted room and call it character.",
-     "If everyone got one undo for their whole life, nobody would ever use it, just in case something worse came along.",
-     "A world where reflections could leave would have a lot of empty mirrors in very expensive houses.",
-     "If the dead could send one text after dying, every last message would just be the password.",
-     "If someone could be paid to carry other people's nightmares, the night shift would be the best-paid job on earth.",
-     "If memories could be sold, the poor would end up forgetting their own children first.",
-     "If everyone could hear what the people around them were thinking for one minute a year, most friendships would end at 12:01.",
-     "If dreams could be recorded, the police would want them first.",
-     "If the last person someone thought of before dying got a notification, phones would buzz at 3am and nobody would ever say why.",
-     "If everyone could pause time for one hour a year, nobody would ever find out what the neighbours did with theirs."
-    ]
-   },
-   "unsettling true facts": {
-    "what": "A real, checkable fact that leaves the reader uneasy, told plainly in a few short lines.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": []
-   },
    "the card for it": {
     "what": "One of the shop's tarot designs named as the exact vibe of an everyday situation, so tarot people repost it beside the card's picture.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [],
     "from": "research 12-28: what shops and apps in this niche post on Threads and what gets their buyers to answer; owner 12-28",
     "words": 22,
     "most": 2,
@@ -117,21 +46,8 @@
      "The Overthinker"
     ]
    },
-   "dark-joke people": {
-    "what": "A dark, dry line about a kind of person this audience is: the one who falls asleep to murder podcasts, runs on spite, overthinks, attracts bad luck or befriends the crows.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": []
-   },
    "the moment it's for": {
     "what": "The exact everyday moment one design is for, so the people who live it see the picture and want it.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [],
     "from": "research 12-28: what shops and apps in this niche post on Threads and what gets their buyers to answer; owner 12-28",
     "words": 20,
     "most": 2,
@@ -160,11 +76,6 @@
    },
    "who wears it": {
     "what": "A line of belonging the people one design is for would repost as their own, the design's picture beside it.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [],
     "from": "research 12-28: what shops and apps in this niche post on Threads and what gets their buyers to answer; owner 12-28",
     "words": 14,
     "most": 2,
@@ -190,6 +101,42 @@
      }
     ],
     "designs": true
+   },
+   "ask the dark crowd": {
+    "what": "One open question to horror and dark-aesthetic fans about their own picks or experiences, specific enough that everyone has an answer and the replies are fun to read.",
+    "from": "12-28: the niche's top question posts on Threads search (605 posts with their numbers: questions to the reader were 53% of the top ones, 35% of the flops)",
+    "words": 25,
+    "most": 2,
+    "rules": [
+     "One question about the reader's own pick, habit or experience in horror, true crime, tarot, cryptids, witchy things or dark humour.",
+     "A specific frame that makes the answers surprising (a film that is not horror but terrifying once the real story is known; the one tarot card for the whole year), never a broad one (a favourite horror film).",
+     "Answerable from memory in a few words.",
+     "It may open by naming who it is for: Horror fans, Tarot readers, True crime people.",
+     "Never asks for recommendations, never a request."
+    ],
+    "gates": [
+     "Could every horror or dark-aesthetic fan answer it from their own life in a few words?",
+     "Would other fans enjoy reading the answers?",
+     "Is the frame specific, not a question they have seen a hundred times?"
+    ],
+    "models": [
+     {
+      "post": "What non-horror movie becomes absolutely terrifying when you think about what actually happened?",
+      "likes": "2500 likes, 931 replies, Threads search 12-28"
+     },
+     {
+      "post": "If you could remake any horror movie with The Muppets, which film would it be and which human character actor gets to keep their original part?",
+      "likes": "158 likes, 293 replies, Threads search 12-28"
+     },
+     {
+      "post": "Horror fans, what was the best horror you've read this year?",
+      "likes": "145 likes, 141 replies, Threads search 12-28"
+     },
+     {
+      "post": "What's one daily ritual you might recommend to new witches?",
+      "likes": "124 likes, 41 replies, Threads search 12-28"
+     }
+    ]
    }
   },
   "taste": [
@@ -200,1273 +147,489 @@
    "12-27 owner (2): dreadr.com is a shop of dark graphic tees and hoodies; every post should bring the people who would wear them (tarot, cryptids, skeletons, ravens, dark jokes).",
    "12-28 owner: dreadr.com is a merch store; every post must bring relevant traffic to the shop, the way merch shops use Threads."
   ],
-  "rejected": [
-   {
-    "text": "recommend me a horror film where the sea is the problem. not sharks.",
-    "why": "an ask for recommendations, not a statement",
-    "reason": "an ask for recommendations, not a statement"
-   },
-   {
-    "text": "checking behind the shower curtain every single time as if i have a plan if someone is actually standing there",
-    "why": "a diary line in the first person",
-    "reason": "a diary line in the first person"
-   },
-   {
-    "text": "i pause horror films the second they get too quiet and read the whole plot summary",
-    "why": "a diary line in the first person",
-    "reason": "a diary line in the first person"
-   },
-   {
-    "text": "At 2am, one more horror episode is never just its listed runtime: the 22 minutes on screen come with five unpaid minutes of lying still afterwards and reclassifying the bedroom.",
-    "why": "12-17 owner: too long and explained, not funny",
-    "reason": "too long and explained, not funny"
-   },
-   {
-    "text": "People who watch horror alone know which light switch in the house is too far from the bed, and turn it on before the film starts instead of during it.",
-    "why": "12-17 owner: too long and explained, not funny",
-    "reason": "too long and explained, not funny"
-   },
-   {
-    "text": "Horror fans will watch a man get folded into a suitcase, eat a sandwich through it, then need a lie-down because the dog limped.",
-    "why": "12-17 owner: just horror-film jokes: Dreadr is dark anime serials and a goth and witchy shop, not only horror",
-    "reason": "just horror-film jokes: Dreadr is dark anime serials and a goth and witchy shop, not only horror"
-   },
-   {
-    "text": "Childhood horror, rated PG:\nthe Wheelers in Return to Oz\nthe Grand High Witch taking her face off\nLarge Marge\nArtax in the Swamp of Sadness",
-    "why": "12-17 owner: just horror-film jokes: Dreadr is dark anime serials and a goth and witchy shop, not only horror",
-    "reason": "just horror-film jokes: Dreadr is dark anime serials and a goth and witchy shop, not only horror"
-   },
-   {
-    "text": "Every haunted house film has one person who says 'we should leave' at minute twelve and is right for the next ninety.",
-    "why": "12-17 owner: just horror-film jokes: Dreadr is dark anime serials and a goth and witchy shop, not only horror",
-    "reason": "just horror-film jokes: Dreadr is dark anime serials and a goth and witchy shop, not only horror"
-   },
-   {
-    "text": "Kinds of horror fan:\nwatches through their fingers\nchecks how much of the film is left\nreads the ending on Wikipedia first\nlaughs at the worst scene, cries at the dog",
-    "why": "12-17 owner: just horror-film jokes: Dreadr is dark anime serials and a goth and witchy shop, not only horror",
-    "reason": "just horror-film jokes: Dreadr is dark anime serials and a goth and witchy shop, not only horror"
-   },
-   {
-    "text": "Paranormal Activity is a film about a couple who would rather film a demon every night than book one hotel.",
-    "why": "12-17 owner: just horror-film jokes: Dreadr is dark anime serials and a goth and witchy shop, not only horror",
-    "reason": "just horror-film jokes: Dreadr is dark anime serials and a goth and witchy shop, not only horror"
-   },
-   {
-    "text": "Midsommar proved horror doesn't need the dark, just a lovely day out and a group activity nobody is allowed to leave.",
-    "why": "12-17 owner: just horror-film jokes: Dreadr is dark anime serials and a goth and witchy shop, not only horror",
-    "reason": "just horror-film jokes: Dreadr is dark anime serials and a goth and witchy shop, not only horror"
-   },
-   {
-    "text": "Every haunted house comes with cheap rent and an estate agent who talks very fast near the basement door.",
-    "why": "12-17 owner: just horror-film jokes: Dreadr is dark anime serials and a goth and witchy shop, not only horror",
-    "reason": "just horror-film jokes: Dreadr is dark anime serials and a goth and witchy shop, not only horror"
-   },
-   {
-    "text": "Everyone gets one legal murder. Most people never use it. The ones to worry about are saving it.",
-    "why": "12-18 owner: a stranger scrolling with zero context can't follow it",
-    "reason": "a stranger scrolling with zero context can't follow it"
-   },
-   {
-    "text": "A family that hasn't been sick, poor or unlucky in a hundred years isn't blessed. Something in that house is paying for it.",
-    "why": "12-17 owner: not picked"
-   },
-   {
-    "text": "How fast people would sell their soul:\nfor a cure: instantly\nfor money: after one bad month\nfor love: on the second date\nfor revenge: they'd pay extra",
-    "why": "12-17 owner: interesting, needs work"
-   },
-   {
-    "text": "Junji Ito made a whole generation scared of spirals, holes in a cliff face and balloons with faces.",
-    "why": "12-17 owner: not picked"
-   },
-   {
-    "text": "The original Little Mermaid is a story about trading your voice to a sea witch for legs that feel like walking on knives.",
-    "why": "12-17 owner: not picked"
-   },
-   {
-    "text": "Every witch owns:\na black cat, or a plan to get one\na tarot deck never shuffled properly\na moth print\ncandles too pretty to light",
-    "why": "12-17 owner: not picked"
-   },
-   {
-    "text": "Films that ruined one normal thing forever:\nJaws: the sea\nPsycho: showers\nThe Ring: videotapes\nHereditary: a tongue click\nIt Follows: anyone walking slowly",
-    "why": "12-17 owner: interesting, needs work"
-   },
-   {
-    "text": "Hellraiser's Cenobites are the only monsters in horror who only turn up because someone went looking for them.",
-    "why": "12-17 owner: not picked"
-   },
-   {
-    "text": "A museum that kept real people behind glass at the worst moment of their lives would have a queue round the block.",
-    "why": "12-17 owner: not picked"
-   },
-   {
-    "text": "The Substance is a body horror film and a skincare advert at the same time.",
-    "why": "12-17 owner: not picked"
-   },
-   {
-    "text": "Films that ruined one normal thing forever:\nGet Out: a spoon on a teacup\nHereditary: a tongue click\nIt Follows: someone walking slowly\nSmile: a stranger smiling\nMidsommar: a sunny day",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "Anime that should come with a warning:\nDevilman Crybaby\nBerserk: the Eclipse\nPerfect Blue\nHigurashi\nGrave of the Fireflies",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "If memories could be bought and sold, first kisses would go for thousands and Mondays would be free.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "In a world where prayers were answered out loud, every church would need soundproofing.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "Coraline is a children's film about a second mother who wants to sew buttons onto a little girl's eyes.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "Hansel and Gretel is about two kids left in the woods by their own father, who then find a house made of food run by a cannibal.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "Pinocchio is a children's film where boys who skip school turn into donkeys and get shipped off in crates.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "If everyone got one wish when they died, hospitals would be the most dangerous buildings in the world.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "If browser history were read aloud at funerals, people would start clearing it from the hospital bed.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "If the devil had to sign contracts in front of witnesses, lawyers would finally have a use.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "In a world where people only aged when they lied, politicians would look ancient and toddlers would stay toddlers forever.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "If the monster under the bed had to pay rent, children would finally have some leverage.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "If people could swap bodies for a day, nobody with a good one would ever get it back.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "What people would trade a year of their life for:\none more phone call with mum\nnever hearing an alarm again\ntheir ex's new partner being ugly\na flat stomach, no gym",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "If the dead could haunt only one person, most would skip the ex and go straight for the boss.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "A world where people could hear what the person behind them is thinking would end queues in a week.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "If every house kept the ghost of whoever died in it, estate agents would list them as 'comes with company'.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "If ghosts could only show up in photos, nobody would ever delete the blurry ones again.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "If death came with a 24-hour warning, airports would be packed and every ex would get a phone call.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "If curses were legal, every office would have a form for them, and HR would sit on it for six weeks.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "Goths have spent decades dressed for a funeral and are still the calmest people at one.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "Horror fans sleep fine after a film about a demon in the walls, then lie awake over one email from the bank.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "Every goth has been asked 'who died?' by someone dressed head to toe in beige.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "Victorians posed for photos with their dead relatives, and people still call goths too much.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "The witch in every film lives alone in a cottage with cats, herbs and no neighbours, which is just the dream with bad PR.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "A horror fan's comfort film has at least four deaths in it and they know every line.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "An unknown number calling twice in a row is the scariest thing most people will face this year.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "Horror fans will watch a man get sawn in half, then cover their eyes the second the dog is in danger.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "Every horror film would be over in ten minutes if the house had good wifi and one sensible aunt.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "A big house for sale at half price for six years is the whole first act, and someone always buys it.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "A hotel corridor at 3am where every door is shut except one, open about an inch.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "A swimming pool at night with every light on and nobody in it.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "An office on a Sunday afternoon with one computer still on and the chair turned to face the door.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "The car behind taking every single turn for twenty minutes, then pulling into the same street.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "A motorway services at 4am: one person at every table, and nobody eating.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "A lift stopping at a floor nobody pressed, the doors opening, and nobody there.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "Hearing a name called in a crowd, turning round, and nobody is looking.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "The Grand High Witch peeling her face off in The Witches did more damage to 90s kids than every slasher film combined.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "Artax sinking in the Swamp of Sadness is still the cruellest thing ever put in a children's film.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "Return to Oz was sold as a family film and opens with Dorothy being strapped down for electroshock therapy.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "The Child Catcher from Chitty Chitty Bang Bang scared more children than anything with a chainsaw.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "Children's films that were horror films in disguise, a list nobody agrees on:\nReturn to Oz (1985)\nThe Witches (1990)\nWatership Down (1978)\nThe NeverEnding Story (1984)\nThe Dark Crystal (1982)",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "Monday is Michael Myers. Never runs, never stops, always somehow right behind.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "January is The Sixth Sense: everyone walking around, not realising they died back in December.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "A 'we need to talk' text is the Ring tape: seven days of dread squeezed into seven seconds.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "A phone on 3% is the last one alive in a slasher: survived everything, running on nothing, refuses to die.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "A toddler at 6am is the Shining twins: standing at the end of the bed, saying nothing, waiting.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "A dentist's chair is the opening of Saw: bright lights, a stranger in a mask, and a choice nobody wants.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "In a world where everyone gets one legal murder, the most dangerous person in any room is the quiet one who hasn't used theirs.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "If everyone got one legal murder, the first thing anyone checks before a first date is whether theirs is still unused.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "If smiles were contagious and deadly, babies would be the most dangerous thing on earth.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "If a god in the basement kept a family from ever getting sick, most families would never ask what it eats.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "A museum where every exhibit is a real person, still alive, would sell out every single night.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "If pain could be sent to someone else, it would become a job, and it would pay minimum wage.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "Sounds that end a sleepover:\na knock from inside the wardrobe\na name whispered from downstairs\nthe landline ringing in a house with no landline\na giggle on the baby monitor\nfootsteps on the roof",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "If everyone's search history floated above their head, nobody would make eye contact ever again.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "Bambi taught a whole generation that the scariest thing in the woods is the gunshot nobody sees.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "Mary Poppins is a stranger who arrives on the wind, takes total control of two children, and leaves the moment they love her.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "The Polar Express is a train that stops outside a child's house at midnight, run by a conductor who already knows their name.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "Mrs. Doubtfire is a man in a disguise sneaking back into the house his wife locked him out of.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "Monsters, Inc. is a company that powers a whole city on children's screams, collected nightly from their bedrooms.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "Sleep paralysis is the only horror film where everyone gets a private screening.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "The scariest person at any funeral is the husband who is a little too calm.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "Every family has one relative nobody leaves alone with the kids, and nobody has ever said why out loud.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "The most dangerous sentence ever said to a child is 'don't tell your mother'.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "Most people have held a door open for someone who later turned up on the news, and been thanked for it.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "Every house has had at least one night where someone stood outside it for a while, and nobody inside ever knew.",
-    "why": "12-18 owner: not liked (being watched)"
-   },
-   {
-    "text": "Somewhere a stranger has a photo of another stranger in the background, and that stranger has no idea it exists.",
-    "why": "12-18 owner: not liked (being watched)"
-   },
-   {
-    "text": "An ice cream van playing its song down the street at 3am in January.",
-    "why": "12-18 owner: not liked (one wrong detail)",
-    "reason": "one wrong detail"
-   },
-   {
-    "text": "A car parked across the road with its engine running every night for a week, and nobody ever gets out.",
-    "why": "12-18 owner: not liked (one wrong detail)",
-    "reason": "one wrong detail"
-   },
-   {
-    "text": "A school at midnight with every classroom light on and nobody inside.",
-    "why": "12-18 owner: not liked (one wrong detail)",
-    "reason": "one wrong detail"
-   },
-   {
-    "text": "A hotel corridor at night where every door is shut except one, and that one is the room next door.",
-    "why": "12-18 owner: not liked (one wrong detail)",
-    "reason": "one wrong detail"
-   },
-   {
-    "text": "Night jobs that are secretly the first ten minutes of a horror film:\nmuseum security\nhospital porter on the night shift\nmotel cleaner\nlighthouse keeper\npetrol station at 4am\nmorgue attendant",
-    "why": "12-18 owner: not liked (lists)"
-   },
-   {
-    "text": "Things that should never be answered after midnight:\na knock with no footsteps before it\na call from a number that's been dead for years\na name called from the wrong room\na child's voice in a house with no children",
-    "why": "12-18 owner: not liked (lists)"
-   },
-   {
-    "text": "Medieval Europe put pigs on trial for murder, with lawyers, and some of them were hanged in public.",
-    "why": "12-18 owner: not liked (true and dark)"
-   },
-   {
-    "text": "Victorian families kept a dead relative's hair in jewellery and wore it every day.",
-    "why": "12-18 owner: not liked (true and dark)"
-   },
-   {
-    "text": "E.T. is a government quarantining a child's house because of the dying thing he kept in his wardrobe.",
-    "why": "12-18 owner: not liked (a classic retold)"
-   },
-   {
-    "text": "Most people would push one stranger to save five, right up until the stranger turns round and looks at them.",
-    "why": "12-18 owner: not liked (who to root for)"
-   },
-   {
-    "text": "If everyone could see how often their friends mentioned them, most friend groups would turn out to be one person.",
-    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
-    "reason": "too written, too long, no sharp turn"
-   },
-   {
-    "text": "The cult's prophecy fails on Sunday. By Monday morning, the leader has a new date and everyone else has a private reason it was their fault.",
-    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
-    "reason": "too written, too long, no sharp turn"
-   },
-   {
-    "text": "Cults don't ban your old friends. They just make you miss three dinners, then act wounded when the invitations stop.",
-    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
-    "reason": "too written, too long, no sharp turn"
-   },
-   {
-    "text": "The con artist says most people wouldn't understand. By the second coffee, you're too busy proving you do to ask where the money goes.",
-    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
-    "reason": "too written, too long, no sharp turn"
-   },
-   {
-    "text": "Cults never punish questions. They just stop inviting the person who asked, until the questions stop on their own.",
-    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
-    "reason": "too written, too long, no sharp turn"
-   },
-   {
-    "text": "A cult never has to ban books. By the time it would matter, only one person inside still reads them.",
-    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
-    "reason": "too written, too long, no sharp turn"
-   },
-   {
-    "text": "Every cult leader has a story about the night they almost died. It's the only story every member knows by heart.",
-    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
-    "reason": "too written, too long, no sharp turn"
-   },
-   {
-    "text": "Cults don't forbid questions. They keep one person whose job is asking them, so every doubt arrives with a friendly face.",
-    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
-    "reason": "too written, too long, no sharp turn"
-   },
-   {
-    "text": "Cults rarely stop anyone leaving. They just want to know who you were going to tell, so they can call that person first, before you reach the station.",
-    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
-    "reason": "too written, too long, no sharp turn"
-   },
-   {
-    "text": "If children could choose new parents at 18, some parents would only start being lovely at 17 years and 11 months.",
-    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
-    "reason": "too written, too long, no sharp turn"
-   },
-   {
-    "text": "If luck could be willed to someone else, the last week of a rich man's life would be the best-attended family reunion on earth.",
-    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
-    "reason": "too written, too long, no sharp turn"
-   },
-   {
-    "text": "If you could sell your nightmares, the richest would fund theme parks that never close.",
-    "why": "12-19: the owner rejected TD1"
-   },
-   {
-    "text": "Aladdin is a horror film about a street rat enslaved by a lamp, granting wishes that bind a kingdom to a tyrant.",
-    "why": "12-19: the owner rejected TD2"
-   },
-   {
-    "text": "The first gift a cult gives is a bedtime story you never asked for.",
-    "why": "12-19: the owner rejected TD3"
-   },
-   {
-    "text": "The clocks go back and everyone lives an hour twice. Nobody ever checks who didn't.",
-    "why": "12-19: the owner rejected TD4"
-   },
-   {
-    "text": "Manga people would pay to read again for the first time:\nthe Eclipse\nhow Devilman ends\nAmigara Fault's last page\nthe end of Goodnight Punpun",
-    "why": "12-19: the owner rejected TD5"
-   },
-   {
-    "text": "A world where every lie sprouts a tiny black flower on your neck would make politicians look like gardens.",
-    "why": "12-19: the owner rejected TD6"
-   },
-   {
-    "text": "Frozen is a horror film about an older sister whose fear of love freezes an entire kingdom, trapping everyone in eternal silence.",
-    "why": "12-19: the owner rejected TD7"
-   },
-   {
-    "text": "The first thing a cult steals is your ability to say no, silently.",
-    "why": "12-19: the owner rejected TD8"
-   },
-   {
-    "text": "Nobody ever eats the winning cake at a village fete. The praise just gets louder every year.",
-    "why": "12-19: the owner rejected TD9"
-   },
-   {
-    "text": "Monsters people quietly root for, a list nobody agrees on:\nKing Kong, stolen from his island\nMedusa, cursed for someone else's crime\nFrankenstein's creature, asking for one friend\nGodzilla, made by the bombs\nthe Babadook, grief that moved in and never left",
-    "why": "12-19: the owner rejected TD10"
-   },
-   {
-    "text": "If one night a year you woke up as whoever you hurt most, some people would just stop sleeping.",
-    "why": "12-19: the owner rejected TD11"
-   },
-   {
-    "text": "Home Alone is a horror film about a child left unattended who turns his house into a lethal maze for unsuspecting burglars.",
-    "why": "12-19: the owner rejected TD12"
-   },
-   {
-    "text": "If every lie added a second to your lifespan, the most honest people would die first.",
-    "why": "12-19: the owner rejected TD1: fucking obvious",
-    "reason": "obvious"
-   },
-   {
-    "text": "Ruining a young man's reputation is a kindness if it saves him from the pressure of actually succeeding.",
-    "why": "12-19: the owner rejected TD2: not relevant to dreadr",
-    "reason": "not relevant to this account"
-   },
-   {
-    "text": "Winnie the Pooh is a horror film about stuffed animals living in a forest where there are no adults to stop them.",
-    "why": "12-19: the owner rejected TD3: shit"
-   },
-   {
-    "text": "The cost of being the most beautiful person in the room is the ability to recognize yourself in the mirror.",
-    "why": "12-19: the owner rejected TD4: irrelevant",
-    "reason": "not relevant to this account"
-   },
-   {
-    "text": "An open field in full sun is worse than any dark basement: you can see it coming for twenty minutes.",
-    "why": "12-19: the owner rejected TD5: makes no sense out of context to a random threads user scrolling by",
-    "reason": "makes no sense out of context to a random threads user scrolling by"
-   },
-   {
-    "text": "Miracles are promised, yet God spends eternity cataloguing your smallest failures.",
-    "why": "12-19: the owner rejected TD6: irrelevant",
-    "reason": "not relevant to this account"
-   },
-   {
-    "text": "The first thing a cult records is the exact cadence of your breathing; later they sync their speeches to it.",
-    "why": "12-19: the owner rejected TD7: not relevant",
-    "reason": "not relevant to this account"
-   },
-   {
-    "text": "Minor evils people quietly commit every week, a list nobody agrees on:\nletting a rumour spread because they disliked the person\nwalking slower when someone behind them is in a rush\npretending a text never arrived until the event is over\nwatching someone search for something they threw out",
-    "why": "12-19: the owner rejected TD9: not a good angle",
-    "reason": "not a good angle"
-   },
-   {
-    "text": "‘It’s what they would have wanted’ is the easiest lie on earth, because the only witness is in a box.",
-    "why": "12-19: the owner rejected TD10: not good"
-   },
-   {
-    "text": "If people could trade physical traits, the rich would pay for eyes that have never seen a slum.",
-    "why": "12-19: the owner rejected TD11: not good"
-   },
-   {
-    "text": "She sent a sunrise meme, then tagged you in a midnight discussion about devotion.",
-    "why": "12-19: the owner rejected TD12: not relevant",
-    "reason": "not relevant to this account"
-   },
-   {
-    "text": "Every cult starts with someone who is very, very kind.",
-    "reason": "12-23 owner: drop cults"
-   },
-   {
-    "text": "Somewhere out there, someone knows another person's daily routine better than they do, and has never once spoken to them.",
-    "reason": "12-23 owner: drop cults"
-   },
-   {
-    "text": "Cults don't recruit lonely people. They recruit people in the week after something terrible happens to them.",
-    "reason": "12-23 owner: drop cults"
-   },
-   {
-    "text": "The first thing every cult takes is sleep. The money comes later.",
-    "reason": "12-23 owner: drop cults"
-   },
-   {
-    "text": "No cult has ever called itself a cult. Every single one calls itself a family.",
-    "reason": "12-23 owner: drop cults"
-   },
-   {
-    "text": "Every con starts the same way: the con artist does a small favour first, and waits.",
-    "reason": "12-23 owner: drop cults"
-   },
-   {
-    "text": "Almost everyone can spot a cult from the outside. Almost nobody inside one ever has.",
-    "reason": "12-23 owner: drop cults"
-   },
-   {
-    "text": "The scariest people in a cult aren't the believers. They're the ones who stopped believing years ago and stayed anyway.",
-    "reason": "12-23 owner: drop cults"
-   },
-   {
-    "text": "Every cult has one rule that sounds kind and one rule nobody is allowed to write down.",
-    "reason": "12-23 owner: drop cults"
-   },
-   {
-    "text": "Toy Story is a horror film about a house full of toys that go dead still the moment a human walks in.",
-    "reason": "12-23 owner: no films or familiar stories seen through a horror lens"
-   },
-   {
-    "text": "Charlie and the Chocolate Factory is a horror film where children vanish one by one and the staff sing about it.",
-    "reason": "12-23 owner: no films or familiar stories seen through a horror lens"
-   },
-   {
-    "text": "The Wizard of Oz is about a girl who kills a woman the minute she arrives, then gets sent to kill the sister.",
-    "reason": "12-23 owner: no films or familiar stories seen through a horror lens"
-   },
-   {
-    "text": "Mufasa in the stampede was most kids' first horror film, and nobody warned the parents.",
-    "reason": "12-23 owner: no films or familiar stories seen through a horror lens"
-   },
-   {
-    "text": "Peter Pan is a grown man who flies into children's bedrooms at night and takes them somewhere they never grow up.",
-    "reason": "12-23 owner: no films or familiar stories seen through a horror lens"
-   },
-   {
-    "text": "Films people watch once and never again, a list nobody agrees on:\nMartyrs (2008)\nCome and See (1985)\nThreads (1984)\nRequiem for a Dream (2000)\nThe Road (2009)",
-    "reason": "12-23 owner: no lists"
-   },
-   {
-    "text": "What people would honestly sell their soul for:\ntheir ex seeing them doing well\none more year with the dog\na parking space right outside\nknowing who really loved them",
-    "reason": "12-23 owner: no lists"
-   },
-   {
-    "text": "Cults make disbelief feel like betrayal of everyone you love.",
-    "reason": "12-23 owner: drop cults"
-   },
-   {
-    "text": "You left the cult. The nearest job is fifty miles away.",
-    "reason": "12-23 owner: drop cults"
-   },
-   {
-    "text": "Bambi is a horror film where the only kindness a child knows is shot dead, then the world burns.",
-    "reason": "12-23 owner: no films or familiar stories seen through a horror lens"
-   },
-   {
-    "text": "Demons people would summon for petty reasons, a list nobody agrees on:\nA demon for perfect winged liner daily\nOne who erases you from ex's memory\nOne who makes rent pay itself\nOne who silences loud chewers forever\nOne who makes them text back first",
-    "reason": "12-23 owner: no lists"
-   },
-   {
-    "text": "A cult doesn't ask you to do something evil. They ask you to do something necessary for the group.",
-    "reason": "12-23 owner: drop cults"
-   },
-   {
-    "text": "Coco is a horror film where a murdered musician traps his great-grandson in the land of the dead to steal a blessing.",
-    "reason": "12-23 owner: no films or familiar stories seen through a horror lens"
-   },
-   {
-    "text": "Powers that cost the one thing you'd die for, a list nobody agrees on:\nimmortality but you forget every face you love\nmind reading but you hear your mother's disappointment\nhealing hands but the pain transfers to your child\nprophecy but every vision costs a memory\nshapeshifting but your true form stops existing",
-    "reason": "12-23 owner: no lists"
-   },
-   {
-    "text": "If apologies transferred life force, the most polite people would die young.",
-    "reason": "12-23 Claude, owner-endorsed (B): A clean what-if, but the turn is the first one anyone reaches for."
-   },
-   {
-    "text": "Power cut saves you eight hours of sleep debt. You light your phone flashlight instead. Same interest rate.",
-    "reason": "12-23 Claude, owner-endorsed (C): Lost: the power cut, sleep debt and 'same interest rate' never connect."
-   },
-   {
-    "text": "If tarot cards dictated the house's weather, The Star would bring a rain that only falls on things you cannot replace.",
-    "reason": "12-23 Claude, owner-endorsed (B): A good image, but it needs the tarot rule explained first."
-   },
-   {
-    "text": "The skin bristles the same way for a haunting melody and a predator in the grass.",
-    "reason": "12-23 Claude, owner-endorsed (B): True and eerie, but it reads like a fact more than dread."
-   },
-   {
-    "text": "A world where things hunt by color vision would make the goth aesthetic a requirement for survival.",
-    "reason": "12-23 Claude, owner-endorsed (C): The goth turn is a joke on an aesthetic, not dread."
-   },
-   {
-    "text": "If you could trade your sense of taste for a higher IQ, the smartest people in the world would eat cardboard.",
-    "reason": "12-23 Claude, owner-endorsed (C): Cardboard is a weak payoff, and it isn't dark."
-   },
-   {
-    "text": "The black cat notarizes your 3am bargains. It only refuses the stamp when the cost is yours.",
-    "reason": "12-23 Claude, owner-endorsed (B): Good dark bargain, but 'notarizes' is a clumsy word.",
-    "angle": "The Empty Aisle"
-   },
-   {
-    "text": "If Death transfers debt to the killer, the most indebted people would start paying assassins.",
-    "reason": "12-23 Claude, owner-endorsed (B): Clever, but the logic takes two reads.",
-    "angle": "Tarot as Law"
-   },
-   {
-    "text": "New mirrors show your reflection blinking three seconds late. You stop using them, but you keep checking the glass just in case.",
-    "reason": "12-23 Claude, owner-endorsed (B): Last round's late-blinking reflection again, told longer.",
-    "angle": "Goth Survival Tactics"
-   },
-   {
-    "text": "Strawberries in the punnet rot to mush while you're still holding them. 3pm, aisle four.",
-    "reason": "12-23 Claude, owner-endorsed (B): Creepy, but rot is a mild payoff for the setup.",
-    "angle": "daylight dread"
-   },
-   {
-    "text": "Your blink hides your soul for a nanosecond. Something else uses those minutes.",
-    "reason": "12-23 Claude, owner-endorsed (C): Muddled: a nanosecond, then 'those minutes'.",
-    "angle": "organic treason"
-   },
-   {
-    "text": "A shadow purchases your first kiss memory; you pay with the Tuesday you felt pure.",
-    "reason": "12-23 Claude, owner-endorsed (C): Muddled: who buys what with which memory is unclear.",
-    "angle": "Bargain Ledger"
-   },
-   {
-    "text": "Thrift store sweaters come pre-hollowed. Moths ate the stranger's Tuesday, now they're eating yours.",
-    "reason": "12-23 Claude, owner-endorsed (B): The third 'Tuesday' of the batch; the moth idea is wearing thin.",
-    "angle": "Moths Eat Memories"
-   },
-   {
-    "text": "If nightmares were rent, the rich would sleep soundly in the dark.",
-    "reason": "12-23 Claude, owner-endorsed (C): The turn doesn't follow: why would the rich sleep soundly?",
-    "angle": "what-if worlds"
-   },
-   {
-    "text": "If you could buy an extra hour of daylight, you'd see who follows you in the gaps.",
-    "reason": "12-23 Claude, owner-endorsed (C): Muddled: why would extra daylight show who follows you?",
-    "angle": "daylight dread"
-   },
-   {
-    "text": "If apologies knitted flesh, the most violent people would be surrounded by devotees begging to be broken.",
-    "reason": "12-23 Claude, owner-endorsed (C): Muddled: devotees begging to be broken doesn't follow.",
-    "angle": "Forgiveness as Flesh Knitting"
-   },
-   {
-    "text": "A moth hole in your cuff erases the Tuesday you first wore it.",
-    "reason": "12-23 Claude, owner-endorsed (B): Another moth-and-Tuesday post.",
-    "angle": "The Empty Aisle"
-   },
-   {
-    "text": "If candles burned the time you had left with someone, the most desperate people would live in total darkness.",
-    "reason": "12-23 Claude, owner-endorsed (B): Dark, but 'live in total darkness' doesn't quite follow.",
-    "angle": "Candle Countdown"
-   },
-   {
-    "text": "Borrow time from your future and the high achievers wake up ancient by Tuesday.",
-    "reason": "12-23 Claude, owner-endorsed (B): A second 'Tuesday', and the borrowed-time idea from last round.",
-    "angle": "what-if worlds"
-   },
-   {
-    "text": "The Hermit kills your phone at 9am. By 11 you recall a murder you didn't commit.",
-    "reason": "12-23 Claude, owner-endorsed (C): Lost: the Hermit card and the murder don't connect.",
-    "angle": "Tarot as Local Law"
-   },
-   {
-    "text": "The poor forget their children first because they can't afford new coats.",
-    "reason": "12-23 Claude, owner-endorsed (C): Muddled: why would the poor forget their children first?",
-    "angle": "Moths Eat Memories"
-   },
-   {
-    "text": "If death was a subscription, the poor would just be ghosts waiting for their accounts to clear.",
-    "reason": "12-23 Claude, owner-endorsed (B): Dark, but 'waiting for accounts to clear' is mild.",
-    "angle": "what-if worlds"
-   },
-   {
-    "text": "If shadows pointed to your fear, psychiatrists would schedule sessions for high noon.",
-    "reason": "12-23 Claude, owner-endorsed (B): Clever, but you have to work out why noon.",
-    "angle": "what-if worlds"
-   },
-   {
-    "text": "999 call drops. The dispatcher hears how competent you were. It changes nothing.",
-    "reason": "12-23 Claude, owner-endorsed (C): Muddled: what changes nothing, and why does it matter?",
-    "angle": "Competence Penalty"
-   },
-   {
-    "text": "The empty supermarket at 3pm feels like the world ended.",
-    "reason": "12-23 Claude, owner-endorsed (B): Familiar liminal feeling; mild.",
-    "angle": "daylight dread"
-   },
-   {
-    "text": "Black jeans stain the darkest where you pretend you haven't failed.",
-    "reason": "12-23 Claude, owner-endorsed (C): A metaphor you have to decode.",
-    "angle": "daylight dread"
-   },
-   {
-    "text": "Neighbors don't sweep to clean. They sweep to ensure the debt stays on their side of the street.",
-    "reason": "12-23 Claude, owner-endorsed (C): Muddled: what debt? And the 'don't X. They Y' shape.",
-    "angle": "Salt Line Inversion"
-   },
-   {
-    "text": "The phantom limb aches for the hand that held the knife. Your body mourns what your mind buried.",
-    "reason": "12-23 Claude, owner-endorsed (C): Muddled: whose knife? The second line explains it.",
-    "angle": "organic treason"
-   },
-   {
-    "text": "The checkout scanner beeps your remaining Tuesdays. The cashier still asks paper or plastic.",
-    "reason": "12-23 Claude, owner-endorsed (B): A good image, but 'Tuesdays' again.",
-    "angle": "daylight dread"
-   },
-   {
-    "text": "The hallway mirror reflects your balance; the reflection demands a signature before dawn.",
-    "reason": "12-23 Claude, owner-endorsed (C): Muddled: what balance, what signature?",
-    "angle": "Salt Line Inversion"
-   },
-   {
-    "text": "A world where eye contact transfers memories would make the subway a minefield.",
-    "reason": "12-23 Claude, owner-endorsed (B): Fine premise, mild payoff.",
-    "angle": "what-if worlds"
-   },
-   {
-    "text": "Doubt compounds at 400% APR; the first \"what if\" bankrupts the saint.",
-    "reason": "12-23 Claude, owner-endorsed (C): A metaphor you have to decode.",
-    "angle": "Faith as Credit Score"
-   },
-   {
-    "text": "If candle flames guttered during self-deception, an apology would just be a way to put out the lights.",
-    "reason": "12-23 Claude, owner-endorsed (C): Muddled: an apology putting out the lights doesn't follow.",
-    "angle": "Candle Confessionals"
-   },
-   {
-    "text": "The windows aren't for looking out; they're for the house to check your expiration date.",
-    "reason": "12-23 Claude, owner-endorsed (B): Creepy, but the 'aren't X; they're Y' shape.",
-    "angle": "Salt Line Inversion"
-   },
-   {
-    "text": "If mirrors showed your physical age based on stress, Mondays would be terrifying.",
-    "reason": "12-23 Claude, owner-endorsed (B): A joke more than dread.",
-    "angle": "what-if worlds"
-   },
-   {
-    "text": "Fingers remember the lock code even after the thinker erases the house.",
-    "reason": "12-23 Claude, owner-endorsed (C): Muddled: which thinker, which house?",
-    "angle": "organic treason"
-   },
-   {
-    "text": "A hole in a funeral shroud erases the grief of the living.",
-    "reason": "12-23 Claude, owner-endorsed (C): Muddled: a hole erasing grief doesn't follow.",
-    "angle": "Moths Eat Memories"
-   },
-   {
-    "text": "Daylight horror is worse because the shadows have nowhere to hide their teeth.",
-    "reason": "12-23 Claude, owner-endorsed (C): Muddled: shadows hiding teeth?",
-    "angle": "daylight dread"
-   },
-   {
-    "text": "If candle flames died during self-deception, the 'perfect' couple would spend every anniversary dinner in total darkness.",
-    "reason": "12-23 Claude, owner-endorsed (B): A liked line reworded.",
-    "angle": "Candle Confessionals"
-   },
-   {
-    "text": "If prayers came with itemized receipts, the 'thoughts and prayers' crowd would be bankrupt by Tuesday.",
-    "reason": "12-23 Claude, owner-endorsed (B): Satire more than dread, and 'Tuesday' again.",
-    "angle": "what-if worlds"
-   },
-   {
-    "text": "Death makes everything in the house rot, except for the things you stole.",
-    "reason": "12-23 Claude, owner-endorsed (C): Muddled: why would stolen things not rot?",
-    "angle": "Tarot Weather Forecast"
-   },
-   {
-    "text": "Thrift stores are just piles of discarded Tuesdays, waiting for someone else to put on the hole in the back.",
-    "reason": "12-23 Claude, owner-endorsed (C): Muddled, and 'Tuesdays' again.",
-    "angle": "Moths Eat Memories"
-   },
-   {
-    "text": "The skin bristles at a touch the mind spent years pretending never happened.",
-    "reason": "12-23 Claude, owner-endorsed (B): Clear, but heavy rather than dread.",
-    "angle": "organic treason"
-   },
-   {
-    "text": "That hesitation to trust a smile is the ancestral memory of a knife in the dark.",
-    "reason": "12-23 Claude, owner-endorsed (B): The ancestral-memory idea again.",
-    "angle": "Ancestral Timeshare"
-   },
-   {
-    "text": "If every posed photo stole the memory of how the moment actually felt, influencers would be the only ones who never existed.",
-    "reason": "12-23 Claude, owner-endorsed (C): Muddled ending.",
-    "angle": "what-if worlds"
-   },
-   {
-    "text": "The shop sells black clothes because stains wash out. Evidence does not.",
-    "reason": "12-24 Claude, owner-endorsed (C): Muddled.",
-    "angle": "The Lighting Deal"
-   },
-   {
-    "text": "If shadows could be borrowed for one night, the first thing people would steal is an alibi.",
-    "reason": "12-24 Claude, owner-endorsed (B): Clever, but the logic is loose.",
-    "angle": "what-if worlds"
-   },
-   {
-    "text": "In a library of unsolved disappearances, the late fee for your own book is the time you have left.",
-    "reason": "12-24 Claude, owner-endorsed (C): Muddled.",
-    "angle": "The Thriller Library"
-   },
-   {
-    "text": "The poor forget their children first.",
-    "reason": "12-24 Claude, owner-endorsed (C): Muddled, and turned down before.",
-    "angle": "Moths Eat Memories"
-   },
-   {
-    "text": "The bus window blinks before you do. It is getting faster.",
-    "reason": "12-24 Claude, owner-endorsed (B): The late-blinking reflection again.",
-    "angle": "daylight dread"
-   },
-   {
-    "text": "Your gums remember the temperature of the hand that broke your fingers before your mind accepts the apology.",
-    "reason": "12-24 Claude, owner-endorsed (C): Muddled.",
-    "angle": "organic treason"
-   },
-   {
-    "text": "If you could see the strings controlling people, you'd realize some are being pulled by things that aren't in the room.",
-    "reason": "12-24 Claude, owner-endorsed (B): Vague.",
-    "angle": "what-if worlds"
-   },
-   {
-    "text": "Every unspoken sorry adds weight to the porcelain hands holding your childhood.",
-    "reason": "12-24 Claude, owner-endorsed (C): Muddled.",
-    "angle": "Doll Debt"
-   },
-   {
-    "text": "The panic when you lose your way in a crowd is a memory of a village burned.",
-    "reason": "12-24 Claude, owner-endorsed (B): The ancestral-memory idea again.",
-    "angle": "Ancestral Timeshare"
-   },
-   {
-    "text": "Doll debt is paid in footsteps, starting with the one behind your bed.",
-    "reason": "12-24 Claude, owner-endorsed (C): Muddled.",
-    "angle": "Doll Debt"
-   },
-   {
-    "text": "The house takes the guests first when the rent is overdue.",
-    "reason": "12-24 Claude, owner-endorsed (B): The late-rent house again.",
-    "angle": "Salt Line Inversion"
-   },
-   {
-    "text": "Your hand pulls back from the stove before the pain reaches the part of you that screams.",
-    "reason": "12-24 Claude, owner-endorsed (B): A reflex fact, not dread.",
-    "angle": "organic treason"
-   },
-   {
-    "text": "If you could trade a memory for a wish, the most powerful people would have no idea why they wanted the power.",
-    "reason": "12-24 Claude, owner-endorsed (C): Muddled.",
-    "angle": "what-if worlds"
-   },
-   {
-    "text": "The flinch at raised voices is your grandfather's trench reflex, and you are the current tenant paying rent in cortisol.",
-    "reason": "12-24 Claude, owner-endorsed (C): Jargon, and the ancestral idea again.",
-    "angle": "Ancestral Timeshare"
-   },
-   {
-    "text": "The hair stands up before the mind sees the thing watching from the dark.",
-    "reason": "12-24 Claude, owner-endorsed (B): Familiar.",
-    "angle": "organic treason"
-   },
-   {
-    "text": "Pull a card for fun and the deck assigns a debt due by Tuesday. The Tower appears while you are still shuffling.",
-    "reason": "12-24 Claude, owner-endorsed (C): Muddled, and 'Tuesday' again.",
-    "angle": "Tarot Owed"
-   },
-   {
-    "text": "Turning the key is a signature on a lease that only ends when the lock forgets you.",
-    "reason": "12-24 Claude, owner-endorsed (C): Muddled.",
-    "angle": "The Basement Deed"
-   },
-   {
-    "text": "The fingers forget the lock code while the mind still believes it knows it.",
-    "reason": "12-24 Claude, owner-endorsed (B): Mild.",
-    "angle": "organic treason"
-   },
-   {
-    "text": "God's roadmap has your breakdown listed under deliverables.",
-    "reason": "12-24 Claude, owner-endorsed (B): The corporate-God joke again.",
-    "angle": "God Is Competent"
-   },
-   {
-    "text": "The room spins before the body admits it is drowning.",
-    "reason": "12-24 Claude, owner-endorsed (C): Muddled.",
-    "angle": "organic treason"
-   },
-   {
-    "text": "Parents leave every light on to keep the dark from showing their children they are not fine.",
-    "reason": "12-25 Claude, owner-endorsed (B): Muddled: why lights hide that the parents are not fine.",
-    "angle": "Candle Confessionals"
-   },
-   {
-    "text": "If you could borrow time from your future self, the desperate would age in hours before rent is due.",
-    "reason": "12-25 Claude, owner-endorsed (B): A what-if that never lands.",
-    "angle": "what-if worlds"
-   },
-   {
-    "text": "The black cat collects the rent in dust you cannot see.",
-    "reason": "12-25 Claude, owner-endorsed (C): Muddled: rent in dust.",
-    "angle": "The Basement Deed"
-   },
-   {
-    "text": "Your luck isn't random; it's just the weight being added to the eventual fall.",
-    "reason": "12-25 Claude, owner-endorsed (B): Familiar fatalism.",
-    "angle": "God Is Competent"
-   },
-   {
-    "text": "Moths don’t chase light. They chase the wax that burns while you pretend you are okay.",
-    "reason": "12-25 Claude, owner-endorsed (C): Muddled: moths, wax and pretending you are okay don't add up.",
-    "angle": "Candle Confessionals"
-   },
-   {
-    "text": "The skin bristles to feel the displacement of air before the touch actually lands.",
-    "reason": "12-25 Claude, owner-endorsed (B): A body fact, not dread.",
-    "angle": "organic treason"
-   },
-   {
-    "text": "One legal murder per person. The person who always holds the door is just imagining how easy it would be to close it.",
-    "reason": "12-25 Claude, owner-endorsed (B): The one-legal-murder premise again.",
-    "angle": "One Murder"
-   },
-   {
-    "text": "The receipt for a saved life doesn't charge money. It charges the decades you'll spend wishing you hadn't survived.",
-    "reason": "12-25 Claude, owner-endorsed (B): Grim without a turn.",
-    "angle": "The Fine-Print Salvation"
-   },
-   {
-    "text": "Color draws the hunt. Black draws nothing. You are invisible to the thing, and to the person waving at you.",
-    "reason": "12-25 Claude, owner-endorsed (C): Muddled.",
-    "angle": "The Goth Visibility Tax"
-   },
-   {
-    "text": "Your own house feels like someone else's because your grandmother hid in it.",
-    "reason": "12-25 Claude, owner-endorsed (B): Muddled: why the grandmother hid.",
-    "angle": "Ancestral Timeshare"
-   },
-   {
-    "text": "A bright laundromat where the dryers spin clothes for people who haven't arrived yet.",
-    "reason": "12-25 Claude, owner-endorsed (B): The laundromat line again.",
-    "angle": "daylight dread"
-   },
-   {
-    "text": "Your stomach turns at a laugh the mind has not yet decided is cruel.",
-    "reason": "12-25 Claude, owner-endorsed (B): Subtle, no dread.",
-    "angle": "organic treason"
-   },
-   {
-    "text": "If children inherited their parents' regrets, toddlers would wake up with a lifetime of guilt.",
-    "reason": "12-25 Claude, owner-endorsed (B): Mild.",
-    "angle": "what-if worlds"
-   },
-   {
-    "text": "A sunny afternoon where the ice in your drink freezes into a key you lost years ago.",
-    "reason": "12-25 Claude, owner-endorsed (B): Surreal, not dread.",
-    "angle": "daylight dread"
-   },
-   {
-    "text": "One legal murder per citizen would mean drivers never honk.",
-    "reason": "12-25 Claude, owner-endorsed (B): The one-legal-murder drivers joke again.",
-    "angle": "what-if worlds"
-   },
-   {
-    "text": "Trade the taste of wine for a charm against the blind; the blind can now see exactly where you are.",
-    "reason": "12-25 Claude, owner-endorsed (C): Muddled.",
-    "angle": "Witchy Bargain Shape"
-   },
-   {
-    "text": "Tarot receipts that charge memories; the Tower costs the memory of the only place you ever felt safe.",
-    "reason": "12-25 Claude, owner-endorsed (B): The receipts idea again.",
-    "angle": "Tarot Receipts"
-   },
-   {
-    "text": "The police take your dreams first at the station, before they read you your rights.",
-    "reason": "12-25 Claude, owner-endorsed (B): Odd, no dread.",
-    "angle": "The Basement Deed"
-   },
-   {
-    "text": "Tears rise for grief and relief without knowing which one you feel.",
-    "reason": "12-25 Claude, owner-endorsed (B): Mild.",
-    "angle": "Body Traitor"
-   },
-   {
-    "text": "One legal murder per person. You aren't forgiving them; you're just deciding if they're worth the only shot you get.",
-    "reason": "12-25 Claude, owner-endorsed (B): The one-legal-murder premise again.",
-    "angle": "One Murder"
-   },
-   {
-    "text": "The all-black wardrobe is for interviews because mourning clothes signal you've already buried the version of you that had hope.",
-    "reason": "12-25 Claude, owner-endorsed (C): Overwritten and muddled.",
-    "angle": "The Black Wardrobe Rule"
-   },
-   {
-    "text": "Your voice tells the joke before your mind decides it is funny.",
-    "reason": "12-25 Claude, owner-endorsed (B): The body-before-the-mind point again.",
-    "angle": "organic treason"
-   },
-   {
-    "text": "Your black cat isn't indifferent; it's just stamping your 3am deals with a paw print you can't see.",
-    "reason": "12-25 Claude, owner-endorsed (B): Whimsy, no dread.",
-    "angle": "Cat Notary"
-   },
-   {
-    "text": "A world where prayers require a witness would make churches the loneliest rooms on earth.",
-    "reason": "12-25 Claude, owner-endorsed (C): Doesn't follow: a witness rule would fill churches, not empty them.",
-    "angle": "what-if worlds"
-   },
-   {
-    "text": "The whisper in your ear and the knife at your back look identical to your eyes.",
-    "reason": "12-25 Claude, owner-endorsed (C): Muddled.",
-    "angle": "Pupil Parity"
-   },
-   {
-    "text": "The basement light turns itself off. The tenant upstairs is no longer the only one paying rent.",
-    "reason": "12-25 Claude, owner-endorsed (C): Muddled.",
-    "angle": "Ancestral Timeshare"
-   },
-   {
-    "text": "The landlord owns the threshold; every noon you sweep to renew a lease you never signed.",
-    "reason": "12-25 Claude, owner-endorsed (C): Muddled.",
-    "angle": "Sweeping Hours"
-   },
-   {
-    "text": "The eyes open after the heart stops. The body keeps seeing while the mind is already gone.",
-    "reason": "12-25 Claude, owner-endorsed (B): Dubious fact, no turn.",
-    "angle": "organic treason"
-   },
-   {
-    "text": "A bright bathroom where the mirror reflection stays to watch you walk away.",
-    "reason": "12-25 Claude, owner-endorsed (B): The reflection that stays again, in other words.",
-    "angle": "daylight dread"
-   },
-   {
-    "text": "If every smile cost a year of life, customer service would be the most honest job on earth.",
-    "reason": "12-25 Claude, owner-endorsed (B): The smiling-customer-service what-if again.",
-    "angle": "what-if worlds"
-   },
-   {
-    "text": "The great-uncle in the photograph smiles too wide. He has been waiting for the current tenant to notice.",
-    "reason": "12-25 Claude, owner-endorsed (B): Odd word (tenant), no turn.",
-    "angle": "Ancestral Timeshare"
-   },
-   {
-    "text": "Your reflection says \"I love you\" first so you cannot mean it.",
-    "reason": "12-25 Claude, owner-endorsed (C): Muddled.",
-    "angle": "daylight dread"
-   },
-   {
-    "text": "If every lie lifted a nail from the skin, the most 'perfect' couples would wear gloves.",
-    "reason": "12-25 Claude, owner-endorsed (B): The lie-marks-the-skin what-if again.",
-    "angle": "The Somatic Lie"
-   },
-   {
-    "text": "The screen brightness is a beacon. The entity on the other side collects your attention in years.",
-    "reason": "12-25 Claude, owner-endorsed (C): Muddled.",
-    "angle": "The Basement Deed"
-   },
-   {
-    "text": "An all-black wardrobe makes you invisible to the happy. The shadows, however, recognize the uniform.",
-    "reason": "12-25 Claude, owner-endorsed (B): Muddled.",
-    "angle": "The Wardrobe Filter"
-   },
-   {
-    "text": "If the dead could choose one person to haunt for eternity, the most hated people would never have a moment of silence.",
-    "reason": "12-25 Claude, owner-endorsed (B): Mild.",
-    "angle": "what-if worlds"
-   },
-   {
-    "text": "If every candle you lit stole a minute from someone you love, the most romantic dinners would be the most cruel.",
-    "why": "owner 12-25: most of the Dreadr ones are bad, even the ones Claude graded post it",
-    "reason": "owner 12-25: most of the Dreadr ones are bad, even the ones Claude graded post it",
-    "angle": "what-if worlds"
-   },
-   {
-    "text": "If every lie lifted a nail from the skin, the most 'perfect' couples would wear gloves.",
-    "why": "owner 12-25: most of the Dreadr ones are bad, even the ones Claude graded post it",
-    "reason": "owner 12-25: most of the Dreadr ones are bad, even the ones Claude graded post it",
-    "angle": "The Somatic Lie"
-   },
-   {
-    "text": "A bright pharmacy where the pharmacist asks if the shadow is still complaining.",
-    "why": "owner 12-25: most of the Dreadr ones are bad, even the ones Claude graded post it",
-    "reason": "owner 12-25: most of the Dreadr ones are bad, even the ones Claude graded post it",
-    "angle": "daylight dread"
-   },
-   {
-    "text": "Melt a candle to see who hates you most. The wax forms the face of the person you love most.",
-    "why": "owner 12-25: most of the Dreadr ones are bad, even the ones Claude graded post it",
-    "reason": "owner 12-25: most of the Dreadr ones are bad, even the ones Claude graded post it",
-    "angle": "The Wax Mirror"
-   },
-   {
-    "text": "A prayer for a long life takes the years you would have spent being loved.",
-    "why": "owner 12-25: most of the Dreadr ones are bad, even the ones Claude graded post it",
-    "reason": "owner 12-25: most of the Dreadr ones are bad, even the ones Claude graded post it",
-    "angle": "The Fine-Print Salvation"
-   },
-   {
-    "text": "A parasite that eats your chronic pain and asks for nothing but a warm place to sleep in your skin.",
-    "why": "owner 12-25: most of the Dreadr ones are bad, even the ones Claude graded post it",
-    "reason": "owner 12-25: most of the Dreadr ones are bad, even the ones Claude graded post it",
-    "angle": "The Sympathetic Predator"
-   },
-   {
-    "text": "The screen brightness is a beacon. The entity on the other side collects your attention in years.",
-    "why": "owner 12-25: most of the Dreadr ones are bad, even the ones Claude graded post it",
-    "reason": "owner 12-25: most of the Dreadr ones are bad, even the ones Claude graded post it",
-    "angle": "The Basement Deed"
-   },
-   {
-    "text": "An all-black wardrobe makes you invisible to the happy. The shadows, however, recognize the uniform.",
-    "why": "owner 12-25: most of the Dreadr ones are bad, even the ones Claude graded post it",
-    "reason": "owner 12-25: most of the Dreadr ones are bad, even the ones Claude graded post it",
-    "angle": "The Wardrobe Filter"
-   },
-   {
-    "text": "The sneeze is a momentary blindness that lets the room rearrange itself.",
-    "why": "owner 12-25: most of the Dreadr ones are bad, even the ones Claude graded post it",
-    "reason": "owner 12-25: most of the Dreadr ones are bad, even the ones Claude graded post it",
-    "angle": "organic treason"
-   },
-   {
-    "text": "If the dead could choose one person to haunt for eternity, the most hated people would never have a moment of silence.",
-    "why": "owner 12-25: most of the Dreadr ones are bad, even the ones Claude graded post it",
-    "reason": "owner 12-25: most of the Dreadr ones are bad, even the ones Claude graded post it",
-    "angle": "what-if worlds"
-   },
-   {
-    "text": "A bright kitchen where the salt spills into the shape of a name you’ve spent years forgetting.",
-    "why": "owner 12-25: most of the Dreadr ones are bad, even the ones Claude graded post it",
-    "reason": "owner 12-25: most of the Dreadr ones are bad, even the ones Claude graded post it",
-    "angle": "daylight dread"
-   },
-   {
-    "text": "The muscle spasms in your sleep to shake off a hand that isn't there.",
-    "why": "owner 12-25: most of the Dreadr ones are bad, even the ones Claude graded post it",
-    "reason": "owner 12-25: most of the Dreadr ones are bad, even the ones Claude graded post it",
-    "angle": "organic treason"
-   },
-   {
-    "text": "People find covering mirrors weird until the reflection stops mimicking them, and then they nail the sheets to the glass.",
-    "why": "owner 12-27: the point is not a short horror story at all; that is not how Threads or its audience works",
-    "reason": "the point is not a short horror story at all; that is not how Threads or its audience works"
-   },
-   {
-    "text": "A security camera captures a figure entering the house at 3am. The figure is the homeowner, who is currently asleep in bed.",
-    "why": "owner 12-27: the point is not a short horror story at all; that is not how Threads or its audience works",
-    "reason": "the point is not a short horror story at all; that is not how Threads or its audience works"
-   },
-   {
-    "text": "People joke about the Death card until a stranger starts following them, and then they check the deck every hour.",
-    "why": "owner 12-27: the point is not a short horror story at all; that is not how Threads or its audience works",
-    "reason": "the point is not a short horror story at all; that is not how Threads or its audience works"
-   },
-   {
-    "text": "A father tucks his daughter in and kisses her forehead. The daughter asks why the man standing behind him is smiling.",
-    "why": "owner 12-27: the point is not a short horror story at all; that is not how Threads or its audience works",
-    "reason": "the point is not a short horror story at all; that is not how Threads or its audience works"
-   },
-   {
-    "text": "A black cat sits on the chest of a sleeping man. It is keeping something from climbing out of his throat.",
-    "why": "owner 12-27: the point is not a short horror story at all; that is not how Threads or its audience works",
-    "reason": "the point is not a short horror story at all; that is not how Threads or its audience works"
-   }
-  ],
   "overused": [
    "final girl",
    "we need to talk about",
    "jump scare culture",
    "the real monster was"
+  ],
+  "niche": [
+   {
+    "post": "What non-horror movie becomes absolutely terrifying when you think about what actually happened?",
+    "likes": 2500,
+    "replies": 931,
+    "reposts": 37,
+    "shares": 22
+   },
+   {
+    "post": "Neuroscience Fact\nOverthinking isn’t overthinking.\nIt’s a stress response loop that never completes.\nYour brain keeps scanning for threat that no longer exists.",
+    "likes": 2300,
+    "replies": 17,
+    "reposts": 159,
+    "shares": 35
+   },
+   {
+    "post": "If I'm listening to your true crime podcast and you say \"unalived,\" I'm turning it off. Immediately.",
+    "likes": 1600,
+    "replies": 133,
+    "reposts": 37,
+    "shares": 3
+   },
+   {
+    "post": "I love finding out that the women celebrities I always suspected of being Witchy are in fact full blown witches.",
+    "likes": 1100,
+    "replies": 36,
+    "reposts": 13,
+    "shares": 3
+   },
+   {
+    "post": "spooky season is a mindset 👻",
+    "likes": 539,
+    "replies": 53,
+    "reposts": 39,
+    "shares": 20
+   },
+   {
+    "post": "If you could remake any horror movie with The Muppets, which film would it be and which human character actor gets to keep their original part???",
+    "likes": 158,
+    "replies": 293,
+    "reposts": 5,
+    "shares": 13
+   },
+   {
+    "post": "Does anyone know of any Christmas music that gives off a witchy, spooky vibe? I’ve tried to find some but I haven’t had much luck",
+    "likes": 219,
+    "replies": 218,
+    "reposts": 10,
+    "shares": 12
+   },
+   {
+    "post": "Anyone need a little clarity going into the new year? Let me know in the comments. I’ll pull a single tarot card and offer you a short message for 2027. I’ll try to respond to as many as I can.",
+    "likes": 25,
+    "replies": 234,
+    "reposts": 0,
+    "shares": 2
+   },
+   {
+    "post": "Horror fans, what was the best horror you’ve read this year?",
+    "likes": 145,
+    "replies": 141,
+    "reposts": 10,
+    "shares": 8
+   },
+   {
+    "post": "Can we normalize giving spooky handmade gifts for Christmas?\nNot everyone wants another vanilla-scented candle.",
+    "likes": 286,
+    "replies": 38,
+    "reposts": 11,
+    "shares": 1
+   },
+   {
+    "post": "Hey guys! I'm on the hunt for some spooky & autumnal vibe books to stock for spooky season. Who's got some recs? (Self recs absolutely okay)",
+    "likes": 117,
+    "replies": 87,
+    "reposts": 9,
+    "shares": 9
+   },
+   {
+    "post": "I think I need a new fandom. All of mine are imploding or dead.\nI tried ACOTAR and didn't like the protagonist.\nMy friends are all into DCC but the contrarian in me is resisting.\nWhat should I get into?",
+    "likes": 43,
+    "replies": 137,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "For my true crime girlies.\nA question.\nWhats the most heartbreaking, kept you up at night, stuck with you since watching it documentary you’ve watched?",
+    "likes": 72,
+    "replies": 97,
+    "reposts": 3,
+    "shares": 13
+   },
+   {
+    "post": "Whats the craziest true crime doc to watch right now?",
+    "likes": 134,
+    "replies": 26,
+    "reposts": 8,
+    "shares": 25
+   },
+   {
+    "post": "I need more witch-y friends! 👻🖤💜🎃",
+    "likes": 190,
+    "replies": 39,
+    "reposts": 1,
+    "shares": 0
+   },
+   {
+    "post": "What's one daily ritual you might recommend to new witches?",
+    "likes": 124,
+    "replies": 41,
+    "reposts": 2,
+    "shares": 3
+   },
+   {
+    "post": "🎃👻 Spooky Season officially starts on September First and no I will not be taking criticisms.\n🧟🧛 Fellow spooky thriends, chime in! When does Spooky Season officially start for you?",
+    "likes": 94,
+    "replies": 51,
+    "reposts": 5,
+    "shares": 1
+   },
+   {
+    "post": "Who here is a big fan of horror movies? I'm looking for some genuinely terrifying recs.",
+    "likes": 42,
+    "replies": 68,
+    "reposts": 1,
+    "shares": 2
+   },
+   {
+    "post": "Spooky Season has arrived 👻🎃😈",
+    "likes": 138,
+    "replies": 5,
+    "reposts": 9,
+    "shares": 0
+   },
+   {
+    "post": "need a horror movie for tonight and i refuse to rewatch the same 5 again",
+    "likes": 32,
+    "replies": 56,
+    "reposts": 0,
+    "shares": 1
+   },
+   {
+    "post": "I love indie horror films! Any recommendations?\nThe more gore the better",
+    "likes": 27,
+    "replies": 53,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "Without mentioning The Conjuring, Insidious, or Saw:\nWhat’s the scariest movie ever made?",
+    "likes": 20,
+    "replies": 51,
+    "reposts": 1,
+    "shares": 1
+   },
+   {
+    "post": "Someone name the best true crime documentaries on Netflix please and thank you 😊",
+    "likes": 21,
+    "replies": 45,
+    "reposts": 0,
+    "shares": 4
+   },
+   {
+    "post": "Hey witchy ladies drop your favourite Yule ritual 🖤",
+    "likes": 76,
+    "replies": 14,
+    "reposts": 2,
+    "shares": 1
+   },
+   {
+    "post": "Each card in tarot is a picture of every human experience.",
+    "likes": 38,
+    "replies": 32,
+    "reposts": 2,
+    "shares": 0
+   },
+   {
+    "post": "Question for Wiccans. I'm an eclectic witch, and Hekate is one of my deities. Is Hekate recognized in any Wiccan sects?",
+    "likes": 17,
+    "replies": 41,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "What Christmas horror movie you watching tonight?????",
+    "likes": 17,
+    "replies": 39,
+    "reposts": 0,
+    "shares": 1
+   },
+   {
+    "post": "Best Christmas horror movie ever, and Krampus is disqualified for being too easy. Defend your pick. Follow for daily horror fights.",
+    "likes": 20,
+    "replies": 31,
+    "reposts": 1,
+    "shares": 0
+   },
+   {
+    "post": "Guys How to Stop overthinking? Absolutely any suggestions works right now.",
+    "likes": 16,
+    "replies": 32,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "Please recommend some good horror flicks that aren’t super well known. Want something different 👻😱🔪",
+    "likes": 6,
+    "replies": 37,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "this is gonna sound weird.\nwhen i'm overthinking and have no one to talk to, i go for a walk and explain it all to an imaginary person. out loud.\nit actually helps a lot.\nplease tell me someone else does this 😭",
+    "likes": 19,
+    "replies": 30,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "I hate adhd bc what do you mean the tarot cards changed and I didn’t even notice",
+    "likes": 38,
+    "replies": 18,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "Horror fans…yall go to sleep with a scary movie on or am I too dark ??",
+    "likes": 9,
+    "replies": 32,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "What witchy things do yall do that you swear by?",
+    "likes": 30,
+    "replies": 20,
+    "reposts": 0,
+    "shares": 1
+   },
+   {
+    "post": "As a Midwest man with Southern Roots…I loved everything about Sinners..I’ve saw criticism from some “Horror” fans but The Vampires were inconsequential for me. Jim Crowe was real life horror..I love the cultural representation…Root Man Blues",
+    "likes": 54,
+    "replies": 3,
+    "reposts": 2,
+    "shares": 2
+   },
+   {
+    "post": "Overthinking is aging you faster than cigarettes or alcohol.\nIt wakes you up at 3 AM, keeps your body stuck in survival mode, and drains your focus and memory.\n1. Don't try to stop your thoughts",
+    "likes": 27,
+    "replies": 18,
+    "reposts": 2,
+    "shares": 0
+   },
+   {
+    "post": "What is that crime show on Hulu yall keep talking about? I’m trying to tune in.",
+    "likes": 44,
+    "replies": 9,
+    "reposts": 0,
+    "shares": 1
+   },
+   {
+    "post": "Horror movie suggestions?",
+    "likes": 15,
+    "replies": 25,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "soooo like i’m hearing tarot cards are changing. i don’t have a classic deck so i haven’t checked mine, pls go check yours ty",
+    "likes": 21,
+    "replies": 19,
+    "reposts": 1,
+    "shares": 0
+   },
+   {
+    "post": "for the past few times I’ve done tarot, The Fool has been stalking me lol at this point, I’m going to take it as if it’s my theme for 2027.",
+    "likes": 2,
+    "replies": 1,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "The Murder of JonBenét Ramsey (2026)\nA true-crime story based on one of America's most infamous unsolved murder cases. The six-episode series takes us through the investigation, from the initial suspicion of intruders to the theories surrounding the family itself.\nAn interesting mystery, especially",
+    "likes": 1,
+    "replies": 1,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "Hello any Recommendation na Horror Movie? Wag po Sobrang Old Movie. Suggest Kau Pls 😄",
+    "likes": 1,
+    "replies": 1,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "What are your top ten fav horor movies and do you watch all year around ?",
+    "likes": 1,
+    "replies": 1,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "the tarot card ladies have gotten it right and that’s scary. 😂",
+    "likes": 0,
+    "replies": 1,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "Name a horror movie scene so quiet it scared you more than any jump scare ever could. No loud moment, just dread.",
+    "likes": 0,
+    "replies": 1,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "I know it looks like I’m going for my daily hot girl walk out in nature, but I’m actually just the entity which haunts the woods ✨🥀✨",
+    "likes": 2,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "Stop overthinking everything.\nNot every decision needs a hundred thoughts and a thousand what ifs.\nIf it feels right, go with it.\nIf it doesn't, walk away.\nTrust yourself enough to just live, do things, make mistakes and figure it out along the way. Not everything needs to be analysed to death. Some",
+    "likes": 2,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "There's no such thing as overthinking.\nWhat people have a problem with is underacting.",
+    "likes": 0,
+    "replies": 1,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "I am almost done with my oracle cards, self-crafted, made, and interpretations by my intuition.",
+    "likes": 1,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "We’ve been hanging around here talking about tarot for ages, and I haven’t read your cards yet. How on earth did we let that happen? Let’s fix that today.",
+    "likes": 1,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "Nightmares are just free horror movies that you produce, direct, and star in. 😭",
+    "likes": 1,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "Watching Real Crime Psychology on Tubi, episode 2 and I could not be the one interviewing these folks cause the way my face twisting up at the things this man saying.... straight to the prison. Interviewing over.\nThese cops with the poker face hearing this, my goodness",
+    "likes": 1,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "I don't watch horror movies because I prefer fiction to offer something different from my everyday life.\nGive me emotionally mature people, functional institutions and a predictable future.\nI love fantasy.",
+    "likes": 1,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "You guys I like Terrifier and Werwulf. It’s okay to let two completely different sides of the horror spectrum exist *and* to allow people to like it even if you don’t. 🖤✨",
+    "likes": 1,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "my new tarot deck didn’t come with a card guide 🙃",
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "What tarot card best describes your 2026? Mine would be The Fool: new beginnings, unexpected turns, and a little courage to step into the unknown. ✨",
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "Which tarot card took you the longest to understand?\nStarTarot.online votes for the Hanged Man: tied up by one foot, halo on, face perfectly calm. You keep looking for the problem and he keeps not having one.\nWhat was yours, and what made it click?",
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "Just when I thought me & my husband were going to watch a good-horror-zombie viral movie on a quiet Saturday night, we watched The Sadness ...🥹",
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "You can tell who hasn’t watched enough scary movies, they just walk around the house pitch black not looking around 🤣",
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "The murder of Jonbenét Ramsey case is good. Definitely gone have to watch all over again.",
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "it is so crazy to me to be an internet sleuth & think you cracked a 30+ year old case before 3 decades of detectives",
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "\"Hidden behind a stack of schoolbooks, she [Ricky Kasso's mother] found a water pipe and other drug paraphernalia. Up until that moment the Kassos had not faced the reality that their son was into drugs.\"\nBook: Say You Love Satan by David St. Clair\nPublication Date: November 1987",
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "Not sure if this is a healthy habit lol, thoughts from any psychologists or meditation experts would be great! Recently, I’ve been consciously morphing the way I think about myself, my life, work ethic, my beliefs, my happiness, etc.\nYour mind is incredibly powerful. It will start to believe what yo",
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "it's 3am on a monday and I'm wide awake because my brain just filed my whole weekend under 'we'll figure it out later.' baby later is TODAY and I still ain't figured out nothing 😭",
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "Three things to leave in 2026:\n1. Overspending\n2. Overthinking\n3. Fear of wanting more",
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "Sometimes my internal monologue needs a restraining order of its own",
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "Here's an EASY way to KNOW you're in the present moment: Your thoughts, feelings and actions will be in alignment. Don't believe me? Try it! The next time you're scattered, overthinking or ruminating run the test.",
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "Wait can we have a rated R fnaf movie series spinoff already in the works or is it too soon 🫣\nI feel like a real scary rated R version would be so much better",
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0
+   }
   ]
  },
  "lists": false,

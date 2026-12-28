@@ -23,85 +23,8 @@
  ],
  "ideas": {
   "angles": {
-   "the clause that decides": {
-    "what": "One term, clause or structure in a deal (a liquidation preference, an earn-out, a ratchet, a personal guarantee, a waterfall, a most-favoured-nation clause) and who it quietly makes rich or poor, in plain words.",
-    "marks": [
-     0,
-     2
-    ],
-    "liked": []
-   },
-   "what the number hides": {
-    "what": "A number everyone quotes (a valuation, a fund's return, revenue, a raise, a discount, an ownership share) and what it hides, which the sharp operator reads instead.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": []
-   },
-   "how it really makes money": {
-    "what": "A famous company, fortune or product whose real money comes from somewhere most people never guess, true and checkable, the source of the money in the last words.",
-    "marks": [
-     0,
-     2
-    ],
-    "liked": []
-   },
-   "the deal move": {
-    "what": "A real, named deal where one side saw what the other missed (a right it kept, a clause it asked for, the timing), the move that won it in the last words.",
-    "marks": [
-     0,
-     1
-    ],
-    "liked": []
-   },
-   "operator rules": {
-    "what": "A rule an operator lives by about money, deals, negotiation, hiring or power, said flat like a fact.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": []
-   },
-   "lesser-known cases": {
-    "what": "A real case few people know: the company or person, the move, and what it shows about how the game is played.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": []
-   },
-   "the reply that wins": {
-    "what": "A money moment and the reply that keeps the money: the salary question, the raise, the client's discount, the lowball offer.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": []
-   },
-   "the money math": {
-    "what": "One everyday money decision with the arithmetic that shows the trap most people walk into.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": []
-   },
-   "pay takes people argue over": {
-    "what": "A firm, true take on pay, raises, prices or bosses that half the readers will argue with in the replies.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": []
-   },
    "the clause that decides it": {
     "what": "One term buried in real deals that decides who gets the money, shown by what it did to one side.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [],
     "from": "research 12-28: what shops and apps in this niche post on Threads and what gets their buyers to answer; owner 12-28",
     "words": 45,
     "most": 4,
@@ -129,11 +52,6 @@
    },
    "looked done, wasn't": {
     "what": "A deal everyone treated as done that wasn't, and the one thing that made it not done.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [],
     "from": "research 12-28: what shops and apps in this niche post on Threads and what gets their buyers to answer; owner 12-28",
     "words": 40,
     "most": 3,
@@ -164,631 +82,6 @@
    "12-27 owner (2): the trial posts were not good at all; write only in the formats learned from the money posts that do best on Threads.",
    "12-28 owner: the Empyr posts are way too basic; the course goes far deeper (financing, sales of companies, licences, waterfalls)."
   ],
-  "rejected": [
-   {
-    "text": "They keep talking because you stopped first.",
-    "reason": "12-23 owner: far too basic; most people already know it"
-   },
-   {
-    "text": "They offered thirty percent under. She drank water. Let the silence stretch. They raised it themselves before she spoke.",
-    "reason": "12-23 owner: far too basic; most people already know it"
-   },
-   {
-    "text": "Railroads paid Standard Oil a rebate on every barrel competitors shipped",
-    "reason": "12-23 owner: far too basic; most people already know it"
-   },
-   {
-    "text": "Rockefeller didn't win by finding more oil, but by owning the pipes it traveled through.",
-    "reason": "12-23 owner: far too basic; most people already know it"
-   },
-   {
-    "text": "\"Quick sync\" invite, no agenda, your boss optional.",
-    "reason": "12-23 owner: far too basic; most people already know it"
-   },
-   {
-    "text": "\"We're looking for a culture fit\" usually means you're a threat to the existing hierarchy.",
-    "reason": "12-23 owner: far too basic; most people already know it"
-   },
-   {
-    "text": "The person who needs the deal least writes the terms everyone else signs.",
-    "reason": "12-23 owner: far too basic; most people already know it"
-   },
-   {
-    "text": "Your review was written before you walked in; the meeting is just theater.",
-    "reason": "12-23 owner: far too basic; most people already know it"
-   },
-   {
-    "text": "Most congratulate. The sharp one studies what they traded for the title.",
-    "reason": "12-23 owner: far too basic; most people already know it"
-   },
-   {
-    "text": "Client threatens to leave. You don't discount. You ask what they lose by staying.",
-    "reason": "12-23 owner: far too basic; most people already know it"
-   },
-   {
-    "text": "The deadline they gave you isn't the one they have.",
-    "reason": "12-23 owner: far too basic; most people already know it"
-   },
-   {
-    "text": "The budget was approved before the pitch deck opened.",
-    "reason": "12-23 owner: far too basic; most people already know it"
-   },
-   {
-    "text": "The GP who recycles a 2009 exit into a 2010 entry owns the vintage; the one who distributes it returns a check the LP can't reinvest.",
-    "reason": "12-23 Claude, owner-endorsed (C): Lost on anyone outside venture funds: GP, vintage, recycling, LP."
-   },
-   {
-    "text": "Your $1B valuation pays founders zero when the 2x liquidation preference clears first at a $500M exit.",
-    "reason": "12-23 Claude, owner-endorsed (B): Right idea, but the preference is on money raised, not valuation; as written it implies the 2x applies to $1B.",
-    "angle": "the move ten steps ahead"
-   },
-   {
-    "text": "The IPO bell is theater; the deal only closes when the cash in the bank matches the ownership records.",
-    "reason": "12-23 Claude, owner-endorsed (C): Vague: the 'cash matches the records' turn says nothing a reader can use.",
-    "angle": "the masterstroke"
-   },
-   {
-    "text": "Your IP clause and their IP clause cancel; statute says the engineer owns it.",
-    "reason": "12-23 Claude, owner-endorsed (C): Doubtful as law: by default an employer owns its employees' work; the 'engineer owns it' claim needs conditions it doesn't state."
-   },
-   {
-    "text": "Your lawyer calls it standard participation with a cap. The waterfall calls it: Series A gets paid twice, founders get diluted twice.",
-    "reason": "12-23 Claude, owner-endorsed (B): True and sharp, but 'participation with a cap' then 'paid twice' contradicts itself a little.",
-    "angle": "the move ten steps ahead"
-   },
-   {
-    "text": "Treating a debt-like item as part of the price is how you pay for the company's old mistakes.",
-    "reason": "12-23 Claude, owner-endorsed (B): True, but 'debt-like item' is jargon a first-jobber won't follow.",
-    "angle": "how fortunes were really built"
-   },
-   {
-    "text": "Purchase accounting writes up assets. The add-back removes the depreciation. EBITDA grows without a single new customer.",
-    "reason": "12-23 Claude, owner-endorsed (C): Lost: purchase accounting, write-ups and add-backs, unexplained.",
-    "angle": "The Rollup EBITDA Factory"
-   },
-   {
-    "text": "You track impressions to prove interest, but the buyer tracks the cost to payment to prove the business is dead.",
-    "reason": "12-23 Claude, owner-endorsed (C): Muddled: impressions, cost to payment and a dead business don't connect.",
-    "angle": "the clause that decides"
-   },
-   {
-    "text": "The earnout accelerates the remaining target the moment revenue hits 90%, then the buyer’s accounting change wipes out the rest.",
-    "reason": "12-23 Claude, owner-endorsed (C): Muddled: acceleration at 90% then a wipe-out; hard to follow.",
-    "angle": "The Earnout Architecture"
-   },
-   {
-    "text": "The buyer pays for the tax shield; the seller cashes out the pre-IPO equity. One gamble, two winners.",
-    "reason": "12-23 Claude, owner-endorsed (C): Lost: tax shield, pre-IPO equity, and who gambles on what.",
-    "angle": "The Tax Asset Machine"
-   },
-   {
-    "text": "The option pool refresh dilutes the founders. The investors approved it. Their pro-rata rights mean they don't dilute. Only founders do.",
-    "reason": "12-23 Claude, owner-endorsed (C): Wrong reason: the pool refresh hurts founders because it is priced into the pre-money, not because of pro-rata rights.",
-    "angle": "the move ten steps ahead"
-   },
-   {
-    "text": "The inventory peg includes dead stock the buyer writes off on day one to lower the final price.",
-    "reason": "12-23 Claude, owner-endorsed (B): A real trick, but 'inventory peg' needs explaining.",
-    "angle": "the move ten steps ahead"
-   },
-   {
-    "text": "Buying the whole company instead of the smallest legal deal is how you overpay for assets you don't need.",
-    "reason": "12-23 Claude, owner-endorsed (B): True but vague: which deal, which assets.",
-    "angle": "The Obligation Ledger"
-   },
-   {
-    "text": "Cash reserves constrain the move before profitability does. The spreadsheet shows profit. The bank account shows the wall.",
-    "reason": "12-23 Claude, owner-endorsed (B): True, but cash-flow-beats-profit is well known.",
-    "angle": "the move ten steps ahead"
-   },
-   {
-    "text": "The earnout metric you shook hands on gets redefined by the buyer's new accounting policy.",
-    "reason": "12-23 Claude, owner-endorsed (B): Last round's earnout point again.",
-    "angle": "The Obligation Ledger"
-   },
-   {
-    "text": "Matching a giant's features is a race to the bottom. Owning the add-on is a monopoly on their users.",
-    "reason": "12-23 Claude, owner-endorsed (B): True, but 'owning the add-on' needs an example.",
-    "angle": "the move ten steps ahead"
-   },
-   {
-    "text": "You strip your brand. They put theirs on. They switch vendors. You own a product with no customer.",
-    "reason": "12-23 Claude, owner-endorsed (C): Muddled: who strips which brand?",
-    "angle": "The Asset That Depreciates to Zero"
-   },
-   {
-    "text": "Equal equity isn't fairness. It's a truce signed by people too afraid to name the boss.",
-    "reason": "12-23 Claude, owner-endorsed (B): Sharp, but the 'isn't X. It's Y' shape again.",
-    "angle": "The Procurement Moat"
-   },
-   {
-    "text": "Platform revenue share where platform changes fee structure quarterly. Your margin is their variable.",
-    "reason": "12-23 Claude, owner-endorsed (C): A fragment that never lands.",
-    "angle": "The Revenue That Isn't Yours"
-   },
-   {
-    "text": "The deal looks perfect. You test the one assumption that makes it fail. Now you know why it's so cheap.",
-    "reason": "12-23 Claude, owner-endorsed (B): True, but basic diligence advice.",
-    "angle": "how fortunes were really built"
-   },
-   {
-    "text": "Paid social targets your organic followers. Reach drops. The algorithm learns to charge you for audience you already owned.",
-    "reason": "12-23 Claude, owner-endorsed (C): Doubtful: paid social doesn't lower organic reach that way.",
-    "angle": "The Incrementality Trap"
-   },
-   {
-    "text": "A gold partner badge is a subscription. Real reach is a list of customers they actually serve.",
-    "reason": "12-23 Claude, owner-endorsed (B): True, but mild.",
-    "angle": "The Obligation Ledger"
-   },
-   {
-    "text": "Reimbursing a partner's unapproved spend without adjusting equity is just a gift of ownership.",
-    "reason": "12-23 Claude, owner-endorsed (C): Lost: unapproved spend, equity adjustment, gift of ownership.",
-    "angle": "the clause that decides"
-   },
-   {
-    "text": "The partner revenue is growing. The lack of an exit plan makes the end a bloodbath.",
-    "reason": "12-23 Claude, owner-endorsed (C): Vague: which partner, which exit.",
-    "angle": "what the number hides"
-   },
-   {
-    "text": "Brand control means nothing when the maker can switch your supply chain in one call.",
-    "reason": "12-23 Claude, owner-endorsed (B): True, but abstract.",
-    "angle": "the move ten steps ahead"
-   },
-   {
-    "text": "Publishing advances are recouped from royalties; creator platform 'advances' are recouped from future earnings; the creator owns neither audience nor IP.",
-    "reason": "12-23 Claude, owner-endorsed (C): Too long and lost.",
-    "angle": "how fortunes were really built"
-   },
-   {
-    "text": "Influencer promo code used by loyalty members. You paid commission on your best customers. Holdout shows they'd have bought full price.",
-    "reason": "12-23 Claude, owner-endorsed (B): A real trap, but 'holdout' is jargon and the telegraph style is hard going.",
-    "angle": "The Incrementality Trap"
-   },
-   {
-    "text": "You hit the target. The buyer's new recognition policy pushes sales into next year. You miss the window.",
-    "reason": "12-23 Claude, owner-endorsed (B): A real trick, but 'recognition policy' needs explaining.",
-    "angle": "The Earnout Redefinition"
-   },
-   {
-    "text": "Earnout metric: gross revenue. Buyer shifts to net revenue policy post-close. Target missed by 15%.",
-    "reason": "12-23 Claude, owner-endorsed (C): Same earnout point as E2.",
-    "angle": "the move ten steps ahead"
-   },
-   {
-    "text": "Target's R&D credits offset buyer's tax for 20 years. Target's product shuts down month one; the credits stay.",
-    "reason": "12-23 Claude, owner-endorsed (C): Doubtful: acquired tax credits don't carry over like that.",
-    "angle": "Tax Shield Capture"
-   },
-   {
-    "text": "The API is open. The integration is closed. The cost of switching is the cost of your own code.",
-    "reason": "12-23 Claude, owner-endorsed (B): A slogan about lock-in.",
-    "angle": "what the number hides"
-   },
-   {
-    "text": "You pivot using an old customer list. The license restricts those leads to the original product you just abandoned.",
-    "reason": "12-23 Claude, owner-endorsed (C): Doubtful and odd.",
-    "angle": "the clause that decides"
-   },
-   {
-    "text": "Goldman sold mortgage bundles to clients while betting against them. They didn't just trade; they insured their own sales.",
-    "reason": "12-23 Claude, owner-endorsed (B): Real and named, but a scandal, not a masterstroke.",
-    "angle": "the masterstroke"
-   },
-   {
-    "text": "Incremental revenue covers the ad. It never covers the 3% merchant fee on that same sale.",
-    "reason": "12-23 Claude, owner-endorsed (C): Muddled: the merchant fee point doesn't follow.",
-    "angle": "The Incrementality Trap"
-   },
-   {
-    "text": "The expected value is massive. The 1% failure case kills the company. You're betting the house on an average.",
-    "reason": "12-23 Claude, owner-endorsed (B): Well known: the average hides the ruin.",
-    "angle": "what the number hides"
-   },
-   {
-    "text": "Procurement saves off list. You discount the margin. The winner is the cheapest excuse to sign.",
-    "reason": "12-23 Claude, owner-endorsed (C): Muddled: who wins what?",
-    "angle": "The Procurement Moat"
-   },
-   {
-    "text": "You buy the competitor for a low multiple. You spend three years building the integration the seller didn't.",
-    "reason": "12-23 Claude, owner-endorsed (B): Known: integration costs.",
-    "angle": "the move ten steps ahead"
-   },
-   {
-    "text": "You optimize for this month's growth. The exit requires a specific patent. You just sold it to fund the growth.",
-    "reason": "12-23 Claude, owner-endorsed (C): Contrived: selling the patent the exit needs.",
-    "angle": "The Obligation Ledger"
-   },
-   {
-    "text": "The business is cheap. You buy it because it's a deal. You just bought a detour from your actual goal.",
-    "reason": "12-23 Claude, owner-endorsed (C): Vague.",
-    "angle": "The Incrementality Trap"
-   },
-   {
-    "text": "You pay suppliers on delivery. Customers pay on acceptance. The gap is your working capital to fund.",
-    "reason": "12-23 Claude, owner-endorsed (B): True, but basic working capital.",
-    "angle": "The Procurement Moat"
-   },
-   {
-    "text": "The model predicts a spike. The policy ignores it. The cash reserve survives the miss.",
-    "reason": "12-23 Claude, owner-endorsed (C): Muddled.",
-    "angle": "The Obligation Ledger"
-   },
-   {
-    "text": "Competitors bid your brand. You bid higher to defend. The holdout shows they convert at 2%. You're funding their market research.",
-    "reason": "12-23 Claude, owner-endorsed (C): Muddled: who funds whose research?",
-    "angle": "The Incrementality Trap"
-   },
-   {
-    "text": "You automate the refund bug. The bot files $2M in duplicate chargebacks before you catch it. The processor shuts you down.",
-    "reason": "12-23 Claude, owner-endorsed (C): Contrived.",
-    "angle": "the move ten steps ahead"
-   },
-   {
-    "text": "One person creates the payee and releases the payment. You aren't scaling; you're gambling.",
-    "reason": "12-23 Claude, owner-endorsed (B): True, but abstract.",
-    "angle": "The Procurement Moat"
-   },
-   {
-    "text": "A major customer leaves. Revenue drops 30%, but costs only drop 5%. The margin gap eats your cash.",
-    "reason": "12-23 Claude, owner-endorsed (B): Basic operating leverage.",
-    "angle": "what the number hides"
-   },
-   {
-    "text": "You pay for impressions on followers who would have seen the post for free. The algorithm calls it incremental.",
-    "reason": "12-23 Claude, owner-endorsed (B): True, but mild.",
-    "angle": "The Incrementality Trap"
-   },
-   {
-    "text": "The pilot succeeds. Production needs a change advisory board that meets monthly. You didn't ask. The rollout waits six months.",
-    "reason": "12-23 Claude, owner-endorsed (B): Real, but 'change advisory board' is jargon.",
-    "angle": "The Procurement Moat"
-   },
-   {
-    "text": "You stack the discounts. The versioned ledger is missing. You're paying the customer to take your product.",
-    "reason": "12-24 Claude, owner-endorsed (C): Jargon: a versioned ledger.",
-    "angle": "The Incrementality Trap"
-   },
-   {
-    "text": "You shake on gross revenue. Buyer switches to net revenue, deducting all promotional discounts. The check vanishes.",
-    "reason": "12-24 Claude, owner-endorsed (B): The earnout point again.",
-    "angle": "The Earnout Redefinition"
-   },
-   {
-    "text": "You sign a 'standard' personal guarantee. The company goes under, but the debt stays attached to your name.",
-    "reason": "12-24 Claude, owner-endorsed (B): Well known.",
-    "angle": "The Personal Guarantee"
-   },
-   {
-    "text": "You give a 'pilot price' to a friend. You didn't define the scope. Every enterprise client now demands that rate.",
-    "reason": "12-24 Claude, owner-endorsed (C): Muddled.",
-    "angle": "The Obligation Ledger"
-   },
-   {
-    "text": "You subtract committed stock from your total twice. You stop selling a product that is sitting in the warehouse.",
-    "reason": "12-24 Claude, owner-endorsed (C): Muddled.",
-    "angle": "The Procurement Moat"
-   },
-   {
-    "text": "Amazon sells the diaper below cost. The subscription data they capture is worth more than the margin.",
-    "reason": "12-24 Claude, owner-endorsed (B): Half right: Amazon priced diapers low to squeeze Diapers.com, then bought it.",
-    "angle": "the masterstroke"
-   },
-   {
-    "text": "Apple's 30% isn't a fee. It's a toll on the entire app economy. You pay them to exist on their map.",
-    "reason": "12-24 Claude, owner-endorsed (B): The 'isn't X. It's Y' shape.",
-    "angle": "how fortunes were really built"
-   },
-   {
-    "text": "The distributor demands a 40% margin. You cut your wholesale price to meet their target. You funded their profit.",
-    "reason": "12-24 Claude, owner-endorsed (B): True, but mild.",
-    "angle": "what the number hides"
-   },
-   {
-    "text": "Recurring subscriptions bill regularly. Failed payments are not voluntary cancellations until you treat them that way.",
-    "reason": "12-24 Claude, owner-endorsed (B): Clunky.",
-    "angle": "The Procurement Moat"
-   },
-   {
-    "text": "The term sheet calls it shared. The math proves it is a founder's expense.",
-    "reason": "12-24 Claude, owner-endorsed (C): Jargon.",
-    "angle": "Option Pool Refresh Mechanics"
-   },
-   {
-    "text": "You discount the price but let them pay in 60 days. You're paying the customer to use you.",
-    "reason": "12-24 Claude, owner-endorsed (B): The paying-the-customer line again.",
-    "angle": "The Verbal Concession That Costs You"
-   },
-   {
-    "text": "You buy the competitor at 2x. You spend 4x building the bridge to make it useful.",
-    "reason": "12-24 Claude, owner-endorsed (B): Last round's acquisition-cost point again.",
-    "angle": "the clause that decides"
-   },
-   {
-    "text": "You out-feature the competitor. They out-paper you. The contract is signed before you even book the demo.",
-    "reason": "12-24 Claude, owner-endorsed (B): Abstract.",
-    "angle": "The Approval Matrix Before The Demo"
-   },
-   {
-    "text": "Users stay because the exit paperwork takes weeks. You are not retaining customers. You are taxing their patience.",
-    "reason": "12-24 Claude, owner-endorsed (B): A familiar point.",
-    "angle": "The Incrementality Trap"
-   },
-   {
-    "text": "Gates bundled the browser into the OS. He made the competitor's installation process a friction point.",
-    "reason": "12-24 Claude, owner-endorsed (B): True, but well known.",
-    "angle": "how fortunes were really built"
-   },
-   {
-    "text": "You allocate capital based on the founder's energy. You ignored the actual risk. You bought a personality.",
-    "reason": "12-24 Claude, owner-endorsed (C): Muddled.",
-    "angle": "The Incrementality Trap"
-   },
-   {
-    "text": "The NDA protects secrecy, not usage. They hand over customer data they are not allowed to commercialize.",
-    "reason": "12-24 Claude, owner-endorsed (C): Muddled.",
-    "angle": "The Permission the Buyer Already Owned"
-   },
-   {
-    "text": "You shake on gross revenue. Post-close, net revenue deducts every discount. The target disappears.",
-    "reason": "12-24 Claude, owner-endorsed (B): The earnout point again.",
-    "angle": "the clause that decides"
-   },
-   {
-    "text": "The primary supplier fails. The backup charges the same price but demands payment upfront. The line stops moving.",
-    "reason": "12-24 Claude, owner-endorsed (B): The backup-supplier point again.",
-    "angle": "The Revenues That Never Arrive"
-   },
-   {
-    "text": "Switching costs are high. The contract is a toll on staying, not proof the product is essential.",
-    "reason": "12-24 Claude, owner-endorsed (C): Abstract.",
-    "angle": "The Incrementality Trap"
-   },
-   {
-    "text": "The turnaround specialist gets paid from the recovery. The seller’s bonus is tied to the same profit.",
-    "reason": "12-24 Claude, owner-endorsed (C): Muddled.",
-    "angle": "what the number hides"
-   },
-   {
-    "text": "You buy the platform. A third-party IP license forbids change of control. The acquirer walks at the signing table.",
-    "reason": "12-24 Claude, owner-endorsed (B): Same point as the change-of-control customer, less clear.",
-    "angle": "The Consent Map"
-   },
-   {
-    "text": "The vendor scales with you. Their contract caps support once you pass ten locations.",
-    "reason": "12-25 Claude, owner-endorsed (B): Mild.",
-    "angle": "The Consent Map"
-   },
-   {
-    "text": "Your model predicts who will buy. It doesn't predict if the ad made them buy. You paid for certainty.",
-    "reason": "12-25 Claude, owner-endorsed (B): The point is right, the last line is off: they would have bought anyway.",
-    "angle": "The Incrementality Trap"
-   },
-   {
-    "text": "You pay for a second test to confirm a win. It adds nothing. Value only exists when the first fails.",
-    "reason": "12-25 Claude, owner-endorsed (C): Muddled.",
-    "angle": "what the number hides"
-   },
-   {
-    "text": "You sell the company. The open-source license forces every derivative to disclose its code. Your IP is now public.",
-    "reason": "12-25 Claude, owner-endorsed (C): Untrue: an open-source licence does not make your own code public when you sell.",
-    "angle": "The Consent Map"
-   },
-   {
-    "text": "The project manager is eager to start. The terms still conflict. You are building on ground that shifts.",
-    "reason": "12-25 Claude, owner-endorsed (C): Abstract.",
-    "angle": "what the number hides"
-   },
-   {
-    "text": "The range is $5k to $15k. You say $6k to be reasonable. The offer is $7k despite the competing term sheet.",
-    "reason": "12-25 Claude, owner-endorsed (B): The anchoring point again, from last round.",
-    "angle": "The Recruiting Anchor"
-   },
-   {
-    "text": "You sell the company. The personal guarantee stays in your name while the debt stays on theirs.",
-    "reason": "12-25 Claude, owner-endorsed (B): The personal-guarantee point again, from last round.",
-    "angle": "the clause that decides"
-   },
-   {
-    "text": "You transfer the customer list. The contract only transfers the contact info. The sales rights stay put.",
-    "reason": "12-25 Claude, owner-endorsed (C): Muddled.",
-    "angle": "the clause that decides"
-   },
-   {
-    "text": "You match the buyer's rules, then they change the scoring weights. Your bid is now last.",
-    "reason": "12-25 Claude, owner-endorsed (B): Mild.",
-    "angle": "The Consent Map"
-   },
-   {
-    "text": "The security questionnaire is finished before the pilot is requested. The deal is already won.",
-    "reason": "12-25 Claude, owner-endorsed (B): The approval-matrix point again, from last round.",
-    "angle": "The Approval Matrix"
-   },
-   {
-    "text": "The first $50k hits the account. You spend it on a new office. You forgot the delivery cost.",
-    "reason": "12-25 Claude, owner-endorsed (C): Muddled.",
-    "angle": "The Comfortable Baseline"
-   },
-   {
-    "text": "You fund three independent bets. One regulation kills all three. Your diversification was a mirage.",
-    "reason": "12-25 Claude, owner-endorsed (B): Familiar.",
-    "angle": "what the number hides"
-   },
-   {
-    "text": "You sell the result in the portfolio. The client learns it was one lucky job. You sold a fluke.",
-    "reason": "12-25 Claude, owner-endorsed (C): Muddled.",
-    "angle": "The Definition Swap"
-   },
-   {
-    "text": "You pay the reservation fee to hold the slot. The buyer's funding fails. You own the empty window.",
-    "reason": "12-25 Claude, owner-endorsed (C): Muddled.",
-    "angle": "The Audit Trigger"
-   },
-   {
-    "text": "You bundle separate suppliers into one solution. The parts don't fit. You own the failure.",
-    "reason": "12-25 Claude, owner-endorsed (B): Mild.",
-    "angle": "The Approval Matrix"
-   },
-   {
-    "text": "You charge a premium for the result. You fail three times. You blame your talent instead of the practice loop.",
-    "reason": "12-25 Claude, owner-endorsed (C): Muddled.",
-    "angle": "The Comfortable Baseline"
-   },
-   {
-    "text": "You count the rebate and the processing fee as two savings. The math overlaps. You just lost your margin.",
-    "reason": "12-25 Claude, owner-endorsed (C): Muddled.",
-    "angle": "The Audit Trigger"
-   },
-   {
-    "text": "You trade services instead of cash. You still need valuation, terms, and a plan for when it breaks.",
-    "reason": "12-25 Claude, owner-endorsed (B): A lesson, not an insight.",
-    "angle": "what the number hides"
-   },
-   {
-    "text": "The incentive targets the user, but the buyer signs the contract. You are rewarding a ghost.",
-    "reason": "12-25 Claude, owner-endorsed (B): Muddled ending.",
-    "angle": "the clause that decides"
-   },
-   {
-    "text": "You fix the reported defects and ship the batch. You just outsourced the quality control to your customers.",
-    "reason": "12-25 Claude, owner-endorsed (B): Doesn't quite follow.",
-    "angle": "Option Pool Refresh Mechanics"
-   },
-   {
-    "text": "The lead investor walks. You take predatory debt to survive. You now work for the lender.",
-    "reason": "12-25 Claude, owner-endorsed (B): Familiar.",
-    "angle": "The Comfortable Baseline"
-   },
-   {
-    "text": "The press release is polished. The board is still panicking. The winner solves the board's fear, not the headline.",
-    "reason": "12-25 Claude, owner-endorsed (B): Vague.",
-    "angle": "The Approval Matrix"
-   },
-   {
-    "text": "The model's internal math is perfect. The inputs are a guess. You just scaled a fatal flaw.",
-    "reason": "12-25 Claude, owner-endorsed (B): Familiar: garbage in, garbage out.",
-    "angle": "The Audit Trigger"
-   },
-   {
-    "text": "The VP says yes. Procurement kills the contract over a liability clause. You mistook a champion for a decision-maker.",
-    "reason": "12-25 Claude, owner-endorsed (B): The approval-matrix point again: the champion wasn't the decision-maker.",
-    "angle": "The Consent Map"
-   },
-   {
-    "text": "You copy a template approval matrix. The $10k limit is a rounding error for them, not you.",
-    "reason": "12-25 Claude, owner-endorsed (B): Muddled.",
-    "angle": "the clause that decides"
-   },
-   {
-    "text": "A shipping giant kills an old API. The customs clearance endpoints are gone. The global freight forwarders are stuck.",
-    "reason": "12-25 Claude, owner-endorsed (B): Vague, no one named.",
-    "angle": "The Sunset Signal"
-   },
-   {
-    "text": "You win the pitch. Compliance blocks the launch. The winner provides the audit trail before the question is asked.",
-    "reason": "12-25 Claude, owner-endorsed (B): The approval-matrix winner again.",
-    "angle": "The Approval Matrix"
-   },
-   {
-    "text": "The partner promises huge reach. You trace their actual buyers. They've never sold a similar product.",
-    "reason": "12-25 Claude, owner-endorsed (B): Mild.",
-    "angle": "The Comfortable Baseline"
-   },
-   {
-    "text": "You match the giant's feature list. They ignore one regulatory rule. You own the bottleneck.",
-    "reason": "12-25 Claude, owner-endorsed (C): Muddled.",
-    "angle": "The Definition Swap"
-   },
-   {
-    "text": "The VP says yes. Procurement kills the contract over a liability clause. You mistook a champion for a decision-maker.",
-    "why": "owner 12-25: too obvious and boring, sometimes irrelevant and basic",
-    "reason": "owner 12-25: too obvious and boring, sometimes irrelevant and basic",
-    "angle": "The Consent Map"
-   },
-   {
-    "text": "The client and agency agree on a fixed fee. The API costs scale with the promised volume.",
-    "why": "owner 12-25: too obvious and boring, sometimes irrelevant and basic",
-    "reason": "owner 12-25: too obvious and boring, sometimes irrelevant and basic",
-    "angle": "The Systemic Deadlock"
-   },
-   {
-    "text": "You copy a template approval matrix. The $10k limit is a rounding error for them, not you.",
-    "why": "owner 12-25: too obvious and boring, sometimes irrelevant and basic",
-    "reason": "owner 12-25: too obvious and boring, sometimes irrelevant and basic",
-    "angle": "the clause that decides"
-   },
-   {
-    "text": "A shipping giant kills an old API. The customs clearance endpoints are gone. The global freight forwarders are stuck.",
-    "why": "owner 12-25: too obvious and boring, sometimes irrelevant and basic",
-    "reason": "owner 12-25: too obvious and boring, sometimes irrelevant and basic",
-    "angle": "The Sunset Signal"
-   },
-   {
-    "text": "You win the pitch. Compliance blocks the launch. The winner provides the audit trail before the question is asked.",
-    "why": "owner 12-25: too obvious and boring, sometimes irrelevant and basic",
-    "reason": "owner 12-25: too obvious and boring, sometimes irrelevant and basic",
-    "angle": "The Approval Matrix"
-   },
-   {
-    "text": "The buyer and seller agree on price. The port requires a bond that exceeds the deal's profit.",
-    "why": "owner 12-25: too obvious and boring, sometimes irrelevant and basic",
-    "reason": "owner 12-25: too obvious and boring, sometimes irrelevant and basic",
-    "angle": "The Systemic Deadlock"
-   },
-   {
-    "text": "The partner promises huge reach. You trace their actual buyers. They've never sold a similar product.",
-    "why": "owner 12-25: too obvious and boring, sometimes irrelevant and basic",
-    "reason": "owner 12-25: too obvious and boring, sometimes irrelevant and basic",
-    "angle": "The Comfortable Baseline"
-   },
-   {
-    "text": "You ship the goods. The export permit expired yesterday. You just paid to send your product to a government warehouse.",
-    "why": "owner 12-25: too obvious and boring, sometimes irrelevant and basic",
-    "reason": "owner 12-25: too obvious and boring, sometimes irrelevant and basic",
-    "angle": "The Hidden Dependency"
-   },
-   {
-    "text": "The billing is recurring. The value is delivered once. You're just taxing the customer's forgetfulness.",
-    "why": "owner 12-25: too obvious and boring, sometimes irrelevant and basic",
-    "reason": "owner 12-25: too obvious and boring, sometimes irrelevant and basic",
-    "angle": "The Definition Swap"
-   },
-   {
-    "text": "The advance hits the bank. You treat it as profit. You just spent the customer's money.",
-    "why": "owner 12-25: too obvious and boring, sometimes irrelevant and basic",
-    "reason": "owner 12-25: too obvious and boring, sometimes irrelevant and basic",
-    "angle": "The Incrementality Trap"
-   },
-   {
-    "text": "The vendor emails new bank details. You update the system. The money goes to a stranger.",
-    "why": "owner 12-25: too obvious and boring, sometimes irrelevant and basic",
-    "reason": "owner 12-25: too obvious and boring, sometimes irrelevant and basic",
-    "angle": "the clause that decides"
-   },
-   {
-    "text": "You match the giant's feature list. They ignore one regulatory rule. You own the bottleneck.",
-    "why": "owner 12-25: too obvious and boring, sometimes irrelevant and basic",
-    "reason": "owner 12-25: too obvious and boring, sometimes irrelevant and basic",
-    "angle": "The Definition Swap"
-   },
-   {
-    "text": "McDonald's doesn't make its real money from burgers. The profit comes from the rent store owners pay for the land.",
-    "why": "owner 12-27: too obvious and well known",
-    "reason": "too obvious and well known"
-   },
-   {
-    "text": "Phil Knight launched Nike as the exclusive US distributor for Tiger shoes. He owned the market without the cost of a factory.",
-    "why": "owner 12-27: too obvious and well known",
-    "reason": "too obvious and well known"
-   },
-   {
-    "text": "Michelin created a guide to the best restaurants. The goal was to get people to drive more and wear out tires.",
-    "why": "owner 12-27: too obvious and well known",
-    "reason": "too obvious and well known"
-   }
-  ],
   "overused": [
    "work smarter not harder",
    "your network is your net worth",
@@ -801,6 +94,484 @@
    "speaks first",
    "quick sync",
    "owning the pipes"
+  ],
+  "niche": [
+   {
+    "post": "If you’re a Founder, CEO , or an Entrepreneur. Let’s be friends!\nBuilding is better together.",
+    "likes": 2900,
+    "replies": 950,
+    "reposts": 69,
+    "shares": 49
+   },
+   {
+    "post": "This is the Generative AI clause I'm adding to my proposals / contracts, in case you want to riff on it:",
+    "likes": 1800,
+    "replies": 78,
+    "reposts": 185,
+    "shares": 355
+   },
+   {
+    "post": "Business owner to business owner, it’s okay to want NOTHING but a slow private life, & a small business that pay your bills.",
+    "likes": 1900,
+    "replies": 54,
+    "reposts": 245,
+    "shares": 68
+   },
+   {
+    "post": "DON'T START A BUSINESS UNTIL YOU CAN SELL.\nI REPEAT, DON'T.\nHere are 10 sales skills to learn first:",
+    "likes": 555,
+    "replies": 32,
+    "reposts": 61,
+    "shares": 209
+   },
+   {
+    "post": "Where are all the small business owner. Let's promote your business here, maybe you get a sell from here.",
+    "likes": 171,
+    "replies": 391,
+    "reposts": 3,
+    "shares": 5
+   },
+   {
+    "post": "3 types of business problems:\n1) You don't have enough customers\n2) You don't keep the customers you have\n3) You don't make enough per customer\nFigure out which one you're dealing with, put all your resources towards that, and ignore everything/everyone else.",
+    "likes": 600,
+    "replies": 35,
+    "reposts": 29,
+    "shares": 36
+   },
+   {
+    "post": "The ultimate AI stack you need to build an online business in 2027:\n1. Claude $200 plan\n2. ChatGPT $100 plan\n3. Higgsfield $59 plan\n4. Wispr flow $15 plan\nNow start building!!",
+    "likes": 525,
+    "replies": 13,
+    "reposts": 24,
+    "shares": 34
+   },
+   {
+    "post": "The best entrepreneurs don’t do business to make money. They make money to do business.",
+    "likes": 438,
+    "replies": 39,
+    "reposts": 41,
+    "shares": 6
+   },
+   {
+    "post": "A fun scenario would be if Max's contract clause was that he has to be below third in the WDC by a certain point in the season to be allowed to leave. George being aware of this tries to stay behind Max in the WDC, and Max tries to get behind George. Basically the equivalent of DRS games but instead",
+    "likes": 278,
+    "replies": 1,
+    "reposts": 3,
+    "shares": 41
+   },
+   {
+    "post": "Entrepreneurship is not for most people. If you’re allergic to risk and long term effort without the payoff - don’t do it.",
+    "likes": 234,
+    "replies": 26,
+    "reposts": 23,
+    "shares": 1
+   },
+   {
+    "post": "Founders who are launching soon.\nWhat's your product let's share.",
+    "likes": 49,
+    "replies": 148,
+    "reposts": 1,
+    "shares": 0
+   },
+   {
+    "post": "The way most people try to build a business:\n- Build the product\n- Wait for product-market fit\n- Then start selling\nThe way I'd build a business if I were starting again tomorrow:",
+    "likes": 124,
+    "replies": 18,
+    "reposts": 11,
+    "shares": 33
+   },
+   {
+    "post": "Tell me about your small business and what you love most about it. 🩷",
+    "likes": 41,
+    "replies": 102,
+    "reposts": 2,
+    "shares": 0
+   },
+   {
+    "post": "Small business owners, what are you building going into 2027? Drop your business below. Let's grow together!",
+    "likes": 38,
+    "replies": 102,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "As a business person, what do you do on days you have no clients and you have no sales ?",
+    "likes": 68,
+    "replies": 82,
+    "reposts": 2,
+    "shares": 1
+   },
+   {
+    "post": "I’m 23, building a startup and currently living in NYC.\nSome days I feel like I’m building my dream. Other days I question every decision I’ve ever made.\nIs this just the founder experience?",
+    "likes": 58,
+    "replies": 62,
+    "reposts": 1,
+    "shares": 0
+   },
+   {
+    "post": "Tech startup founders, how did you find your founding team? Especially marketing people? Asking because building solo is a lot 😅",
+    "likes": 52,
+    "replies": 60,
+    "reposts": 0,
+    "shares": 1
+   },
+   {
+    "post": "If there’s one thing I never dream of as a small business owner, it’s a storefront. Count me OUT.",
+    "likes": 53,
+    "replies": 41,
+    "reposts": 3,
+    "shares": 1
+   },
+   {
+    "post": "one of the contract clauses i see people delete because it \"sounds aggressive\" is the exact one that decides whether you can afford to enforce the rest of the contract.\ni'm a business lawyer and this is the one paragraph i fight hardest to keep in.",
+    "likes": 98,
+    "replies": 6,
+    "reposts": 4,
+    "shares": 4
+   },
+   {
+    "post": "Founders, what are you building?\nDrop your startup’s one-line pitch in the comments below.\nLet’s see what you’re working on and get on a call!",
+    "likes": 8,
+    "replies": 55,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "If you're a founder/entrepreneur building something rn, introduce yourself and let's connect!",
+    "likes": 25,
+    "replies": 42,
+    "reposts": 0,
+    "shares": 1
+   },
+   {
+    "post": "we launched 16vc founder grants 2027 with a $100,000 pool to support founders building early-stage startups.\ni wanted to share why we're doing this, who we're looking to back and how the grants will work.",
+    "likes": 32,
+    "replies": 21,
+    "reposts": 1,
+    "shares": 6
+   },
+   {
+    "post": "Imagine you own a furniture business.\nYou sell a table for $2,000. After materials, labor and operating expenses, you have $200 left.\nYour employee wants a raise. You want to give them one.\nYou try selling the same table for $2,300, but customers stop buying because they can get a comparable table e",
+    "likes": 12,
+    "replies": 38,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "I hate when I have a $5M business idea but have no idea where to start with execution smh",
+    "likes": 26,
+    "replies": 22,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "If you were my son or daughter, here are 5 pieces of advice I would give you about business if I were starting over:",
+    "likes": 31,
+    "replies": 10,
+    "reposts": 2,
+    "shares": 4
+   },
+   {
+    "post": "Before you dedicate 2027 to building a business, spend 72 hours finding out if anybody actually wants what you plan to sell.",
+    "likes": 36,
+    "replies": 13,
+    "reposts": 1,
+    "shares": 1
+   },
+   {
+    "post": "Small business owners, genuine question 👀\nWhat's the one thing you're struggling with the most right now?\n1. Getting quality leads\n2. Converting leads into customers\n3. Running profitable ads\n4. Getting consistent sales\nI'm curious to know what's actually happening behind the scenes of small busine",
+    "likes": 7,
+    "replies": 30,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "Hot take but if you were good at your job you would be able to build relationships with the photo/video teams instead of trying to snake copyrighted images from our mutual clients via a contract clause.",
+    "likes": 44,
+    "replies": 8,
+    "reposts": 2,
+    "shares": 0
+   },
+   {
+    "post": "Being an entrepreneur is waking up unemployed every day. If you don't have the stomach, patience and grit, it's not for you.",
+    "likes": 1,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 2
+   },
+   {
+    "post": "KD must had a specific clause in his contract for EYBL because isn’t LeBron backing the FBL as well?",
+    "likes": 1,
+    "replies": 1,
+    "reposts": 1,
+    "shares": 0
+   },
+   {
+    "post": "Why do people expect a business to make them money immediately, yet understand that learning a skill takes time?\nIsn't building a business also a learning process?",
+    "likes": 2,
+    "replies": 1,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "Small business owners, what's one app you genuinely couldn't run your business without? Not the subscription you pay for and forget to open. 😂",
+    "likes": 1,
+    "replies": 1,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "I’m building a startup called Repora from scratch. No big team, just an idea and the determination to make it work. Any other founders here building something of their own? Let’s connect.",
+    "likes": 1,
+    "replies": 1,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "As a business owner what's ur biggest lessoned u learned?",
+    "likes": 1,
+    "replies": 1,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "I own a small retail business. I sell mainly to ordinary folk, some of my best sales are to millionaires. I don’t think I’ve ever sold anything to a billionaire. We need more millionaires and fewer billionaires.",
+    "likes": 1,
+    "replies": 1,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "Small business owners pls dm",
+    "likes": 1,
+    "replies": 1,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "A small business relies on customers to purchase what it sells. If nobody's buying, the business goes away. It's not complicated!",
+    "likes": 2,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "Startups: what's one thing you wish you'd launched sooner?",
+    "likes": 0,
+    "replies": 1,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "Hey founders! When looking for a co-founder, what specific skills or qualities do you prioritise, and why do you consider them important?",
+    "likes": 2,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "Oracle's AI build-out debate. Bulls point to $638B in remaining performance obligations. Bears point to negative $24.4B free cash flow in fiscal Q2 on $30.8B of capex.\nThe backlog has to turn into cash before the balance sheet tires. $ORCL",
+    "likes": 2,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "One of my favorite stages of a business is when the entire thing exists in a Google Doc & a couple of dudes are talking about it like it's already a Fortune 500 company.\nNever lose that energy.",
+    "likes": 1,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "I want friendships where we exchange business ideas, send each other money-making opportunities, celebrate accomplishments, and genuinely want to see each other win.",
+    "likes": 1,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "if you're applying to a startup, show you can figure things out without much guidance",
+    "likes": 1,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "Business Question:\nSmall business owners, what is one thing you wish more people understood about running your business?",
+    "likes": 1,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "My biggest business lesson this year: the clients I said no to protected the clients I said yes to.\nEvery wrong-fit yes takes attention away from your best client. Business owners, did you learn this one too?",
+    "likes": 1,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "Building a small business has taught me more about patience than anything else. Some days are exciting, some are frustrating, but there's always something new to learn.",
+    "likes": 1,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "Matador produced a record 132,019 barrels of oil per day last quarter, up 10%. Chord nearly doubled adjusted free cash flow to $431.5M from $218.6M.\nShale's discipline era is paying out. $MTDR $CHRD",
+    "likes": 1,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "Small business owners between Christmas and New Year's: is it Monday? Is it a holiday? Nobody knows. We are just answering emails in pajamas and calling it strategy. 💖",
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "One business, multiple platforms, and somehow only one person keeping track of everything.",
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "I just learned about substack. Is there a demand of this use particularly for sales conversion? 🤔",
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "First year doing business taxes",
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "Up at 5 AM on the last Monday of 2026, sending a voice note about business ideas to my friends. What you doing up? 👀",
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "Founders, what was your biggest that you don't want new generation to make?",
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "Most founders are on the falling side. They think more is better. It is not.",
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "Depending on what risk you’re trying to solve, you bring in different people.",
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "Old companies add people to grow. New founders add leverage.",
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "Today is International Anti-Corruption Day. 🤝\nIn 25+ years across bitumen supply, plant projects and trading software, one habit has protected me more than any contract clause: ask for the document behind every number.\nWhat is the one document you always ask for before you sign? 👇",
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "Measure the delay in partner contracts.",
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "Automation agreements should specify what information enters the system and what happens next.",
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "How about I done broke my own sleep & up writing business plans and got to work in a couple of hours .. so far 2027 I have 10 businesses trips ✨",
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "What is the biggest business or career lesson you are taking with you into 2027?",
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "The best business ideas aren't always original.\nSometimes, the smartest move is finding something people already pay for and doing it better.",
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "A company can beat earnings and still burn cash. The income statement applauds, the cash flow tells. Not financial advice.",
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "Unit economics and cash flow are completely separate. You need to understand both.\nTwo companies can have identical unit economics and one is a cash cow while the other gets crushed by terrible NWC management",
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "If you take checks, deposit them the same day.\nA check sitting in your truck for two weeks is how \"it bounced\" turns into \"the account's closed.\"",
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "The funniest financial delusion online: confusing \"credit limit\" with \"cash flow.\" Debt isn't cash flow, it's a future bill. Calling actual cash \"weak money management\" is pure banker brainwashing. 🧸",
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "Owner: I need a business advisor.\nMe: For what issue?\nOwner: ...\nMe: That's a needle in a haystack. Get a magnet first.",
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "When you're thinking about business valuation, always invert.\nWhat things would a buyer absolutely hate to inherit when buying your firm?\nEliminate those features first",
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0
+   }
   ]
  },
  "lists": false

@@ -19,29 +19,6 @@
   "angles": {
    "blunt truths with a turn": {
     "what": "A short truth lifters repeat to each other, with a turn in the second half that makes it land (a bad session still counts, the perfect one that never happened doesn't).",
-    "marks": [
-     10,
-     20
-    ],
-    "liked": [
-     "Nobody at the gym is judging the beginner. They're all too busy judging themselves in the mirror.",
-     "The strongest person's warm-up is somebody's PR, and both of them started with the empty bar.",
-     "A bad session still counts. The perfect one that never happened doesn't.",
-     "Lifting doesn't fix a bad day. It just makes it weigh less.",
-     "Nobody remembers the sessions that felt great. The ones that count are the ones done anyway.",
-     "A PR on a bad day feels better than a PR on a good one.",
-     "Rest days feel like cheating for the first year and like wisdom after that.",
-     "The gym gives back exactly what gets put in, which is more than most jobs do.",
-     "Strong is a habit that looks like talent from the outside.",
-     "A PR on a terrible day feels like a victory over everything else.",
-     "The strongest person in the room is just someone who survived the boring years.",
-     "Strength isn't built during the PR. It's built in the sets that felt like they didn't matter.",
-     "Soreness is proof the muscles remembered you showed up.",
-     "The weight doesn't actually get lighter. The fear of it just gets smaller.",
-     "The sets that feel like a waste of time are the ones that make the PR possible.",
-     "Skipping a warm‑up feels like saving time, until the first rep reminds you why it exists.",
-     "Correcting the form in the mirror. The weight suddenly feels heavier."
-    ],
     "rules": [
      "A truth lifters say to each other: the first half the situation or the common belief, the second half the turn.",
      "One or two short sentences, under 20 words.",
@@ -66,48 +43,8 @@
      }
     ]
    },
-   "gym moments everyone has had": {
-    "what": "A small, exact moment every regular has lived, said plainly, the funny part in the detail.",
-    "marks": [
-     4,
-     13
-    ],
-    "liked": [
-     "walking the dumbbells back to the rack after a heavy set is the real final boss of push day",
-     "a towel on a bench and nobody in sight for ten minutes: is the gym still respecting the towel",
-     "straightening dumbbells already reracked, like the gym is about to be inspected",
-     "rereading the workout between sets like the next exercise might have changed during the rest",
-     "a whole rest period spent choosing the perfect song, then the set done in silence because play never got pressed",
-     "Every lifter has one song that has been carrying their PRs for five years.",
-     "Every lifter has one exercise they quietly skip and hope nobody notices.",
-     "adjusting the bench height for three minutes only to realize it was correct the first time",
-     "hunting for the matching dumbbell only to find it in the squat rack",
-     "The sudden realization that the stranger spotting you has no idea what they're doing."
-    ]
-   },
-   "the gym and the rest of life": {
-    "what": "Lifting tied to the long game (getting old, carrying your own weight, a kid or a parent who needs you), the real reason last.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": []
-   },
-   "the answer that turns it": {
-    "what": "Someone asks a lifter a question (why they train, what motivates them, when they will stop) and the answer, reported without I or you, turns it.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": []
-   },
    "a take lifters argue about": {
     "what": "A plain take that splits lifters into two sides (when to train, why people start, what counts), said flatly so they reply to argue, never shaming anyone.",
-    "marks": [
-     0,
-     3
-    ],
-    "liked": [],
     "from": "research 12-26: from the niche's top posts",
     "words": 30,
     "rules": [
@@ -126,29 +63,8 @@
      }
     ]
    },
-   "beating last week": {
-    "what": "The small moment of beating, or just missing, a lifter's own last session: the logbook, one more rep, the PR nobody else saw.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": []
-   },
-   "pound for pound": {
-    "what": "Who is really strong for their size, and the silent race with the lifter on the next rack who has no idea they are in it.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": []
-   },
    "the plateau": {
     "what": "The stuck-for-weeks moment every regular lifter knows, for the replies to say what got them moving again.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [],
     "from": "research 12-28: what shops and apps in this niche post on Threads and what gets their buyers to answer; owner 12-28",
     "words": 35,
     "most": 3,
@@ -168,16 +84,10 @@
       "post": "Do you guys ever go through a phase in the gym where you're stuck lifting the same weights for weeks and can't figure out why you're not getting stronger?",
       "likes": "267 likes, 67 replies, Fitness Threads, @alex.johnathon_, 12-06"
      }
-    ],
-    "asks": true
+    ]
    },
    "gym life": {
     "what": "One small truth of gym life every regular has lived, said so they send it to their gym friend.",
-    "marks": [
-     0,
-     0
-    ],
-    "liked": [],
     "from": "research 12-28: what shops and apps in this niche post on Threads and what gets their buyers to answer; owner 12-28",
     "words": 22,
     "most": 2,
@@ -200,6 +110,42 @@
       "likes": "19 likes on 162K followers: the same shape, too familiar, @rpstrength, 12-27"
      }
     ]
+   },
+   "ask the lifters": {
+    "what": "One open question to regular lifters about their own training life, which every lifter has an answer to and wants to read the others' answers to.",
+    "from": "12-28: the niche's top question posts on Threads search (605 posts with their numbers: questions to the reader were 53% of the top ones, 35% of the flops)",
+    "words": 25,
+    "most": 2,
+    "rules": [
+     "One question about the reader's own lifting: showing up, getting stronger, beating last week, gym habits, mistakes that held them back.",
+     "A specific frame (what got them to the gym on a day they didn't feel like it), never a broad one (what are your goals).",
+     "It may open by naming who it is for: People who train after work, Lifters.",
+     "No numbers, no advice.",
+     "Never a request."
+    ],
+    "gates": [
+     "Could every regular lifter answer it from their own training in a few words?",
+     "Would lifters want to read each other's answers?",
+     "Is it free of numbers and advice?"
+    ],
+    "models": [
+     {
+      "post": "People who work out after work... how do you find the strength???",
+      "likes": "11500 likes, 1200 replies, Threads search 12-28"
+     },
+     {
+      "post": "People who didn't feel like it and still went to the gym today, what made you go anyway?",
+      "likes": "2800 likes, 1200 replies, Threads search 12-28"
+     },
+     {
+      "post": "Gym baddies, what are some fitness mistakes you made that delayed your progress? Save a sis some time.",
+      "likes": "1300 likes, 201 replies, Threads search 12-28"
+     },
+     {
+      "post": "What's your current gym obsession? An exercise, an outfit, literally anything.",
+      "likes": "348 likes, 295 replies, Threads search 12-28"
+     }
+    ]
    }
   },
   "taste": [
@@ -208,902 +154,6 @@
    "One plain sentence, maybe two. No lesson, no coach voice.",
    "12-27 owner (2): bring the lifters who want to beat last week and the lifters their size; still no numbers.",
    "12-28 owner: research what brings the right people to redlock.club; app accounts posting slogan lines get about one like."
-  ],
-  "rejected": [
-   {
-    "text": "a towel on a bench and nobody in sight for ten minutes. are we still respecting the towel",
-    "why": "good idea, but a stranger can't tell it's the gym",
-    "reason": "good idea, but a stranger can't tell it's the gym"
-   },
-   {
-    "text": "i've gone back to straighten dumbbells i'd already reracked",
-    "why": "says I and me: a diary, not a statement",
-    "reason": "says I and me: a diary, not a statement"
-   },
-   {
-    "text": "A stuck lift makes the log look copy-pasted: the same weight and reps for four sessions while the rest timer quietly gets longer.",
-    "why": "12-17 owner: too long and explained, not funny",
-    "reason": "too long and explained, not funny"
-   },
-   {
-    "text": "On a first bulk, the last cold bites of chicken and rice get counted down like reps because dinner still has a protein target to hit.",
-    "why": "12-17 owner: too long and explained, not funny",
-    "reason": "too long and explained, not funny"
-   },
-   {
-    "text": "Lifters defend the workout streak like a daily login: a fifteen-minute hotel-gym session at 11pm counts, because keeping the number alive is the whole point.",
-    "why": "12-17 owner: too long and explained, not funny; game metaphors again",
-    "reason": "too long and explained, not funny; game metaphors again"
-   },
-   {
-    "text": "Curling in the squat rack should come with a small fine and an announcement over the gym speakers.",
-    "why": "12-17 owner: generic gym joke; not good enough",
-    "reason": "generic gym joke; not good enough"
-   },
-   {
-    "text": "Every gym has one man who has been warming up on the bench press since 2019.",
-    "why": "12-17 owner: generic gym joke; not good enough",
-    "reason": "generic gym joke; not good enough"
-   },
-   {
-    "text": "The most respected person in any gym is the 70-year-old who deadlifts quietly, reracks everything and leaves.",
-    "why": "12-17 owner: generic gym joke; not good enough",
-    "reason": "generic gym joke; not good enough"
-   },
-   {
-    "text": "Headphones in with nothing playing is a valid way to be left alone at the gym.",
-    "why": "12-17 owner: generic gym joke; not good enough",
-    "reason": "generic gym joke; not good enough"
-   },
-   {
-    "text": "Gym manners, ranked:\nrerack the weights\nwipe the bench\nnever film strangers\nno form advice unless asked\nthe squat rack is not for curls",
-    "why": "12-17 owner: generic gym joke; not good enough",
-    "reason": "generic gym joke; not good enough"
-   },
-   {
-    "text": "The 6am crew and the 6pm crew are two different countries that share one squat rack.",
-    "why": "12-17 owner: generic gym joke; not good enough",
-    "reason": "generic gym joke; not good enough"
-   },
-   {
-    "text": "The programme that works is the one done for a year, not the new one started every Monday.",
-    "why": "12-17 owner: generic gym joke; not good enough",
-    "reason": "generic gym joke; not good enough"
-   },
-   {
-    "text": "Dropping the dumbbells from shoulder height is how some lifters tell the whole gym the set is finished.",
-    "why": "12-17 owner: generic gym joke; not good enough",
-    "reason": "generic gym joke; not good enough"
-   },
-   {
-    "text": "Leg day on Monday, an office on the third floor, and a broken lift: the real workout starts Tuesday.",
-    "why": "12-17 owner: generic gym joke; not good enough",
-    "reason": "generic gym joke; not good enough"
-   },
-   {
-    "text": "About 100 calories, each:\n1 medium banana\n2 cups of strawberries\n1 tablespoon of peanut butter\n14 almonds\n3 cups of air-popped popcorn",
-    "why": "12-17 owner: not picked: food data, myths and true stories don't land as Threads lines",
-    "reason": "food data, myths and true stories don't land as Threads lines"
-   },
-   {
-    "text": "Ways to hit 30 g of protein:\n5 eggs\n100 g of cooked chicken breast\n300 g of Greek yogurt\n1 scoop of whey and a glass of milk",
-    "why": "12-18 owner: too basic: nobody scrolling wants a lesson",
-    "reason": "too basic: nobody scrolling wants a lesson"
-   },
-   {
-    "text": "Lactic acid is not why legs hurt two days after leg day. That's muscle repairing itself, called DOMS.",
-    "why": "12-17 owner: not picked: food data, myths and true stories don't land as Threads lines",
-    "reason": "food data, myths and true stories don't land as Threads lines"
-   },
-   {
-    "text": "Fauja Singh finished a marathon at 100 years old. Skipping today because of a late night is a choice.",
-    "why": "12-18 owner: too niche and culture-locked: nothing about India for a Western audience",
-    "reason": "too niche and culture-locked: nothing about India for a Western audience"
-   },
-   {
-    "text": "A Big Mac is about 590 calories. So are 12 cups of strawberries.",
-    "why": "12-18 owner: who cares",
-    "reason": "who cares"
-   },
-   {
-    "text": "Every gym's dumbbell rack is in perfect order from 2 to 40 kg for exactly one hour after opening.",
-    "why": "12-18 owner: who cares",
-    "reason": "who cares"
-   },
-   {
-    "text": "Jack LaLanne swam a mile and a half handcuffed, towing 70 boats, on his 70th birthday.",
-    "why": "12-17 owner: not picked: food data, myths and true stories don't land as Threads lines",
-    "reason": "food data, myths and true stories don't land as Threads lines"
-   },
-   {
-    "text": "Things nobody tells new lifters:\nthe first three months are the easy gains\nsore doesn't mean it worked\nsleep is half the programme\nnobody is watching",
-    "why": "12-18 owner: basic"
-   },
-   {
-    "text": "The bar doesn't care about the bad day at work. 100 kg weighs 100 kg either way.",
-    "why": "12-18 owner: picked at first, then dropped"
-   },
-   {
-    "text": "Motivation gets people to the gym in January. Habit is who's still there in March.",
-    "why": "12-18 owner: too basic",
-    "reason": "too basic"
-   },
-   {
-    "text": "Some people go to the gym for abs. Most go because it's the one hour nobody can text them.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "One day the weight that used to crush becomes the warm-up. Nobody claps, and that's the best part.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "Progress pictures look identical for three months, then a stranger asks what changed.",
-    "why": "12-18 owner: not liked"
-   },
-   {
-    "text": "the straps live at the bottom of the gym bag under the second pair of socks, and they only turn up once the grip is gone.",
-    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
-    "reason": "too written, too long, no sharp turn"
-   },
-   {
-    "text": "Two 1.25 kg plates look like nothing until they turn last week's missed rep into this week's completed one.",
-    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
-    "reason": "too written, too long, no sharp turn"
-   },
-   {
-    "text": "Straps look like cheating until grip fails before the back does.",
-    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
-    "reason": "too written, too long, no sharp turn"
-   },
-   {
-    "text": "Nobody wants a spot until the bar is already moving down. By then the spotter's hands are on it, and the set is theirs.",
-    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
-    "reason": "too written, too long, no sharp turn"
-   },
-   {
-    "text": "The gym friend who quits doesn't say goodbye, and the 6pm plan they built together goes with them.",
-    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
-    "reason": "too written, too long, no sharp turn"
-   },
-   {
-    "text": "checking the bar math twice, then knowing from the first rep that both 2.5 kg plates are still on the floor",
-    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
-    "reason": "too written, too long, no sharp turn"
-   },
-   {
-    "text": "losing count at rep six on bench, doing four extra, then logging eight with total confidence",
-    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
-    "reason": "too written, too long, no sharp turn"
-   },
-   {
-    "text": "the cable pin is stuck at 50, and 50 was never the plan, but neither was switching machines.",
-    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
-    "reason": "too written, too long, no sharp turn"
-   },
-   {
-    "text": "the bar sits a millimeter crooked on the first walkout, so the squat gets unracked and walked again, and it sits the same.",
-    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
-    "reason": "too written, too long, no sharp turn"
-   },
-   {
-    "text": "The phone leans on a water bottle to film the set, the bottle rolls at 45 seconds, and the video ends showing half the floor.",
-    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
-    "reason": "too written, too long, no sharp turn"
-   },
-   {
-    "text": "Filming a squat feels vain until the video shows the hips rising before the bar does.",
-    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
-    "reason": "too written, too long, no sharp turn"
-   },
-   {
-    "text": "Stopping a set with one rep left feels like doing less until set three moves like set one.",
-    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
-    "reason": "too written, too long, no sharp turn"
-   },
-   {
-    "text": "putting a black water bottle by the bench, then returning after one set to four identical suspects",
-    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
-    "reason": "too written, too long, no sharp turn"
-   },
-   {
-    "text": "the same gym hour every day for a year, and the whole conversation is one nod that has never been late.",
-    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
-    "reason": "too written, too long, no sharp turn"
-   },
-   {
-    "text": "Face ID won't unlock on a sweaty face after five sets, so the set gets logged from the car.",
-    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
-    "reason": "too written, too long, no sharp turn"
-   },
-   {
-    "text": "The treadmill's speed button is too far away, so the last 30 seconds come from holding the handrails.",
-    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
-    "reason": "too written, too long, no sharp turn"
-   },
-   {
-    "text": "Filming the top set looks like vanity. It's the only coach who sees every rep.",
-    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
-    "reason": "too written, too long, no sharp turn"
-   },
-   {
-    "text": "Every mirror check between sets is for form. The form is the pump.",
-    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
-    "reason": "too written, too long, no sharp turn"
-   },
-   {
-    "text": "The scale hasn't moved in a month. The barbell disagrees every week.",
-    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
-    "reason": "too written, too long, no sharp turn"
-   },
-   {
-    "text": "The regulars might never learn a name, but they notice when the usual Tuesday bench stays empty.",
-    "why": "12-18: the owner rejected every post the free-model engine kept; too written, too long, no sharp turn",
-    "reason": "too written, too long, no sharp turn"
-   },
-   {
-    "text": "stacking the final 5 kg plate, then realizing the next lifter will have to fight it like a boss",
-    "why": "12-19: the owner rejected TR2"
-   },
-   {
-    "text": "taking off a compression shirt after a chest day is its own workout",
-    "why": "12-19: the owner rejected TR4"
-   },
-   {
-    "text": "walk in, see the same empty squat rack, and feel the day is already yours",
-    "why": "12-19: the owner rejected TR6"
-   },
-   {
-    "text": "pre-workout hitting while still in traffic is just aggressive sitting",
-    "why": "12-19: the owner rejected TR10"
-   },
-   {
-    "text": "Warm‑up sets feel like wasted time, until they become the warm‑up for the PR you just hit.",
-    "why": "12-19: the owner rejected TR1: not good"
-   },
-   {
-    "text": "After a PR, the mirror holds an exhausted you, the only version that ever lagged behind.",
-    "why": "12-19: the owner rejected TR2: not good"
-   },
-   {
-    "text": "letting the gym water fountain run for ten seconds hoping it magically gets colder",
-    "why": "12-19: the owner rejected TR3: not relevant",
-    "reason": "not relevant to this account"
-   },
-   {
-    "text": "Walking away from a PR in silence is the loudest way to celebrate.",
-    "why": "12-19: the owner rejected TR4: not good"
-   },
-   {
-    "text": "Perfect form never feels perfect; the set that feels broken is the one that builds.",
-    "why": "12-19: the owner rejected TR5: not good"
-   },
-   {
-    "text": "The metallic clink of stripping the bar after a brutal session is just today's exhaustion buying next week's speed.",
-    "why": "12-19: the owner rejected TR6: not good"
-   },
-   {
-    "text": "Fighting the collars before a deadlift wastes seconds when they were snug all along.",
-    "why": "12-19: the owner rejected TR7: not good"
-   },
-   {
-    "text": "If the bottle stays still, the rest was perfect; if it wobbles, you’re impatient.",
-    "why": "12-19: the owner rejected TR8: not good"
-   },
-   {
-    "text": "unlatching the deadlift belt mid-set thinking it was choking the pull, only to realize suffocation was doing all the work",
-    "why": "12-19: the owner rejected TR10: not good"
-   },
-   {
-    "text": "The panic when a plate hits the floor mid‑set and everyone glances, then you keep going.",
-    "why": "12-19: the owner rejected TR11: not good"
-   },
-   {
-    "text": "Dust settles on plates like confetti, yet the only celebration is the hand that never slipped.",
-    "why": "12-19: the owner rejected TR12: not good"
-   },
-   {
-    "text": "The most productive set is the one that felt like a mistake.",
-    "reason": "12-23 owner: Intriguing, but it never says what 'felt like a mistake' means. R5 makes the same point."
-   },
-   {
-    "text": "You finally accept the sad song. The set moves better than the ones you skipped for.",
-    "reason": "12-23 owner: Lost: 'accept the sad song' and the set that 'moves better' don't connect for a stranger."
-   },
-   {
-    "text": "The weight didn't get heavier. The rent just got more expensive.",
-    "reason": "12-23 owner: Lost: the rent turn has no logic a reader can follow."
-   },
-   {
-    "text": "The workout you hated is usually the one that changed you most.",
-    "reason": "12-23 owner: Same point as R1, and the gym-poster version of it."
-   },
-   {
-    "text": "Hit the PR you both chased. The only witness was the mirror you used to hate.",
-    "reason": "12-23 owner: A real gym-friend moment, but 'the mirror you used to hate' muddles it. End on the empty spot beside you."
-   },
-   {
-    "text": "Walking down the stairs after leg day proves the program worked better than the log does.",
-    "reason": "12-23 owner: True and relatable, but 'better than the log does' weakens it, and R12 says the log is the only reality."
-   },
-   {
-    "text": "Training is the boring sessions. Testing is the one you post.",
-    "reason": "12-23 owner: would not post it"
-   },
-   {
-    "text": "Owner learns your name. You realize you never told him.",
-    "reason": "12-23 owner: Reads as creepy rather than gym. A stranger doesn't know what happened."
-   },
-   {
-    "text": "The strongest person is a benchmark. The log is the only reality.",
-    "reason": "12-23 owner: Muddled: 'the strongest person is a benchmark' says nothing a reader can picture."
-   },
-   {
-    "text": "Unplanned rest day feels like failure. Recovery calls it strategy.",
-    "reason": "12-23 Claude, owner-endorsed (B): Fine, but a poster line."
-   },
-   {
-    "text": "Staring at the beginner's bad form isn't judgment. It's envy for the newbie gains.",
-    "reason": "12-23 Claude, owner-endorsed (C): The 'isn't judgment, it's envy' shape again, and envy of bad form doesn't ring true."
-   },
-   {
-    "text": "Injury teaches patience. A PR only teaches ego.",
-    "reason": "12-23 Claude, owner-endorsed (B): True, but it's a slogan."
-   },
-   {
-    "text": "Deleted the PR because the grunt sounded weak. Kept the warm-up where you smiled.",
-    "reason": "12-23 Claude, owner-endorsed (C): Lost: deleted which PR, and which warm-up?"
-   },
-   {
-    "text": "The only PR you can't fake is the weight of the gym hamper.",
-    "reason": "12-23 Claude, owner-endorsed (C): A laundry joke that doesn't land.",
-    "angle": "blunt truths with a turn"
-   },
-   {
-    "text": "A rest day feels earned. A rest week feels like the beginning of the end.",
-    "reason": "12-23 Claude, owner-endorsed (B): True, but it's a rest-day post next to R1's."
-   },
-   {
-    "text": "Elbows flared, back rounded. Anything to keep the bench moving without the shoulder screaming.",
-    "reason": "12-23 Claude, owner-endorsed (C): Reads like advice to bench with bad form."
-   },
-   {
-    "text": "Choking down a shake you hate just to turn the tracker green.",
-    "reason": "12-23 Claude, owner-endorsed (B): Real, but 'turn the tracker green' points at an app."
-   },
-   {
-    "text": "A good set doesn't feel like a victory. It feels like a relief.",
-    "reason": "12-23 Claude, owner-endorsed (B): True, but a poster line.",
-    "angle": "blunt truths with a turn"
-   },
-   {
-    "text": "The app asks how it felt after the set almost pinned you.",
-    "reason": "12-23 Claude, owner-endorsed (C): About an app, and not quite a moment.",
-    "angle": "The PR Aftermath"
-   },
-   {
-    "text": "The scroll down the workout list is faster than the decision to avoid it.",
-    "reason": "12-23 Claude, owner-endorsed (C): Lost: what scroll, what decision?",
-    "angle": "The Forgotten Lift"
-   },
-   {
-    "text": "Spending way too long calculating if a piece of toast fits. The craving wins.",
-    "reason": "12-23 Claude, owner-endorsed (B): Real, but mild.",
-    "angle": "The Macro Tetris"
-   },
-   {
-    "text": "Trusting the program to add weight back next week is harder than the heavy set itself.",
-    "reason": "12-23 Claude, owner-endorsed (B): True, but abstract.",
-    "angle": "The Deload Guilt"
-   },
-   {
-    "text": "The first day at a new gym is just a search for the best mirror.",
-    "reason": "12-23 Claude, owner-endorsed (C): A mirror cliché, and not true for most.",
-    "angle": "blunt truths with a turn"
-   },
-   {
-    "text": "Last week's PR feels like a dream you're not sure you had.",
-    "reason": "12-23 Claude, owner-endorsed (B): Nice, but soft.",
-    "angle": "The Deload Guilt"
-   },
-   {
-    "text": "You finally have the range of motion back. You just don't have the strength to use it.",
-    "reason": "12-23 Claude, owner-endorsed (B): True for anyone back from injury, but flat.",
-    "angle": "The Comeback Paradox"
-   },
-   {
-    "text": "The itch starts on the first rep. Your brain is now stronger than your tendons.",
-    "reason": "12-23 Claude, owner-endorsed (C): Lost: what itch, and why tendons?",
-    "angle": "The Pre-Workout Commitment"
-   },
-   {
-    "text": "\"Just the bar.\" Your shoulder remembers the injury you forgot to mention.",
-    "reason": "12-23 Claude, owner-endorsed (B): Real, but the quote opening is clumsy.",
-    "angle": "The Warmup Whisper"
-   },
-   {
-    "text": "Having too much energy during a set is the most stressful part of a deload.",
-    "reason": "12-23 Claude, owner-endorsed (C): 'Deload' is a term a beginner won't know, and it repeats R12.",
-    "angle": "The Deload Guilt"
-   },
-   {
-    "text": "Forgot the belt. Hit the PR anyway. The belt was never the reason it moved.",
-    "reason": "12-23 Claude, owner-endorsed (B): About equipment; the criteria say no belts.",
-    "angle": "blunt truths with a turn"
-   },
-   {
-    "text": "Walking into the gym for a deload feels like pretending to work.",
-    "reason": "12-23 Claude, owner-endorsed (B): Same deload point as R9.",
-    "angle": "The Deload Guilt"
-   },
-   {
-    "text": "Warm-ups that feel easy are the first sign the body is healing.",
-    "reason": "12-23 Claude, owner-endorsed (B): A lesson, not a moment.",
-    "angle": "The Deload Guilt"
-   },
-   {
-    "text": "Skipping the warm-up to save time is borrowing energy from the injury.",
-    "reason": "12-23 Claude, owner-endorsed (C): A slogan.",
-    "angle": "The Pain Negotiation"
-   },
-   {
-    "text": "Half-reps make you feel strong. Full depth tells you what you can actually lift.",
-    "reason": "12-23 Claude, owner-endorsed (B): Known and preachy.",
-    "angle": "blunt truths with a turn"
-   },
-   {
-    "text": "The panic when the weight starts moving slower than the person watching you.",
-    "reason": "12-23 Claude, owner-endorsed (C): Muddled: slower than the person watching you?",
-    "angle": "gym moments everyone has had"
-   },
-   {
-    "text": "Your muscles thank you. Your brain calls it quitting.",
-    "reason": "12-23 Claude, owner-endorsed (B): Deload guilt, but pat.",
-    "angle": "The Deload Guilt"
-   },
-   {
-    "text": "Thinking about a song. The body hits the rhythm and forgets the weight.",
-    "reason": "12-23 Claude, owner-endorsed (B): A fragment; the point is blurry.",
-    "angle": "The Ghost Set"
-   },
-   {
-    "text": "The set felt powerful. The recording shows a limp.",
-    "reason": "12-23 Claude, owner-endorsed (B): A liked line reworded.",
-    "angle": "The Form Check Gap"
-   },
-   {
-    "text": "The urge to add weight because it's too easy is the only thing that feels heavy.",
-    "reason": "12-23 Claude, owner-endorsed (C): Muddled.",
-    "angle": "The Deload Guilt"
-   },
-   {
-    "text": "The perfect song for a heavy set is just a way to delay failure.",
-    "reason": "12-23 Claude, owner-endorsed (C): Flat.",
-    "angle": "blunt truths with a turn"
-   },
-   {
-    "text": "Feel strong for ten minutes. Then the body remembers it's still tired.",
-    "reason": "12-23 Claude, owner-endorsed (B): The pre-workout line again.",
-    "angle": "The Pre-Workout Window"
-   },
-   {
-    "text": "The first rep of the avoided set is the heaviest part of the day.",
-    "reason": "12-23 Claude, owner-endorsed (B): Decent, but mild.",
-    "angle": "blunt truths with a turn"
-   },
-   {
-    "text": "Work stress makes the warmup feel impossible. The heavy set moves because the anger is finally useful.",
-    "reason": "12-23 Claude, owner-endorsed (C): Same point as R7, and a liked line reworded.",
-    "angle": "The Life-Leak Warmup"
-   },
-   {
-    "text": "When the pre-workout fades mid-set, the weight suddenly remembers how heavy it is.",
-    "reason": "12-23 Claude, owner-endorsed (B): A liked line reworded.",
-    "angle": "The Pre-Workout Window"
-   },
-   {
-    "text": "Brain fog through the warmup. Body hits the working weight before you notice.",
-    "reason": "12-23 Claude, owner-endorsed (C): Muddled.",
-    "angle": "The Life-Leak Warmup"
-   },
-   {
-    "text": "Waking up and smelling the gym. The sleep was better than the shower.",
-    "reason": "12-23 Claude, owner-endorsed (C): Muddled.",
-    "angle": "The Hygiene Compromise"
-   },
-   {
-    "text": "The session that changes everything looks exactly like the one you almost skipped.",
-    "reason": "12-23 Claude, owner-endorsed (B): A poster line, though a good one.",
-    "angle": "blunt truths with a turn"
-   },
-   {
-    "text": "Felt like power. The recording shows a spasm.",
-    "reason": "12-23 Claude, owner-endorsed (C): The recording line a third time.",
-    "angle": "The Pre-Workout Window"
-   },
-   {
-    "text": "A public embarrassment makes the warmup feel heavy. The heavy set moves to delete the memory.",
-    "reason": "12-23 Claude, owner-endorsed (B): The stress-into-the-heavy-set point again.",
-    "angle": "The Life-Leak Warmup"
-   },
-   {
-    "text": "A failed exam makes the warmup feel heavy. The top set moves because the grade is already gone.",
-    "reason": "12-23 Claude, owner-endorsed (C): Same point as R8.",
-    "angle": "The Life-Leak Warmup"
-   },
-   {
-    "text": "Lifting light makes you feel like a guest in your own workout.",
-    "reason": "12-24 Claude, owner-endorsed (B): The undercover line again.",
-    "angle": "The Deload Guilt"
-   },
-   {
-    "text": "Racking the weight early just to spin the collars again, then wondering if the set even counted.",
-    "reason": "12-24 Claude, owner-endorsed (C): Muddled.",
-    "angle": "The Collar War"
-   },
-   {
-    "text": "The \"I got you\" is just a way to avoid asking what the weight is.",
-    "reason": "12-24 Claude, owner-endorsed (C): Muddled.",
-    "angle": "The Spotter Contract"
-   },
-   {
-    "text": "Taking the lifting shoes off feels like admitting the day is actually over.",
-    "reason": "12-24 Claude, owner-endorsed (B): Real, but mild.",
-    "angle": "The Exit Rep"
-   },
-   {
-    "text": "Adding weight to feel strong. The rep looks like a question.",
-    "reason": "12-24 Claude, owner-endorsed (B): Clever, but abstract.",
-    "angle": "blunt truths with a turn"
-   },
-   {
-    "text": "Treating the first set like a throwaway. Now the working set feels like a mistake.",
-    "reason": "12-24 Claude, owner-endorsed (C): Muddled.",
-    "angle": "The Warm-Up That Counted"
-   },
-   {
-    "text": "The warm-up set that felt heavier than the top set is just you negotiating with yourself.",
-    "reason": "12-24 Claude, owner-endorsed (B): Abstract.",
-    "angle": "blunt truths with a turn"
-   },
-   {
-    "text": "The sudden fear that you've forgotten how to breathe during a heavy set.",
-    "reason": "12-24 Claude, owner-endorsed (B): Real, but mild.",
-    "angle": "gym moments everyone has had"
-   },
-   {
-    "text": "Spotting a weight that scares you. Now you're just guarding the equipment.",
-    "reason": "12-24 Claude, owner-endorsed (C): Muddled.",
-    "angle": "The Spotter Contract"
-   },
-   {
-    "text": "Unlacing the shoes and suddenly remembering all the things you ignored to get here.",
-    "reason": "12-24 Claude, owner-endorsed (B): Mild.",
-    "angle": "The Shoe Switch"
-   },
-   {
-    "text": "Friend's bag on the bench. You wait. Then you realize you're just blocking the gym.",
-    "reason": "12-24 Claude, owner-endorsed (B): The bench line again.",
-    "angle": "The Bench Ghost"
-   },
-   {
-    "text": "Putting it overhead was easy. Bringing it back is the actual workout.",
-    "reason": "12-24 Claude, owner-endorsed (B): Same point as the dumbbell walk.",
-    "angle": "The Dumbbell Walk"
-   },
-   {
-    "text": "Asking where to put your hands. You're just picking the spot where you'll be useless.",
-    "reason": "12-24 Claude, owner-endorsed (C): Muddled.",
-    "angle": "The Spotter Contract"
-   },
-   {
-    "text": "The struggle of putting on socks after leg day is the real test of mobility.",
-    "reason": "12-24 Claude, owner-endorsed (B): Familiar.",
-    "angle": "gym moments everyone has had"
-   },
-   {
-    "text": "Same bench. Same hour. Different names.",
-    "reason": "12-24 Claude, owner-endorsed (B): Vague.",
-    "angle": "blunt truths with a turn"
-   },
-   {
-    "text": "You stop watching the bar. You start watching their face for the moment they need you.",
-    "reason": "12-24 Claude, owner-endorsed (B): Mild.",
-    "angle": "The Spotter Contract"
-   },
-   {
-    "text": "Getting it up was simple. Bringing it down without dropping it was not.",
-    "reason": "12-24 Claude, owner-endorsed (B): The dumbbell-walk point again.",
-    "angle": "blunt truths with a turn"
-   },
-   {
-    "text": "The restroom line is too long. The pre-workout is not waiting.",
-    "reason": "12-25 Claude, owner-endorsed (B): Crude and mild.",
-    "angle": "The Pre-Workout Window"
-   },
-   {
-    "text": "You were in the zone. The snag pulls the bud out. The ego shatters before the weight does.",
-    "reason": "12-25 Claude, owner-endorsed (B): Dated (cords) and overwritten.",
-    "angle": "The Headphone Cord Snag"
-   },
-   {
-    "text": "A deload makes the workout feel like a warm-up that never ends.",
-    "reason": "12-25 Claude, owner-endorsed (B): Mild.",
-    "angle": "The Deload Guilt"
-   },
-   {
-    "text": "The walk to the rack feels different when the shoes are still clean.",
-    "reason": "12-25 Claude, owner-endorsed (B): Mild.",
-    "angle": "The New Shoe Confidence"
-   },
-   {
-    "text": "The lift looked solid on the screen. The first step off the platform proves otherwise.",
-    "reason": "12-25 Claude, owner-endorsed (C): Muddled.",
-    "angle": "The Form Check Gap"
-   },
-   {
-    "text": "The last rep ends the workout. The walk back begins the brain fog.",
-    "reason": "12-25 Claude, owner-endorsed (C): Muddled.",
-    "angle": "The Dumbbell Walk"
-   },
-   {
-    "text": "A deload set ends so fast it feels like you didn't actually go.",
-    "reason": "12-25 Claude, owner-endorsed (B): The deload point again, in the same batch.",
-    "angle": "The Deload Guilt"
-   },
-   {
-    "text": "You finished the set. Now you have to walk ten feet without looking like you're dying.",
-    "reason": "12-25 Claude, owner-endorsed (B): The dumbbell-walk point again.",
-    "angle": "The Dumbbell Walk"
-   },
-   {
-    "text": "Sitting on the machine before knowing the exercise turns rest periods into an existential crisis.",
-    "reason": "12-25 Claude, owner-endorsed (C): Muddled.",
-    "angle": "gym moments everyone has had"
-   },
-   {
-    "text": "The set that feels too easy is where the bad decisions begin.",
-    "reason": "12-25 Claude, owner-endorsed (B): Vague.",
-    "angle": "The Dumbbell Walk"
-   },
-   {
-    "text": "The log shows a perfect streak. The set was a fight for survival.",
-    "reason": "12-25 Claude, owner-endorsed (B): Mild.",
-    "angle": "The App Question"
-   },
-   {
-    "text": "The first set felt easy. The scoop did all the work.",
-    "reason": "12-25 Claude, owner-endorsed (B): Mild.",
-    "angle": "The Pre-Workout Window"
-   },
-   {
-    "text": "You waited out a full rest timer for a stranger who vanished, then realized you are the towel now.",
-    "reason": "12-25 Claude, owner-endorsed (C): Muddled.",
-    "angle": "The Bench Ghost"
-   },
-   {
-    "text": "You waited out the whole session. They came back for one last set.",
-    "reason": "12-25 Claude, owner-endorsed (B): The machine-reservation point again, from last round.",
-    "angle": "The Machine Reservation"
-   },
-   {
-    "text": "Felt solid. The playback shows a shake.",
-    "reason": "12-25 Claude, owner-endorsed (B): The recording-shows-a-limp line again.",
-    "angle": "The Form Check Gap"
-   },
-   {
-    "text": "Carrying the barbell across the gym feels like a parade nobody asked for until the collars hit the wall.",
-    "reason": "12-25 Claude, owner-endorsed (B): Overwritten.",
-    "angle": "gym moments everyone has had"
-   },
-   {
-    "text": "Leaving a towel on the bench is a hostage negotiation. The rest timer counts down while you pretend to leave.",
-    "reason": "12-25 Claude, owner-endorsed (B): Muddled.",
-    "angle": "gym moments everyone has had"
-   },
-   {
-    "text": "Picking a weight that looks easy, then the first rep proves you were lying.",
-    "reason": "12-25 Claude, owner-endorsed (B): The first-rep-proves-you-wrong point again.",
-    "angle": "gym moments everyone has had"
-   },
-   {
-    "text": "Full pro gear in the mirror. Then forgetting which side to start on.",
-    "reason": "12-25 Claude, owner-endorsed (B): Muddled.",
-    "angle": "The Outfit Paradox"
-   },
-   {
-    "text": "You can't rerack. Now you're just standing there hoping the owner comes back.",
-    "reason": "12-25 Claude, owner-endorsed (B): The rerack point again.",
-    "angle": "The Rerack Standoff"
-   },
-   {
-    "text": "Unracked too fast. The weight had opinions before the first rep.",
-    "reason": "12-25 Claude, owner-endorsed (B): Mild.",
-    "angle": "The First Rep Panic"
-   },
-   {
-    "text": "Sitting on the machine backwards. Then the athlete fit looks right.",
-    "reason": "12-25 Claude, owner-endorsed (C): Muddled.",
-    "angle": "The Social Dance"
-   },
-   {
-    "text": "Picked up the dumbbells. Realized halfway through they were two different sizes.",
-    "reason": "12-25 Claude, owner-endorsed (B): The wrong-dumbbells moment again, in other words.",
-    "angle": "gym moments everyone has had"
-   },
-   {
-    "text": "The confidence of the first rep. The panic of the third.",
-    "reason": "12-25 Claude, owner-endorsed (B): The set-turns-heavy point again, in other words.",
-    "angle": "blunt truths with a turn"
-   },
-   {
-    "text": "The weight is moving. Then the grip just vanishes.",
-    "reason": "12-25 Claude, owner-endorsed (B): Mild.",
-    "angle": "The Grip Betrayal"
-   },
-   {
-    "text": "The energy peaks and the music is suddenly too slow.",
-    "reason": "12-25 Claude, owner-endorsed (B): Mild.",
-    "angle": "The Pre-Workout Window"
-   },
-   {
-    "text": "Leaving the gym feeling like a god. Then losing a fight with a seatbelt.",
-    "reason": "12-25 Claude, owner-endorsed (B): The leave-like-a-god-then-a-jacket joke again.",
-    "angle": "The God-to-Mortal Shift"
-   },
-   {
-    "text": "The first set felt fine. Then the body remembered it skipped one side.",
-    "reason": "12-25 Claude, owner-endorsed (C): Muddled.",
-    "angle": "gym moments everyone has had"
-   },
-   {
-    "text": "Picking up a dumbbell and realizing it's the only one of that weight in the building.",
-    "reason": "12-25 Claude, owner-endorsed (B): The missing-dumbbell moment again.",
-    "angle": "gym moments everyone has had"
-   },
-   {
-    "text": "The most honest part of the gym is the scale when you're bulking.",
-    "reason": "12-25 Claude, owner-endorsed (C): Muddled.",
-    "angle": "blunt truths with a turn"
-   },
-   {
-    "text": "The set is done. The rack is full. Now you're the one they're waiting for.",
-    "reason": "12-25 Claude, owner-endorsed (B): Muddled.",
-    "angle": "The Rerack Standoff"
-   },
-   {
-    "text": "Jumping into the dips. The shock of the belt being heavier than you remember.",
-    "reason": "12-25 Claude, owner-endorsed (B): Mild.",
-    "angle": "The Wrong Weight Shock"
-   },
-   {
-    "text": "Racking the final weight. The exhaustion hits once the music stops.",
-    "reason": "12-25 Claude, owner-endorsed (B): Mild.",
-    "angle": "The Exit Energy"
-   },
-   {
-    "text": "Spending the whole rest period staring at the weight and hoping it looks smaller.",
-    "reason": "12-25 Claude, owner-endorsed (B): The rest-period staring point again.",
-    "angle": "gym moments everyone has had"
-   },
-   {
-    "text": "The weight moves. The rest starts. The memory of the effort vanishes instantly.",
-    "reason": "12-25 Claude, owner-endorsed (B): Muddled.",
-    "angle": "The Memory Gap"
-   },
-   {
-    "text": "The pre-workout hits. Now the gym’s front door feels like a finish line.",
-    "reason": "12-25 Claude, owner-endorsed (B): Muddled.",
-    "angle": "The Pre-Workout Window"
-   },
-   {
-    "text": "The peace of an empty gym. Until your breathing sounds like a panic attack.",
-    "reason": "12-25 Claude, owner-endorsed (B): The empty-gym noise joke again.",
-    "angle": "The Empty Gym Anxiety"
-   },
-   {
-    "text": "The grip was slipping. A stranger stopped to watch. The bar feels locked in.",
-    "reason": "12-25 Claude, owner-endorsed (B): The weight-moves-when-watched point again.",
-    "angle": "The Performance Lift"
-   },
-   {
-    "text": "Didn't hit the bottom. Then called it protecting the joint.",
-    "reason": "12-25 Claude, owner-endorsed (B): The ego excuse again: called it protecting the joint.",
-    "angle": "The Ego Negotiation"
-   },
-   {
-    "text": "The weight hasn't moved in a month. The effort has doubled.",
-    "reason": "12-25 Claude, owner-endorsed (B): Mild.",
-    "angle": "blunt truths with a turn"
-   },
-   {
-    "text": "The sudden realization that you've been staring at the same spot on the wall for the whole set.",
-    "reason": "12-25 Claude, owner-endorsed (B): Mild.",
-    "angle": "gym moments everyone has had"
-   },
-   {
-    "text": "The pre-workout hits. Now the gym’s front door feels like a finish line.",
-    "why": "owner 12-25: trash (only TR1 and TR3 were good)",
-    "reason": "owner 12-25: trash (only TR1 and TR3 were good)",
-    "angle": "The Pre-Workout Window"
-   },
-   {
-    "text": "The peace of an empty gym. Until your breathing sounds like a panic attack.",
-    "why": "owner 12-25: trash (only TR1 and TR3 were good)",
-    "reason": "owner 12-25: trash (only TR1 and TR3 were good)",
-    "angle": "The Empty Gym Anxiety"
-   },
-   {
-    "text": "The polite wait for a ghost. Then noticing the bottle is empty and warm.",
-    "why": "owner 12-25: trash (only TR1 and TR3 were good)",
-    "reason": "owner 12-25: trash (only TR1 and TR3 were good)",
-    "angle": "The Machine Reservation"
-   },
-   {
-    "text": "Felt like a machine. The playback shows a malfunction.",
-    "why": "owner 12-25: trash (only TR1 and TR3 were good)",
-    "reason": "owner 12-25: trash (only TR1 and TR3 were good)",
-    "angle": "The Form Check Gap"
-   },
-   {
-    "text": "The grip was slipping. A stranger stopped to watch. The bar feels locked in.",
-    "why": "owner 12-25: trash (only TR1 and TR3 were good)",
-    "reason": "owner 12-25: trash (only TR1 and TR3 were good)",
-    "angle": "The Performance Lift"
-   },
-   {
-    "text": "Didn't hit the bottom. Then called it protecting the joint.",
-    "why": "owner 12-25: trash (only TR1 and TR3 were good)",
-    "reason": "owner 12-25: trash (only TR1 and TR3 were good)",
-    "angle": "The Ego Negotiation"
-   },
-   {
-    "text": "The pump feels massive until you walk into a room with overhead lighting.",
-    "why": "owner 12-25: trash (only TR1 and TR3 were good)",
-    "reason": "owner 12-25: trash (only TR1 and TR3 were good)",
-    "angle": "gym moments everyone has had"
-   },
-   {
-    "text": "The weight hasn't moved in a month. The effort has doubled.",
-    "why": "owner 12-25: trash (only TR1 and TR3 were good)",
-    "reason": "owner 12-25: trash (only TR1 and TR3 were good)",
-    "angle": "blunt truths with a turn"
-   },
-   {
-    "text": "The sudden realization that you've been staring at the same spot on the wall for the whole set.",
-    "why": "owner 12-25: trash (only TR1 and TR3 were good)",
-    "reason": "owner 12-25: trash (only TR1 and TR3 were good)",
-    "angle": "gym moments everyone has had"
-   },
-   {
-    "text": "The obsession with perfect form is often just a way to avoid weights that actually scare them.",
-    "why": "owner 12-27: needs more work",
-    "reason": "needs more work"
-   },
-   {
-    "text": "A spotter who helps too much. The PR now belongs to them.",
-    "why": "owner 12-27: needs more work",
-    "reason": "needs more work"
-   },
-   {
-    "text": "Expensive supplements are just a way to pay for the feeling of doing everything right.",
-    "why": "owner 12-27: needs more work",
-    "reason": "needs more work"
-   },
-   {
-    "text": "A slow rep feels like forever. To a stranger, it's just a pause.",
-    "why": "owner 12-27: needs more work",
-    "reason": "needs more work"
-   },
-   {
-    "text": "Ego lifting is the only way some people find out where the actual limit is.",
-    "why": "owner 12-27: needs more work",
-    "reason": "needs more work"
-   },
-   {
-    "text": "Returning after a break. The weight is the same, the pride is gone.",
-    "why": "owner 12-27: needs more work",
-    "reason": "needs more work"
-   }
   ],
   "overused": [
    "never skip leg day",
@@ -1115,6 +165,421 @@
    "level up",
    "rank up",
    "main character"
+  ],
+  "niche": [
+   {
+    "post": "People who work out after work…. HOOOW do you find the strength???",
+    "likes": 11500,
+    "replies": 1200,
+    "reposts": 356,
+    "shares": 81
+   },
+   {
+    "post": "Gym bro: so what are your gym goals bro?\nMe : I want to be hard to kill.",
+    "likes": 12500,
+    "replies": 58,
+    "reposts": 460,
+    "shares": 41
+   },
+   {
+    "post": "why does nobody talk about how the gym changes the way you WALK 😭😭",
+    "likes": 11900,
+    "replies": 142,
+    "reposts": 391,
+    "shares": 55
+   },
+   {
+    "post": "I started heavy lifting/overload last week. Today, I came on the equipment. Mid lift…what the literal fuck?",
+    "likes": 5900,
+    "replies": 717,
+    "reposts": 48,
+    "shares": 475
+   },
+   {
+    "post": "I don't care if you're 45lbs overweight and haven't set foot in a gym in a decade. Here's exactly what your first 8 weeks should look like.\n1. Two days a week, not five.",
+    "likes": 3900,
+    "replies": 279,
+    "reposts": 209,
+    "shares": 990
+   },
+   {
+    "post": "gym.\npersonal development.\nsmall circle.\ngratitude.\nstaying chill.\nmusic.\ndeep talks.\nroutine.\nmindset.",
+    "likes": 3900,
+    "replies": 49,
+    "reposts": 898,
+    "shares": 158
+   },
+   {
+    "post": "What actually keeps y’all consistent in the gym? Don’t give me the “best version of myself” answer. What’s the real motivation?",
+    "likes": 1500,
+    "replies": 2000,
+    "reposts": 77,
+    "shares": 15
+   },
+   {
+    "post": "People who didn’t feel like it and still went to the gym today, what made you go anyway?",
+    "likes": 2800,
+    "replies": 1200,
+    "reposts": 115,
+    "shares": 18
+   },
+   {
+    "post": "Y’all clap for me. After 4 years of lifting and 2 years of intentional regular lifting I have progressed from 10 to 12 to 15 pounds for lateral raises!! Why is that so hard. Video evidence below but please don’t laugh at my facial expressions. Reason #576325 I lift at home. In my shorts. And no one",
+    "likes": 1900,
+    "replies": 190,
+    "reposts": 1,
+    "shares": 0
+   },
+   {
+    "post": "Gym baddies, what are some fitness mistakes you made that delayed your progress? Save a sis some time.",
+    "likes": 1300,
+    "replies": 201,
+    "reposts": 75,
+    "shares": 22
+   },
+   {
+    "post": "If you can only train 3 days a week, run this exact workout.\n1. Squat.",
+    "likes": 702,
+    "replies": 28,
+    "reposts": 87,
+    "shares": 167
+   },
+   {
+    "post": "Lady show me yall toned gym legs !!! I need inspo 🫶🏻",
+    "likes": 457,
+    "replies": 419,
+    "reposts": 5,
+    "shares": 12
+   },
+   {
+    "post": "Two days per week in the gym is enough to change your body.\nHere's the exact split I'd use:\n1. Full body, both days",
+    "likes": 681,
+    "replies": 57,
+    "reposts": 41,
+    "shares": 74
+   },
+   {
+    "post": "The only 2 workouts you need to lose your first 40lbs.\n1. Legs on both days.",
+    "likes": 523,
+    "replies": 20,
+    "reposts": 47,
+    "shares": 123
+   },
+   {
+    "post": "What's your current gym obsession? An exercise, an outfit, literally anything.",
+    "likes": 348,
+    "replies": 295,
+    "reposts": 30,
+    "shares": 6
+   },
+   {
+    "post": "I genuinely think gym bro culture is dying.\nNormal guys are realizing they don’t need to train 6 days a week for 2 hours, hit every muscle from 12 angles, weigh every gram of food, take 15 supplements, or hop on steroids just to look good.\nMost guys just want to look jacked, be strong, feel good, an",
+    "likes": 429,
+    "replies": 105,
+    "reposts": 10,
+    "shares": 9
+   },
+   {
+    "post": "Gym villain confession: what's the one thing people do at the gym that makes you lose your mind?\nMine: curls in the squat rack.",
+    "likes": 111,
+    "replies": 199,
+    "reposts": 2,
+    "shares": 1
+   },
+   {
+    "post": "After 8 years in the gym and over 1000 clients, these are the only 3 workouts I give anyone who can only train 3 days a week.\n1. Workout A: squat and push day.",
+    "likes": 163,
+    "replies": 27,
+    "reposts": 8,
+    "shares": 88
+   },
+   {
+    "post": "Finally broke my plateau! I was stuck at 224 for FOREVER! Today I weighed in at 219. 🤌🏼🤌🏼 19 more pounds till I hit my weightloss goal.",
+    "likes": 402,
+    "replies": 39,
+    "reposts": 0,
+    "shares": 1
+   },
+   {
+    "post": "You don't need 40 exercises. You need 8.\n1. Leg press.",
+    "likes": 221,
+    "replies": 15,
+    "reposts": 21,
+    "shares": 55
+   },
+   {
+    "post": "5 muscles that make you stand out in any room\n1. Side delts",
+    "likes": 386,
+    "replies": 11,
+    "reposts": 17,
+    "shares": 5
+   },
+   {
+    "post": "The only 3 workouts you need each week to build muscle and lose fat.\n1. The squat day.",
+    "likes": 209,
+    "replies": 12,
+    "reposts": 20,
+    "shares": 57
+   },
+   {
+    "post": "Exactly what to do on your first day back in the gym.\n1. A full body session, not a random chest day.",
+    "likes": 261,
+    "replies": 13,
+    "reposts": 18,
+    "shares": 31
+   },
+   {
+    "post": "Do you guys ever go through a phase in the gym where you’re stuck lifting the same weights for weeks and can’t figure out why you’re not getting stronger?",
+    "likes": 267,
+    "replies": 67,
+    "reposts": 4,
+    "shares": 1
+   },
+   {
+    "post": "how long till leg day doesn't suck?",
+    "likes": 37,
+    "replies": 161,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "Gym baddies lemme see them gains",
+    "likes": 178,
+    "replies": 38,
+    "reposts": 1,
+    "shares": 10
+   },
+   {
+    "post": "Today at the gym I got this crazy idea...\nI looked at my coach and said I want to lift that but do you think I can lift it? He said what? I pointed at this man doing deadlifts. Coach said, \"I think you can lift that!\"\nPrior to today my heaviest deadlift was 95lbs x 8.\nI walked up and asked the guy i",
+    "likes": 240,
+    "replies": 19,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "How heavy are the lean girls (120-130 pounds) weight lifting roughly? I want to start weight lifting alongside my mat Pilates and reformer routine.",
+    "likes": 104,
+    "replies": 76,
+    "reposts": 1,
+    "shares": 6
+   },
+   {
+    "post": "Looking for a gym buddy. Tara?🤍",
+    "likes": 208,
+    "replies": 31,
+    "reposts": 0,
+    "shares": 2
+   },
+   {
+    "post": "You say Cuba deserves a new regime, but “not like this.” Fair enough. Then explain what you believe the alternative should be.\nHow many more decades should Cubans wait?\nAnd let’s talk about Canadian tourism. For decades, hundreds of thousands of Canadians have enjoyed inexpensive Cuban vacations whi",
+    "likes": 20,
+    "replies": 101,
+    "reposts": 4,
+    "shares": 1
+   },
+   {
+    "post": "What muscle group does deadlifting target?",
+    "likes": 50,
+    "replies": 73,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "Do anyone wanna be gym buddies or be my trainer ??? 😩😭",
+    "likes": 78,
+    "replies": 42,
+    "reposts": 0,
+    "shares": 1
+   },
+   {
+    "post": "I hate that gym bros were right\nEating protein and vegetables\nA calorie deficit\nStrength training\nCardio\nWorks like a dream",
+    "likes": 68,
+    "replies": 37,
+    "reposts": 3,
+    "shares": 0
+   },
+   {
+    "post": "For those of us who successfully dated our gym crushes, what was the first interaction that started everything? I love a good gym love story.",
+    "likes": 108,
+    "replies": 15,
+    "reposts": 2,
+    "shares": 2
+   },
+   {
+    "post": "True “science based lifting” is…\nJust using good, basic exercises\nUsing good form\nUsing progressive overload\nUsing enough volume to create muscle growth\nThat’s it. That’s science based lifting.",
+    "likes": 95,
+    "replies": 5,
+    "reposts": 6,
+    "shares": 0
+   },
+   {
+    "post": "I wish I could express how frustrating a weight loss plateau is. I’ve been HIIT training since November at least 4 days a week, and I’ve officially hit a point where I’m not losing or gaining. I’ve upped intensity, cleaned up eating habits, and no changes.",
+    "likes": 33,
+    "replies": 39,
+    "reposts": 0,
+    "shares": 1
+   },
+   {
+    "post": "Every back exercise ranked from worst to best.\n1. Dumbbell shrugs as your whole back day.",
+    "likes": 30,
+    "replies": 27,
+    "reposts": 0,
+    "shares": 4
+   },
+   {
+    "post": "I know the 45lb plate is the heaviest but like I hate bending over to get it …. Can we normalize it at eye level ?? Gym Threads anyone else feel this",
+    "likes": 26,
+    "replies": 29,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "My gym progress pictures look so good already 😍",
+    "likes": 53,
+    "replies": 8,
+    "reposts": 1,
+    "shares": 0
+   },
+   {
+    "post": "my gym crush finally walked up to me, after months of mirror stares, just to ask me how many sets I have left 😭 like hello?!",
+    "likes": 38,
+    "replies": 11,
+    "reposts": 2,
+    "shares": 0
+   },
+   {
+    "post": "One of the worst trends in deadlifting is the rolling setup. You're not Eddie Hall.",
+    "likes": 19,
+    "replies": 20,
+    "reposts": 1,
+    "shares": 0
+   },
+   {
+    "post": "workout channel recommendations, anyone??? 🫠",
+    "likes": 1,
+    "replies": 1,
+    "reposts": 0,
+    "shares": 1
+   },
+   {
+    "post": "If im not feeling pukey on leg day, it wasn't a real leg day. 😬😅 Fml.",
+    "likes": 1,
+    "replies": 1,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "When did lifting heavier become more important than lifting correctly?",
+    "likes": 0,
+    "replies": 1,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "can finally lift my 63kg hehe",
+    "likes": 2,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "Plateau attack toll rises to 106, with 3 still missing, up from 98 buried and 11 missing",
+    "likes": 0,
+    "replies": 1,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "If you haven't written down a weight or rep in six months, you aren't on a plateau. You're just visiting the same dumbbells.",
+    "likes": 2,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "👀👀i need a gym buddy jus for like 2/3days out the week ,ive gotten to the point in my fitness journey that im fully confident in the gym&know what im doing its jus nice to have the company someone who shares the same gym goals",
+    "likes": 2,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "Finally started gym workout after a break of 3 weeks. Everyone falls, you can’t avoid that, only thing you can ensure is getting back up 🔥",
+    "likes": 1,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "A week away from the gym doesn't automatically erase your muscle gains. There's no need to panic over a short break.",
+    "likes": 1,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "I want a gym baddie…Ya’ll can keep them club baddies",
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "I hate mfs who just started working out, all they wanna do is post when they in the gym",
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "Early morning gym partner",
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "Got 2x2 on 200kg doing my deadlift",
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "Lifting really heavy stuff is not for the weak.",
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "uhmmmm my bestie never came back to the gym with me 😂😂😅 lmao he’s been on the longest hiatus tf",
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "Thank you to everyone who sent me a video of their first deadlift this year. I watched every one, some twice, with Bumper snoring next to me. Progress over perfect, every single time.",
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "I should’ve ate more before leg day 🤢",
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "Leg day x rileks la 🦵🏻my kaki be like",
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0
+   }
   ]
  },
  "lists": true
