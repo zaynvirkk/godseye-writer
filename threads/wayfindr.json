@@ -81,7 +81,7 @@
     "most": 3,
     "rules": [
      "One short question in plain words whose first answer most people give is wrong, and whose right answer follows from careful reading or simple arithmetic.",
-     "Never a known one (the bat and the ball, the lily pads, the widgets); a fresh one in that shape.",
+     "Never a known one (the bat and the ball, the lily pads, the widgets, a clock striking, a coin after a run of heads, the average speed of a round trip, a mark on a growing tree, two people walking toward each other); a fresh one in that shape.",
      "It ends on the question; the answer, and why the quick one is wrong, goes in the answer field only."
     ],
     "gates": [

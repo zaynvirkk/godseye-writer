@@ -721,11 +721,12 @@ def hidden(card: dict) -> str:
     return f"\n   (its answer, never posted: {card['answer']})" if card.get("answer") else ""
 
 
-def facts_prompt(cards: list[dict]) -> str:
+def facts_prompt(cards: list[dict], kit: dict | None = None) -> str:
+    must = f"\nEvery post must also hold to this account's rules of fact:\n{bullets(kit['musts'])}\n" if kit and kit.get("musts") else ""
     return f"""You fact-check a Threads account before it posts. These are its next posts, numbered, best first:
 
 {numbered(cards, answers=True)}
-
+{must}
 Read every claim word for word: who did what to whom, which way round, in which work, how many. For each post decide:
 - "true": every claim of fact in it is right, or it is plainly a joke, a what-if, an opinion or a rule told about roles,
   or it is a puzzle whose hidden answer follows from one clean rule that no other answer fits as well,
@@ -735,8 +736,10 @@ Read every claim word for word: who did what to whom, which way round, in which 
   puzzle whose hidden answer is wrong or shares its rule with another answer. Say what is right.
 - "unsure": it states a specific fact (a person, company, deal, date, number, plot or event) you can't confirm, or tells a
   real event as true without naming who or where it was (12-25: "the twin applied for a passport in his brother's name").
-Then, for a post you call true that names a real person, company, event, study, law, place or number, give the words to
-search Wikipedia for to prove it; leave it empty for a joke, a what-if, an opinion or an everyday moment.
+Then, for a post you call true that names a real person, company, event, study, law, place or number, or claims how something
+works (the brain, intelligence tests, a word's meaning, training, money), give the words to search Wikipedia for to prove it
+(12-28: "high IQ scores often come from the person who takes the longest to answer" named nothing and was never looked up);
+leave it empty for a joke, a what-if, an opinion or an everyday moment.
 Return only a JSON array with one object per post, in order:
 {{"n": the post's number, "check": "true" or "false" or "unsure", "why": "what is right, or what you can't confirm; empty when true", "look_up": "a Wikipedia search, or empty"}}"""
 
@@ -892,12 +895,16 @@ def edit(ask, writers: list[str], cards: list[dict], log=print, look=evidence, b
     again = repeat_prompt([cards[i - 1] for i in kept_in], kit)
     gated = [i for i, c in enumerate(cards, 1) if kit and kit["ideas"]["angles"][c["angle"]]["gates"]]
     with ThreadPoolExecutor(5) as ex:  # the second stranger starts halfway down the list, so the two read on different models
-        facts = ex.submit(reading, ask, writers, facts_prompt(cards), len(cards), ("true", "false", "unsure"), log, "fact-checker")
+        # two fact-checkers on different models, a post true only when both say so (12-28: Gemma alone passed tasa as "tax")
+        facts = ex.submit(reading, ask, writers, facts_prompt(cards, kit), len(cards), ("true", "false", "unsure"), log, "fact-checker")
+        facts2 = ex.submit(reading, ask, writers[len(writers) // 2:] + writers[:len(writers) // 2], facts_prompt(cards, kit), len(cards), ("true", "false", "unsure"), log, "second fact-checker")
         reader = ex.submit(reading, ask, writers, prompt, b + len(cards), ("clear", "lost", "flat"), log, "reader", "point")
         second = ex.submit(reading, ask, writers[len(writers) // 2:] + writers[:len(writers) // 2], prompt, b + len(cards), ("clear", "lost", "flat"), log, "second reader", "point")
         repeats = ex.submit(reading, ask, writers, again, len(kept_in), ("same", "new"), log, "repeat checker") if again else None
         gates = ex.submit(reading, ask, writers, gates_prompt([cards[i - 1] for i in gated], kit), len(gated), ("pass", "fail"), log, "gatekeeper") if gated else None
-        (fw, f), (rw, r), (rw2, r2) = facts.result(), reader.result(), second.result()
+        (fw, f), (fw2, f2), (rw, r), (rw2, r2) = facts.result(), facts2.result(), reader.result(), second.result()
+        if fw2 == fw and len(writers) > 1:
+            fw2, f2 = reading(ask, [w for w in writers if w != fw], facts_prompt(cards, kit), len(cards), ("true", "false", "unsure"), log, "second fact-checker")
         if rw2 == rw and len(writers) > 1:  # 12-27: Gemma turned away 95% of calls, and both strangers were Nemotron, lumping every fact into one point
             rw2, r2 = reading(ask, [w for w in writers if w != rw], prompt, b + len(cards), ("clear", "lost", "flat"), log, "second reader", "point")
         aw, said = repeats.result() if repeats else ("", {})
@@ -905,6 +912,12 @@ def edit(ask, writers: list[str], cards: list[dict], log=print, look=evidence, b
         gw, got = gates.result() if gates else ("", {})
         gate = {i: got[k] for k, i in enumerate(gated, 1)}
     r = {i: r[i + b] for i in range(1, len(cards) + 1)}
+    fwho = {i: fw for i in f}
+    for i in f:  # the second checker's doubt stands; its search proves a claim the first gave none for
+        if f[i]["check"] == "true" and f2[i]["check"] != "true":
+            f[i], fwho[i] = f2[i], fw2
+        elif f[i]["check"] == "true" and not str(f[i].get("look_up") or "").strip():
+            f[i] = {**f[i], "look_up": f2[i].get("look_up") or ""}
     r2 = {i: r2[i + b] for i in range(1, len(cards) + 1)}
     named = [i for i in range(1, len(cards) + 1) if f[i]["check"] == "true" and str(f[i].get("look_up") or "").strip()]
     proof, pw, found = {}, "", []
@@ -923,7 +936,7 @@ def edit(ask, writers: list[str], cards: list[dict], log=print, look=evidence, b
     for i, c in enumerate(cards, 1):
         why = []
         if f[i]["check"] != "true":
-            why.append((f"edit, {f[i]['check']}: {f[i].get('why') or 'a claim is untrue'}", fw))
+            why.append((f"edit, {f[i]['check']}: {f[i].get('why') or 'a claim is untrue'}", fwho[i]))
         elif i in proof and proof[i]["check"] != "backed":
             why.append((f"edit, {proof[i]['check']} on Wikipedia: {proof[i].get('why') or f[i]['look_up']}", pw))
         if i in gate and gate[i]["check"] == "fail":
