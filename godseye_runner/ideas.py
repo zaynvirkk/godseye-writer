@@ -682,8 +682,15 @@ def best(cards: list[dict], n: int, verdicts=("kept",), cap: int | None = None, 
     return out
 
 
-def numbered(cards: list[dict], answers: bool = False) -> str:
-    return "\n".join(f"{i}. {one(text(c))}{hidden(c) if answers else ''}" for i, c in enumerate(cards, 1))
+def numbered(cards: list[dict], answers: bool = False, kit: dict | None = None) -> str:
+    return "\n".join(f"{i}. {one(text(c))}{hidden(c) if answers else ''}{beside(c, kit)}" for i, c in enumerate(cards, 1))
+
+
+def beside(card: dict, kit: dict | None) -> str:
+    """The design a shop's post goes out beside, for the readers and the gatekeeper: on Threads they see it with the
+    line (12-28: every Dreadr line failed "does the picture finish the joke", the gatekeeper never having seen one)."""
+    d = next((d for d in (kit or {}).get("designs", []) if d["name"] == card.get("design")), None)
+    return f"\n   (posted with a picture of the shirt: {d['shows']})" if d else ""
 
 
 def hidden(card: dict) -> str:
@@ -730,7 +737,7 @@ def reader_prompt(cards: list[dict], kit: dict | None = None) -> str:
            if kit else "a stranger scrolling Threads: a sharp 22-year-old in a first job. You have never seen this account.")
     return f"""You are {who} These are its next posts, numbered, best first:
 
-{numbered(cards)}{bar(kit)}
+{numbered(cards, kit=kit)}{bar(kit)}
 
 First sort the posts by the point they make: posts that make the same claim or the same joke, even in other words or about another example, share one point. A point is one claim, never a topic: two posts about the same situation that say different things are two points, and a true story or fact about a different person, event, place or thing is its own point, whatever its shape. Then, for each post, say in plain words what it means and decide:
 - "clear": you knew at once what it means, and it made you stop: a surprise, a laugh, a wince or dread.
@@ -741,15 +748,14 @@ Return only a JSON array with one object per point, every post in exactly one po
 
 
 def repeat_prompt(cards: list[dict], kit: dict | None) -> str:
-    """The posts under the lines the owner already kept in their angles, or "" while none of their angles has any
-    (12-25: twelve of 57 shown posts said a kept line again in other words, and both strangers called them clear)."""
+    """The posts, all in angles the owner kept lines in, under those lines; "" for none (12-25: twelve of 57 shown posts said a kept line again in other words, and both strangers called them clear)."""
     angles = kit["ideas"]["angles"] if kit else {}
-    if not any(angles.get(c["angle"], {}).get("liked") for c in cards):
+    if not cards:
         return ""
     by: dict[str, list[int]] = {}
     for n, c in enumerate(cards, 1):
         by.setdefault(c["angle"], []).append(n)
-    each = "\n\n".join(f"Already posted on this angle:\n{bullets(angles.get(a, {}).get('liked') or ['(nothing yet)'])}\nNew posts:\n"
+    each = "\n\n".join(f"Already posted on this angle:\n{bullets(angles[a]['liked'])}\nNew posts:\n"
                         + "\n".join(f"{n}. {one(text(cards[n - 1]))}" for n in ns) for a, ns in by.items())
     return f"""You keep a Threads account from saying the same thing twice. The account's new posts are numbered, under the lines it already posted on the same angle.
 
@@ -763,7 +769,7 @@ Return only a JSON array with one object per new post, in the posts' number orde
 
 
 def gates_prompt(cards: list[dict], kit: dict) -> str:
-    each = "\n\n".join(f"{i}. {one(text(c))}{hidden(c)}\nIts questions:\n" + "\n".join(f"- {q}" for q in kit["ideas"]["angles"][c["angle"]]["gates"])
+    each = "\n\n".join(f"{i}. {one(text(c))}{hidden(c)}{beside(c, kit)}\nIts questions:\n" + "\n".join(f"- {q}" for q in kit["ideas"]["angles"][c["angle"]]["gates"])
                         for i, c in enumerate(cards, 1))
     return f"""You hold a Threads account's posts to the rules of their format before they go out. Under each post are the questions every post in its format must pass.
 
@@ -857,18 +863,22 @@ def edit(ask, writers: list[str], cards: list[dict], log=print, look=evidence, b
     b = len(before)
     everything = [*before, *cards]
     prompt = reader_prompt(everything, kit)
-    again = repeat_prompt(cards, kit)
+    # only posts in an angle the owner kept lines in, read against those lines (12-28: handed "(nothing yet)", the
+    # checker called 23 new REDLOCK posts repeats of themselves)
+    kept_in = [i for i, c in enumerate(cards, 1) if kit and kit["ideas"]["angles"][c["angle"]].get("liked")]
+    again = repeat_prompt([cards[i - 1] for i in kept_in], kit)
     gated = [i for i, c in enumerate(cards, 1) if kit and kit["ideas"]["angles"][c["angle"]]["gates"]]
     with ThreadPoolExecutor(5) as ex:  # the second stranger starts halfway down the list, so the two read on different models
         facts = ex.submit(reading, ask, writers, facts_prompt(cards), len(cards), ("true", "false", "unsure"), log, "fact-checker")
         reader = ex.submit(reading, ask, writers, prompt, b + len(cards), ("clear", "lost", "flat"), log, "reader", "point")
         second = ex.submit(reading, ask, writers[len(writers) // 2:] + writers[:len(writers) // 2], prompt, b + len(cards), ("clear", "lost", "flat"), log, "second reader", "point")
-        repeats = ex.submit(reading, ask, writers, again, len(cards), ("same", "new"), log, "repeat checker") if again else None
+        repeats = ex.submit(reading, ask, writers, again, len(kept_in), ("same", "new"), log, "repeat checker") if again else None
         gates = ex.submit(reading, ask, writers, gates_prompt([cards[i - 1] for i in gated], kit), len(gated), ("pass", "fail"), log, "gatekeeper") if gated else None
         (fw, f), (rw, r), (rw2, r2) = facts.result(), reader.result(), second.result()
         if rw2 == rw and len(writers) > 1:  # 12-27: Gemma turned away 95% of calls, and both strangers were Nemotron, lumping every fact into one point
             rw2, r2 = reading(ask, [w for w in writers if w != rw], prompt, b + len(cards), ("clear", "lost", "flat"), log, "second reader", "point")
-        aw, said_again = repeats.result() if repeats else ("", {})
+        aw, said = repeats.result() if repeats else ("", {})
+        said_again = {i: said[k] for k, i in enumerate(kept_in, 1)}
         gw, got = gates.result() if gates else ("", {})
         gate = {i: got[k] for k, i in enumerate(gated, 1)}
     r = {i: r[i + b] for i in range(1, len(cards) + 1)}
