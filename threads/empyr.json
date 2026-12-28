@@ -104,15 +104,16 @@
     "liked": [],
     "from": "research 12-28: what shops and apps in this niche post on Threads and what gets their buyers to answer; owner 12-28",
     "words": 45,
-    "most": 3,
+    "most": 4,
     "rules": [
-     "One real deal term (who gets paid first in a sale, a contract that ends when its company is sold, a loan that can be called early, a buyer's price that moves after closing) and what it did to one side, in round numbers.",
-     "Said by what it does, never by its name alone; the term may be named once, beside what it does.",
-     "The turn: the headline number and what someone actually got are far apart."
+     "Built on one real, named deal term: a liquidation preference, a change-of-control clause, a full ratchet, a personal guarantee, an earn-out, a working-capital adjustment, a cross-default, retention of title, a drag-along right, a key-person clause, or another term found in real contracts.",
+     "The term is named once, then what it does in plain words, then what it did to one side, in round numbers.",
+     "The turn: the headline number and what someone actually got are far apart.",
+     "Never a story about a mistake, a bad plan or a missed payment: the term itself is the point."
     ],
     "gates": [
+     "Does it name one real deal term and say truly what it does?",
      "Would someone who has never been in a deal learn something true they didn't know?",
-     "Is the term real and its effect right?",
      "Is the gap between the headline and the result the point?"
     ],
     "models": [
