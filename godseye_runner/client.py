@@ -103,10 +103,10 @@ class Client:
         out = {"models_out": list(models_out)} if models_out else {}
         self.post("/runner/credential/settle", {"job_id": job["id"], "ledger_id": ledger_id, "outcome": outcome, **out})
 
-    def upload_target(self, job: dict, publication_id: str, size: int, content_type: str) -> dict:
+    def upload_target(self, job: dict, publication_id: str, size: int, content_type: str, cover_s: int | None = None) -> dict:
         return self.post(
             "/runner/upload-target",
-            {"job_id": job["id"], "epoch": job["epoch"], "publication_id": publication_id, "size": size, "content_type": content_type},
+            {"job_id": job["id"], "epoch": job["epoch"], "publication_id": publication_id, "size": size, "content_type": content_type, "cover_s": cover_s},
         )
 
 
