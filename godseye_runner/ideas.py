@@ -10,7 +10,7 @@ grades went the same way (12-25), so neither stands in for it.
 GodsEye writes only in formats (12-26, the owner: "obvious rules and gates which you learn from the best content that
 already exists"): each has rules, the niche's top posts it was learned from, and yes/no questions a post in it must pass.
 
-1. Pitch: the writers in turn draft twice (`PITCHERS`) in each format, the second told what the first drafted, until
+1. Pitch: the writers in turn draft twice (`PITCHERS`) in each format, in rounds, each told what the last drafted, until
    `DRAFT_BY`, the best of twenty subjects,
    from its rules, its top posts, this account's best posts in it and the niche's flops. A format with `designs` writes
    each post for one of the shop's designs, the design's picture going out beside it.
@@ -66,7 +66,9 @@ TRIAL_IDEAS = "trial.ideas"
 # model has its own day (the owner: Threads may use Gemma there; the reels' Gemini models keep theirs).
 # 12-29: Gemma alone took 1.5-3 hours a trial, answering 12-32 of every 58-167 calls, and Wayfindr's drafts fell into one
 # frame (no posts kept in trial 17); the owner: Nemotron writes too, each format pitched once by each.
-WRITERS = ["gemini:gemma-4-31b-it", "nim:nvidia/nemotron-3.5-super-vl-120b-a12b:instant"]
+# 12-29: answering without thinking, Nemotron wrote its first few ideas every time, never the "plan 20, write the
+# strongest" it was asked for (trial 19: 52 of REDLOCK's 88 drafts were repeats); it thinks as a writer.
+WRITERS = ["gemini:gemma-4-31b-it", "nim:nvidia/nemotron-3.5-super-vl-120b-a12b"]
 # The editor's readings go to the strongest reader first (12-23: with Nemotron reading, muddled lines, unexplained
 # jargon and two posts about Shannon's unicycle passed; given the account's bar, Gemma caught most of Claude's C's).
 # 12-25: shown two posts, one Claude graded A and one B or C, Gemma picked the A in 31 of 43, Nemotron Super in 32 of 50
@@ -297,8 +299,9 @@ def lessons_for(lessons: list[str], k: int) -> list[str]:
     return [lessons[(k * LESSONS + i) % len(lessons)] for i in range(min(LESSONS, len(lessons)))]
 
 
-def write_prompt(kit: dict, angle: str, avoid: list[str], lately: list[str], n: int, lessons: list[str], designs=()) -> str:
+def write_prompt(kit: dict, angle: str, avoid: list[str], lately: list[str], n: int, lessons: list[str], designs=(), written=()) -> str:
     a, ideas = kit["ideas"]["angles"][angle], kit["ideas"]
+    then = f"\nWritten already in this batch, in every format; each of yours is about a different subject from all of these:\n{bullets([one(w) for w in written])}\n" if written else ""
     late = f"\nWhat this audience answered to lately:\n{bullets(lately)}\n" if lately else ""
     shop_ = (f"\nThe shop's designs: write each post for one of these, the one whose picture goes out beside it, one post a design at most. "
               f"A post for anything not in this list is thrown away:\n{bullets(designs)}\n" if designs else "")
@@ -329,7 +332,7 @@ Every post:
 
 Already posted or made, so never again:
 {json.dumps(avoid[:80], ensure_ascii=False)}
-
+{then}
 First plan 20 posts in this format, each with a different subject, every one following its rules; then write only the {n} strongest, the ones that pass every question above and would sit beside its top posts. Count the words: a post, or a list's opening line, over {longest(kit, angle)} words is thrown away, however good. Return only a JSON array of objects:
 {{"id": "short_snake_id", "feeling": "what the reader feels", "shared_by": "who passes it on, and why", {'"design": "the name of the design it is for", ' if designs else ''}{fields(kit, a)}}}"""
 
@@ -573,23 +576,22 @@ def ideas(kit: dict, avoid: list[str], ask, writers: list[str], lessons: list[st
         order = writers[writers.index(w):] + writers[:writers.index(w)]  # its own writer first, then whoever is free
         try:
             shop = shown_designs(kit, a, seed + k)
-            w, got = first(ask, order, write_prompt(kit, a, [*before, *avoid], list(lately), PER_CALL, lessons_for(lessons, k), [said(d) for d in shop]),
+            w, got = first(ask, order, write_prompt(kit, a, avoid, list(lately), PER_CALL, lessons_for(lessons, k), [said(d) for d in shop], before),
                            drafts_in, log, until=until)
             return [{**{k_: v for k_, v in c.items() if k_ != "design"}, "id": f"{M.lab(w)}{writers.index(w)}_{k}_{i}", "angle": a, "writer": w,
                      **worn(shop, c)} for i, c in enumerate(got)]
         except Exception as e:
             return [{"id": f"pitch {k}", "angle": a, "writer": w, "verdict": "failed", "why": [str(e)[:300]]}]
 
-    def pitches(i: int, a: str) -> list[dict]:
-        """A format's pitches one after another, each told what the ones before drafted (12-29: with Gemma down, Nemotron
-        wrote both of a format's pitches from the same prompt and 27 of its drafts were cut as repeats of each other)."""
-        out: list[dict] = []
-        for j in range(PITCHERS):
-            out += draft(i * PITCHERS + j, writers[(i + j) % len(writers)], a, [text(c) for c in out if "observation" in c])
-        return out
-
-    with ThreadPoolExecutor(max(1, len(fmts))) as ex:
-        drafted = [c for batch in ex.map(pitches, range(len(fmts)), fmts) for c in batch]
+    # The formats pitch together in rounds, each round told everything the rounds before drafted in every format (12-29:
+    # with Gemma down, Nemotron wrote a format's pitches from the same prompt and 27 drafts were cut as repeats of each
+    # other; told only its own format's, it still wrote the other formats' lines, 25 of REDLOCK's 52 repeats).
+    drafted: list[dict] = []
+    for j in range(PITCHERS):
+        before = [text(c) for c in drafted if "observation" in c]
+        with ThreadPoolExecutor(max(1, len(fmts))) as ex:
+            drafted += [c for batch in ex.map(lambda i: draft(i * PITCHERS + j, writers[(i + j) % len(writers)], fmts[i], before), range(len(fmts)))
+                        for c in batch]
     seen: list[str] = []
     cards = checked(kit, drafted, avoid, seen)
     scored(ask, model, [c for c in cards if c["verdict"] == "judging"])
