@@ -10,7 +10,8 @@ grades went the same way (12-25), so neither stands in for it.
 GodsEye writes only in formats (12-26, the owner: "obvious rules and gates which you learn from the best content that
 already exists"): each has rules, the niche's top posts it was learned from, and yes/no questions a post in it must pass.
 
-1. Pitch: the writers in turn draft twice (`PITCHERS`) in each format, until `DRAFT_BY`, the best of twenty subjects,
+1. Pitch: the writers in turn draft twice (`PITCHERS`) in each format, the second told what the first drafted, until
+   `DRAFT_BY`, the best of twenty subjects,
    from its rules, its top posts, this account's best posts in it and the niche's flops. A format with `designs` writes
    each post for one of the shop's designs, the design's picture going out beside it.
 2. Check: code cuts what breaks a rule (length past the format's, more sentences than its `most`, a semicolon, I/me/we,
@@ -543,13 +544,16 @@ def scored(ask, model: dict | None, cards: list[dict]) -> None:
         c.update({"score": round(float(v - model["bar"]), 3), "verdict": "kept" if v >= model["bar"] else "cut"})
 
 
-def checked(kit: dict, drafted: list[dict], avoid: list[str], seen: list[str]) -> list[dict]:
+def checked(kit: dict, drafted: list[dict], avoid: list[str], seen: list[str], rewrites: tuple[str, ...] = ()) -> list[dict]:
+    """Each draft's rule breaks, a repeat of anything posted, made or already passed among them. A punch-up never repeats
+    the near miss it rewrites (`rewrites`, in order: its line), which was cut and never goes out (12-29: 24 of 48 punch-ups
+    were cut as repeats of their own near miss)."""
     cards = []
-    for c in drafted:
+    for i, c in enumerate(drafted):
         if c.get("verdict") == "failed":
             cards.append(c)
             continue
-        why = problems(kit, c, [*avoid, *seen])
+        why = problems(kit, c, [*avoid, *(s for s in seen if not rewrites or s != rewrites[i])])
         if not why:
             seen.append(c["observation"])
         cards.append({**c, "checks": why, "verdict": "cut" if why else "judging"})
@@ -563,22 +567,29 @@ def ideas(kit: dict, avoid: list[str], ask, writers: list[str], lessons: list[st
     taste model tells top posts from flops. No pitch or punch-up starts or waits for a writer after `until`."""
     model = taste(kit, ask)
     avoid = [*avoid, *(p["post"] for p in kit["ideas"]["niche"]), *(x["post"] for a in kit["ideas"]["angles"].values() for x in a.get("models", []))]
-    calls = [(writers[(i + j) % len(writers)], a) for i, a in enumerate(formats(kit)) for j in range(PITCHERS)]
+    fmts = formats(kit)
 
-    def draft(k: int, call: tuple[str, str]) -> list[dict]:
-        w, a = call
+    def draft(k: int, w: str, a: str, before: list[str]) -> list[dict]:
         order = writers[writers.index(w):] + writers[:writers.index(w)]  # its own writer first, then whoever is free
         try:
             shop = shown_designs(kit, a, seed + k)
-            w, got = first(ask, order, write_prompt(kit, a, avoid, list(lately), PER_CALL, lessons_for(lessons, k), [said(d) for d in shop]),
+            w, got = first(ask, order, write_prompt(kit, a, [*before, *avoid], list(lately), PER_CALL, lessons_for(lessons, k), [said(d) for d in shop]),
                            drafts_in, log, until=until)
             return [{**{k_: v for k_, v in c.items() if k_ != "design"}, "id": f"{M.lab(w)}{writers.index(w)}_{k}_{i}", "angle": a, "writer": w,
                      **worn(shop, c)} for i, c in enumerate(got)]
         except Exception as e:
             return [{"id": f"pitch {k}", "angle": a, "writer": w, "verdict": "failed", "why": [str(e)[:300]]}]
 
-    with ThreadPoolExecutor(len(calls)) as ex:
-        drafted = [c for batch in ex.map(draft, range(len(calls)), calls) for c in batch]
+    def pitches(i: int, a: str) -> list[dict]:
+        """A format's pitches one after another, each told what the ones before drafted (12-29: with Gemma down, Nemotron
+        wrote both of a format's pitches from the same prompt and 27 of its drafts were cut as repeats of each other)."""
+        out: list[dict] = []
+        for j in range(PITCHERS):
+            out += draft(i * PITCHERS + j, writers[(i + j) % len(writers)], a, [text(c) for c in out if "observation" in c])
+        return out
+
+    with ThreadPoolExecutor(max(1, len(fmts))) as ex:
+        drafted = [c for batch in ex.map(pitches, range(len(fmts)), fmts) for c in batch]
     seen: list[str] = []
     cards = checked(kit, drafted, avoid, seen)
     scored(ask, model, [c for c in cards if c["verdict"] == "judging"])
@@ -593,9 +604,10 @@ def ideas(kit: dict, avoid: list[str], ask, writers: list[str], lessons: list[st
             punched = [{**c, "id": f"punch_{i}", "angle": misses[int(c["from"]) - 1]["angle"], "writer": w,
                         "from": text(misses[int(c["from"]) - 1]), **{f: misses[int(c["from"]) - 1][f] for f in ("design", "picture") if f in misses[int(c["from"]) - 1]}}
                        for i, c in enumerate(got)]
+            own = tuple(misses[int(c["from"]) - 1]["observation"] for c in got)
         except RuntimeError:
-            punched = []
-        more = checked(kit, punched, avoid, seen)
+            punched, own = [], ()
+        more = checked(kit, punched, avoid, seen, own)
         scored(ask, model, [c for c in more if c["verdict"] == "judging"])
         cards += more
 
