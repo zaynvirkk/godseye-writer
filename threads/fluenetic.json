@@ -25,7 +25,7 @@
      "Two real Spanish words, a letter or a sound apart, that learners swap, and what the swap made someone actually say, in English.",
      "Told about someone else or as a fact: a waiter, a host family, a first date, a doctor.",
      "It may end on one short question for the replies, asking for their own mix-up.",
-     "Never the one everyone knows (embarazada); both words are written right, with their meanings."
+     "Never the one everyone knows (embarazada); both words are written right, with their meanings.", "The two words sound different when said aloud (an h is silent, so hora and ora sound the same)."
     ],
     "gates": [
      "Are both words real and their meanings right?",

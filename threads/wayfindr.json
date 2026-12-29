@@ -74,29 +74,6 @@
      }
     ]
    },
-   "the trick question": {
-    "what": "One short question whose quick answer is wrong, so the replies fill with both and readers want to test themselves.",
-    "from": "research 12-28: what shops and apps in this niche post on Threads and what gets their buyers to answer; owner 12-28",
-    "words": 40,
-    "most": 3,
-    "rules": [
-     "One short question in plain words whose first answer most people give is wrong, and whose right answer follows from careful reading or simple arithmetic.",
-     "Never a known one (the bat and the ball, the lily pads, the widgets, a clock striking, a coin after a run of heads, the average speed of a round trip, a mark on a growing tree, two people walking toward each other, a thing bought and sold twice, things drying in the sun, a percent rise then the same percent cut, all but some); a fresh one in that shape.",
-     "It ends on the question; the answer, and why the quick one is wrong, goes in the answer field only."
-    ],
-    "gates": [
-     "Does the quick answer feel right and turn out wrong?",
-     "Is there exactly one right answer?",
-     "Is it fresh: not a famous trick told again with new numbers, objects or words (things drying in the sun, a rise then an equal cut in percent, all but some, a thing bought and sold twice)?"
-    ],
-    "models": [
-     {
-      "post": "I Q test",
-      "likes": "17 likes, 103 replies: a test question gets six replies for every like, @02_math, 03-26"
-     }
-    ],
-    "answer": true
-   },
    "ask the clever ones": {
     "what": "One open question about intelligence and how minds work, which every reader has an answer to and which makes them wonder where they would land.",
     "from": "12-28: the niche's top question posts on Threads search (605 posts with their numbers: questions to the reader were 53% of the top ones, 35% of the flops)",
