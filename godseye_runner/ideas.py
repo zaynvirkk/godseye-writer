@@ -748,7 +748,10 @@ Read every claim word for word: who did what to whom, which way round, in which 
   about roles (you, a buyer, the lender, a founder) with round numbers: that is how deals work, not a news story, so judge
   only whether the rule it shows is right and never ask who it happened to (12-27 and 12-28: every Empyr rule was called
   unsure for naming no company); or it is a puzzle whose hidden answer follows from one clean rule that no other answer
-  fits as well: work the puzzle out yourself before you judge it.
+  fits as well: work the puzzle out yourself before you judge it. A question to the reader that states no fact has nothing
+  to check and is true (12-29: "Which Spanish word makes your brain stop at full speed?" was called unsure for naming no
+  word). A mistake the post tells as a mistake (you say carpeta (folder) to mean carpet) claims only the meaning in its
+  brackets: judge that, never the wrong meaning the mistake gives it (12-29: carpeta and grosería were called false for it).
 - "false": a claim in it is wrong, or it states a guess about a real person's or company's motive as fact, or it is a
   puzzle whose hidden answer is wrong or shares its rule with another answer. Say what is right.
 - "unsure": it states a specific fact (a person, company, deal, date, number, plot or event) you can't confirm, or tells a
