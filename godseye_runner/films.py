@@ -1,8 +1,7 @@
 """trial.tiktok: a whole TikTok story film made by GodsEye alone and shown to the owner on Trials. Books nothing.
 
 Each project has its own engine (ENGINES), called in place: Dreadr's (dreadr.paper.make: story, gates, direction, drawings, voices, sound,
-checks) and Empyr's (empyr_reels.auto.make: a true business story on the night cork board, rendered on the press in this repository). An engine's
-CARDS names the pool of graphics cards it borrows.
+checks) and Empyr's (empyr_reels.auto.make: a true business story on the night cork board, rendered on the press in this repository).
 It needs no laptop: a run fetches the job's engine from GodsEye's database, where scripts/publish-engine.py puts it, into ENGINE.
 `python3 -m godseye_runner.films` makes the films that wait, then stops. A free model that is crowded is waited for; a film that fails is tried
 again from the stage it reached (the workflow keeps the stages between runs)."""
@@ -30,7 +29,6 @@ TRIAL_TIKTOK = "trial.tiktok"
 PART = 512 * 1024  # FILM_PART in control/src/toktrials.ts
 PATIENCE_S = 5 * 3600.0  # of the six hours an Actions run may take
 WAIT_S = 120.0
-FINISH_S = 1.5 * 3600  # what a film still needs once its voices are read
 GOES_ON = "goes on next run: "
 ENGINES = {  # project: (module, the file that shows how far a film got, its hashtags)
     "dreadr": ("dreadr.paper.make", "out/paper/making.json", "#scarystories #horrortok #storytime"),
@@ -68,34 +66,6 @@ def patient(ask, until: float, log=print, sleep=time.sleep):
     return call
 
 
-class Cards:
-    """Lends an engine the pool's keys to a free graphics card, one per account, and settles them when the run ends."""
-
-    def __init__(self, client: Client, job: dict, provider: str, until: float):
-        self.client, self.job, self.provider, self.until, self.lent = client, job, provider, until, []
-
-    def key(self, account: str | None = None) -> tuple[str, str]:
-        """(account, key): this account's, or any that still has hours."""
-        while not (mine := [x for x in self.lent if (x["account"] == account if account else x["outcome"] != "exhausted")]):
-            got = self.client.credential(self.job, self.provider, [x["account_id"] for x in self.lent])
-            if not got.get("ok"):
-                raise LookupError(f"no {self.provider} key for {account}") if account else RuntimeError(f"no {self.provider} key with hours left: quota")
-            self.lent.append({**got, "outcome": "unused"})
-        if mine[0]["outcome"] == "unused":
-            mine[0]["outcome"] = "ok"
-        return mine[0]["account"], mine[0]["key"]
-
-    def out(self, account: str) -> None:
-        next(x for x in self.lent if x["account"] == account)["outcome"] = "exhausted"
-
-    def settle(self, log=print) -> None:
-        for x in self.lent:
-            try:
-                self.client.settle(self.job, x["ledger_id"], x["outcome"])
-            except Exception:
-                log(f"settlement {x['ledger_id']} uncertain")
-
-
 def copies(film: Path, folder: Path) -> tuple[bytes, bytes, int]:
     """(the film at 720 by 1280, its first picture as a JPEG, seconds)"""
     small, still = folder / "small.mp4", folder / "still.jpg"
@@ -111,33 +81,28 @@ def upload(client: Client, job: dict, story: str, data: bytes) -> None:
         client.post("/runner/film-part", {"job_id": job["id"], "epoch": job["epoch"], "story_id": story, "part": n // PART, "bytes": len(data), "data": base64.b64encode(data[n:n + PART]).decode()})
 
 
-def make_film(client: Client, job: dict, make, models: list[str], tags: str, log=print, cards: str | None = None) -> dict:
+def make_film(client: Client, job: dict, make, models: list[str], tags: str, log=print) -> dict:
     p = job["payload"]
     until = time.monotonic() + PATIENCE_S
-    lender = Cards(client, job, cards, until - FINISH_S) if cards else None
 
     def body(ask) -> dict:
-        got = make(patient(ask, until, log), list(p.get("avoid") or []), list(p.get("marks") or []), log, *([lender] if lender else []))
+        got = make(patient(ask, until, log), list(p.get("avoid") or []), list(p.get("marks") or []), log)
         with tempfile.TemporaryDirectory() as tmp:
             film, still, seconds = copies(Path(got["file"]), Path(tmp))
         upload(client, job, got["id"], film)
         return {"stories": [{"id": got["id"], "title": got["title"], "caption": f"{got['caption']} {tags}", "script": got["script"], "seconds": seconds, "still": base64.b64encode(still).decode()}], "checks": got["checks"]}
 
-    try:
-        return with_keys(client, job, models, body, log)
-    finally:
-        if lender:
-            lender.settle(log)
+    return with_keys(client, job, models, body, log)
 
 
 def told(work, notes: Path, progress: Path):
     """`work`, whose failure says how far the film got: the notes are out of reach once the run ends. A crowded model that
-    left the film further on than it was is no failed try, nor is a free allowance that hasn't come back yet or a wait in Kaggle's queue (12-28: over 11 hours): GodsEye reads GOES_ON and starts another run (jobs.ts failJob)."""
+    left the film further on than it was is no failed try, nor is a free allowance that hasn't come back yet: GodsEye reads GOES_ON and starts another run (jobs.ts failJob)."""
     stood = progress.read_bytes() if progress.exists() else b""
     try:
         return work()
     except RuntimeError as e:
-        further = "quota" in str(e) or "queued on Kaggle" in str(e) or crowded(e) and progress.exists() and progress.read_bytes() != stood
+        further = "quota" in str(e) or crowded(e) and progress.exists() and progress.read_bytes() != stood
         lines = [x[:160] for x in notes.read_text().splitlines() if "waiting for" not in x] if notes.exists() else []
         e.args = (f"{GOES_ON if further else ''}{str(e)[:300]} | got to: {' / '.join(lines[-4:]) or 'nothing yet'}",)
         raise
@@ -166,7 +131,7 @@ def main() -> None:
             with notes.open("a") as f:
                 print(time.strftime("%H:%M"), *a, file=f)
         with notes.open("a") as f, contextlib.redirect_stdout(f):  # the engine's own prints too
-            end = run_job(client, job, lambda _lost: told(lambda: make_film(client, job, made.make, made.MODELS, tags, log, getattr(made, "CARDS", None)), notes, engine / progress))
+            end = run_job(client, job, lambda _lost: told(lambda: make_film(client, job, made.make, made.MODELS, tags, log), notes, engine / progress))
         print(job["id"], end)
 
 
