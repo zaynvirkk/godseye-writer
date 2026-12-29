@@ -87,7 +87,8 @@
     "gates": [
      "Would a business owner or someone negotiating pay feel it was said to them?",
      "Is it a truth a beginner has never heard, not a saying everyone knows?",
-     "Is every term said by what it does?"
+     "Is every term said by what it does?",
+     "Does its last line follow plainly from the lines before it, as the result an owner would see?"
     ],
     "models": [
      {
