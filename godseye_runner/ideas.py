@@ -67,8 +67,9 @@ TRIAL_IDEAS = "trial.ideas"
 # 12-29: Gemma alone took 1.5-3 hours a trial, answering 12-32 of every 58-167 calls, and Wayfindr's drafts fell into one
 # frame (no posts kept in trial 17); the owner: Nemotron writes too, each format pitched once by each.
 # 12-29: answering without thinking, Nemotron wrote its first few ideas every time, never the "plan 20, write the
-# strongest" it was asked for (trial 19: 52 of REDLOCK's 88 drafts were repeats); it thinks as a writer.
-WRITERS = ["gemini:gemma-4-31b-it", "nim:nvidia/nemotron-3.5-super-vl-120b-a12b"]
+# strongest" it was asked for (trial 19: 52 of REDLOCK's 88 drafts were repeats); it thinks as a writer, in NVIDIA's
+# shorter mode (models.MEDIUM).
+WRITERS = ["gemini:gemma-4-31b-it", "nim:nvidia/nemotron-3.5-super-vl-120b-a12b:medium"]
 # The editor's readings go to the strongest reader first (12-23: with Nemotron reading, muddled lines, unexplained
 # jargon and two posts about Shannon's unicycle passed; given the account's bar, Gemma caught most of Claude's C's).
 # 12-25: shown two posts, one Claude graded A and one B or C, Gemma picked the A in 31 of 43, Nemotron Super in 32 of 50
@@ -110,6 +111,9 @@ MAX_WORDS = 45  # the posts that travel are one line, a short list or a moment t
 SAME = 0.835  # a draft this close to a top post is that post reworded (12-22: on bge-small this marks as many of the owner's 554 lines as Nemotron's 0.83 did, where copies sat at 0.83-0.88)
 TURNS_WAITED = 60  # rounds a piece of work waits while its writers are only busy, at most WAIT_MAX_S apart: about an hour
 WAIT_MAX_S = 60.0
+OWN_WAIT_S = 10 * 60  # how long a pitch keeps asking its own writer while Google only turns it away (12-29, trial 21: at
+# Gemma's first 503 its pitches went to Nemotron, which wrote 41 of the 43 posts shown; 15 were ones Claude would post,
+# against 22 of 48 the trial before; drafting took 15-24 of its 80 minutes, and Gemma's 503s came in spells of 20 minutes)
 ENTRY_WORDS = 14  # one entry of a list: "Moon in the 8th: reads the room before anyone speaks"
 QUOTED = re.compile(r"'[^']*'|\"[^\"]*\"|“[^”]*”|‘[^’]*’")  # quoted speech: words said, not the post's voice
 LETTERS = re.compile(r"\b(?:[A-Z],\s*){2,}[A-Z]\b")  # a puzzle's letter run (R, O, Y, G, B, I) is not the word I
@@ -353,13 +357,29 @@ def examples(kit: dict, angle: str) -> str:
     return "This account has no measured post in this format yet: its rules and top posts above set the bar."
 
 
-def first(ask, order: list[str], prompt: str, parse, log=print, what: str = "writer", until: float = float("inf")) -> tuple[str, list]:
-    """The first writer in `order` whose answer parses to something. A busy or failing writer hands the work on to the
+def first(ask, order: list[str], prompt: str, parse, log=print, what: str = "writer", until: float = float("inf"),
+          own: float = 0.0) -> tuple[str, list]:
+    """The first writer in `order` whose answer parses to something. For up to `own` seconds the first writer alone is
+    asked, again every BUSY_WAIT_S while Google only turns its calls away (models.Unlucky): those say nothing about the next
+    call. A busy or failing writer hands the work on to the
     next at once (12-19: NVIDIA said busy all morning while Gemini, Groq and Requesty sat free). When none answers and any
     was only busy, the work waits its turn and goes round again (12-19: with Gemini resting, 123 pitches gave up after two
     minutes and most new concepts were never written). When every writer with room has its slots taken by our own work,
     the work queues for the first such writer's next free slot instead of going round again (12-22)."""
     last: Exception | None = None
+    alone = min(until, time.monotonic() + own)
+    while time.monotonic() < alone:
+        try:
+            got = parse(ask(order[0], prompt, rounds=1))
+            if got:
+                return order[0], got
+            break
+        except M.Unlucky as e:
+            last = e
+            time.sleep(M.BUSY_WAIT_S)
+        except Exception as e:
+            last = e
+            break
     for round_ in range(TURNS_WAITED):
         if time.monotonic() > until:
             raise RuntimeError(f"out of time: {str(last)[:200]}")
@@ -577,7 +597,7 @@ def ideas(kit: dict, avoid: list[str], ask, writers: list[str], lessons: list[st
         try:
             shop = shown_designs(kit, a, seed + k)
             w, got = first(ask, order, write_prompt(kit, a, avoid, list(lately), PER_CALL, lessons_for(lessons, k), [said(d) for d in shop], before),
-                           drafts_in, log, until=until)
+                           drafts_in, log, until=until, own=OWN_WAIT_S)
             return [{**{k_: v for k_, v in c.items() if k_ != "design"}, "id": f"{M.lab(w)}{writers.index(w)}_{k}_{i}", "angle": a, "writer": w,
                      **worn(shop, c)} for i, c in enumerate(got)]
         except Exception as e:

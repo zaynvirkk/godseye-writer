@@ -43,6 +43,9 @@ NIM_SILENCE_S = 120.0  # an NVIDIA stream that says nothing this long is queued 
 MORE_EVERY_S = 30.0
 INSTANT = ":instant"  # a NIM model named with this ending answers without thinking first (12-23: Nemotron Ultra took 92-180s
 # to think before one sentence, 8s without, and long trial calls ran past the writer's limit)
+MEDIUM = ":medium"  # one named with this ending thinks in NVIDIA's shorter mode, reasoning_effort "medium" (12-29: thinking in
+# full on Fluenetic's pitches, Nemotron spent all 24,000 tokens thinking, 17 minutes a call, and answered 3 of 18 with nothing
+# written; NVIDIA: a budget cut leaves the answer empty, so the effort is what to set)
 REST_MAX_S = 300.0  # the longest a busy model rests before someone tries it again
 
 # 12-21: four trials' pitches each asked Kimi on their own and got about 3,000 answers of 429 or silence in 90 minutes;
@@ -123,9 +126,9 @@ def _nim_error(e: urllib.error.HTTPError, model: str) -> Exception:
 
 
 def _nim(key: str, model: str, prompt: str, timeout: float, temperature: float = 0.9) -> str:
-    instant = model.endswith(INSTANT)
-    body = {"model": model.removesuffix(INSTANT), "messages": [{"role": "user", "content": prompt}], "temperature": temperature, "max_tokens": 24000, "stream": True,
-            **({"chat_template_kwargs": {"enable_thinking": False}} if instant else {})}
+    instant, medium = model.endswith(INSTANT), model.endswith(MEDIUM)
+    body = {"model": model.removesuffix(INSTANT).removesuffix(MEDIUM), "messages": [{"role": "user", "content": prompt}], "temperature": temperature, "max_tokens": 24000, "stream": True,
+            **({"chat_template_kwargs": {"enable_thinking": False}} if instant else {}), **({"reasoning_effort": "medium"} if medium else {})}
     req = urllib.request.Request(NIM, json.dumps(body).encode(), {"authorization": f"Bearer {key}", "content-type": "application/json"})
     parts = []
     try:
