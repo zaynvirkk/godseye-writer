@@ -815,7 +815,8 @@ def proof_prompt(cards: list[dict], found: list[str]) -> str:
 {each}
 
 For each post decide, reading every claim word for word (who, what, which way round, how many):
-- "backed": the passages state every specific fact the post claims.
+- A worked example told about you, a buyer, a lender or a company, with round numbers, only shows a rule: judge the rule or term it rests on (what the term means, how the clause or mechanism works) and never ask for its people, its numbers or its events, which no passage names (12-29: 38 of Empyr's posts were held back because Wikipedia never mentioned a $50k invoice or a $10M buyer, though it stated the clause each showed).
+- "backed": the passages state every specific fact the post claims; for a worked example, the rule it shows.
 - "wrong": the passages are about the same thing and contradict a claim. Say what they say.
 - "not found": the passages don't state it, or are about something else.
 Return only a JSON array with one object per post, in order:
