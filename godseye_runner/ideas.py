@@ -63,7 +63,9 @@ TRIAL_IDEAS = "trial.ideas"
 # 12-25: Requesty's free tier carried one trial, then answered "You've hit the rate limit for free models" on all four
 # accounts for hours (two trials with no posts); the same Gemma runs on Google's own API, on the Gemini keys, where each
 # model has its own day (the owner: Threads may use Gemma there; the reels' Gemini models keep theirs).
-WRITERS = ["gemini:gemma-4-31b-it"]
+# 12-29: Gemma alone took 1.5-3 hours a trial, answering 12-32 of every 58-167 calls, and Wayfindr's drafts fell into one
+# frame (no posts kept in trial 17); the owner: Nemotron writes too, each format pitched once by each.
+WRITERS = ["gemini:gemma-4-31b-it", "nim:nvidia/nemotron-3.5-super-vl-120b-a12b:instant"]
 # The editor's readings go to the strongest reader first (12-23: with Nemotron reading, muddled lines, unexplained
 # jargon and two posts about Shannon's unicycle passed; given the account's bar, Gemma caught most of Claude's C's).
 # 12-25: shown two posts, one Claude graded A and one B or C, Gemma picked the A in 31 of 43, Nemotron Super in 32 of 50
