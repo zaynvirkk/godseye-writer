@@ -213,3 +213,26 @@ crown = Market share | Your slice of all the sales
 shuffle = Pivot | Changing the plan, not the goal
 file-signature = NDA | A promise in writing to keep quiet
 wrench = Outsourcing | Paying others to do a job
+
+# Pricing Strategy for Business | 20 words | 2 | pricing strategy
+Learn a pricing strategy to increase your income. These basics help you set rates for a small company. #pricing #business #money #growth
+brain = Charm pricing | Ending prices in .99 or .95
+package = Bundling | Selling group of items for less
+crown = Prestige pricing | High price to signal luxury
+refresh-cw = Dynamic pricing | Changing rates based on demand
+calculator = Flat fee | One set price for the whole job
+clock = Hourly rate | Charging for time spent working
+gift = Loss leader | Cheap product to attract buyers
+badge-percent = Volume discount | Lower price for buying more
+ticket = Early bird | Lower price for buying early
+credit-card = Payment plan | Splitting costs into installments
+eye = Perceived value | What the buyer thinks it is worth
+scale = Market rate | Average price in your industry
+scissors = Price cutting | Lowering rates to beat rivals
+shopping-bag = Upselling | Suggesting a more expensive item
+zap = Cross-selling | Suggesting a related product
+puzzle = Price bracket | Ranges like $50 to $100
+gauge = Price sensitivity | How much demand drops as price rises
+bar-chart-3 = Contribution | Sales minus what it costs to make
+search = Competitive price | Matching what others charge
+heart = Emotional buy | Buying based on feeling, not logic

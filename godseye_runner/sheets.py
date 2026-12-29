@@ -1,8 +1,8 @@
 """The pins of Stellr, Fluenetic, IQuest and Empyr: finished sheets of checked facts, chosen and laid out by code.
 
 Until 12-28 a model wrote each pin as it was made, and 8 of its last 19 still had a wrong or senseless line, while the
-most saved pins there are plain reference sheets of settled facts. So facts are checked once, before any pin: the first 54
-sheets are in pins/sheets, and the council (pin_council.py) adds more, which GodsEye keeps and hands to each job. All are held
+most saved pins there are plain reference sheets of settled facts. So facts are checked once, before any pin, and only
+sheets in pins/sheets are printed; the council (pin_council.py) drafts more. All are held
 to the rules learned from real pins below, and code only picks: `# title | kind | which proven pin
 of that kind it is modelled on | search`, a line with the description and hashtags, then the entries. A sheet with more
 entries than its kind shows is a pool: each time another part of it is drawn, first what the last pins did not show."""
@@ -43,10 +43,10 @@ def entry(template: str, line: str) -> dict:
     return dict(zip(("q", "a") if template == "answers" else ("a", "b"), (left, right)))
 
 
-def library(kit: dict, more: list[str] = ()) -> list[dict]:
-    """Every sheet of a project, whole: the first ones, then `more` from the council."""
+def library(kit: dict, drafts: list[str] = ()) -> list[dict]:
+    """Every sheet of a project, whole: the checked ones, then any `drafts` given."""
     out = []
-    for block in "\n".join([(P.DATA / "sheets" / f"{kit['project']}.txt").read_text(), *more]).removeprefix("# ").split("\n# "):
+    for block in "\n".join([(P.DATA / "sheets" / f"{kit['project']}.txt").read_text(), *drafts]).removeprefix("# ").split("\n# "):
         head, words, *lines = [x for x in block.split("\n") if x.strip()]
         title, kind, nth, search = (x.strip() for x in head.split("|"))
         template = kit["formats"][kind]["template"]
@@ -118,7 +118,7 @@ def heading_fault(kit: dict, s: dict, taken: list[str]) -> str | None:
         return "the description leaves out what people type"
     if problem({"title": title, "description": says}) or not re.search(r"^[^#\n]*[.?] (#\w+ ?){3,5}$", says):
         return "the description is one or two sentences, then 3 to 5 hashtags"
-    if any(int(n) != len(f["keys"]) if "keys" in f else int(n) != f.get("count", int(n)) for n in re.findall(r"\b\d+\b(?! ?%)", title)):
+    if any(int(n) != len(f["keys"]) if "keys" in f else int(n) != f.get("count", int(n)) for n in re.findall(r"\b\d+\b(?! ?%)", title) + re.findall(r"\b(\d+) (?:\w+ ){0,2}(?:words|riddles|terms|phrases)\b", says)):
         return "counts what is not there"
     if "labels" in s and not (2 <= len(s["labels"]) <= 3 and all(0 < len(x) <= 20 and "|" not in x for x in s["labels"])):
         return "two or three labels of at most 20 characters"
@@ -191,10 +191,10 @@ def draw_from(kit: dict, sheet: dict, used: set[str], before: set[str], rng: ran
     return None if sum(r[name] in used for r in rows) * 4 > len(rows) else {**sheet, "rows": rows}
 
 
-def sheets(kit: dict, avoid: list[str], before: set[str], rng: random.Random, many: int, more: list[str] = ()) -> list[dict]:
+def sheets(kit: dict, avoid: list[str], before: set[str], rng: random.Random, many: int) -> list[dict]:
     """A set of pins: sheets not made yet, then those made longest ago; the kinds take turns, best measured first."""
     made = {t: -n for n, t in reversed(list(enumerate(avoid)))}  # `avoid` starts with the newest
-    left = library(kit, more)
+    left = library(kit)
     rng.shuffle(left)
     out, used, kinds = [], set(), collections.Counter()
     while len(out) < many and (left := [s for s in left if kinds[s["kind"]] < many // HALF]):

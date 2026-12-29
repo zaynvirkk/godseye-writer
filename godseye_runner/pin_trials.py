@@ -164,7 +164,7 @@ def make_pins(client, job: dict, log=print) -> dict:
     elif project == "redlock":
         ideas, make = workouts(last, rng, SHOWN), make_workout
     else:
-        ideas, make = sheets(kit, avoid, last, rng, SHOWN, job["payload"]["more"]), make_sheet
+        ideas, make = sheets(kit, avoid, last, rng, SHOWN), make_sheet
     pins, given_up = [], []
     with sync_playwright() as pw:
         browser = pw.chromium.launch()
@@ -180,8 +180,7 @@ def make_pins(client, job: dict, log=print) -> dict:
     if not pins:
         raise RuntimeError(f"no pin passed: {given_up[-1]['why'] if given_up else 'no ideas'}")
     weak = [{"rule": f"Nothing on this: {w['measured']}.", **{k: w[k] for k in ("measured", "times", "low", "high", "pins")}} for w in kit["weak"]]
-    unseen = None if "art" in kit or project == "redlock" else len({s["title"] for s in library(kit, job["payload"]["more"])} - set(avoid))
-    return {"pins": pins, "given_up": given_up, "rules": [*GATES, *weak], "unseen": unseen}
+    return {"pins": pins, "given_up": given_up, "rules": [*GATES, *weak]}
 
 
 def upload_pin(client, job: dict) -> dict:

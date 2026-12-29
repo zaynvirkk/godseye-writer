@@ -442,3 +442,26 @@ wallet = la billetera | wallet
 smartphone = el celular | cell phone
 camera = la cámara | camera
 shopping-cart = el carrito | shopping cart
+
+# Spanish Word List for Beginners | picture words | 1 | spanish vocabulary
+A handy reference of essential Spanish words for daily life, perfect for beginners building their spanish vocabulary. #spanishvocabulary #learnspanish #language #vocab
+baby = el bebé | baby
+backpack = la mochila | backpack
+bell = la campana | bell
+bird = el pájaro | bird
+bone = el hueso | bone
+briefcase = el maletín | briefcase
+candy = el dulce | candy
+cat = el gato | cat
+cloud = la nube | cloud
+cloud-rain = la lluvia | rain
+cloud-snow = la nieve | snow
+croissant = el croissant | croissant
+dog = el perro | dog
+drum = el tambor | drum
+factory = la fábrica | factory
+fan = el ventilador | fan
+flame = la llama | flame
+flower = la flor | flower
+fuel = el combustible | fuel
+gem = la gema | gem

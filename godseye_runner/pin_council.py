@@ -1,4 +1,7 @@
-"""make.sheets: new reference sheets for Stellr, Fluenetic, IQuest and Empyr, so their pins never run out.
+"""make.sheets: drafts of new reference sheets for Stellr, Fluenetic, IQuest and Empyr.
+
+A draft never becomes a pin by itself. Of 23 sheets it finished on 12-29, 2 were fit to print: its facts hold, but it
+cannot tell a flat riddle or a padded list from a good one. A draft someone read and found good goes into pins/sheets.
 
 A model writes, code holds it to the learned rules, and two judges from other labs check every line on its own. A line
 stays only when both call it right; what falls out is asked for again, and a sheet that can't be filled is dropped.
@@ -34,7 +37,7 @@ WRITERS = ["groq:openai/gpt-oss-120b", "cloudflare:openai/gpt-oss-120b", "gemini
 JUDGES = ["gemini:gemma-4-31b-it", "nim:nvidia/nemotron-3.5-super-vl-120b-a12b:instant", "groq:qwen/qwen3.8-27b"]  # the first two to answer that did not write the lines
 READERS = [JUDGES[1], JUDGES[2]]
 EDITORS = READERS[::-1]  # Qwen found 8 of 9 wrong labels, Nemotron 9 of 13
-SHEETS = 3  # sheets a job tries; the line posts one a day and may ask once a day
+SHEETS = 3  # sheets a job tries
 ROUNDS = 5  # times a sheet's missing lines are asked for
 MORE = 1.4  # lines asked for against lines needed
 BY_CODE = {"sums", "rebus"}  # kinds code makes without end
@@ -306,7 +309,7 @@ def make_sheets(client, job: dict, log=print) -> dict:
     from .pin_trials import finished, load_kit
 
     kit = load_kit(job["payload"]["project"])
-    have = S.library(kit, job["payload"]["more"])
+    have = S.library(kit)
     wants, rng = plan(kit, have, random.Random(job["id"]), SHEETS), random.Random(job["id"])
 
     def body(ask) -> dict:
