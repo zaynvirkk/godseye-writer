@@ -8,7 +8,8 @@ ones: Nemotron caught 73 (11 false alarms), Qwen 71 (17), and Gemma all 24 it wa
 caught 74, missing two riddles, and refused 20 true lines, which costs a rewrite. True lines still made poor sheets: its first ten
 repeated themselves and wandered off their heading. So code refuses near-repeats and columns that say one thing, and
 one reader takes the finished sheet as a whole: Nemotron found 27 of 35 lines that did not belong, and 23 of 563 that did. Panels share their mistakes (arXiv 2605.29800), so
-no third is added; a Spanish word is looked up in a dictionary instead. No judge is asked whether people will like a
+no third is added; an editor reads the heading and labels beside the first lines (Nemotron: 19 of 29 wrong ones, 1 of 48
+good ones); a picture must be the thing the line names; a Spanish word is looked up in a dictionary instead. No judge is asked whether people will like a
 sheet: on 200 pairs of real pins they were no better than a coin (pin_marks.py), so kinds, searches and headings come
 from what was measured."""
 from __future__ import annotations
@@ -32,6 +33,7 @@ MAKE_SHEETS = "make.sheets"
 WRITERS = ["groq:openai/gpt-oss-120b", "cloudflare:openai/gpt-oss-120b", "gemini:gemma-4-31b-it"]
 JUDGES = ["gemini:gemma-4-31b-it", "nim:nvidia/nemotron-3.5-super-vl-120b-a12b:instant", "groq:qwen/qwen3.8-27b"]  # the first two to answer that did not write the lines
 READERS = [JUDGES[1], JUDGES[2]]
+EDITORS = READERS[::-1]  # Qwen found 8 of 9 wrong labels, Nemotron 9 of 13
 SHEETS = 3  # sheets a job tries; the line posts one a day and may ask once a day
 ROUNDS = 5  # times a sheet's missing lines are asked for
 MORE = 1.4  # lines asked for against lines needed
@@ -65,8 +67,10 @@ def plan(kit: dict, have: list[dict], rng: random.Random, many: int) -> list[dic
     """What to write: the kind with fewest sheets for how well it did, its least used search and proven pin."""
     kinds, used = collections.Counter(s["kind"] for s in have), collections.Counter((s["kind"], s["nth"]) for s in have)
     asked, out = collections.Counter((s["kind"], s["search"]) for s in have), []
+    drawn = {r["icon"] for s in have if kit["formats"][s["kind"]].get("icons") == "things" for r in s["rows"]}
+    kits = {k: f for k, f in kit["formats"].items() if f["template"] not in BY_CODE and (f.get("icons") != "things" or len(set(ICONS["things"]) - drawn) >= MORE * f["count"])}  # a picture is used once
     for _ in range(many):
-        kind = min((k for k, f in kit["formats"].items() if f["template"] not in BY_CODE), key=lambda k: (kinds[k] / kit["formats"][k]["evidence"]["times"], rng.random()))
+        kind = min(kits, key=lambda k: (kinds[k] / kit["formats"][k]["evidence"]["times"], rng.random()))
         f = kit["formats"][kind]
         search = min(f["searches"], key=lambda q: (asked[kind, q], rng.random()))
         fits = [n for n, m in enumerate(f["models"]) if any(re.search(p, search, re.I) for p in m["title"].split("|"))] or list(range(len(f["models"])))
@@ -93,10 +97,10 @@ def write_prompt(kit: dict, want: dict, have: list[dict], sheet: dict | None, ne
     icons = ""
     if f["template"] == "icons":
         taken = {r["icon"] for s in same for r in s["rows"]} if f["icons"] == "things" else set()
-        icons = f"\nThe icons, each used once, and only where the drawing shows what the line says: {', '.join(sorted(set(ICONS[f['icons']]) - taken - {r['icon'] for r in (sheet or {}).get('rows', [])}))}\n"
+        icons = f"\nThe icons, each used once, and only where {'the text is the English for the very thing drawn, by its name' if f['icons'] == 'things' else 'the drawing shows what the line says'}: {', '.join(sorted(set(ICONS[f['icons']]) - taken - {r['icon'] for r in (sheet or {}).get('rows', [])}))}\n"
     done = "\n".join(f"- {n}" for n in sorted({r[S.name(kit, want['kind'])] for s in same if "keys" not in f for r in s["rows"]}))
     head = (f'The sheet is "{sheet["title"]}"' + (f", labels: {' | '.join(sheet['labels'])}" if "labels" in sheet else "") + ". Give only the missing lines.") if sheet else f"""First name the sheet:
-- title: 8 to 32 characters, at most 6 words, and what someone who types "{want['search']}" is looking for, in their words. It must match one of: {f['models'][want['nth']]['title'].replace('|', ', ')}. Never must, essential, best, top, powerful, secret, ultimate, hack.
+- title: 8 to 32 characters, at most 6 words, and what someone who types "{want['search']}" is looking for, in their words. It must match one of: {f['models'][want['nth']]['title'].replace('|', ', ')}. Never must, essential, best, top, powerful, secret, ultimate, hack, hard, expert.
 - description: one or two plain sentences of 60 to 200 characters that contain the words "{want['search']}", then 4 hashtags. No emoji, no call to follow or click.{' Also give labels: two or three short column names, each answering something different.' if f['template'] == 'cards' else ''}
 It needs its own subject, not one of these: {'; '.join(s['title'] for s in have)}."""
     return f"""You write one reference sheet for Pinterest, the kind people save to look things up again. Its subject: {FACTS[kit['project']]}
@@ -171,6 +175,34 @@ def misplaced(ask, kit: dict, title: str, lines: list[str], writer: str, log=pri
     return first(ask, [j for j in READERS if j != writer], whole_prompt(kit, title, lines), parse, log, "reader")[1][0]
 
 
+def editor_prompt(kit: dict, sheet: dict, lines: list[str]) -> str:
+    labels = f" Every card has these labels: {' | '.join(sheet['labels'])}." if "labels" in sheet else ""
+    return f"""You are the editor who signs off the heading of a reference sheet before it is printed. The heading is "{sheet['title']}".{labels} Its subject: {FACTS[kit['project']]}
+
+The lines were checked already; judge only the heading{' and the labels' if labels else ''}. Something is wrong only for one of these reasons:
+- broken: the heading is not how a person would say it: a word is missing, left over or in the wrong place.
+- promise: the heading says something about the lines that is not so: another subject, or a kind or a difficulty they do not have.
+{'- label: what stands under a label is not what that label names, in most cards.' if labels else ''}
+Most headings are fine. Plain, short or general is no fault.
+
+{chr(10).join(f'- {x}' for x in lines)}
+
+First say in a few words what the lines are. Return only one JSON object: {{"lines": "what they are", "fault": "none", "broken", "promise"{' or "label"' if labels else ''}}}"""
+
+
+def misheaded(ask, kit: dict, sheet: dict, lines: list[str], writer: str, log=print) -> str | None:
+    """What is wrong with a sheet's heading or labels beside the lines written for it."""
+    parse = lambda answer: re.findall(r'"fault"\s*:\s*"(none|broken|promise|label)"', answer)  # noqa: E731
+    fault = first(ask, [j for j in EDITORS if j != writer], editor_prompt(kit, sheet, lines), parse, log, "editor")[1][0]
+    return None if fault == "none" else {"broken": "nobody would say it like that", "promise": "the lines are something else", "label": f"the labels {' | '.join(sheet.get('labels', []))} do not name what is under them"}[fault]
+
+
+def pictured(icon: str, english: str) -> bool:
+    """Whether a picture is the thing itself: its name is in the English (12-29: a palm tree stood for a monkey)."""
+    words = lambda s: {w.rstrip("s") for w in re.findall(r"[a-z]+", s.lower())}  # noqa: E731
+    return bool(words(icon) & words(english))
+
+
 @functools.lru_cache(maxsize=4096)
 def meanings(word: str) -> str:
     """What an English dictionary of Spanish (Wiktionary) says a word means; empty when it has no entry."""
@@ -219,7 +251,7 @@ def make_sheet(ask, kit: dict, want: dict, have: list[dict], log=print) -> dict:
                 wrong.append(f"the title “{sheet['title']}”: {why}")
                 sheet = None
                 continue
-        fresh = []
+        fresh, new = [], not rows
         for x in got:
             if not x.get("line"):
                 continue
@@ -230,12 +262,18 @@ def make_sheet(ask, kit: dict, want: dict, have: list[dict], log=print) -> dict:
             why = S.row_fault(kit, sheet, row, [*rows, *fresh], have)
             if not why and (str(row.get("q", row[name])).lower() in printed or f["template"] == "answers" and any("q" in o and S.alike("answers", row, o) for o in others)):
                 why = "already printed"
+            if not why and f.get("icons") == "things" and not pictured(row["icon"], row["text"]):
+                why = "the picture is of something else"
             if not why and kit["project"] == "fluenetic" and not in_dictionary(row[name], row.get("b", row.get("text"))):
                 why = "the dictionary gives another meaning"
             if why:
                 wrong.append(f"{x['line']} ({why})")
             else:
                 fresh.append(row)
+        if fresh and new and (why := misheaded(ask, kit, sheet, [line(kit, sheet, r) for r in fresh], writer, log)):
+            wrong.append(f"the title “{sheet['title']}”: {why}")
+            sheet = None
+            continue
         if fresh:
             try:
                 said = judged(ask, kit, sheet["title"], [line(kit, sheet, r) for r in fresh], writer, log)

@@ -23,7 +23,7 @@ SUM_SETS = {"fruit": ["apple", "banana", "cherry"], "snacks": ["pizza", "cookie"
 SECOND = {"phrase sheet": "With the English and how to say it", "word sheet": "40 to learn, with the English", "picture words": "20 words to learn", "riddle sheet": "18 riddles with answers",
           "picture sums": "The answer is upside down below", "word puzzles": "12 sayings hidden in words"}  # the line under a heading
 NAME = {"rows": "a", "icons": "name", "answers": "a", "rebus": "answer"}  # what an entry is known by
-WORN = r"\b(must|essentials?|best|top|powerful|secrets?|ultimate|hacks?|game.?changer|mind.?blowing|unlock|elevate|insane|genius)\b"
+WORN = r"\b(must|essentials?|best|top|powerful|secrets?|ultimate|hacks?|game.?changer|mind.?blowing|unlock|elevate|insane|genius|hard(er|est)?|experts?)\b|\bcheat\b(?! sheets?\b)"  # and no difficulty nobody measured
 ASKS = {"verbs": "verb", "slang": "slang", "mexican": "mexic", "questions": "question|ask", "rising": "rising", "moon": "moon", "nakshatra": "nakshatra", "riddles": "riddle"}  # a search that names one thing wants it in the heading
 SAYS = {"over": "{a}over(the)?{b}", "inside": "{a}inthe{b}", "between": "{a}betweenthe{b}s", "double": "double{a}", "broken": "(broken|split){a}", "down": "down{a}|{a}down", "up": "up{a}|{a}up",
         "back": "back{a}|{a}back", "big": "big{a}", "small": "small{a}", **{c: c + "{a}" for c in P.INKS}}  # how a rebus is read
@@ -148,6 +148,9 @@ def row_fault(kit: dict, s: dict, r: dict, before: list[dict], have: list[dict] 
         return "not one of its names"
     if "values" in r and len(r["values"]) != len(s["labels"]):
         return "a value for each label"
+    unit = lambda v: re.sub(r"^[\d,.]+\W*", "", v).rstrip("s")  # noqa: E731
+    if "values" in r and (odd := next((v for b in before for v, w in zip(r["values"], b["values"]) if v[:1].isdigit() and w[:1].isdigit() and unit(v) != unit(w)), None)):
+        return f"“{odd}” is worded unlike the rest of its column"
     if "icon" in r and (r["icon"] not in P.ICONS[f["icons"]] or r["icon"] in {b["icon"] for b in before}):
         return "no such icon, or used twice"
     if "how" in r and not re.fullmatch(SAYS[r["how"]].format(a=_letters(r["a"]), b=_letters(r["b"])), _letters(r["answer"])):
