@@ -1,7 +1,8 @@
 """trial.tiktok: a whole TikTok story film made by GodsEye alone and shown to the owner on Trials. Books nothing.
 
 Each project has its own engine (ENGINES), called in place: Dreadr's (dreadr.paper.make: story, gates, direction, drawings, voices, sound,
-checks; CARDS names the pool of graphics cards it borrows) and Empyr's (empyr_reels.auto.make: a true business story on the night cork board, rendered on the press in this repository).
+checks) and Empyr's (empyr_reels.auto.make: a true business story on the night cork board, rendered on the press in this repository). An engine's
+CARDS names the pool of graphics cards it borrows.
 It needs no laptop: a run fetches the job's engine from GodsEye's database, where scripts/publish-engine.py puts it, into ENGINE.
 `python3 -m godseye_runner.films` makes the films that wait, then stops. A free model that is crowded is waited for; a film that fails is tried
 again from the stage it reached (the workflow keeps the stages between runs)."""
