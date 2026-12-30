@@ -19,106 +19,86 @@
  ],
  "musts": [
   "true (must): any company, deal, person or figure named is on the record and checkable",
-  "never advice to lie to, cheat or pressure someone"
+  "never advice to lie to, cheat or pressure someone",
+  "past the obvious (must): never what every money account posts (salary talks, budgets, 'know your worth'), and any term of art is said by what it does"
  ],
  "ideas": {
   "angles": {
-   "the clause that decides it": {
-    "what": "One term buried in real deals that decides who gets the money, shown by what it did to one side.",
-    "from": "research 12-28: what shops and apps in this niche post on Threads and what gets their buyers to answer; owner 12-28",
-    "words": 45,
-    "most": 4,
-    "rules": [
-     "Built on one real, named deal term: a liquidation preference, a change-of-control clause, a full ratchet, a personal guarantee, an earn-out, a working-capital adjustment, a cross-default, retention of title, a drag-along right, a key-person clause, or another term found in real contracts.",
-     "The term is named once, then what it does in plain words, then what it did to one side, in round numbers.",
-     "The turn: the headline number and what someone actually got are far apart.",
-     "Never a story about a mistake, a bad plan or a missed payment: the term itself is the point."
-    ],
-    "gates": [
-     "Does it name one real deal term and say truly what it does?",
-     "Would someone who has never been in a deal learn something true they didn't know?",
-     "Is the gap between the headline and the result the point?"
-    ],
+   "ask the owners": {
+    "what": "One question to people who run a business, freelance or negotiate their pay, about what a deal, a client or a contract taught them. Everyone who has been paid late, haggled with or caught by the small print has an answer. One question, asked once, the way one owner asks another over a beer, about something nearly all of them have been through, never one rare event.",
+    "from": "12-30: the niche's real posts with their numbers; the same models wrote staged scenes from rule lists and real-sounding posts from real posts",
+    "words": 25,
+    "most": 2,
     "models": [
      {
-      "post": "If you're a founder in Germany, you better not fail. Closing a GmbH means a mandatory year where you can't touch the money.",
-      "likes": "71 likes, 19 replies, German Bureaucracy, @madppiper, 12-08"
+      "post": "As a business person, what do you do on days you have no clients and you have no sales ?",
+      "likes": "68 likes, 82 replies"
      },
      {
-      "post": "A modern day horror story.\nCompany wide email from the CEO.\nGood news! We've been bought by a private equity company!",
-      "likes": "261 likes, 29 replies: what a deal means for the people inside it, @scimonkhan, 12-08"
-     }
-    ]
-   },
-   "looked done, wasn't": {
-    "what": "A deal everyone treated as done that wasn't, and the one thing that made it not done.",
-    "from": "research 12-28: what shops and apps in this niche post on Threads and what gets their buyers to answer; owner 12-28",
-    "words": 40,
-    "most": 3,
-    "rules": [
-     "One moment where a deal looked finished and was not: a signed letter of intent, an announced round, a lender's approval, a big order, a handshake on a price.",
-     "The one thing that made it not done, in plain words, and what it cost.",
-     "Told as what happens, never as advice."
-    ],
-    "gates": [
-     "Is the reason it wasn't done real and true of real deals?",
-     "Would someone about to celebrate a deal stop and check?",
-     "Is it deep enough that a business owner would learn something?"
-    ],
-    "models": [
+      "post": "Tech startup founders, how did you find your founding team?",
+      "likes": "52 likes, 60 replies"
+     },
      {
-      "post": "If you're a founder in Germany, you better not fail. Closing a GmbH means a mandatory year where you can't touch the money.",
-      "likes": "71 likes, 19 replies: one hidden rule and its cost, @madppiper, 12-08"
+      "post": "People who worked for somebody rich for years, what's the habit you copied?",
+      "likes": "15900 likes, 795 replies"
+     },
+     {
+      "post": "Tell me about your small business and what you love most about it.",
+      "likes": "41 likes, 102 replies"
      }
     ]
    },
-   "said to the owner": {
-    "what": "One truth about money in business, said straight to the reader who runs a business, is starting one or negotiates their pay: the kind of rule the course teaches and a beginner has never heard.",
-    "from": "12-28: the niche's top business posts on Threads search speak to the reader as you (75% of the top ones, 39% of the flops); flat statements were 7% of the top ones, 31% of the flops",
+   "the thing nobody told you": {
+    "what": "One true rule of how money, contracts or bargaining really work, that people learn only after it costs them. Taken from one of the lessons below, said straight to the reader in the words an experienced friend would use. Say what a term does instead of naming it. One rule, never an instruction, no example, no made-up figures.",
+    "from": "12-30: the niche's real posts with their numbers; the same models wrote staged scenes from rule lists and real-sounding posts from real posts",
     "words": 35,
-    "most": 4,
-    "rules": [
-     "Speaks to the reader as you: the owner, the founder, the one asking for a raise.",
-     "One truth from the course's lessons handed below, in plain words, with what it does to their money.",
-     "When the truth has parts, a short numbered list of at most three lines, each a few words.",
-     "Any term of art is said by what it does, in the same line.",
-     "Never a story of someone's mistake, never a slogan, never a request."
-    ],
-    "gates": [
-     "Would a business owner or someone negotiating pay feel it was said to them?",
-     "Is it a truth a beginner has never heard, not a saying everyone knows?",
-     "Is every term said by what it does?",
-     "Does its last line follow plainly from the lines before it, as the result an owner would see?"
-    ],
+    "most": 2,
+    "lessons": true,
     "models": [
      {
-      "post": "Business owner to business owner, it’s okay to want NOTHING but a slow private life, & a small business that pay your bills.",
-      "likes": "1900 likes, 54 replies, Threads search 12-28"
+      "post": "one of the contract clauses i see people delete because it \"sounds aggressive\" is the exact one that decides whether you can afford to enforce the rest of the contract.",
+      "likes": "98 likes, 6 replies"
      },
      {
-      "post": "3 types of business problems:\n1) You don't have enough customers\n2) You don't keep the customers you have\n3) You don't make enough per customer\nFigure out which one you're dealing with, put all your resources towards that, and ignore everything/everyone else.",
-      "likes": "600 likes, 35 replies, Threads search 12-28"
+      "post": "Before you dedicate 2027 to building a business, spend 72 hours finding out if anybody actually wants what you plan to sell.",
+      "likes": "36 likes, 13 replies"
      },
      {
-      "post": "Entrepreneurship is not for most people. If you’re allergic to risk and long term effort without the payoff - don’t do it.",
-      "likes": "234 likes, 26 replies, Threads search 12-28"
+      "post": "If you're a founder in Germany, you better not fail. Closing a GmbH means a mandatory year where you can't touch the money.",
+      "likes": "71 likes, 19 replies"
      },
      {
-      "post": "The best entrepreneurs don’t do business to make money. They make money to do business.",
-      "likes": "438 likes, 39 replies, Threads search 12-28"
+      "post": "The best entrepreneurs don't do business to make money. They make money to do business.",
+      "likes": "438 likes, 39 replies"
+     }
+    ]
+   },
+   "a take owners argue about": {
+    "what": "One plain opinion about clients, pricing, bosses, buyers or deals that people who have been there would back loudly and others would argue with. Said once, straight.",
+    "from": "12-30: the niche's real posts with their numbers; the same models wrote staged scenes from rule lists and real-sounding posts from real posts",
+    "words": 25,
+    "most": 2,
+    "lessons": true,
+    "models": [
+     {
+      "post": "Business owner to business owner, it's okay to want NOTHING but a slow private life, & a small business that pay your bills.",
+      "likes": "1900 likes, 54 replies"
+     },
+     {
+      "post": "Entrepreneurship is not for most people. If you're allergic to risk and long term effort without the payoff - don't do it.",
+      "likes": "234 likes, 26 replies"
+     },
+     {
+      "post": "If there's one thing I never dream of as a small business owner, it's a storefront. Count me OUT.",
+      "likes": "53 likes, 41 replies"
+     },
+     {
+      "post": "A modern day horror story. Company wide email from the CEO. Good news! We've been bought by a private equity company!",
+      "likes": "261 likes, 29 replies"
      }
     ]
    }
   },
-  "taste": [
-   "A few short sentences at most; the turn lands at the end.",
-   "For anyone at any level; never only for founders, freelancers or shop owners.",
-   "Evokes the sharp operator from fiction without ever naming a character or a show.",
-   "12-23 owner: never basic. A mastermind's view, ten moves ahead, that the reader can only find on this account.",
-   "12-27 owner: the famous stories (McDonald's land, the Michelin guide, Nike and Tiger) are too obvious and well known.",
-   "12-27 owner (2): the trial posts were not good at all; write only in the formats learned from the money posts that do best on Threads.",
-   "12-28 owner: the Empyr posts are way too basic; the course goes far deeper (financing, sales of companies, licences, waterfalls)."
-  ],
   "overused": [
    "work smarter not harder",
    "your network is your net worth",
@@ -134,39 +114,11 @@
   ],
   "niche": [
    {
-    "post": "If you’re a Founder, CEO , or an Entrepreneur. Let’s be friends!\nBuilding is better together.",
-    "likes": 2900,
-    "replies": 950,
-    "reposts": 69,
-    "shares": 49
-   },
-   {
-    "post": "This is the Generative AI clause I'm adding to my proposals / contracts, in case you want to riff on it:",
-    "likes": 1800,
-    "replies": 78,
-    "reposts": 185,
-    "shares": 355
-   },
-   {
     "post": "Business owner to business owner, it’s okay to want NOTHING but a slow private life, & a small business that pay your bills.",
     "likes": 1900,
     "replies": 54,
     "reposts": 245,
     "shares": 68
-   },
-   {
-    "post": "DON'T START A BUSINESS UNTIL YOU CAN SELL.\nI REPEAT, DON'T.\nHere are 10 sales skills to learn first:",
-    "likes": 555,
-    "replies": 32,
-    "reposts": 61,
-    "shares": 209
-   },
-   {
-    "post": "Where are all the small business owner. Let's promote your business here, maybe you get a sell from here.",
-    "likes": 171,
-    "replies": 391,
-    "reposts": 3,
-    "shares": 5
    },
    {
     "post": "3 types of business problems:\n1) You don't have enough customers\n2) You don't keep the customers you have\n3) You don't make enough per customer\nFigure out which one you're dealing with, put all your resources towards that, and ignore everything/everyone else.",
@@ -176,13 +128,6 @@
     "shares": 36
    },
    {
-    "post": "The ultimate AI stack you need to build an online business in 2027:\n1. Claude $200 plan\n2. ChatGPT $100 plan\n3. Higgsfield $59 plan\n4. Wispr flow $15 plan\nNow start building!!",
-    "likes": 525,
-    "replies": 13,
-    "reposts": 24,
-    "shares": 34
-   },
-   {
     "post": "The best entrepreneurs don’t do business to make money. They make money to do business.",
     "likes": 438,
     "replies": 39,
@@ -190,25 +135,11 @@
     "shares": 6
    },
    {
-    "post": "A fun scenario would be if Max's contract clause was that he has to be below third in the WDC by a certain point in the season to be allowed to leave. George being aware of this tries to stay behind Max in the WDC, and Max tries to get behind George. Basically the equivalent of DRS games but instead",
-    "likes": 278,
-    "replies": 1,
-    "reposts": 3,
-    "shares": 41
-   },
-   {
     "post": "Entrepreneurship is not for most people. If you’re allergic to risk and long term effort without the payoff - don’t do it.",
     "likes": 234,
     "replies": 26,
     "reposts": 23,
     "shares": 1
-   },
-   {
-    "post": "Founders who are launching soon.\nWhat's your product let's share.",
-    "likes": 49,
-    "replies": 148,
-    "reposts": 1,
-    "shares": 0
    },
    {
     "post": "The way most people try to build a business:\n- Build the product\n- Wait for product-market fit\n- Then start selling\nThe way I'd build a business if I were starting again tomorrow:",
@@ -222,13 +153,6 @@
     "likes": 41,
     "replies": 102,
     "reposts": 2,
-    "shares": 0
-   },
-   {
-    "post": "Small business owners, what are you building going into 2027? Drop your business below. Let's grow together!",
-    "likes": 38,
-    "replies": 102,
-    "reposts": 0,
     "shares": 0
    },
    {
@@ -267,27 +191,6 @@
     "shares": 4
    },
    {
-    "post": "Founders, what are you building?\nDrop your startup’s one-line pitch in the comments below.\nLet’s see what you’re working on and get on a call!",
-    "likes": 8,
-    "replies": 55,
-    "reposts": 0,
-    "shares": 0
-   },
-   {
-    "post": "If you're a founder/entrepreneur building something rn, introduce yourself and let's connect!",
-    "likes": 25,
-    "replies": 42,
-    "reposts": 0,
-    "shares": 1
-   },
-   {
-    "post": "we launched 16vc founder grants 2027 with a $100,000 pool to support founders building early-stage startups.\ni wanted to share why we're doing this, who we're looking to back and how the grants will work.",
-    "likes": 32,
-    "replies": 21,
-    "reposts": 1,
-    "shares": 6
-   },
-   {
     "post": "Imagine you own a furniture business.\nYou sell a table for $2,000. After materials, labor and operating expenses, you have $200 left.\nYour employee wants a raise. You want to give them one.\nYou try selling the same table for $2,300, but customers stop buying because they can get a comparable table e",
     "likes": 12,
     "replies": 38,
@@ -302,13 +205,6 @@
     "shares": 0
    },
    {
-    "post": "If you were my son or daughter, here are 5 pieces of advice I would give you about business if I were starting over:",
-    "likes": 31,
-    "replies": 10,
-    "reposts": 2,
-    "shares": 4
-   },
-   {
     "post": "Before you dedicate 2027 to building a business, spend 72 hours finding out if anybody actually wants what you plan to sell.",
     "likes": 36,
     "replies": 13,
@@ -320,13 +216,6 @@
     "likes": 7,
     "replies": 30,
     "reposts": 0,
-    "shares": 0
-   },
-   {
-    "post": "Hot take but if you were good at your job you would be able to build relationships with the photo/video teams instead of trying to snake copyrighted images from our mutual clients via a contract clause.",
-    "likes": 44,
-    "replies": 8,
-    "reposts": 2,
     "shares": 0
    },
    {
@@ -609,6 +498,32 @@
     "reposts": 0,
     "shares": 0
    }
+  ],
+  "staged": [
+   "You sign to sell the firm for $8 million.\nA material adverse change clause lets the buyer walk if the business deteriorates.\nOne major client leaves before closing.\nThe buyer walks and the sale is worth zero.",
+   "The buyer agrees to pay $200 million for the company.\nA break-up fee requires the buyer to pay $10 million if they walk.\nFinancing fails and the deal dies.\nThe seller keeps $10 million and still owns the company.",
+   "You sell your business for $10 million.\nSix million is an earn-out tied to profit.\nProfit misses by one deal.\nYou take $4 million.",
+   "The acquisition is $20M.\nThe buyer fails to get verified consents from the landlord.\nThe lease is cancelled.\nThe business is now worth $2M.",
+   "You finish $100,000 of work on the site.\nThe pay-if-paid clause says you are paid only when the client pays the contractor.\nThe client never pays.\nYou keep none of the $100,000.",
+   "You sign the sale at five million.\nHalf the price is a promise to pay later.\nThe promise is worth less than cash.",
+   "You begin the project before resolving the conflicting terms.\nYou deliver the work.\nThe client invokes the clause you ignored.\nYou just gave away the rights to your work for free.",
+   "You start work on a signed proposal.\nThe deposit has not cleared.\nYou are funding the client's schedule.",
+   "You fail ten closing calls.\nYou decide you are simply not a natural salesperson.\nYou never tested the same script twice.",
+   "You licence the software for $50,000.\nThe indemnity clause makes you cover any third-party claim against the client.\nA patent holder sues the client for $500,000.\nYou pay the $500,000.",
+   "The letter of intent is signed at twelve million.\nIt is not binding and the buyer walks.\nThe seller spends three months on diligence for nothing.",
+   "The prime holds the customer approval but you are the subcontractor.\nThe customer pays the prime only.\nYou finish the work and wait.",
+   "Transaction evidence requires a unique ID for every movement of money.\nThe audit finds unsupported invoices.\nThe client refuses to pay.\nA $100,000 balance is written off.",
+   "The anti-assignment clause blocks you from moving the contract to a buyer.\nYou sell your agency for $2 million.\nThe client contract cannot transfer.\nThe buyer pays $1 million.",
+   "The franchise agreement is signed.\nThe territory map stops at the city border.\nThe competitor sells online to your customers.",
+   "The success fee is due the moment the contract is signed.\nThe buyer signs at $30 million.\nFinancing fails and the deal dies.\nThe broker keeps the $900,000 fee.",
+   "The partner promises access to ten thousand stores.\nThey have no sales team and no route.\nYou sign for reach and get a logo.",
+   "The no-shop clause locks you out of other buyers for six months.\nYou turn down a $400,000 offer to wait.\nThey walk away.\nYou are left with nothing.",
+   "You quote the fee before they test the tool.\nThey ask who can resell it.\nYou do not know.\nThe price you named is now your ceiling.",
+   "The client signs the proposal.\nThe change-order clause covers everything after kickoff.\nYou work for free on the second half.",
+   "You sign two clients on the same day.\nYou book one crew.\nThe second client pays first and you have no hands left.\nMoney sits uncollected because you promised both.",
+   "You shake on the price.\nThe contract adds a monthly platform fee.\nThe margin disappears before the first invoice.",
+   "The studio signs a five-year lease.\nThe personal guarantee makes the founder liable for the rent.\nThe company folds after eight months.\nThe landlord claims the remaining four years and the founder owes $320,000.",
+   "You sign to be the only seller.\nThe partner sells nothing.\nYou cannot sell anywhere else."
   ]
  },
  "lists": false

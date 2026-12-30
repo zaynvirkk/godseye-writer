@@ -14,7 +14,8 @@
   "Never insults the reader; never 'only 1%' or 'genius' bait."
  ],
  "musts": [
-  "true (must): any fact about the brain or intelligence is on the record"
+  "true (must): any fact about the brain or intelligence is on the record",
+  "never insults the reader (must), and never calls anyone a genius"
  ],
  "ideas": {
   "angles": {
@@ -29,7 +30,6 @@
      "Hard: no naive rule (one gap, one ratio, gaps growing by one ratio, one second or third gap, adding the two before, two gaps in turn) rebuilds what is shown.",
      "The answer is never in the post."
     ],
-    "gates": [],
     "models": [
      {
       "post": "How old is she? (a riddle picture)",
@@ -43,75 +43,79 @@
     "answer": true,
     "built": "series"
    },
-   "IQ score truths": {
-    "what": "One true thing about IQ scores, IQ tests, gifted programs or Mensa that most people get wrong.",
-    "from": "research 12-27: Threads search Top in the buyer's own niche; owner 12-27: aim at the people the site sells to",
-    "words": 45,
-    "most": 3,
-    "rules": [
-     "Two or three short lines: one true, specific thing about IQ scores, IQ tests, gifted programs or Mensa.",
-     "Something most people get wrong: how a score is set, what a number really means, where a test came from.",
-     "A reader can place themselves or someone they know by it.",
-     "Every number is on the record."
-    ],
-    "gates": [
-     "Is it true and on the record?",
-     "Would most people have it wrong?",
-     "Does it make the reader wonder about their own score?"
-    ],
-    "models": [
-     {
-      "post": "I took the Mensa IQ test and scored 132. All that really gets you is an invitation to pay a fee and join groups full of aging men who radiate unchecked narcissism.",
-      "likes": "5.1K likes, 831 replies, Threads search Top 'iq test', 12-27"
-     },
-     {
-      "post": "People who were educators in the '80s and '90s, was the Gifted and Talented program just a euphemism for the neurodivergent club?",
-      "likes": "3.8K likes, 384 replies, Threads search Top 'iq test', 12-27"
-     }
-    ]
-   },
    "ask the clever ones": {
-    "what": "One open question about intelligence and how minds work, which every reader has an answer to and which makes them wonder where they would land.",
-    "from": "12-28: the niche's top question posts on Threads search (605 posts with their numbers: questions to the reader were 53% of the top ones, 35% of the flops)",
+    "what": "One question about the reader's own mind or the clever people they have known: how they can tell someone is smart, what being good at school did to them, what they are strangely slow at, the thing they worked out alone. Everyone has an answer.",
+    "from": "12-30: the niche's real posts with their numbers; the same models wrote staged scenes from rule lists and real-sounding posts from real posts",
     "words": 25,
     "most": 2,
-    "rules": [
-     "One question about the reader's own mind or the clever people they know: signs of real intelligence, the gifted kid, the fact that breaks their brain, how they solve things.",
-     "A specific frame (a sign someone is intelligent that has nothing to do with school), never a broad one (are you smart).",
-     "Answerable in a few words.",
-     "Never a request."
-    ],
-    "gates": [
-     "Could every adult answer it from their own life in a few words?",
-     "Would the answers make readers wonder how smart they are?",
-     "Is the frame specific, not a question they have seen a hundred times?"
-    ],
     "models": [
      {
-      "post": "What's a proven fact about Earth that breaks your brain every time???",
-      "likes": "14300 likes, 1500 replies, Threads search 12-28"
-     },
-     {
-      "post": "People who worked for somebody rich for years, what's the habit you copied?",
-      "likes": "15900 likes, 795 replies, Threads search 12-28"
+      "post": "how do you tell when someone's actually intelligent",
+      "likes": "6800 likes, 453 replies"
      },
      {
       "post": "What's a sign someone is intelligent that has NOTHING to do with education?",
-      "likes": "2200 likes, 295 replies, Threads search 12-28"
+      "likes": "2200 likes, 295 replies"
+     },
+     {
+      "post": "People who were educators in the '80s and '90s, was the Gifted and Talented program just a euphemism for the neurodivergent club? Because I have a theory.",
+      "likes": "3800 likes, 384 replies"
      },
      {
       "post": "Why do people get angrier when they know they're wrong?",
-      "likes": "923 likes, 177 replies, Threads search 12-28"
+      "likes": "923 likes, 177 replies"
+     },
+     {
+      "post": "What's a proven fact about Earth that breaks your brain every time???",
+      "likes": "14300 likes, 1500 replies"
+     }
+    ]
+   },
+   "the gifted kid, grown up": {
+    "what": "One true thing about people who were the quick one at school and are now adults with bills: what it left them with, what they never learned, how they still behave. Said fondly and exactly, so they send it to another one.",
+    "from": "12-30: the niche's real posts with their numbers; the same models wrote staged scenes from rule lists and real-sounding posts from real posts",
+    "words": 25,
+    "most": 2,
+    "models": [
+     {
+      "post": "Where are my former gifted kids who accidentally developed a moral opposition to being beginners?",
+      "likes": "363 replies, 82 reposts"
+     },
+     {
+      "post": "The undiagnosed gifted kid to burnout stoner pipeline needs to be studied",
+      "likes": "736 replies, 1300 reposts"
+     },
+     {
+      "post": "threads is for burnt-out former gifted kids who really loved socratic seminars in school",
+      "likes": "402 likes, 53 replies"
+     }
+    ]
+   },
+   "a take on being smart": {
+    "what": "One plain opinion about intelligence, IQ tests, Mensa or school that half the readers would back and the other half argue with. An opinion, never a study or a figure.",
+    "from": "12-30: the niche's real posts with their numbers; the same models wrote staged scenes from rule lists and real-sounding posts from real posts",
+    "words": 25,
+    "most": 2,
+    "models": [
+     {
+      "post": "I took the Mensa IQ test and scored 132. All that really gets you is an invitation to pay a fee and join groups full of aging men who radiate unchecked narcissism.",
+      "likes": "5100 likes, 831 replies"
+     },
+     {
+      "post": "I don't think most kids in gifted and talented are actually gifted. They are smart kids who do well in school.",
+      "likes": "102 likes, 48 replies"
+     },
+     {
+      "post": "You know IQ is completely unscientific right?",
+      "likes": "52 likes, 57 replies"
+     },
+     {
+      "post": "High IQ people don't always react. Sometimes they understand the entire situation and simply decide that it isn't worth their energy.",
+      "likes": "63 likes, 10 replies"
      }
     ]
    }
   },
-  "taste": [
-   "The reveal lands in the last line.",
-   "12-27 owner (2): get people interested in taking an IQ test; a puzzle may leave its answer to the replies.",
-   "12-27 owner: a thread, never just one sentence.",
-   "12-28 owner: iq.wayfindr.life is an IQ test; every post should make people want to take one."
-  ],
   "overused": [
    "bat and ball",
    "monty hall",
@@ -126,13 +130,6 @@
    "multiple intelligences"
   ],
   "niche": [
-   {
-    "post": "I'd rather get a Pap smear in the middle of Walmart than attend a MAGA rally.",
-    "likes": 27500,
-    "replies": 726,
-    "reposts": 794,
-    "shares": 286
-   },
    {
     "post": "People who worked for somebody rich for years, what's the habit you copied?",
     "likes": 15900,
@@ -162,20 +159,6 @@
     "shares": 27
    },
    {
-    "post": "Oh, Harry Potter is trending? Bet.\nSnape is a red herring\nQuirrell has Voldemort living on his head\nThe heir of Slytherin is Tom Riddle who is Voldemort\nLupin’s a werewolf\nSirius Black is innocent, Peter Pettigrew did it\nMad-Eye Moody is a death eater in disguise\nCedric Diggory dies\nSirius dies\nDumb",
-    "likes": 3700,
-    "replies": 136,
-    "reposts": 351,
-    "shares": 30
-   },
-   {
-    "post": "What's one thing you're NOT doing again in 2027?",
-    "likes": 2900,
-    "replies": 695,
-    "reposts": 234,
-    "shares": 24
-   },
-   {
     "post": "People who were educators in the '80s and '90s, was the Gifted and Talented program just a euphemism for the neurodivergent club? Because I have a theory.",
     "likes": 3800,
     "replies": 384,
@@ -197,25 +180,11 @@
     "shares": 4
    },
    {
-    "post": "Game devs, what are you building right now?\nDrop a link or a clip.\nHalf-finished counts.",
-    "likes": 77,
-    "replies": 183,
-    "reposts": 3,
-    "shares": 10
-   },
-   {
     "post": "Can anyone recommend a calm, minimalist logic puzzle game playable right in the browser with zero signup and zero clutter?\nTrying to replace doomscrolling with a 2-minute daily brain warm-up.",
     "likes": 91,
     "replies": 126,
     "reposts": 4,
     "shares": 33
-   },
-   {
-    "post": "If you’re a cozy gaming dev, tell me about your game! Got a demo? I’d love to try it! Not out yet? Tell me what you’re excited about!",
-    "likes": 51,
-    "replies": 153,
-    "reposts": 3,
-    "shares": 3
    },
    {
     "post": "The single best way to increase the IQ of your child is to select a high IQ partner to make them with.\nIt’s science.",
@@ -232,25 +201,11 @@
     "shares": 2
    },
    {
-    "post": "bukan apa, aku lagi prefer aliff jumpa prajanchai dari lawan abdallah ondash ni, dia ni monster jugak, explosive fighter macam adik dia, cuma dia ni bukan jenis tabrak tabrak masuk macam ramadhan, jenis main attack membabi buta, he's fighter with high iq, ada gameplan, jadi kalau haritu aliff 70-30",
-    "likes": 155,
-    "replies": 21,
-    "reposts": 1,
-    "shares": 0
-   },
-   {
     "post": "You know IQ is completely unscientific right?",
     "likes": 52,
     "replies": 57,
     "reposts": 2,
     "shares": 1
-   },
-   {
-    "post": "I think I would be interested in developing an association with someone of a particularly high IQ. Like >130 sort of range.",
-    "likes": 36,
-    "replies": 41,
-    "reposts": 0,
-    "shares": 0
    },
    {
     "post": "I am officially on the Murdle & Murdoku trains! Any other logic puzzle books y’all enjoy?",
@@ -510,7 +465,75 @@
     "replies": 0,
     "reposts": 0,
     "shares": 0
+   },
+   {
+    "post": "average \"gifted kid\" experience",
+    "likes": 805,
+    "replies": 36,
+    "reposts": 24,
+    "shares": 26
+   },
+   {
+    "post": "What comes next? gifted kid, undiagnosed ADHD, chronic overachiever, complete burnout, witch who talks to trees. I wanna know what to look forward to.",
+    "likes": 355,
+    "replies": 44,
+    "reposts": 9,
+    "shares": 8
+   },
+   {
+    "post": "The \"gifted and talented\" program was a secret experiment done in school to put children w certain \"talents\" on a list for when they were older",
+    "likes": 2800,
+    "replies": 66,
+    "reposts": 31,
+    "shares": 15
+   },
+   {
+    "post": "threads is for burnt-out former gifted kids who really loved socratic seminars in school",
+    "likes": 402,
+    "replies": 53,
+    "reposts": 38,
+    "shares": 0
+   },
+   {
+    "post": "I don't think most kids in gifted and talented are actually gifted. They are smart kids who do well in school.",
+    "likes": 102,
+    "replies": 48,
+    "reposts": 3,
+    "shares": 1
+   },
+   {
+    "post": "I wonder how many ppl were gifted kids or academic high performers who weren't diagnosed with ADHD until adulthood?",
+    "likes": 240,
+    "replies": 123,
+    "reposts": 11,
+    "shares": 0
    }
+  ],
+  "staged": [
+   "IQ scores rise globally every decade.\nA person with a 100 today would have scored much higher fifty years ago.\nTests are updated just to keep the average at 100.",
+   "Your IQ of 100 at forty is not your IQ of 100 at twenty. / The number stays the same. / Modern IQ tests transform the raw score to a normal distribution with mean 100 and standard deviation 15.",
+   "A person argues both sides until they find the weak one.\nWhat opinion did you drop once you tested it?",
+   "Every IQ test has a ceiling.\nOnce a person hits the maximum score, the test stops measuring.\nThe result is a floor, not a peak.",
+   "Severe anxiety can temporarily lower a measured IQ score.\nStress fills the working memory with noise.\nThe test measures the state of the mind, not just the capacity.",
+   "Pattern solving slows after thirty.\nVocabulary keeps growing into your sixties.\nYour score depends on which round you take.",
+   "An IQ score is not an exact number.\nIt comes with a margin of error of about five points.\nYou might be a 115 or a 125 on the same day.",
+   "Someone holds two opposite ideas at once without needing to pick one.\nWhat's a contradiction you live with that makes sense?",
+   "High-IQ students often fail the classes they find boring.\nGrades measure compliance as much as ability.\nA sharp mind can still have a bad transcript.",
+   "Intelligence does not protect you from believing things that are false.\nSmart people are often better at rationalizing bad ideas.\nA high score just gives you a better excuse.",
+   "A person remembers the exception that breaks everyone's theory.\nWhat's a rule you know is wrong because you've seen it fail?",
+   "A psychologist tracked fifteen hundred high-IQ children for their whole lives.\nMost became ordinary adults.\nSome average-IQ children became famous.",
+   "The first IQ test was built to find children who needed extra help.\nIt was never meant to rank natural intelligence.\nThe creator hated the idea of a fixed score.",
+   "Most people think IQ has nothing to do with how long you live.\nHigher scores predict lower death risk from almost every cause.\nEach standard deviation is linked to roughly twenty percent lower mortality.",
+   "Logic deduction\nAll pianists are musicians.\nSome musicians are composers.\nAre some pianists definitely composers?",
+   "Some people spot the flaw in a story before it ends.\nWhat's a logical gap you always notice?",
+   "Word analogy\nLatitude : Equator :: Longitude : ?\nWhat is the missing word?",
+   "High processing speed often makes the world feel lagging.\nWhen do you feel like you're waiting for everyone else to catch up?",
+   "Some people predict a conversation will turn awkward before it happens.\nWhat's a social shift you feel coming?",
+   "Some people see a bridge between two completely unrelated fields.\nWhat's a weird parallel you've spotted that actually makes sense?",
+   "Most assume the highest IQs are the most creative.\nThe link between IQ and creative achievement actually breaks at 120.",
+   "A train travels at 60 mph.\nHow many miles does it travel in 60 seconds?",
+   "Most IQ tests rely on the language you grew up speaking.\nMatrix tests use only patterns and shapes.\nThey find the intelligence that vocabulary hides.",
+   "A cube's side doubles.\nHow many times larger is the volume?"
   ]
  },
  "lists": false

@@ -13,143 +13,103 @@
   "Never repeats the words printed on the design; the line sets up what the print pays off. Never a short horror story, gore, cruelty or a real crime."
  ],
  "musts": [
-  "restraint (must): dread and dark humour, not gore; nothing cruel, nothing about real crimes"
+  "restraint (must): dread and dark humour, not gore; nothing cruel, nothing about real crimes",
+  "no real crime or victim is ever asked about or joked about (must)"
  ],
  "ideas": {
   "angles": {
-   "the card for it": {
-    "what": "One of the shop's tarot designs named as the exact vibe of an everyday situation, so tarot people repost it beside the card's picture.",
-    "from": "research 12-28: what shops and apps in this niche post on Threads and what gets their buyers to answer; owner 12-28; 12-30: trial 23 wrote 'You text goodnight and the three dots stay forever is the Moon.'",
-    "words": 22,
+   "ask the dark crowd": {
+    "what": "One question to people who love tarot, cryptids, spooky things, true crime podcasts or a dark joke, about their own picks, beliefs and habits. The odder and more exact the question, the better the answers. It is about the thing the design is named for. One question, asked once.",
+    "from": "12-30: the niche's real posts with their numbers; the same models wrote staged scenes from rule lists and real-sounding posts from real posts",
+    "words": 25,
     "most": 2,
-    "rules": [
-     "One line: an everyday situation, a full stop, then the shop's card it is, named alone (the Moon, the Tower, the Lovers, the Overthinker); never 'is the Tower' after a whole sentence.",
-     "The card's real meaning makes it land: the Tower is sudden collapse, the Moon is confusion and worry, the Lovers is a bond and a choice, the Overthinker is the 3 a.m. replay.",
-     "The situation is one nearly everyone has lived this year: work, a group chat, money, dating, a family dinner, a Monday.",
-     "Never explain the card; never a word about clothes or the shop."
-    ],
-    "gates": [
-     "Is the card's real meaning what makes it funny?",
-     "Would someone who reads tarot repost it?",
-     "Does someone who has never touched a deck still get the situation?"
-    ],
+    "designs": true,
     "models": [
      {
-      "post": "The collective vibe right now feels like the Tower card took Adderall.",
-      "likes": "2.7K likes, 69 replies, 394 reposts, Threads search Top 'tower card', 12-27"
+      "post": "What non-horror movie becomes absolutely terrifying when you think about what actually happened?",
+      "likes": "2500 likes, 931 replies"
+     },
+     {
+      "post": "i wanna hear y'all biggest conspiracy theory that y'all 100% believe",
+      "likes": "8000 likes, 3800 replies"
+     },
+     {
+      "post": "If you could remake any horror movie with The Muppets, which film would it be and which human character actor gets to keep their original part?",
+      "likes": "158 likes, 293 replies"
+     },
+     {
+      "post": "I'll show you my favorite cryptid if you show me yours",
+      "likes": "572 likes, 186 replies"
+     },
+     {
+      "post": "Horror fans, what was the best horror you've read this year?",
+      "likes": "145 likes, 141 replies"
      }
-    ],
+    ]
+   },
+   "one of us": {
+    "what": "One habit, stance or thought that people like this have and would repost as their own: said with total confidence or caught in the act. Never a scene, never a scare. It belongs beside the design's picture, and never repeats the words printed on it.",
+    "from": "12-30: the niche's real posts with their numbers; the same models wrote staged scenes from rule lists and real-sounding posts from real posts",
+    "words": 20,
+    "most": 2,
+    "designs": true,
+    "models": [
+     {
+      "post": "spooky season is a mindset",
+      "likes": "539 likes, 53 replies"
+     },
+     {
+      "post": "If I'm listening to your true crime podcast and you say \"unalived,\" I'm turning it off. Immediately.",
+      "likes": "1600 likes, 133 replies"
+     },
+     {
+      "post": "Horror really is the best genre.",
+      "likes": "363 likes, 44 reposts, a dark clothing shop"
+     },
+     {
+      "post": "Spooky Season officially starts on September First and no I will not be taking criticisms.",
+      "likes": "94 likes, 51 replies"
+     },
+     {
+      "post": "Not a phase, Grandma…",
+      "likes": "a dark clothing shop's best line beside its tee, 9 shares"
+     }
+    ]
+   },
+   "wondering about it": {
+    "what": "One daft, oddly logical thought about a cryptid, a tarot card, a skeleton, a ghost, a raven or the moon, the kind that arrives in the shower and has to be told to someone. Gentle and funny, never scary. It is about the creature or card the design is named for.",
+    "from": "12-30: the niche's real posts with their numbers; the same models wrote staged scenes from rule lists and real-sounding posts from real posts",
+    "words": 22,
+    "most": 2,
     "designs": [
      "The Moon",
      "The Tower",
      "The Lovers",
-     "The Overthinker"
+     "Quoth the Raven",
+     "Cryptid Society",
+     "Cryptids Don't Believe in You",
+     "Scream at the Moon",
+     "Spirit Board",
+     "Bare Bones",
+     "It's All Connected",
+     "Bad Luck Club"
+    ],
+    "models": [
+     {
+      "post": "i wonder what mothman was like as caterpillarboy",
+      "likes": "6800 likes, 531 reposts, 422 shares"
+     },
+     {
+      "post": "I'm not sure sight hounds are dogs. I think they might be cryptids that have convinced us they're dogs.",
+      "likes": "676 replies, 166 reposts"
+     },
+     {
+      "post": "The collective vibe right now feels like the Tower card took Adderall.",
+      "likes": "2700 likes, 394 reposts"
+     }
     ]
-   },
-   "the moment it's for": {
-    "what": "The exact everyday moment one design is for, so the people who live it see the picture and want it.",
-    "from": "research 12-28: what shops and apps in this niche post on Threads and what gets their buyers to answer; owner 12-28",
-    "words": 20,
-    "most": 2,
-    "rules": [
-     "One or two short lines naming one moment the people this design is for live all the time: falling asleep to a murder podcast, a 3 a.m. replay of a conversation from 2019, the bad-luck day where everything goes wrong, the coffee that keeps the spite going.",
-     "The design's own joke is the punchline, and the picture delivers it: the words stop just before it.",
-     "Specific and lived, never a slogan: a time, a place, an object, something somebody did.",
-     "Never the design's printed words, never a word about clothes or the shop."
-    ],
-    "gates": [
-     "With the design's picture beside it, does the picture finish the joke the line starts?",
-     "Would the person it describes send it to a friend who is exactly this?",
-     "Is it a moment, never a slogan or a fact?"
-    ],
-    "models": [
-     {
-      "post": "Not a phase, Grandma…",
-      "likes": "86 likes, 10 reposts, 9 shares, posted with the tee's photo, @blackcraftcult (262K followers), 12-10"
-     },
-     {
-      "post": "Forever mood☕️🔪🩸",
-      "likes": "20 likes with the tee photo and the shop link in the words: a slogan and a link do worse than a line, @blackcraftcult, 12-15"
-     }
-    ],
-    "designs": true
-   },
-   "who wears it": {
-    "what": "A line of belonging the people one design is for would repost as their own, the design's picture beside it.",
-    "from": "research 12-28: what shops and apps in this niche post on Threads and what gets their buyers to answer; owner 12-28",
-    "words": 14,
-    "most": 2,
-    "rules": [
-     "One short line that says who these people are in their own words: a taste, a habit, a stance, said with total confidence.",
-     "It sounds like the reader talking about themselves to their own followers, never like a brand.",
-     "Dark and funny, never mean: it laughs with them, at the rest of the world.",
-     "Never the design's printed words, never a word about clothes or the shop."
-    ],
-    "gates": [
-     "Would the people this design is for repost it as their own?",
-     "Is it said with confidence, never a question or a wish?",
-     "Does the design's picture beside it make it truer?"
-    ],
-    "models": [
-     {
-      "post": "Horror really is the best genre.",
-      "likes": "363 likes, 44 reposts, @blackcraftcult, 12-19"
-     },
-     {
-      "post": "Love me like my demons do 🖤🥀",
-      "likes": "156 likes, 25 replies, @blackcraftcult, 12-17"
-     }
-    ],
-    "designs": true
-   },
-   "ask the dark crowd": {
-    "what": "One open question to horror and dark-aesthetic fans about their own picks or experiences, posted beside the shop design it fits, specific enough that everyone has an answer and the replies are fun to read.",
-    "from": "12-28: the niche's top question posts on Threads search (605 posts with their numbers: questions to the reader were 53% of the top ones, 35% of the flops)",
-    "words": 25,
-    "most": 2,
-    "rules": [
-     "One question about the reader's own pick, habit or experience in horror, true crime, tarot, cryptids, witchy things or dark humour.",
-     "A specific frame that makes the answers surprising (a film that is not horror but terrifying once the real story is known; the one tarot card for the whole year), never a broad one (a favourite horror film).",
-     "Answerable from memory in a few words.",
-     "It may open by naming who it is for: Horror fans, Tarot readers, True crime people.",
-     "Never asks for recommendations, never a request.",
-     "It asks about the thing the design beside it shows (its card, its creature, its mood), so the picture belongs to the question."
-    ],
-    "gates": [
-     "Could everyone the design beside it is for (its card's readers, its creature's believers, the people its mood describes) answer it from their own life in a few words?",
-     "Would other fans enjoy reading the answers?",
-     "Is the frame specific, not a question they have seen a hundred times?",
-     "Does the picture beside it belong to the question?"
-    ],
-    "models": [
-     {
-      "post": "What non-horror movie becomes absolutely terrifying when you think about what actually happened?",
-      "likes": "2500 likes, 931 replies, Threads search 12-28"
-     },
-     {
-      "post": "If you could remake any horror movie with The Muppets, which film would it be and which human character actor gets to keep their original part?",
-      "likes": "158 likes, 293 replies, Threads search 12-28"
-     },
-     {
-      "post": "Horror fans, what was the best horror you've read this year?",
-      "likes": "145 likes, 141 replies, Threads search 12-28"
-     },
-     {
-      "post": "What's one daily ritual you might recommend to new witches?",
-      "likes": "124 likes, 41 replies, Threads search 12-28"
-     }
-    ],
-    "designs": true
    }
   },
-  "taste": [
-   "Push the idea one step further than expected: the poor forget their children first, friendships end at 12:01, the police want the dreams first.",
-   "Dread by implication, never gore.",
-   "12-23 owner: one line, never a list; no cults; no films or familiar stories seen through a horror lens. (12-27: a true unsettling fact runs to a few short lines.)",
-   "12-27 owner: never a short horror story (two-sentence horror, a flip, one beat of horror in ordinary life): that is not how Threads or its audience works.",
-   "12-27 owner (2): dreadr.com is a shop of dark graphic tees and hoodies; every post should bring the people who would wear them (tarot, cryptids, skeletons, ravens, dark jokes).",
-   "12-28 owner: dreadr.com is a merch store; every post must bring relevant traffic to the shop, the way merch shops use Threads."
-  ],
   "overused": [
    "final girl",
    "we need to talk about",
@@ -163,13 +123,6 @@
     "replies": 931,
     "reposts": 37,
     "shares": 22
-   },
-   {
-    "post": "Neuroscience Fact\nOverthinking isn’t overthinking.\nIt’s a stress response loop that never completes.\nYour brain keeps scanning for threat that no longer exists.",
-    "likes": 2300,
-    "replies": 17,
-    "reposts": 159,
-    "shares": 35
    },
    {
     "post": "If I'm listening to your true crime podcast and you say \"unalived,\" I'm turning it off. Immediately.",
@@ -207,13 +160,6 @@
     "shares": 12
    },
    {
-    "post": "Anyone need a little clarity going into the new year? Let me know in the comments. I’ll pull a single tarot card and offer you a short message for 2027. I’ll try to respond to as many as I can.",
-    "likes": 25,
-    "replies": 234,
-    "reposts": 0,
-    "shares": 2
-   },
-   {
     "post": "Horror fans, what was the best horror you’ve read this year?",
     "likes": 145,
     "replies": 141,
@@ -233,13 +179,6 @@
     "replies": 87,
     "reposts": 9,
     "shares": 9
-   },
-   {
-    "post": "I think I need a new fandom. All of mine are imploding or dead.\nI tried ACOTAR and didn't like the protagonist.\nMy friends are all into DCC but the contrarian in me is resisting.\nWhat should I get into?",
-    "likes": 43,
-    "replies": 137,
-    "reposts": 0,
-    "shares": 0
    },
    {
     "post": "For my true crime girlies.\nA question.\nWhats the most heartbreaking, kept you up at night, stuck with you since watching it documentary you’ve watched?",
@@ -298,25 +237,11 @@
     "shares": 1
    },
    {
-    "post": "I love indie horror films! Any recommendations?\nThe more gore the better",
-    "likes": 27,
-    "replies": 53,
-    "reposts": 0,
-    "shares": 0
-   },
-   {
     "post": "Without mentioning The Conjuring, Insidious, or Saw:\nWhat’s the scariest movie ever made?",
     "likes": 20,
     "replies": 51,
     "reposts": 1,
     "shares": 1
-   },
-   {
-    "post": "Someone name the best true crime documentaries on Netflix please and thank you 😊",
-    "likes": 21,
-    "replies": 45,
-    "reposts": 0,
-    "shares": 4
    },
    {
     "post": "Hey witchy ladies drop your favourite Yule ritual 🖤",
@@ -345,20 +270,6 @@
     "replies": 39,
     "reposts": 0,
     "shares": 1
-   },
-   {
-    "post": "Best Christmas horror movie ever, and Krampus is disqualified for being too easy. Defend your pick. Follow for daily horror fights.",
-    "likes": 20,
-    "replies": 31,
-    "reposts": 1,
-    "shares": 0
-   },
-   {
-    "post": "Guys How to Stop overthinking? Absolutely any suggestions works right now.",
-    "likes": 16,
-    "replies": 32,
-    "reposts": 0,
-    "shares": 0
    },
    {
     "post": "Please recommend some good horror flicks that aren’t super well known. Want something different 👻😱🔪",
@@ -396,38 +307,10 @@
     "shares": 1
    },
    {
-    "post": "As a Midwest man with Southern Roots…I loved everything about Sinners..I’ve saw criticism from some “Horror” fans but The Vampires were inconsequential for me. Jim Crowe was real life horror..I love the cultural representation…Root Man Blues",
-    "likes": 54,
-    "replies": 3,
-    "reposts": 2,
-    "shares": 2
-   },
-   {
-    "post": "Overthinking is aging you faster than cigarettes or alcohol.\nIt wakes you up at 3 AM, keeps your body stuck in survival mode, and drains your focus and memory.\n1. Don't try to stop your thoughts",
-    "likes": 27,
-    "replies": 18,
-    "reposts": 2,
-    "shares": 0
-   },
-   {
-    "post": "What is that crime show on Hulu yall keep talking about? I’m trying to tune in.",
-    "likes": 44,
-    "replies": 9,
-    "reposts": 0,
-    "shares": 1
-   },
-   {
     "post": "Horror movie suggestions?",
     "likes": 15,
     "replies": 25,
     "reposts": 0,
-    "shares": 0
-   },
-   {
-    "post": "soooo like i’m hearing tarot cards are changing. i don’t have a classic deck so i haven’t checked mine, pls go check yours ty",
-    "likes": 21,
-    "replies": 19,
-    "reposts": 1,
     "shares": 0
    },
    {
@@ -632,7 +515,61 @@
     "replies": 0,
     "reposts": 0,
     "shares": 0
+   },
+   {
+    "post": "i wonder what mothman was like as caterpillarboy",
+    "likes": 6800,
+    "replies": 74,
+    "reposts": 531,
+    "shares": 422
+   },
+   {
+    "post": "I'll show you my favorite cryptid if you show me yours",
+    "likes": 572,
+    "replies": 186,
+    "reposts": 22,
+    "shares": 6
+   },
+   {
+    "post": "i wanna hear y'all biggest conspiracy theory that y'all 100% believe",
+    "likes": 8000,
+    "replies": 3800,
+    "reposts": 392,
+    "shares": 223
+   },
+   {
+    "post": "Man, this mothman PNG has been through so much",
+    "likes": 258,
+    "replies": 8,
+    "reposts": 19,
+    "shares": 33
    }
+  ],
+  "staged": [
+   "Treating the woods like a gated community.",
+   "You howled at the moon.\nThe opossum on the trash can never stopped.",
+   "Everyone stopped replying after the joke was about them.\nThe Tower.",
+   "You called the cryptids.\nNone of them believe you exist.",
+   "The sudden, terrifying silence\nwhen the episode ends",
+   "Your bones remember the insult better than you.",
+   "The calendar invite has no subject and you are the only attendee is the Tower.",
+   "You text goodnight and the three dots stay forever is the Moon.",
+   "Deep sleep begins exactly when the forensics start.",
+   "You book the nonrefundable trip and the group chat cancels the plan that night is the Tower.",
+   "A friendship based entirely on hating the same people is the Lovers.",
+   "A missed call from a sibling at midnight and a phone that refuses to turn on is the Moon.",
+   "The grudge from 2014 just ordered a third cup.",
+   "The Mothman left you on read and the moon is full.",
+   "You left the porch light on for Bigfoot and he kept walking.",
+   "The alphabet on a board is more reliable than a living witness.",
+   "You wrote the goodbye at 3 a.m. and saved it.",
+   "Believing in monsters is the only logical response to the news.",
+   "Drinking black coffee while re-reading a rude email from 2018.",
+   "An invitation to a reunion with people who peaked in high school.",
+   "Skeletons do not let go.",
+   "The layoff email arrives and your badge stops working is the Tower.",
+   "You apologize for the dream you had about them is the Overthinker.",
+   "You knocked on wood. The cat under the ladder already took it."
   ]
  },
  "lists": false,

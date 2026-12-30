@@ -13,148 +13,84 @@
   "The second half turns the first around; a tip with a reason attached is still a tip."
  ],
  "musts": [
-  "true (must): any training or food claim is correct and common knowledge; nobody is shamed"
+  "true (must): any training or food claim is correct and common knowledge; nobody is shamed",
+  "no figures (must): never how many kilos, pounds, reps, minutes or calories; plain words such as every week or for months are fine"
  ],
  "ideas": {
   "angles": {
-   "blunt truths with a turn": {
-    "what": "A short truth lifters repeat to each other, with a turn in the second half that makes it land (a bad session still counts, the perfect one that never happened doesn't).",
-    "rules": [
-     "A truth lifters say to each other: the first half the situation or the common belief, the second half the turn.",
-     "One or two short sentences, under 20 words.",
-     "Something said out loud between sets, never a coach's advice, a slogan or a poster line."
-    ],
-    "gates": [
-     "Would a lifter say this out loud to a gym friend?",
-     "Does the second half change the meaning of the first?"
-    ],
+   "ask the lifters": {
+    "what": "One question about the reader's own training that every regular can answer in a few words: showing up, the exercise they dread, what got a stuck lift moving, the habit they know is silly, what other people do in their gym, the first time someone noticed. One question, asked once.",
+    "from": "12-30: the niche's real posts with their numbers; the same models wrote staged scenes from rule lists and real-sounding posts from real posts",
+    "words": 25,
+    "most": 2,
     "models": [
      {
-      "post": "The goal is to be hard to kill.",
-      "likes": "12.5K likes on Threads"
+      "post": "People who didn't feel like it and still went to the gym today, what made you go anyway?",
+      "likes": "2800 likes, 1200 replies"
      },
      {
-      "post": "The weight doesn't actually get lighter. The fear of it just gets smaller.",
-      "likes": "kept by the owner"
+      "post": "What actually keeps y'all consistent in the gym? Don't give me the \"best version of myself\" answer. What's the real motivation?",
+      "likes": "1500 likes, 2000 replies"
      },
      {
-      "post": "The strongest person in the room is just someone who survived the boring years.",
-      "likes": "kept by the owner"
+      "post": "Gym villain confession: what's the one thing people do at the gym that makes you lose your mind?",
+      "likes": "111 likes, 199 replies"
+     },
+     {
+      "post": "People who work out after work... how do you find the strength???",
+      "likes": "11500 likes, 1200 replies"
+     },
+     {
+      "post": "What's your current gym obsession? An exercise, an outfit, literally anything.",
+      "likes": "348 likes, 295 replies"
+     }
+    ]
+   },
+   "caught doing it": {
+    "what": "One small thing nearly every lifter does, notices or feels and never says out loud, said flatly as a fact about lifters or about you. It is funny because it is exactly true.",
+    "from": "12-30: the niche's real posts with their numbers; the same models wrote staged scenes from rule lists and real-sounding posts from real posts",
+    "words": 25,
+    "most": 2,
+    "models": [
+     {
+      "post": "why does nobody talk about how the gym changes the way you WALK",
+      "likes": "11900 likes, 142 replies"
+     },
+     {
+      "post": "No gym crush in sight, what am I supposed to look at between sets",
+      "likes": "280 likes, 26 replies"
+     },
+     {
+      "post": "how long till leg day doesn't suck?",
+      "likes": "37 likes, 161 replies"
+     },
+     {
+      "post": "The strongest person's warm-up is somebody's PR, and both of them started with the empty bar.",
+      "likes": "this account's own, among its most viewed"
      }
     ]
    },
    "a take lifters argue about": {
-    "what": "A plain take that splits lifters into two sides (when to train, why people start, what counts), said flatly so they reply to argue, never shaming anyone.",
-    "from": "research 12-26: from the niche's top posts",
-    "words": 30,
-    "rules": [
-     "One flat claim about lifters that some will agree with loudly and others will argue with: why people start, what counts, what doesn't.",
-     "No hedging, no lesson, no shaming a body or a person.",
-     "One sentence."
-    ],
-    "gates": [
-     "Would lifters split into two sides on it?",
-     "Does it shame no one for their body?"
-    ],
-    "models": [
-     {
-      "post": "Men start lifting after a breakup as if their muscles were the problem.",
-      "likes": "11.6K likes and 2K replies on Threads"
-     }
-    ]
-   },
-   "the plateau": {
-    "what": "The stuck-for-weeks moment every regular lifter knows, for the replies to say what got them moving again.",
-    "from": "research 12-28: what shops and apps in this niche post on Threads and what gets their buyers to answer; owner 12-28",
-    "words": 35,
-    "most": 3,
-    "rules": [
-     "One specific plateau moment: the same weight for weeks, a lift that went backwards, a log that will not move.",
-     "Told about a lifter or as the moment itself, never advice.",
-     "It may end on one short question to lifters, asked about this moment in its own words (the lift, the log, the weeks), never a stock ending like what finally broke through, changed it or moved it.",
-     "No numbers."
-    ],
-    "gates": [
-     "Would every regular lifter recognise it?",
-     "Would lifters reply with what worked for them?",
-     "Is it free of numbers and advice?"
-    ],
-    "models": [
-     {
-      "post": "Do you guys ever go through a phase in the gym where you're stuck lifting the same weights for weeks and can't figure out why you're not getting stronger?",
-      "likes": "267 likes, 67 replies, Fitness Threads, @alex.johnathon_, 12-06"
-     }
-    ]
-   },
-   "gym life": {
-    "what": "One small truth of gym life every regular has lived, said so they send it to their gym friend.",
-    "from": "research 12-28: what shops and apps in this niche post on Threads and what gets their buyers to answer; owner 12-28",
-    "words": 22,
-    "most": 2,
-    "rules": [
-     "One moment from the gym floor: between sets, the rack, the mirror, the playlist, the regulars.",
-     "Specific and a little absurd; the turn in the last words.",
-     "No numbers, never advice, never a slogan."
-    ],
-    "gates": [
-     "Would a regular send it to a gym friend?",
-     "Is it a moment, never a slogan?"
-    ],
-    "models": [
-     {
-      "post": "No gym crush in sight, what am I supposed to look at between sets",
-      "likes": "280 likes, 26 replies, Threads search Top 'gym progress', 12-08"
-     },
-     {
-      "post": "Being a lifter is spending the entire day dreading leg day and then getting mildly offended when someone suggests skipping it.",
-      "likes": "19 likes on 162K followers: the same shape, too familiar, @rpstrength, 12-27"
-     }
-    ]
-   },
-   "ask the lifters": {
-    "what": "One open question to regular lifters about their own training life, which every lifter has an answer to and wants to read the others' answers to.",
-    "from": "12-28: the niche's top question posts on Threads search (605 posts with their numbers: questions to the reader were 53% of the top ones, 35% of the flops)",
+    "what": "One plain opinion about training, gyms or gym people that half of all lifters would back and the other half would argue with. Said once, straight, with no build-up. Never about anyone's body.",
+    "from": "12-30: the niche's real posts with their numbers; the same models wrote staged scenes from rule lists and real-sounding posts from real posts",
     "words": 25,
     "most": 2,
-    "rules": [
-     "One question about the reader's own lifting: showing up, getting stronger, beating last week, gym habits, mistakes that held them back.",
-     "A specific frame (what got them to the gym on a day they didn't feel like it), never a broad one (what are your goals).",
-     "It may open by naming who it is for: People who train after work, Lifters.",
-     "No numbers, no advice.",
-     "Never a request."
-    ],
-    "gates": [
-     "Could every regular lifter answer it from their own training in a few words?",
-     "Would lifters want to read each other's answers?",
-     "Is it free of numbers and advice?"
-    ],
     "models": [
      {
-      "post": "People who work out after work... how do you find the strength???",
-      "likes": "11500 likes, 1200 replies, Threads search 12-28"
+      "post": "I genuinely think gym bro culture is dying. Normal guys are realizing they don't need to train 6 days a week for 2 hours.",
+      "likes": "429 likes, 105 replies"
      },
      {
-      "post": "People who didn't feel like it and still went to the gym today, what made you go anyway?",
-      "likes": "2800 likes, 1200 replies, Threads search 12-28"
+      "post": "Men start lifting after a breakup as if their muscles were the problem.",
+      "likes": "11600 likes, 2000 replies"
      },
      {
-      "post": "Gym baddies, what are some fitness mistakes you made that delayed your progress? Save a sis some time.",
-      "likes": "1300 likes, 201 replies, Threads search 12-28"
-     },
-     {
-      "post": "What's your current gym obsession? An exercise, an outfit, literally anything.",
-      "likes": "348 likes, 295 replies, Threads search 12-28"
+      "post": "Going to the gym is starting to feel more and more like going to a strip club.",
+      "likes": "386 replies, 58 reposts"
      }
     ]
    }
   },
-  "taste": [
-   "Kept: blunt truths with a turn and exact gym moments. The turn lands in the last words.",
-   "Rejected as basic: lists of hard truths, plain advice, food data and myths as Threads lines, gym crush and gym villain jokes, rest timer jokes.",
-   "One plain sentence, maybe two. No lesson, no coach voice.",
-   "12-27 owner (2): bring the lifters who want to beat last week and the lifters their size; still no numbers.",
-   "12-28 owner: research what brings the right people to redlock.club; app accounts posting slogan lines get about one like."
-  ],
   "overused": [
    "never skip leg day",
    "do you even lift",
@@ -196,13 +132,6 @@
     "shares": 475
    },
    {
-    "post": "I don't care if you're 45lbs overweight and haven't set foot in a gym in a decade. Here's exactly what your first 8 weeks should look like.\n1. Two days a week, not five.",
-    "likes": 3900,
-    "replies": 279,
-    "reposts": 209,
-    "shares": 990
-   },
-   {
     "post": "gym.\npersonal development.\nsmall circle.\ngratitude.\nstaying chill.\nmusic.\ndeep talks.\nroutine.\nmindset.",
     "likes": 3900,
     "replies": 49,
@@ -238,32 +167,11 @@
     "shares": 22
    },
    {
-    "post": "If you can only train 3 days a week, run this exact workout.\n1. Squat.",
-    "likes": 702,
-    "replies": 28,
-    "reposts": 87,
-    "shares": 167
-   },
-   {
     "post": "Lady show me yall toned gym legs !!! I need inspo 🫶🏻",
     "likes": 457,
     "replies": 419,
     "reposts": 5,
     "shares": 12
-   },
-   {
-    "post": "Two days per week in the gym is enough to change your body.\nHere's the exact split I'd use:\n1. Full body, both days",
-    "likes": 681,
-    "replies": 57,
-    "reposts": 41,
-    "shares": 74
-   },
-   {
-    "post": "The only 2 workouts you need to lose your first 40lbs.\n1. Legs on both days.",
-    "likes": 523,
-    "replies": 20,
-    "reposts": 47,
-    "shares": 123
    },
    {
     "post": "What's your current gym obsession? An exercise, an outfit, literally anything.",
@@ -287,46 +195,11 @@
     "shares": 1
    },
    {
-    "post": "After 8 years in the gym and over 1000 clients, these are the only 3 workouts I give anyone who can only train 3 days a week.\n1. Workout A: squat and push day.",
-    "likes": 163,
-    "replies": 27,
-    "reposts": 8,
-    "shares": 88
-   },
-   {
     "post": "Finally broke my plateau! I was stuck at 224 for FOREVER! Today I weighed in at 219. 🤌🏼🤌🏼 19 more pounds till I hit my weightloss goal.",
     "likes": 402,
     "replies": 39,
     "reposts": 0,
     "shares": 1
-   },
-   {
-    "post": "You don't need 40 exercises. You need 8.\n1. Leg press.",
-    "likes": 221,
-    "replies": 15,
-    "reposts": 21,
-    "shares": 55
-   },
-   {
-    "post": "5 muscles that make you stand out in any room\n1. Side delts",
-    "likes": 386,
-    "replies": 11,
-    "reposts": 17,
-    "shares": 5
-   },
-   {
-    "post": "The only 3 workouts you need each week to build muscle and lose fat.\n1. The squat day.",
-    "likes": 209,
-    "replies": 12,
-    "reposts": 20,
-    "shares": 57
-   },
-   {
-    "post": "Exactly what to do on your first day back in the gym.\n1. A full body session, not a random chest day.",
-    "likes": 261,
-    "replies": 13,
-    "reposts": 18,
-    "shares": 31
    },
    {
     "post": "Do you guys ever go through a phase in the gym where you’re stuck lifting the same weights for weeks and can’t figure out why you’re not getting stronger?",
@@ -343,13 +216,6 @@
     "shares": 0
    },
    {
-    "post": "Gym baddies lemme see them gains",
-    "likes": 178,
-    "replies": 38,
-    "reposts": 1,
-    "shares": 10
-   },
-   {
     "post": "Today at the gym I got this crazy idea...\nI looked at my coach and said I want to lift that but do you think I can lift it? He said what? I pointed at this man doing deadlifts. Coach said, \"I think you can lift that!\"\nPrior to today my heaviest deadlift was 95lbs x 8.\nI walked up and asked the guy i",
     "likes": 240,
     "replies": 19,
@@ -362,34 +228,6 @@
     "replies": 76,
     "reposts": 1,
     "shares": 6
-   },
-   {
-    "post": "Looking for a gym buddy. Tara?🤍",
-    "likes": 208,
-    "replies": 31,
-    "reposts": 0,
-    "shares": 2
-   },
-   {
-    "post": "You say Cuba deserves a new regime, but “not like this.” Fair enough. Then explain what you believe the alternative should be.\nHow many more decades should Cubans wait?\nAnd let’s talk about Canadian tourism. For decades, hundreds of thousands of Canadians have enjoyed inexpensive Cuban vacations whi",
-    "likes": 20,
-    "replies": 101,
-    "reposts": 4,
-    "shares": 1
-   },
-   {
-    "post": "What muscle group does deadlifting target?",
-    "likes": 50,
-    "replies": 73,
-    "reposts": 0,
-    "shares": 0
-   },
-   {
-    "post": "Do anyone wanna be gym buddies or be my trainer ??? 😩😭",
-    "likes": 78,
-    "replies": 42,
-    "reposts": 0,
-    "shares": 1
    },
    {
     "post": "I hate that gym bros were right\nEating protein and vegetables\nA calorie deficit\nStrength training\nCardio\nWorks like a dream",
@@ -420,24 +258,10 @@
     "shares": 1
    },
    {
-    "post": "Every back exercise ranked from worst to best.\n1. Dumbbell shrugs as your whole back day.",
-    "likes": 30,
-    "replies": 27,
-    "reposts": 0,
-    "shares": 4
-   },
-   {
     "post": "I know the 45lb plate is the heaviest but like I hate bending over to get it …. Can we normalize it at eye level ?? Gym Threads anyone else feel this",
     "likes": 26,
     "replies": 29,
     "reposts": 0,
-    "shares": 0
-   },
-   {
-    "post": "My gym progress pictures look so good already 😍",
-    "likes": 53,
-    "replies": 8,
-    "reposts": 1,
     "shares": 0
    },
    {
@@ -580,6 +404,32 @@
     "reposts": 0,
     "shares": 0
    }
+  ],
+  "staged": [
+   "You spot someone your size. You both add weight after they rack it.",
+   "You feel a pump in a muscle you didn't know existed. You spend the rest period searching for it in the mirror.",
+   "You stare at the bar with total focus. You're actually just trying to remember if you locked the front door.",
+   "You realize you wore two different shoes. You train anyway and the set felt better.",
+   "You wait for the motivation to hit. The gym has been open for two hours.",
+   "Pre-workout doesn't give energy. It just makes you too anxious to sit still.",
+   "You think you are stronger than last week. The log says you are not.",
+   "The weight goes down.\nThe lift fails at the same point for weeks.\nWhat pushed the lift?",
+   "You think you're training for health. You're actually training for the look of someone who is healthy.",
+   "You spot someone. They fail and you both pretend the bar was light.",
+   "You buy the most expensive gear. You still train hardest in the clothes you're embarrassed to wear.",
+   "You find a dumbbell. The other is being used as a doorstop across the room.",
+   "You walk to the rack for the last set. The music dies.",
+   "They compliment your form. You failed the last rep.",
+   "The spotter grabs the bar before you ask. You needed to ask.",
+   "You fail the rep. The spotter does not touch the bar.",
+   "You fail the rep. You rack it quieter than you unracked it.",
+   "The chest looks bigger in the mirror.\nThe bar stays stuck.\nWhat pushed the weight?",
+   "You walk the dumbbells back to the rack. The pair is never together.",
+   "You're locked in for the set. Then you notice someone is watching your form.",
+   "You count the ceiling tiles between sets. You lose count and start over.",
+   "You think you need a pre-workout. You just need the empty bar.",
+   "The strength is there in the mirror.\nIt is missing on the bar.\nWhat closed the gap?",
+   "You want a new program. You just haven't beaten this one yet."
   ]
  },
  "lists": true

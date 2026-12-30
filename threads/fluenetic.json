@@ -12,125 +12,85 @@
   "Past the obvious: never the first example every app uses (hola, gracias, the embarrassed one everyone knows)."
  ],
  "musts": [
-  "spanish (must): any Spanish is exactly right and explained in the line"
+  "spanish (must): any Spanish is exactly right and explained in the line",
+  "never a lesson, a tip or a list to save (must), and nothing crude",
+  "Spanish and English are written with their capitals"
  ],
  "ideas": {
   "angles": {
-   "the mix-up": {
-    "what": "One real mix-up between two Spanish words that learners make, and what it made someone say, for the replies to share theirs.",
-    "from": "research 12-28: what shops and apps in this niche post on Threads and what gets their buyers to answer; owner 12-28",
-    "words": 35,
-    "most": 4,
-    "rules": [
-     "Two real Spanish words, a letter or a sound apart, that learners swap, and what the swap made someone actually say, in English.",
-     "Told about someone else or as a fact: a waiter, a host family, a first date, a doctor.",
-     "It may end on one short question for the replies, asking for their own mix-up.",
-     "Never the one everyone knows (embarazada); both words are written right, with their meanings.", "The two words sound different when said aloud (an h is silent, so hora and ora sound the same)."
-    ],
-    "gates": [
-     "Are both words real and their meanings right?",
-     "Is the consequence funny without being crude?",
-     "Would a learner and a native both want to answer it?"
-    ],
+   "ask the learners": {
+    "what": "One question about the reader's own Spanish that learners and native speakers can both answer in a few words: a favourite word, a word that fooled them, the moment it clicked, what they still avoid saying, who they are learning it for. One question, asked once, with no example answers and nothing crude.",
+    "from": "12-30: the niche's real posts with their numbers; the same models wrote staged scenes from rule lists and real-sounding posts from real posts",
+    "words": 25,
+    "most": 2,
     "models": [
      {
-      "post": "Spanish is humbling. One letter turns \"chicken\" into something you should never say to a waiter.\nWhat word did you mix up and never forget?",
-      "likes": "10 replies on a small account, Learn Spanish, @n.zdbz, 12-08"
+      "post": "What's a Spanish word that sounds like a curse word but isn't?",
+      "likes": "554 likes, 299 replies"
+     },
+     {
+      "post": "What's your favorite Spanish word with no good English translation?",
+      "likes": "269 likes, 326 replies"
+     },
+     {
+      "post": "How are there people who can understand Spanish but can't speak it?",
+      "likes": "2100 likes, 1100 replies"
+     },
+     {
+      "post": "is there a country accent amongst Spanish speaking people?",
+      "likes": "139 likes, 171 replies"
+     },
+     {
+      "post": "When did BILINGUAL start automatically meaning English and Spanish?",
+      "likes": "397 likes, 501 replies"
+     }
+    ]
+   },
+   "life in two languages": {
+    "what": "One true thing about living in or learning a second language that everyone who has tried it knows and nobody warned them about: who you are in it, what goes quiet, what your brain does, the partner's family table, the phone call. Said flatly.",
+    "from": "12-30: the niche's real posts with their numbers; the same models wrote staged scenes from rule lists and real-sounding posts from real posts",
+    "words": 25,
+    "most": 2,
+    "models": [
+     {
+      "post": "Being bilingual is crazy because there's a whole side of your personality that only exists in another language.",
+      "likes": "10200 likes, 180 replies"
+     },
+     {
+      "post": "Being bilingual feels like having two personalities",
+      "likes": "1400 likes, 223 replies"
+     },
+     {
+      "post": "My boyfriend is learning Mandarin on Duolingo so he can speak to my parents. It'll be really funny when he finds out they don't speak Mandarin.",
+      "likes": "7900 likes, 240 replies"
+     },
+     {
+      "post": "Learning Spanish is understanding an entire podcast and then forgetting how to say \"fork\" at dinner.",
+      "likes": "a learner's page, 12-28"
      }
     ]
    },
    "what do you call it": {
-    "what": "One everyday thing with a different word in different Spanish-speaking countries, for natives to answer with theirs.",
-    "from": "research 12-28: what shops and apps in this niche post on Threads and what gets their buyers to answer; owner 12-28",
+    "what": "One everyday thing that Spanish speakers have many words for, two or three of those words, and the question of which one the reader grew up with or was taught. Every word must really be used for it. No country claimed unless certain.",
+    "from": "12-30: the niche's real posts with their numbers; the same models wrote staged scenes from rule lists and real-sounding posts from real posts",
     "words": 30,
-    "most": 6,
-    "rules": [
-     "One everyday object or act (a straw, a bus, a cool thing, a kid, a hangover) and its word in three or four countries, a country and its word a line.",
-     "Every word is really used for it in that country.",
-     "It ends on one short question asking what it is where the reader is from.",
-     "Never a thing already posted; never the famous ones (popote) unless the list surprises."
-    ],
-    "gates": [
-     "Is every word really used in the country named?",
-     "Would a native speaker from a country not listed reply at once?",
-     "Is the thing one everybody uses every day?"
-    ],
-    "models": [
-     {
-      "post": "If you don't speak Spanish or weren't even born Hispanic, you can't tell me how to speak my language, I won't say Latinx, it's not a spanish word.",
-      "likes": "1.8K likes, 508 replies: native speakers answer for their own Spanish, Threads search Top 'spanish word', 12-28"
-     }
-    ]
-   },
-   "the learner's moment": {
-    "what": "One moment every Spanish learner has lived, said so they see themselves in it.",
-    "from": "research 12-28: what shops and apps in this niche post on Threads and what gets their buyers to answer; owner 12-28",
-    "words": 25,
     "most": 2,
-    "rules": [
-     "One moment of learning Spanish everyone who tries has lived: understanding a whole podcast and freezing at a waiter, a native slowing down, dreaming in Spanish once.",
-     "Specific: a place, a word, what happened.",
-     "A plain statement, no lesson, no advice."
-    ],
-    "gates": [
-     "Would every learner say 'this is exactly it'?",
-     "Is it one moment, never a tip?"
-    ],
     "models": [
      {
-      "post": "Duolingo saw a 35% increase in Spanish learners last night.\nBetter late than never.",
-      "likes": "8.8K likes, 249 reposts, the night of a Spanish-language Super Bowl show, @duolingo, 02-09"
+      "post": "what's the proper way to say \"straw\" in spanish?",
+      "likes": "31 likes, 114 replies"
      },
      {
-      "post": "Learning Spanish is understanding an entire podcast and then forgetting how to say \"fork\" at dinner.",
-      "likes": "a learner's moment, @pinspanish, 12-28"
-     }
-    ]
-   },
-   "ask the learners": {
-    "what": "One open question to Spanish learners and speakers about their own experience of the language, which everyone learning it has an answer to.",
-    "from": "12-28: the niche's top question posts on Threads search (605 posts with their numbers: questions to the reader were 53% of the top ones, 35% of the flops)",
-    "words": 25,
-    "most": 2,
-    "rules": [
-     "One question about the reader's own Spanish: a word, a mix-up, a moment, the way speakers really talk.",
-     "A specific frame (a Spanish word that sounds rude but isn't; understanding Spanish but freezing when speaking it), never 'how do I learn Spanish'.",
-     "Answerable in a few words.",
-     "Any Spanish in it is followed by its meaning in brackets.",
-     "Never a request."
-    ],
-    "gates": [
-     "Could every Spanish learner or speaker answer it in a few words?",
-     "Would the answers teach other learners something or make them laugh?",
-     "Is the frame specific, not a question they have seen a hundred times?"
-    ],
-    "models": [
-     {
-      "post": "How are there people who can understand Spanish but can't speak it? You can recite the words you can hear?",
-      "likes": "2100 likes, 1100 replies, Threads search 12-28"
+      "post": "Hey so if avocado is aguacate in Spanish, why aren't we just calling it aguacate?",
+      "likes": "1400 likes, 443 replies"
      },
      {
-      "post": "What's a Spanish word that sounds like a curse word but isn't?",
-      "likes": "554 likes, 299 replies, Threads search 12-28"
-     },
-     {
-      "post": "When did bilingual start automatically meaning English and Spanish?",
-      "likes": "397 likes, 501 replies, Threads search 12-28"
-     },
-     {
-      "post": "What is it called when you can no longer speak your first language?",
-      "likes": "382 likes, 103 replies, Threads search 12-28"
+      "post": "Do the Spanish mock Mexicans, Argentinians, Cubans, etc for the way they pronounce things like the English do with Americans?",
+      "likes": "374 likes, 242 replies"
      }
     ]
    }
   },
-  "taste": [
-   "Short and confident, a little funny; it makes the reader want to try speaking.",
-   "Each line makes its own point; a line that repeats one already posted is caught in code, so judge only whether the owner would like it.",
-   "12-23 owner: most people reading have no context; none of the trial posts felt right.",
-   "12-27 owner (2): bring people who are learning Spanish; a post may teach one real thing.",
-   "12-28 owner: research how language learning platforms use Threads to get customers; the old Fluenetic posts were not good enough."
-  ],
   "overused": [
    "embarrassed means pregnant",
    "embarazada",
@@ -153,13 +113,6 @@
     "replies": 240,
     "reposts": 82,
     "shares": 125
-   },
-   {
-    "post": "15 IRL minutes, 15 NFL minutes and 15 Duolingo minutes are three very different sets of time",
-    "likes": 7700,
-    "replies": 50,
-    "reposts": 132,
-    "shares": 20
    },
    {
     "post": "How are there ppl who can understand Spanish but cant speak it? wdym you cant recite the words you can…hear? or yall be lying?",
@@ -195,13 +148,6 @@
     "replies": 270,
     "reposts": 96,
     "shares": 22
-   },
-   {
-    "post": "Black people who have learned a new language as an adult, please share your experience. What were the best methods of learning & how long did it take you to feel confidently fluent?",
-    "likes": 1200,
-    "replies": 272,
-    "reposts": 59,
-    "shares": 51
    },
    {
     "post": "Spanish Words with No English Equivalent\nThey’re full of culture, emotion, and meaning.",
@@ -260,13 +206,6 @@
     "shares": 0
    },
    {
-    "post": "Where in the world do other JWs meet their mates? And I’m talking mid 30 year olds? I love seeing my peers get engaged but I’m like where the heck did yall find that man?! lol",
-    "likes": 228,
-    "replies": 103,
-    "reposts": 2,
-    "shares": 9
-   },
-   {
     "post": "love how the spanish word for raccoons is mapache",
     "likes": 370,
     "replies": 20,
@@ -279,13 +218,6 @@
     "replies": 71,
     "reposts": 3,
     "shares": 12
-   },
-   {
-    "post": "I was today years old when I learned that in the Eagle’s song Hotel California in the line “warm smell of colitas, rising up through the air” the word colitas is Spanish slang for the smell of weed, the buds specifically.",
-    "likes": 268,
-    "replies": 54,
-    "reposts": 4,
-    "shares": 0
    },
    {
     "post": "my toddler, like most toddlers, loves to say the word no. my toddler is bilingual, and has recently learned the spanish word for “blueberries.”\nit’s fun over here 🫠",
@@ -407,24 +339,10 @@
     "shares": 0
    },
    {
-    "post": "Hello, I'm looking for friends to practice English with. I live in Spain.",
-    "likes": 42,
-    "replies": 32,
-    "reposts": 0,
-    "shares": 0
-   },
-   {
     "post": "Anybody out here trying to learn a new language?? I been on Duolingo heavy for Español.",
     "likes": 26,
     "replies": 38,
     "reposts": 1,
-    "shares": 0
-   },
-   {
-    "post": "I finally decided to give Japanese a shot on Duolingo. Two days in and still going strong! 😂 Wish me luck! 🍀",
-    "likes": 63,
-    "replies": 21,
-    "reposts": 0,
     "shares": 0
    },
    {
@@ -509,13 +427,6 @@
     "likes": 16,
     "replies": 23,
     "reposts": 1,
-    "shares": 0
-   },
-   {
-    "post": "English should have a shorter catchier word for Mother in Law. In Spanish when you like someone romantically you address their mother as 'suegra' which is mother in law even if you've just met. Half jokingly but it shows interest ¿Cómo está mi suegra? 🤣",
-    "likes": 54,
-    "replies": 3,
-    "reposts": 0,
     "shares": 0
    },
    {
@@ -608,7 +519,54 @@
     "replies": 0,
     "reposts": 0,
     "shares": 0
+   },
+   {
+    "post": "what's the proper way to say \"straw\" in spanish?",
+    "likes": 31,
+    "replies": 114,
+    "reposts": 0,
+    "shares": 3
+   },
+   {
+    "post": "Hey so if avocado is aguacate in Spanish, why aren't we just calling it aguacate? Why do we need our own Spanish-sounding-but-not-really-word for it?",
+    "likes": 1400,
+    "replies": 443,
+    "reposts": 9,
+    "shares": 20
+   },
+   {
+    "post": "Do the Spanish mock Mexicans, Argentinians, Cubans, etc for the way they pronounce things like the English do with Americans?",
+    "likes": 374,
+    "replies": 242,
+    "reposts": 2,
+    "shares": 4
    }
+  ],
+  "staged": [
+   "A guest tells the host the cosa (thing) is very comfortable.\nThey meant the casa (house).\nWhat word did you mix up?",
+   "Understanding a full political debate on the news.\nForgetting how to say azúcar, sugar, at the cafe.",
+   "A group speaks English until you arrive.\nThen the whole room switches to Spanish.",
+   "The Spanish word you know but are too scared to use because you'll definitely mispronounce it.\nWhich one is it?",
+   "Spanish is humbling.\nOne letter turns gato (cat) into pato (duck).\nA vet tells a client the duck is purring.\nWhat word did you mix up?",
+   "Band-aid.\nMexico: curita.\nSpain: tiritas.\nArgentina: curita.\nChile: curita.\nWhat is it where you are from?",
+   "Popcorn.\nSpain: palomitas.\nArgentina: pochoclo.\nVenezuela: cotufas.\nColombia: crispetas.\nWhat is it where you are from?",
+   "Spanish is a risk.\nOne vowel turns pila (battery) into pala (shovel).\nAn electrician tells a client the shovel is dead.\nWhat word did you swap?",
+   "Spanish is a gamble.\nOne letter turns malla (mesh) into mala (bad).\nA swimmer tells the coach their bad is too tight.\nWhat word did you swap?",
+   "You book a hotel in español (Spanish).\nThe confirmation arrives in English.",
+   "You understand the flight attendant.\nThen they ask ventana o pasillo (window or aisle) and you point.",
+   "You laugh three seconds late at a Spanish joke everyone else already got. What was it about?",
+   "A native speaker says vale (okay) ten times in one minute. What filler word makes you lose the thread?",
+   "A native speaker says ahora (now) and arrives three hours later. What word taught you not to trust it?",
+   "The Spanish word you avoid saying because you cannot pronounce it. Which one is it?",
+   "Zucchini.\nMexico: calabacita.\nSpain: calabacín.\nArgentina: zapallito.\nWhat is it where you are from?",
+   "You understand every word of a Spanish podcast. The waiter asks ¿para aquí o para llevar?, meaning here or to go, and your Spanish vanishes.",
+   "A native speaker slows down to help. Your brain forgets baño, bathroom, the one word you needed.",
+   "The first joke you understood in español (Spanish) without translating. What was the punchline?",
+   "You ask for la cuenta, the check, in Spanish. They answer in English before you finish.",
+   "Dreaming in español (Spanish) for the first time. What happened in the dream?",
+   "Refrigerator.\nMexico: refrigerador.\nSpain: nevera.\nArgentina: heladera.\nWhat is it where you are from?",
+   "Spanish is humbling.\nOne letter turns peso (weight) into beso (kiss).\nA doctor tells a patient they gained five kisses.\nWhat word did you swap?",
+   "Spanish is humbling.\nOne vowel turns cabello (hair) into caballo (horse).\nA barber tells a client their horse is falling out.\nWhich word did you swap?"
   ]
  },
  "lists": false

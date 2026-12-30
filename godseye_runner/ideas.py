@@ -7,25 +7,27 @@ buyers: a top one has a reach of TOP_REACH, a flop barely any) and this account'
 handed in by control). Free model judges ordered the owner's kept and rejected lines below chance (12-18), and Claude's
 grades went the same way (12-25), so neither stands in for it.
 
-GodsEye writes only in formats (12-26, the owner: "obvious rules and gates which you learn from the best content that
-already exists"): each has rules, the niche's top posts it was learned from, and yes/no questions a post in it must pass.
+GodsEye writes only in formats, each learned from the niche's top posts, and in one of two ways.
 
-1. Pitch: the writers in turn draft twice (`PITCHERS`) in each format, in rounds, each told what the last drafted, until
-   `DRAFT_BY`, the best of twenty subjects,
-   from its rules, its top posts, this account's best posts in it and the niche's flops. A format with `designs` writes
-   each post for one of the shop's designs, the design's picture going out beside it.
-2. Check: code cuts what breaks a rule (length past the format's, more sentences than its `most`, a semicolon, I/me/we,
-   a request, links, repeats, banned words). A post may speak to the reader and ask them something (12-28, the owner,
-   on 605 niche posts: flat statements were 8% of the top ones and 23% of the flops).
-3. Taste: the top posts and the flops are embedded (bge-small on GodsEye's own Workers AI, cached) and a ridge model
-   learns which side a line falls on. A draft is kept when it scores at least what three in four of the top posts do.
-4. Punch-up: the best writer rewrites the drafts just under the bar, and they are scored again.
-5. Edit: the finalists are read by a fact-checker, by a gatekeeper holding each to its format's questions and twice by
-   one of the site's buyers who sorts them by point and says what each means, and every named fact the fact-checker
-   believes is proved on Wikipedia; a false, unconfirmed or unproved claim, a post failing its format, a post the reader
-   had to guess at or would scroll past, and a post both readers say makes an earlier one's point are cut. A worn turn
-   of phrase appears once a batch, and no format fills more than PER_ANGLE of a trial.
-6. Book: make.threads writes and books in the formats, in turn. trial.ideas shows the SHOWN best drafts. A format whose
+An account whose kit keeps `staged` posts (all but Stellr) writes from real posts (12-30, the owner on the trials: "so far
+it's creating trash threads"). The long rule lists were what staged them: the same model given real posts and one plain line
+about what they share wrote things people say. And no judge had caught it: asked how well a post would do, every model
+but one, on one account, scored the staged ones over real posts with thousands of likes.
+1. Pitch (typed_prompt): two writers draft in each format from its real posts, a sample of the niche's top ones and the
+   account's own best; a shop's format writes each post for one of its designs, the design's picture going out beside it.
+2. Check: code cuts what breaks a rule (length, sentences, a semicolon, I/me/we, a request, links, repeats, banned words).
+3. Listen (listened): a model shown real and staged posts scores how surely a person typed each draft, with others of both
+   hidden among them to prove it can tell.
+
+Stellr's lists, live and liked by the owner, are pitched from their format's rules (write_prompt), scored by a ridge model on
+embeddings of the top posts and the flops (taste), and the near misses punched up and scored again.
+
+Then for every account:
+4. Edit: the finalists are read by two fact-checkers and twice by one of the site's buyers, who sorts them by point and says
+   what each means, and every named fact is proved on Wikipedia; a false, unconfirmed or unproved claim, a post the reader
+   had to guess at and a post both readers say makes an earlier one's point are cut. A worn turn of phrase appears once a
+   batch, and no format fills more than PER_ANGLE of a trial.
+5. Book: make.threads writes and books in the formats, in turn. trial.ideas shows the SHOWN best drafts. A format whose
    own posts stop reaching people (PROVEN, on their views) is no longer written in."""
 from __future__ import annotations
 
@@ -71,12 +73,24 @@ TRIAL_IDEAS = "trial.ideas"
 # strongest" it was asked for (trial 19: 52 of REDLOCK's 88 drafts were repeats); it thinks as a writer, in NVIDIA's
 # shorter mode (models.MEDIUM).
 WRITERS = ["gemini:gemma-4-31b-it", "nim:nvidia/nemotron-3.5-super-vl-120b-a12b:medium"]
+# 12-30: Nemotron Ultra answers again on NVIDIA, a pitch in 3-15 seconds, and Qwen 4 in about two minutes; the two write for the
+# accounts whose kits hold `staged` posts (typed(kit)). Gemma writes as well as they do but Google turned away 70% of its calls.
+TYPISTS = ["nim:nvidia/nemotron-3-ultra-550b-a55b", "nim:qwen/qwen4-35b-a3b"]
+# Who tells a typed post from a staged one, strongest first (typed_prompt). 12-30, on posts it was not shown: Ultra put the
+# niche's real posts over the trials' staged ones in 88-100% of pairs, answering without thinking 82-100%.
+LISTENERS = ["nim:nvidia/nemotron-3-ultra-550b-a55b", "nim:nvidia/nemotron-3-ultra-550b-a55b:instant"]
+HEARD = 12  # real posts and staged ones shown as examples in a listening, and as many of each hidden among the drafts
+PER_LISTEN = 30  # drafts one listening scores
+HEARS = 0.8  # a listening counts only when it puts the hidden real posts over the hidden staged ones in this share of pairs
 # The editor's readings go to the strongest reader first (12-23: with Nemotron reading, muddled lines, unexplained
 # jargon and two posts about Shannon's unicycle passed; given the account's bar, Gemma caught most of Claude's C's).
 # 12-25: shown two posts, one Claude graded A and one B or C, Gemma picked the A in 31 of 43, Nemotron Super in 32 of 50
 # (33 thinking, at 142 s a call), GPT-OSS 120B on Groq in 22 of 50; Kimi K3.1 Pro, MiniMax M3.1, GLM 5.3 and Qwen 4 on
 # NVIDIA never answered.
 EDITORS = ["gemini:gemma-4-31b-it", "nim:nvidia/nemotron-3.5-super-vl-120b-a12b:instant", "groq:qwen/qwen3.8-27b"]
+# Who edits for the accounts that write from real posts: Ultra and Super on two models, Gemma when they are away (12-30: with
+# Gemma first, one reading waited minutes on Google's 503s).
+READERS = ["nim:nvidia/nemotron-3-ultra-550b-a55b", *reversed(EDITORS[:2])]
 # 12-22: NVIDIA's Nemotron embedder (71% of the owner's pairs ordered right) was down two days and failed every trial;
 # of the hosted ones bge-small on Workers AI orders 67% (Gemini's 68% would share the writers' Google quota, the other
 # five Workers AI models 65-66%). 12-25: it runs on GodsEye's own account (POST /runner/embed): the reels had spent
@@ -89,7 +103,7 @@ PER_CALL = 8  # drafts a writer returns for one angle
 PUNCH = 8  # drafts just under the bar that the first writer to answer rewrites
 SHOWN = 12  # drafts a trial shows the owner, from the formats it writes in
 ECHO = 2  # the most of a batch's posts one distinctive word may appear in (12-23: three Dreadr posts on "a Tuesday", three Fluenetic on silence)
-PER_ANGLE = 3  # the most of a trial's drafts one format may fill
+PER_ANGLE = 4  # the most of a trial's drafts one format may fill
 LESSONS = 6  # lessons of what the project teaches (Empyr's course) handed to each pitch, a different six each time
 PITCHERS = 2  # pitches drafting each format, taking the writers in turn (12-24: with every writer on
 # every angle, 260-490 drafts a project took the whole job on the two writers left free and the editor read none)
@@ -126,7 +140,7 @@ FIRST_PERSON = re.compile(r"\b(i|i'm|im|i've|i'd|i'll|me|my|mine|myself|we|we're
 # A question to the reader is welcome; a request is not, nor a question that is the account talking about itself.
 REQUESTS = re.compile(r"\brecommend me\b|\bis it just me\b|\bbe honest\b|\banyone else\b|\bwho else\b|\bam i the only\b|\btell me\b|\bthoughts\?|"
                       r"\bfollow\b.{0,20}\b(?:us|this account|for more)\b|\blink in (?:the )?bio\b|\b(?:comment|drop it) below\b|\btag (?:a|your|someone)\b|\bshare this\b|\bsubscribe\b", re.I)
-WORN = ["nobody talks about", "unpopular opinion", "hits different", "core memory", "rent free", "it's giving", "we need to talk about", "normalize",
+WORN = ["nobody talks about", "unpopular opinion", "hits different", "hit different", "core memory", "rent free", "it's giving", "we need to talk about", "normalize",
         # 12-22, the humanizer and anti-ai-slop-writing skills' stock run-ups, deep-sounding sayings and AI words, none in a
         # line the owner kept ("quietly", "journey", "unlock" and "the power of" are, so they stay)
         "here's the thing", "let that sink in", "at its core", "the currency of", "the architecture of", "what really matters",
@@ -253,7 +267,7 @@ def longest_entry(angle: dict) -> int:
     return max([ENTRY_WORDS, *(len(e.split()) for x in angle.get("models", []) for e in x["post"].split("\n")[1:])])
 
 
-def drafts_in(answer: str, field: str = "observation") -> list[dict]:
+def drafts_in(answer: str, field: str = "observation", kind=str) -> list[dict]:
     """Every whole object with a `field` in a model's answer, wherever it sits: notes or a brainstorm before the list, a
     fence around it, or an answer cut off mid-list (12-19: GPT-OSS and Gemma lost whole batches to one of these)."""
     answer = re.sub(r"(?s)<think>.*?</think>", "", answer or "")
@@ -264,7 +278,7 @@ def drafts_in(answer: str, field: str = "observation") -> list[dict]:
         except json.JSONDecodeError:
             at += 1
             continue
-        if isinstance(obj, dict) and isinstance(obj.get(field), str) and obj[field].strip():
+        if isinstance(obj, dict) and isinstance(obj.get(field), kind) and str(obj[field]).strip():
             out.append(obj)
             at = end
         else:
@@ -272,6 +286,12 @@ def drafts_in(answer: str, field: str = "observation") -> list[dict]:
     if not out:
         raise ValueError(f"no {field} in the answer")
     return out
+
+
+def typed(kit: dict) -> bool:
+    """Whether the account writes from real posts and is held to them (its kit keeps `staged` posts), or from its format's
+    rules on the taste model (Stellr's lists, live and liked by the owner)."""
+    return bool(kit["ideas"].get("staged"))
 
 
 def bullets(xs) -> str:
@@ -283,8 +303,7 @@ def fmt(a: dict) -> str:
     "obvious rules and gates which you learn from the best content that already exists")."""
     models = "\n".join(f"- {x['post']} ({x['likes']})" for x in a["models"])
     return (f"Its rules:\n{bullets(a['rules'])}\n"
-            + (f"\nThe top posts it was learned from, with how they did. Take their shape (the kind of moment, where the turn sits, the length), never their subject or words:\n{models}\n" if models else "")
-            + (f"\nEvery post in it is checked against these questions, and a post that fails one is thrown away:\n{bullets(a['gates'])}\n" if a["gates"] else ""))
+            + (f"\nThe top posts it was learned from, with how they did. Take their shape (the kind of moment, where the turn sits, the length), never their subject or words:\n{models}\n" if models else ""))
 
 
 def flopped(kit: dict) -> str:
@@ -338,8 +357,41 @@ Every post:
 Already posted or made, so never again:
 {json.dumps(avoid[:80], ensure_ascii=False)}
 {then}
-First plan 20 posts in this format, each with a different subject, every one following its rules; then write only the {n} strongest, the ones that pass every question above and would sit beside its top posts. Count the words: a post, or a list's opening line, over {longest(kit, angle)} words is thrown away, however good. Return only a JSON array of objects:
+First plan 20 posts in this format, each with a different subject, every one following its rules; then write only the {n} strongest, the ones that would sit beside its top posts. Count the words: a post, or a list's opening line, over {longest(kit, angle)} words is thrown away, however good. Return only a JSON array of objects:
 {{"id": "short_snake_id", "feeling": "what the reader feels", "shared_by": "who passes it on, and why", {'"design": "the name of the design it is for", ' if designs else ''}{fields(kit, a)}}}"""
+
+
+def typed_prompt(kit: dict, angle: str, avoid: list[str], n: int, lessons: list[str], designs=(), written=(), seed: int = 0) -> str:
+    """A pitch made of real posts. 12-30: on the same model, the rules above ("a turn in the last words", "one step further
+    than the reader expects", forty more) gave "Chalk handprint on black shorts. The badge nobody asked for." and real posts
+    with one plain line about what they share gave "What is the pettiest thing someone has done during your set at the gym?"."""
+    a = kit["ideas"]["angles"][angle]
+    niche = [p for p in kit["ideas"]["niche"] if reach(p) >= TOP_REACH and len(p["post"]) <= 260]
+    around = random.Random(seed).sample(niche, min(HEARD, len(niche)))
+    shop = f"\nEach post goes out beside the picture of one of these designs. Pick one, then write what someone who loves that thing would post. Never describe a picture or mention clothes:\n{bullets(designs)}\n" if designs else ""
+    best_ = best_in(kit, angle)[:BAR]
+    mine = f"\nThis account's own of this kind that reached the most people:\n{bullets(best_)}\n" if best_ else ""
+    course = f"\nLessons to take the truth from. Never mention a course or a lesson:\n{bullets(lessons)}\n" if lessons else ""
+    return f"""Real Threads posts of one kind, with how they did:
+{chr(10).join(f"- {one(x['post'])} ({x['likes']})" for x in a["models"])}
+{mine}
+What else the same people stop for:
+{chr(10).join(f"- {one(p['post'])} ({p['likes']} likes, {p['replies']} replies)" for p in around)}
+
+Who they are: {kit['audience']}
+
+What these share: someone typed them in ten seconds about a thing they and thousands of others really do, feel, wonder or argue about. Nothing is staged, nobody sets a scene, nobody tries to sound clever.
+
+Write {n} new posts of the first kind. {a['what']}
+{shop}{course}
+Each is about a different real thing in these people's lives: common, but rarely said out loud. Check it is true for most of them before you write it. For a question, check you can think of five different answers people would enjoy reading. Never open two of them the same way.
+The account is no one person, so never I, me, my, we or our; say "you" or name the group. One or two sentences, at most {longest(kit, angle)} words, in plain words, with normal capitals and punctuation. No hashtags, emoji, dashes, semicolons or links. Never ask for a follow, a share or a comment, never name a product, never mention AI.
+{bullets(kit['musts'])}
+
+Already written, so each of yours is about something else:
+{bullets([one(w) for w in [*written, *avoid[:40]]])}
+
+Return only a JSON array of objects: {{{'"design": "the design it goes beside", ' if designs else ''}"observation": "the post"}}"""
 
 
 def fields(kit: dict, a: dict | None = None) -> str:
@@ -446,7 +498,7 @@ Already posted or made, so never again:
 The near misses:
 {near}
 
-Rewrite each one twice so it sits beside the posts that did best: shorter, the turn sharper and in the last words, the same subject or a better one in the same format, every rule of its format kept and every one of its questions passed. Return only a JSON array of objects:
+Rewrite each one twice so it sits beside the posts that did best: shorter, the turn sharper and in the last words, the same subject or a better one in the same format, every rule of its format kept. Return only a JSON array of objects:
 {{"from": the near miss's number, {fields(kit, {"answer": any(kit["ideas"]["angles"][c["angle"]].get("answer") for c in misses)})}}}"""
 
 
@@ -568,6 +620,70 @@ def scored(ask, model: dict | None, cards: list[dict]) -> None:
         c.update({"score": round(float(v - model["bar"]), 3), "verdict": "kept" if v >= model["bar"] else "cut"})
 
 
+def listen_prompt(kit: dict, real: list[str], staged: list[str], posts: list[str]) -> str:
+    return f"""Posts real people typed on Threads:
+{bullets(real)}
+
+Posts a machine wrote to look like them:
+{bullets(staged)}
+
+The machine gives itself away: staged little scenes, clipped sentences set against each other, a neat twist, wording nobody says aloud, moments that don't quite make sense.
+
+Score each post below 0 to 100: how surely did a real person type it? Judge the voice and whether the thing it says is real, never the topic. Use the whole range.
+{chr(10).join(f"{i}. {one(p)}" for i, p in enumerate(posts, 1))}
+
+Return only a JSON array, one object per post in order: [{{"n": 1, "score": 0}}]"""
+
+
+def pairs(real: list[float], staged: list[float]) -> tuple[float, int]:
+    return sum((a > b) + 0.5 * (a == b) for a in real for b in staged), len(real) * len(staged)
+
+
+def listened(ask, kit: dict, cards: list[dict], seed: int, log=print, until: float = float("inf")) -> dict | None:
+    """Scores drafts on whether a person could have typed them (12-30: asked how well a post would do, nearly every model put the
+    trials' staged posts at about 80 and real posts with thousands of likes at about 55; asked who typed it, with
+    examples of both, it told them apart). Real and staged posts it was not shown hide among the drafts: a listening that
+    can't tell those apart is asked again, and a draft is kept when it scores nearer the hidden real ones than the staged ones
+    (their middle scores; what three in four real ones reach cut good statements at 88 of 100 for an 89).
+    Returns how the hidden pairs came out; a draft nobody could score is cut."""
+    rng, won, of = random.Random(seed), 0.0, 0
+    niche = [p["post"] for p in kit["ideas"]["niche"] if reach(p) >= TOP_REACH and len(p["post"]) <= 260]
+    for k in range(0, len(cards), PER_LISTEN):
+        part = cards[k:k + PER_LISTEN]
+        real, staged = rng.sample(niche, min(2 * HEARD, len(niche))), rng.sample(kit["ideas"]["staged"], min(2 * HEARD, len(kit["ideas"]["staged"])))
+        r, s = len(real) // 2, len(staged) // 2
+        hidden = [*((p, "real") for p in real[r:]), *((p, "staged") for p in staged[s:]), *((text(c), i) for i, c in enumerate(part))]
+        rng.shuffle(hidden)
+
+        def parse(answer: str) -> list[dict]:
+            got = {int(x["n"]): float(x["score"]) for x in drafts_in(answer, "score", (int, float)) if str(x.get("n", "")).isdigit()}
+            if set(got) != set(range(1, len(hidden) + 1)):
+                raise ValueError("the listener did not score every post")
+            by = {"real": [], "staged": []}
+            for i, (_, who) in enumerate(hidden, 1):
+                by.setdefault(who, []).append(got[i])
+            w, n = pairs(by["real"], by["staged"])
+            if w / n < HEARS:
+                raise ValueError(f"the listener told {w:.0f} of {n} hidden pairs apart")
+            return [by]
+
+        try:
+            _, (by,) = first(ask, LISTENERS, listen_prompt(kit, real[:r], staged[:s], [p for p, _ in hidden]), parse, log, "listener", until)
+        except RuntimeError as e:
+            for c in part:
+                c.update({"verdict": "cut", "checks": [f"nobody could tell if it reads as typed: {str(e)[:120]}"]})
+            continue
+        bar_ = float(np.median(by["real"]) + np.median(by["staged"])) / 2
+        w, n = pairs(by["real"], by["staged"])
+        won, of = won + w, of + n
+        for i, c in enumerate(part):
+            score = by[i][0] - bar_
+            c.update({"score": round(score / 100, 3), "verdict": "kept" if score >= 0 else "cut"})
+            if score < 0:
+                c["checks"] = [f"reads as staged: {by[i][0]:.0f} of 100, the bar is {bar_:.0f}"]
+    return {"agree": won, "of": of} if of else None
+
+
 def checked(kit: dict, drafted: list[dict], avoid: list[str], seen: list[str], rewrites: tuple[str, ...] = ()) -> list[dict]:
     """Each draft's rule breaks, a repeat of anything posted, made or already passed among them. A punch-up never repeats
     the near miss it rewrites (`rewrites`, in order: its line), which was cut and never goes out (12-29: 24 of 48 punch-ups
@@ -589,7 +705,8 @@ def ideas(kit: dict, avoid: list[str], ask, writers: list[str], lessons: list[st
     """Pitch in each format the kit writes in, check, score on what performs, punch up the drafts just under the bar,
     score again. Every draft comes back with its checks, score and verdict (kept first, best first), and how well the
     taste model tells top posts from flops. No pitch or punch-up starts or waits for a writer after `until`."""
-    model = taste(kit, ask)
+    real = typed(kit)
+    model = None if real else taste(kit, ask)
     avoid = [*avoid, *(p["post"] for p in kit["ideas"]["niche"]), *(x["post"] for a in kit["ideas"]["angles"].values() for x in a.get("models", []))]
     fmts = formats(kit)
 
@@ -599,8 +716,9 @@ def ideas(kit: dict, avoid: list[str], ask, writers: list[str], lessons: list[st
         order = writers[writers.index(w):] + writers[:writers.index(w)]  # its own writer first, then whoever is free
         try:
             shop = shown_designs(kit, a, seed + k)
-            w, got = first(ask, order, write_prompt(kit, a, avoid, list(lately), PER_CALL, lessons_for(lessons, k), [said(d) for d in shop], before),
-                           drafts_in, log, until=until, own=OWN_WAIT_S)
+            prompt = (typed_prompt(kit, a, avoid, PER_CALL, lessons_for(lessons, k) if kit["ideas"]["angles"][a].get("lessons") else [], [d["name"] for d in shop], before, seed + k) if real
+                      else write_prompt(kit, a, avoid, list(lately), PER_CALL, lessons_for(lessons, k), [said(d) for d in shop], before))
+            w, got = first(ask, order, prompt, drafts_in, log, until=until, own=OWN_WAIT_S)
             return [{**{k_: v for k_, v in c.items() if k_ != "design"}, "id": f"{M.lab(w)}{writers.index(w)}_{k}_{i}", "angle": a, "writer": w,
                      **worn(shop, c)} for i, c in enumerate(got)]
         except Exception as e:
@@ -617,6 +735,15 @@ def ideas(kit: dict, avoid: list[str], ask, writers: list[str], lessons: list[st
                         for c in batch]
     seen: list[str] = []
     cards = checked(kit, drafted, avoid, seen)
+    rank = {"kept": 0, "unjudged": 1, "cut": 2, "failed": 3}
+    in_order = lambda: sorted(cards, key=lambda c: (rank[c["verdict"]], -c.get("score", -99)))
+    if real:  # drafts are cheap and a rewrite adds the polish that gives a staged post away, so none is punched up
+        judging = [c for c in cards if c["verdict"] == "judging"]
+        for c in judging:
+            if c.get("built"):
+                c.update({"verdict": "kept", "score": 0.0})
+        told = listened(ask, kit, [c for c in judging if not c.get("built")], seed, log, until)
+        return {"ideas": in_order(), "calibration": told}
     scored(ask, model, [c for c in cards if c["verdict"] == "judging"])
 
     # a built puzzle is never rewritten: its answer is proven for the series as built
@@ -637,8 +764,7 @@ def ideas(kit: dict, avoid: list[str], ask, writers: list[str], lessons: list[st
         scored(ask, model, [c for c in more if c["verdict"] == "judging"])
         cards += more
 
-    rank = {"kept": 0, "unjudged": 1, "cut": 2, "failed": 3}
-    return {"ideas": sorted(cards, key=lambda c: (rank[c["verdict"]], -c.get("score", -99))),
+    return {"ideas": in_order(),
             "calibration": {"agree": model["agree"], "of": model["of"]} if model else None}
 
 
@@ -752,14 +878,13 @@ def numbered(cards: list[dict], answers: bool = False, kit: dict | None = None) 
 
 
 def beside(card: dict, kit: dict | None) -> str:
-    """The design a shop's post goes out beside, for the readers and the gatekeeper: on Threads they see it with the
-    line (12-28: every Dreadr line failed "does the picture finish the joke", the gatekeeper never having seen one)."""
+    """The design a shop's post goes out beside, for the readers: on Threads they see it with the line."""
     d = next((d for d in (kit or {}).get("designs", []) if d["name"] == card.get("design")), None)
     return f"\n   (posted with a picture of the shirt: {d['shows']})" if d else ""
 
 
 def hidden(card: dict) -> str:
-    """A puzzle's answer, for the fact-checker and the gatekeeper; the readers see only the post."""
+    """A puzzle's answer, for the fact-checker; the readers see only the post."""
     return f"\n   (its answer, never posted: {card['answer']})" if card.get("answer") else ""
 
 
@@ -841,18 +966,6 @@ Return only a JSON array with one object per new post, in the posts' number orde
 {{"n": the post's number, "check": "same" or "new", "as": "the line it repeats; empty when new"}}"""
 
 
-def gates_prompt(cards: list[dict], kit: dict) -> str:
-    each = "\n\n".join(f"{i}. {one(text(c))}{hidden(c)}{beside(c, kit)}\nIts questions:\n" + "\n".join(f"- {q}" for q in kit["ideas"]["angles"][c["angle"]]["gates"])
-                        for i, c in enumerate(cards, 1))
-    return f"""You hold a Threads account's posts to the rules of their format before they go out. Under each post are the questions every post in its format must pass.
-
-{each}
-
-Answer every question for every post, strictly: "yes" only when the post plainly does it, as written, for a stranger reading it once. A post passes only when every answer is yes.
-Return only a JSON array with one object per post, in order:
-{{"n": the post's number, "check": "pass" or "fail", "failed": "the first question it fails, word for word; empty when it passes"}}"""
-
-
 def proof_prompt(cards: list[dict], found: list[str]) -> str:
     each = "\n\n".join(f"{i}. {one(text(c))}\nWikipedia:\n{f or '(nothing found)'}" for i, (c, f) in enumerate(zip(cards, found), 1))
     return f"""You check a Threads account's posts against Wikipedia before it posts. Under each post are the Wikipedia passages found for it.
@@ -923,15 +1036,14 @@ def reading(ask, writers: list[str], prompt: str, n: int, checks: tuple[str, ...
 
 
 def edit(ask, writers: list[str], cards: list[dict], log=print, look=evidence, before: list[dict] = (), kit: dict | None = None) -> list[dict]:
-    """The finalists, best first, read by a fact-checker, by a gatekeeper holding each to its format's questions and by a stranger at once, and every named fact the
+    """The finalists, best first, read by a fact-checker and by a stranger at once, and every named fact the
     fact-checker believes then proved on Wikipedia (12-23: models vouched for an invented unicycle ruling and a study
     told backwards). Cut: a false, unconfirmed or unproved claim; a post the stranger had to guess at or would scroll
     past; a later post making an earlier one's point, the posts the editor already passed (`before`) read first; a
     post saying again what this account already posted in its format.
     The stranger reads twice, on two models, held to the account's bar, and a post is clear only when both say so
     (12-23: one reader passed muddled metaphors). Every card read is marked `read`: kept or cut. Returns the posts
-    Wikipedia didn't back, rewritten from its passages, for the next reading. A post failing one of its format's
-    questions is cut."""
+    Wikipedia didn't back, rewritten from its passages, for the next reading."""
     if not cards:
         return []
     b = len(before)
@@ -941,7 +1053,6 @@ def edit(ask, writers: list[str], cards: list[dict], log=print, look=evidence, b
     # the checker called 23 new REDLOCK posts repeats of themselves)
     kept_in = [i for i, c in enumerate(cards, 1) if posted_in(kit, c["angle"])]
     again = repeat_prompt([cards[i - 1] for i in kept_in], kit)
-    gated = [i for i, c in enumerate(cards, 1) if kit and kit["ideas"]["angles"][c["angle"]]["gates"]]
     with ThreadPoolExecutor(5) as ex:  # the second stranger starts halfway down the list, so the two read on different models
         # two fact-checkers on different models, a post true only when both say so (12-28: Gemma alone passed tasa as "tax")
         facts = ex.submit(reading, ask, writers, facts_prompt(cards, kit), len(cards), ("true", "false", "unsure"), log, "fact-checker")
@@ -949,7 +1060,6 @@ def edit(ask, writers: list[str], cards: list[dict], log=print, look=evidence, b
         reader = ex.submit(reading, ask, writers, prompt, b + len(cards), ("clear", "lost", "flat"), log, "reader", "point")
         second = ex.submit(reading, ask, writers[len(writers) // 2:] + writers[:len(writers) // 2], prompt, b + len(cards), ("clear", "lost", "flat"), log, "second reader", "point")
         repeats = ex.submit(reading, ask, writers, again, len(kept_in), ("same", "new"), log, "repeat checker") if again else None
-        gates = ex.submit(reading, ask, writers, gates_prompt([cards[i - 1] for i in gated], kit), len(gated), ("pass", "fail"), log, "gatekeeper") if gated else None
         (fw, f), (fw2, f2), (rw, r), (rw2, r2) = facts.result(), facts2.result(), reader.result(), second.result()
         if fw2 == fw and len(writers) > 1:
             fw2, f2 = reading(ask, [w for w in writers if w != fw], facts_prompt(cards, kit), len(cards), ("true", "false", "unsure"), log, "second fact-checker")
@@ -957,8 +1067,6 @@ def edit(ask, writers: list[str], cards: list[dict], log=print, look=evidence, b
             rw2, r2 = reading(ask, [w for w in writers if w != rw], prompt, b + len(cards), ("clear", "lost", "flat"), log, "second reader", "point")
         aw, said = repeats.result() if repeats else ("", {})
         said_again = {i: said[k] for k, i in enumerate(kept_in, 1)}
-        gw, got = gates.result() if gates else ("", {})
-        gate = {i: got[k] for k, i in enumerate(gated, 1)}
     r = {i: r[i + b] for i in range(1, len(cards) + 1)}
     fwho = {i: fw for i in f}
     for i in f:  # the second checker's doubt stands; its search proves a claim the first gave none for
@@ -990,8 +1098,6 @@ def edit(ask, writers: list[str], cards: list[dict], log=print, look=evidence, b
             why.append((f"edit, {f[i]['check']}: {f[i].get('why') or 'a claim is untrue'}", fwho[i]))
         elif i in proof and proof[i]["check"] != "backed":
             why.append((f"edit, {proof[i]['check']} on Wikipedia: {proof[i].get('why') or f[i]['look_up']}", pw))
-        if i in gate and gate[i]["check"] == "fail":
-            why.append((f"edit, fails its format: {str(gate[i].get('failed') or 'a question of its format')[:120]}", gw))
         if i in said_again and said_again[i]["check"] == "same":
             why.append((f"edit, says again: {str(said_again[i].get('as') or 'a line already posted')[:80]}", aw))
         if dup[i]:
@@ -1001,22 +1107,20 @@ def edit(ask, writers: list[str], cards: list[dict], log=print, look=evidence, b
                 if x["check"] == "lost":
                     why.append((f"edit, lost on a stranger: {x.get('why') or x.get('means') or 'needs context the reader lacks'}", xw))
                     break
-                if x["check"] == "flat":
+                if x["check"] == "flat" and not (kit and typed(kit)):  # readers call real posts flat (listened)
                     why.append((f"edit, flat: {x.get('why') or 'a stranger would scroll on'}", xw))
                     break
         c["read"] = "cut" if why else "kept"
         # what each reader said, on a kept post too (12-25: two untrue posts were shown and nothing told which check passed them)
         c["said"] = {"facts": f[i]["check"], **({"look_up": f[i]["look_up"], "proof": proof[i]["check"]} if i in proof else {}),
-                     "readers": [r[i]["check"], r2[i]["check"]], **({"again": said_again[i]["check"]} if i in said_again else {}),
-                     **({"gates": gate[i]["check"]} if i in gate else {})}
+                     "readers": [r[i]["check"], r2[i]["check"]], **({"again": said_again[i]["check"]} if i in said_again else {})}
         if why:
             c["was"] = {"verdict": c["verdict"], **({"score": c.pop("score")} if "score" in c else {})}
             c.update({"verdict": "cut", "checks": [*c.get("checks", []), *(w for w, _ in why)], "editor": why[0][1]})
     # 12-23: a true story with one clause Wikipedia doesn't state (Perelman "moved back in with his mother") was lost
     # whole; the passages are in hand, so it is rewritten from them and read again
     wrong = [(k, i) for k, i in enumerate(named) if proof[i]["check"] != "backed" and found[k] and cards[i - 1]["read"] == "cut"
-             and not dup[i] and r[i]["check"] == r2[i]["check"] == "clear" and not cards[i - 1].get("fixed")
-             and gate.get(i, {}).get("check", "pass") == "pass"]
+             and not dup[i] and r[i]["check"] == r2[i]["check"] == "clear" and not cards[i - 1].get("fixed")]
     if not wrong:
         return []
 
@@ -1060,7 +1164,15 @@ def vetted(ask, writers: list[str], cards: list[dict], n: int, batch, show, log=
 
 
 def models() -> list[str]:
-    return list(dict.fromkeys([*WRITERS, *EDITORS]))
+    return list(dict.fromkeys([*WRITERS, *TYPISTS, *LISTENERS, *READERS, *EDITORS]))
+
+
+def writers_of(kit: dict) -> list[str]:
+    return TYPISTS if typed(kit) else WRITERS
+
+
+def editors_of(kit: dict) -> list[str]:
+    return READERS if typed(kit) else EDITORS
 
 
 def make_threads(client, job: dict, log=print) -> dict:
@@ -1072,12 +1184,12 @@ def make_threads(client, job: dict, log=print) -> dict:
 
     def run(ask) -> dict:
         start = time.monotonic()
-        got = ideas(kit, [str(a) for a in brief["avoid"]], ask, WRITERS, [str(x) for x in p["lessons"]], seed=int(time.time()),
+        got = ideas(kit, [str(a) for a in brief["avoid"]], ask, writers_of(kit), [str(x) for x in p["lessons"]], seed=int(time.time()),
                     lately=[*brief.get("asks", []), *brief.get("notes", [])], log=log, until=start + DRAFT_BY)
         log(f"{p['project']}: {len(got['ideas'])} drafts in {round(time.monotonic() - start)}s")
         count, about = int(brief["count"]), subject(kit)
         posts = [{"id": c["id"], "text": text(c), "pattern": c["angle"], "writer": c["writer"], "score": c["score"], **{k: c[k] for k in ("picture", "html") if c.get(k)}}
-                 for c in vetted(ask, EDITORS, got["ideas"], count, lambda todo, k: best(todo, 2 * k), lambda ok: best(ok, count, about=about), log, kit,
+                 for c in vetted(ask, editors_of(kit), got["ideas"], count, lambda todo, k: best(todo, 2 * k), lambda ok: best(ok, count, about=about), log, kit,
                                     until=start + EDIT_BY)]
         holds = [{"id": str(c.get("id")), "why": [*c.get("checks", []), *c.get("why", [])][:3] or [f"scored {c.get('score')} under the top posts' bar"],
                   "text": text(c) if c.get("observation") else "", "writer": c["writer"]}
@@ -1093,17 +1205,17 @@ def make_ideas(client, job: dict, log=print) -> dict:
 
     def run(ask) -> dict:
         start = time.monotonic()
-        got = ideas(kit, [str(a) for a in p.get("avoid", [])], ask, WRITERS, [str(x) for x in p["lessons"]], seed=int(time.time()), log=log,
+        got = ideas(kit, [str(a) for a in p.get("avoid", [])], ask, writers_of(kit), [str(x) for x in p["lessons"]], seed=int(time.time()), log=log,
                     until=start + DRAFT_BY)
         log(f"{p['project']}: {len(got['ideas'])} drafts in {round(time.monotonic() - start)}s")
         # the editor reads twice as many drafts as there are empty slots, so what it cuts is replaced by the next best. A trial
         # shows only what would be booked, kept posts (unjudged while a project has no record yet; 12-30: trial 22 showed 8
         # drafts the score had cut beside the kept ones, on a page that says what GodsEye would post by itself)
         marked, about = ("kept", "unjudged"), subject(kit)
-        shown = [c["id"] for c in vetted(ask, EDITORS, got["ideas"], SHOWN, lambda todo, k: best(todo, 2 * k, marked),
+        shown = [c["id"] for c in vetted(ask, editors_of(kit), got["ideas"], SHOWN, lambda todo, k: best(todo, 2 * k, marked),
                                          lambda ok: best(ok, SHOWN, marked, PER_ANGLE, about), log, kit, until=start + EDIT_BY)]
         writes = formats(kit)
         rec = [{"angle": a, "beat": record(kit, a)[0], "posted": record(kit, a)[1], "live": a in writes} for a in kit["ideas"]["angles"]]
-        return {"writers": WRITERS, **got, "record": rec, "shown": shown, "kept": sum(c["verdict"] == "kept" for c in got["ideas"])}
+        return {"writers": writers_of(kit), **got, "record": rec, "shown": shown, "kept": sum(c["verdict"] == "kept" for c in got["ideas"])}
 
     return T.with_keys(client, job, models(), run, log)
