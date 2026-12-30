@@ -14,19 +14,20 @@
  ],
  "musts": [
   "restraint (must): dread and dark humour, not gore; nothing cruel, nothing about real crimes",
-  "no real crime or victim is ever asked about or joked about (must)"
+  "no real crime or victim is ever asked about or joked about (must)",
+  "podcasts, hosts and films are fine, but never a question or a joke about a true crime case (must)"
  ],
  "ideas": {
   "angles": {
    "the badge": {
-    "what": "One line that a person who loves the dark side of things would wear as a name tag: what they love, what they refuse, what they are like. Horror, Halloween all year, tarot, cryptids, true crime podcasts, black clothes, bad sleep, spite, not liking people before noon. It claims the thing proudly and it is funny because they mean it.",
+    "what": "One line that a person who loves the dark side of things would wear as a name tag: what they love, what they refuse, what they are like. Loving horror films, keeping Halloween up all year, reading tarot for every small decision, believing in Mothman more than in people, owning only black clothes, not sleeping, holding a grudge for years. It claims the thing proudly and it is funny because they mean it.",
     "why": "It makes these people laugh at themselves with affection, so they send it to the one friend who is exactly like that. Never mean, never sad.",
     "from": "Threads, whole histories of faceless and text-first accounts, each post against its own account's median, 2026-12-30",
     "words": 14,
     "most": 2,
     "designs": true,
     "voice": "typed as casually as the feed is, with commas where a reader needs them",
-    "style": "It says what is always so, not what happened last night. Name the real thing (horror films, Halloween, the tarot deck, Mothman) instead of hinting at it: a stranger gets it at first sight. A known phrase bent to the dark side is welcome, as in the feed. Half of them name no design's words at all.",
+    "style": "A whole sentence with a verb, said to a friend in one breath, never clipped notes strung together. Mostly said to 'you', about you, the way one of them teases another; the rest, like the feed, could be a name tag. Never an abstract thing doing something (spite fuels, grudges outlast). It says what is always so, not what happened last night. Name the real thing (horror films, Halloween, the tarot deck, Mothman) instead of hinting at it: a stranger gets it at first sight. A known phrase bent to the dark side is welcome, as in the feed. Half of them name no design's words at all.",
     "models": [
      {
       "post": "it was never a phase",
@@ -77,7 +78,7 @@
       "likes": "2x its account's usual reach"
      }
     ],
-    "test": "Does it say who the person posting it is: their taste, their mood, what they love, what they are like? Describing a scene or an event is a no."
+    "test": "Does it say who the poster or the reader is: their taste, their mood, what they love, what they are like?"
    },
    "ask the dark crowd": {
     "what": "One question people who love horror, tarot, cryptids, true crime podcasts and spooky season would fight to answer: the film, the show, the card, the creature, the superstition, the petty grudge, what they do that worries their friends. About their taste and habits, in plain words, never about a feeling in a riddle.",

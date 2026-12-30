@@ -79,6 +79,7 @@ WRITERS = ["gemini:gemma-4-31b-it", "nim:nvidia/nemotron-3.5-super-vl-120b-a12b:
 # more than any new program"); the rest never answered. All three draft every format, a pitch in seconds.
 TYPISTS = ["nim:nvidia/nemotron-3-ultra-550b-a55b", "nim:nvidia/nemotron-3-ultra-550b-a55b:instant", "nim:qwen/qwen4-35b-a3b:instant"]
 PER_FEED = 12  # posts a typist returns for one format
+ONE_TO_THREE = {1: "One sentence each, never two. ", 2: "One sentence, or two at the most. ", 3: "Three sentences at the most. "}  # 12-31: never told, half of Empyr's lines broke it
 # Who tells a typed post from a staged one, strongest first (typed_prompt). 12-30, on posts it was not shown: Ultra put the
 # niche's real posts over the trials' staged ones in 88-100% of pairs, answering without thinking 82-100%.
 LISTENERS = ["nim:nvidia/nemotron-3-ultra-550b-a55b", "nim:nvidia/nemotron-3-ultra-550b-a55b:instant"]
@@ -393,7 +394,7 @@ Now the same account writes only for these people: {kit['audience']}
 {a['what']} {a['why']}
 {shop}
 Write the next {n} posts in the feed. They sound like the same person typed them on a phone: the same length, the same bluntness, plain spoken words, whole thoughts. True for most of these people. {a.get('style', 'No metaphors, no wordplay, no poetry, no "it is not this, it is that", no slogan built from two matching halves, no advice column.')} {'Every one of them is a yes to this: ' + a['test'] + ' ' if a.get('test') else ''}Each is about something different, and no two open the same way or are built on the same sentence.{ends}
-The account is no one person, so a post with I, me, my, we or our in it is thrown away. At most {longest(kit, angle)} words{', ' + a['voice'] if a.get('voice') else ', with normal capitals and punctuation'}. No hashtags, emoji, dashes, semicolons or links. Never ask for a follow, a share or a comment, never name a product, never mention AI.
+The account is no one person, so a post with I, me, my, we or our in it is thrown away. {ONE_TO_THREE.get(a.get('most'), '')}At most {longest(kit, angle)} words{', ' + a['voice'] if a.get('voice') else ', with normal capitals and punctuation'}. No hashtags, emoji, dashes, semicolons or links. Never ask for a follow, a share or a comment, never name a product, never mention AI.
 {bullets(kit['musts'])}
 
 Already written, so none of yours is about the same thing:
