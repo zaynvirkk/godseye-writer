@@ -105,7 +105,7 @@
       "likes": "3x its account's usual reach"
      }
     ],
-    "test": "Is it said to a person about their own life or feelings, taking their side?"
+    "test": "Is it a kind or knowing thing to say about how people feel, cope or grew up?"
    },
    "one hard puzzle": {
     "what": "One hard number or letter series of the kind an IQ test asks, built and proven in code, posted with the series drawn as its picture and the answer left for the replies.",
@@ -158,8 +158,7 @@
       "likes": "14300 likes, 1500 replies"
      }
     ],
-    "why": "Each asks one thing everyone it is aimed at can answer at once from their own life, where the answers would all be different and fun to read. Nobody has to think, look anything up or own up to something shameful.",
-    "test": "Is it a question, or a call for answers, that people reply to with their own experience, taste or opinion?"
+    "why": "Each asks one thing everyone it is aimed at can answer at once from their own life, where the answers would all be different and fun to read. Nobody has to think, look anything up or own up to something shameful."
    }
   },
   "overused": [
@@ -675,19 +674,6 @@
    }
   ],
   "staged": [
-   "The answer was always right and the working was never written. As an adult that reads like guessing.",
-   "You never learned to study because everything came easy. Now the first hard thing makes you feel broken.",
-   "You procrastinate on anything you might not ace immediately. The gifted label made your identity person who gets it right.",
-   "Being quick at math at school made everyone assume money would be easy later. It never is.",
-   "A friend's whole mess can be solved in ten minutes. Your own pile has been sitting there since March.",
-   "Some adults miss exams because a test was the last place where ability felt clear.",
-   "School gave credit for speed. Nothing much outside school has ever cared how fast you finished.",
-   "Parents who called their child gifted often stopped asking how school was really going.",
-   "Mensa membership proves you like tests, not that you're wise.",
-   "Kids who did nothing in class and still passed were usually the cleverest ones.",
-   "The hardest part of an IQ test is sitting through the questions that feel stupid.",
-   "Anyone who was good at spelling at school tends to assume everyone else reads slowly.",
-   "Enrichment meant more worksheets not harder ones. You learned to associate smart with tired.",
    "IQ scores rise globally every decade.\nA person with a 100 today would have scored much higher fifty years ago.\nTests are updated just to keep the average at 100.",
    "Your IQ of 100 at forty is not your IQ of 100 at twenty. / The number stays the same. / Modern IQ tests transform the raw score to a normal distribution with mean 100 and standard deviation 15.",
    "A person argues both sides until they find the weak one.\nWhat opinion did you drop once you tested it?",
@@ -710,7 +696,8 @@
    "Some people see a bridge between two completely unrelated fields.\nWhat's a weird parallel you've spotted that actually makes sense?",
    "Most assume the highest IQs are the most creative.\nThe link between IQ and creative achievement actually breaks at 120.",
    "A train travels at 60 mph.\nHow many miles does it travel in 60 seconds?",
-   "Most IQ tests rely on the language you grew up speaking.\nMatrix tests use only patterns and shapes.\nThey find the intelligence that vocabulary hides."
+   "Most IQ tests rely on the language you grew up speaking.\nMatrix tests use only patterns and shapes.\nThey find the intelligence that vocabulary hides.",
+   "A cube's side doubles.\nHow many times larger is the volume?"
   ]
  },
  "lists": false

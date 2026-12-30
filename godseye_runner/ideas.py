@@ -141,6 +141,9 @@ GLOSSED = re.compile(r"(?:[\w¡¿áéíóúñü']+\s+){0,3}[\w¡¿áéíóúñü
 ROMAN = re.compile(r"\bWorld War I\b|\b[A-Z][a-z]+ I(?= of\b)")  # 12-27: "the front lines of World War I" was cut as saying I
 SENTENCE = re.compile(r"[.!?]+(?=\s|$)")
 FIRST_PERSON = re.compile(r"\b(i|i'm|im|i've|i'd|i'll|me|my|mine|myself|we|we're|we've|we'd|we'll|our|ours|ourselves)\b", re.I)
+# "You are not underpaid because the market is tough. You are underpaid because ...": told never to, the writers still set 9 of
+# Empyr's 72 drafts up this way (12-31), and the listener lets it by.
+FLIPS = re.compile(r"(?:\bnot|n['’]t)\b[^.\n,]{2,70}[.,\n]\s*(?:it|they|you|that|this)(?:['’](?:s|re|ve)| is| are| was| have| just)\b|, not (?:because|your|for|from)\b", re.I)
 # A question to the reader is welcome; a request is not, nor a question that is the account talking about itself.
 REQUESTS = re.compile(r"\brecommend me\b|\bis it just me\b|\bbe honest\b|\banyone else\b|\bwho else\b|\bam i the only\b|\btell me\b|\bthoughts\?|"
                       r"\bfollow\b.{0,20}\b(?:us|this account|for more)\b|\blink in (?:the )?bio\b|\b(?:comment|drop it) below\b|\btag (?:a|your|someone)\b|\bshare this\b|\bsubscribe\b", re.I)
@@ -386,7 +389,7 @@ Now the same account writes only for these people: {kit['audience']}
 
 {a['what']} {a['why']}
 {shop}
-Write the next {n} posts in the feed. They sound like the same person typed them on a phone: the same length, the same bluntness, plain spoken words, whole thoughts. True for most of these people. {a.get('style', 'No metaphors, no wordplay, no poetry, no "it is not this, it is that", no slogan built from two matching halves, no advice column.')} Every one of them is a yes to this: {a['test']} Each is about something different, and no two open the same way or are built on the same sentence.
+Write the next {n} posts in the feed. They sound like the same person typed them on a phone: the same length, the same bluntness, plain spoken words, whole thoughts. True for most of these people. {a.get('style', 'No metaphors, no wordplay, no poetry, no "it is not this, it is that", no slogan built from two matching halves, no advice column.')} {'Every one of them is a yes to this: ' + a['test'] + ' ' if a.get('test') else ''}Each is about something different, and no two open the same way or are built on the same sentence.
 The account is no one person, so a post with I, me, my, we or our in it is thrown away. At most {longest(kit, angle)} words{', ' + a['voice'] if a.get('voice') else ', with normal capitals and punctuation'}. No hashtags, emoji, dashes, semicolons or links. Never ask for a follow, a share or a comment, never name a product, never mention AI.
 {bullets(kit['musts'])}
 
@@ -530,6 +533,8 @@ def problems(kit: dict, card: dict, avoid: list[str]) -> list[str]:
     voiced = GLOSSED.sub(" ", said) if "spanish" in ideas.get("fields", {}) else said
     if FIRST_PERSON.search(ROMAN.sub(" ", LETTERS.sub(" ", voiced))):  # quoted speech too (12-25, the owner: "no I, me or anything like that")
         out.append("says I, me or my")
+    if typed(kit) and FLIPS.search(said):
+        out.append("sets up what it is not to say what it is")
     if ";" in said:
         out.append("has a semicolon")
     a = ideas["angles"][card["angle"]]
@@ -735,7 +740,7 @@ def tested(ask, kit: dict, cards: list[dict], seed: int, log=print, until: float
             if c is not None and not got[i]:
                 c.update({"verdict": "cut", "checks": [f"not what its format is: {a['test'][:120]}"]})
 
-    angles = list(dict.fromkeys(c["angle"] for c in cards))
+    angles = list(dict.fromkeys(c["angle"] for c in cards if kit["ideas"]["angles"][c["angle"]].get("test")))  # a question has none: whether it is one needs no judge
     with ThreadPoolExecutor(max(1, len(angles))) as ex:
         list(ex.map(judge, angles))
 

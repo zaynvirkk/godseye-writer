@@ -10,7 +10,7 @@
   "side hustle",
   "financial freedom"
  ],
- "audience": "Anyone with a job, a side business or a company who wants to come out ahead when money is on the table: the salary talk, the raise, the client who asks for a discount, the contract, the invoice that is late. Empyr teaches the money, the bargaining power and the fine print under every deal in plain English, for any level.",
+ "audience": "Anyone with a job, a side business or a company who wants to earn more and be taken seriously: employees, freelancers and owners. Empyr teaches money, bargaining power and the people side of work in plain English, for any level.",
  "criteria": [
   "One rule of how money really moves in a deal, a sale, a loan or a licence that most people never learn, and what it does to someone's money.",
   "Comes from one of the course's lessons handed below: its trap is the post.",
@@ -20,7 +20,7 @@
  "musts": [
   "true (must): any company, deal, person or figure named is on the record and checkable",
   "never advice to lie to, cheat or pressure someone",
-  "past the obvious (must): never what every money account posts (salary talks, budgets, 'know your worth'), and any term of art is said by what it does"
+  "past the obvious (must): a truth with an edge, never 'know your worth' or a budget tip, and never a term of art or a piece of paperwork that needs explaining"
  ],
  "ideas": {
   "angles": {
@@ -28,8 +28,9 @@
     "what": "One hard truth about money, work, selling, bargaining or the people around you when you try to build something. The reader has felt it and never put it that plainly. It takes a side.",
     "why": "Each says one thing these people already feel and have not seen put so plainly, so they repost it as if they wrote it: that is me, I needed that, or I know someone like that.",
     "from": "Threads, whole histories of faceless and text-first accounts, each post against its own account's median, 2026-12-30",
-    "words": 28,
-    "most": 3,
+    "words": 24,
+    "most": 2,
+    "style": "A verdict on people, said whole, the way it would be said across a bar: never a little story about one client, never a report of what 'they' did. Work, bosses, colleagues, pay, selling, saying no, being judged, starting: at most one post in the twelve mentions a client, an invoice or a contract. No metaphors, no wordplay, no slogan built from two matching halves.",
     "models": [
      {
       "post": "Not being able to work is worse than having to work.",
@@ -84,6 +85,7 @@
     "from": "Threads, whole histories of faceless and text-first accounts, each post against its own account's median, 2026-12-30",
     "words": 24,
     "most": 5,
+    "style": "Habits people have about work, money and nerve, never a story about one client or an invoice. No metaphors, no wordplay.",
     "voice": "each part on its own line",
     "models": [
      {
@@ -114,10 +116,10 @@
     "test": "Is it a short run of plain lines about habits that keep people down or get them ahead?"
    },
    "ask the owners": {
-    "what": "One question to people who run a business, freelance or negotiate their pay, about what a deal, a client or a contract taught them. Everyone who has been paid late, haggled with or caught by the small print has an answer. One question, asked once, the way one owner asks another over a beer, about something nearly all of them have been through, never one rare event.",
+    "what": "One question about work, money and the people in it: the boss, the raise, the first sale, the worst job, the client from hell, what they copied from someone rich, what they would never do again. The way one person asks another over a beer, about something nearly all of them have been through, with no story in front of it.",
     "from": "12-30: the niche's real posts with their numbers; the same models wrote staged scenes from rule lists and real-sounding posts from real posts",
     "words": 25,
-    "most": 2,
+    "most": 1,
     "models": [
      {
       "post": "As a business person, what do you do on days you have no clients and you have no sales ?",
@@ -136,8 +138,7 @@
       "likes": "41 likes, 102 replies"
      }
     ],
-    "why": "Each asks one thing everyone it is aimed at can answer at once from their own life, where the answers would all be different and fun to read. Nobody has to think, look anything up or own up to something shameful.",
-    "test": "Is it a question, or a call for answers, that people reply to with their own experience, taste or opinion?"
+    "why": "Each asks one thing everyone it is aimed at can answer at once from their own life, where the answers would all be different and fun to read. Nobody has to think, look anything up or own up to something shameful."
    }
   },
   "overused": [
