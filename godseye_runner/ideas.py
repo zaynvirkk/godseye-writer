@@ -44,6 +44,7 @@ from pathlib import Path
 import numpy as np
 
 from . import models as M
+from . import series as SR
 from . import threads as T
 
 TRIAL_IDEAS = "trial.ideas"
@@ -593,6 +594,8 @@ def ideas(kit: dict, avoid: list[str], ask, writers: list[str], lessons: list[st
     fmts = formats(kit)
 
     def draft(k: int, w: str, a: str, before: list[str]) -> list[dict]:
+        if kit["ideas"]["angles"][a].get("built") == "series":  # built and proven in code, never pitched (series.py)
+            return [{**c, "id": f"code_{k}_{i}", "angle": a, "writer": "code"} for i, c in enumerate(SR.build(random.Random(seed + k), PER_CALL))]
         order = writers[writers.index(w):] + writers[:writers.index(w)]  # its own writer first, then whoever is free
         try:
             shop = shown_designs(kit, a, seed + k)
@@ -616,7 +619,8 @@ def ideas(kit: dict, avoid: list[str], ask, writers: list[str], lessons: list[st
     cards = checked(kit, drafted, avoid, seen)
     scored(ask, model, [c for c in cards if c["verdict"] == "judging"])
 
-    misses = sorted([c for c in cards if c["verdict"] == "cut" and "score" in c], key=lambda c: -c["score"])[:PUNCH]
+    # a built puzzle is never rewritten: its answer is proven for the series as built
+    misses = sorted([c for c in cards if c["verdict"] == "cut" and "score" in c and not c.get("built")], key=lambda c: -c["score"])[:PUNCH]
     if misses:
         def rewrites(answer: str) -> list[dict]:
             return [c for c in drafts_in(answer) if str(c.get("from", "")).isdigit() and 1 <= int(c["from"]) <= len(misses)]
@@ -960,6 +964,9 @@ def edit(ask, writers: list[str], cards: list[dict], log=print, look=evidence, b
             f[i], fwho[i] = f2[i], fw2
         elif f[i]["check"] == "true" and not str(f[i].get("look_up") or "").strip():
             f[i] = {**f[i], "look_up": f2[i].get("look_up") or ""}
+    for i, c in enumerate(cards, 1):  # a built series' answer is its rule's next term, proven in code (12-30: two
+        if c.get("built"):            # fact-checkers called 5, 8, 13, 20, 29, then 40, false)
+            f[i] = {"check": "true", "look_up": ""}
     r2 = {i: r2[i + b] for i in range(1, len(cards) + 1)}
     named = [i for i in range(1, len(cards) + 1) if f[i]["check"] == "true" and str(f[i].get("look_up") or "").strip()]
     proof, pw, found = {}, "", []

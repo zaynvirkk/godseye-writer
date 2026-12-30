@@ -4,7 +4,8 @@ Writes Threads posts and Pinterest pins for a set of accounts: live Threads batc
 control plane asks for it, and stops when nothing is left to write.
 
 - `godseye_runner/writer.py` leases jobs and reports results.
-- `godseye_runner/ideas.py` is the writers' room. `models.py` calls the models through keys leased per job.
+- `godseye_runner/ideas.py` is the writers' room. `models.py` calls the models through keys leased per job. `series.py` builds the number
+  and letter series puzzles in code and proves each one hard.
 - `godseye_runner/pin_trials.py` makes a Pinterest trial, `sheets.py` picks its sheets (`pins/sheets`), `workouts.py` plans its workouts, `pin_pages.py` draws each pin and `pin_marks.py` marks it; `pins/<account>.json` holds
   what measured pins showed for each account. Icons are Lucide's (ISC licence).
 - `godseye_runner/films.py` makes a short film with an engine it fetches from the control plane.
