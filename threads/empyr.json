@@ -30,7 +30,7 @@
     "from": "Threads, whole histories of faceless and text-first accounts, each post against its own account's median, 2026-12-30",
     "words": 24,
     "most": 2,
-    "style": "A verdict on people, said whole, the way it would be said across a bar: never a little story about one client, never a report of what 'they' did. Work, bosses, colleagues, pay, selling, saying no, being judged, starting: at most one post in the twelve mentions a client, an invoice or a contract. No metaphors, no wordplay, no slogan built from two matching halves.",
+    "style": "A verdict on people, said whole, the way it would be said across a bar: never a little story about one client, never a report of what 'they' did, never a tip. Work, bosses, colleagues, pay, selling, saying no, being judged, starting: at most one post in the twelve mentions a client, an invoice or a contract. No metaphors, no poetry, no 'it is not this, it is that', no slogan built from two matching halves.",
     "models": [
      {
       "post": "Not being able to work is worse than having to work.",
@@ -49,10 +49,6 @@
       "likes": "36x its account's usual reach"
      },
      {
-      "post": "Most people won’t make the big money because they can’t say no to the fast money.",
-      "likes": "3x its account's usual reach"
-     },
-     {
       "post": "You can tell how successful someone will be by how quickly they execute something they learn.",
       "likes": "4x its account's usual reach"
      },
@@ -65,58 +61,77 @@
       "likes": "4x its account's usual reach"
      },
      {
-      "post": "I love this line “I don’t take constructive criticism from people who haven’t constructed sh*t.”",
-      "likes": "5x its account's usual reach"
-     },
-     {
       "post": "It’s impossible to control a man who needs nothing.",
       "likes": "8x its account's usual reach"
      },
      {
       "post": "The sooner you accept that everything is your fault, the sooner you can do something about it.",
       "likes": "7x its account's usual reach"
-     }
-    ],
-    "test": "Is it a verdict on how people behave around money, work or ambition, the reader included? Explaining how a contract, a payment term or a tax works is a no."
-   },
-   "how to stay broke": {
-    "what": "A two or three line list of the comfortable things that keep people broke, small or underpaid, or its opposite. Each line a few blunt words. The reader sees themselves in one of them.",
-    "why": "Each says one thing these people already feel and have not seen put so plainly, so they repost it as if they wrote it: that is me, I needed that, or I know someone like that.",
-    "from": "Threads, whole histories of faceless and text-first accounts, each post against its own account's median, 2026-12-30",
-    "words": 24,
-    "most": 5,
-    "style": "Habits people have about work, money and nerve, never a story about one client or an invoice. No metaphors, no wordplay.",
-    "voice": "each part on its own line",
-    "models": [
+     },
      {
-      "post": "How to stay poor:\nRead books. Do nothing.",
-      "likes": "59x its account's usual reach"
+      "post": "The only people who hate on you are the ones you are a threat to.",
+      "likes": "4x its account's usual reach"
      },
      {
       "post": "How to stay poor:\nPrioritize looking rich over being rich.",
       "likes": "12x its account's usual reach"
      },
      {
-      "post": "Build shit.\nSell shit.\nLead people.\nIf you can do one, you can make a lot of money.\nIf you can do two, you can make generational wealth.\nIf you can do all three, you can do whatever you want.",
-      "likes": "8x its account's usual reach"
-     },
-     {
-      "post": "First, they make fun of you.\nThen, they say you're crazy.\nThen... they ask you how you did it.",
-      "likes": "16x its account's usual reach"
-     },
-     {
-      "post": "Weak men protect their excuses.\nStrong men protect their ambitions.",
-      "likes": "8x its account's usual reach"
-     },
-     {
-      "post": "Underrated truth… first you just do it, then you do it well.",
-      "likes": "12x its account's usual reach"
+      "post": "If you’re broke and young remember every old billionaire would STILL trade spots with you.",
+      "likes": "17x its account's usual reach"
      }
     ],
-    "test": "Is it a short run of plain lines about habits that keep people down or get them ahead?"
+    "test": "Is it a verdict on how people behave or get on around money, work or ambition? Explaining how a contract, a payment term or a tax works is a no."
+   },
+   "on your side": {
+    "what": "One line that takes the side of someone who is underpaid, overworked, talked down to or scared to ask, at a job or in their own small business: what they are allowed to do, refuse, ask for or stop feeling bad about.",
+    "why": "It gives these people a permission or a push they wanted to hear, so they repost it for themselves and for somebody who needs it.",
+    "from": "Threads, whole histories of faceless and text-first accounts, each post against its own account's median, 2026-12-30",
+    "words": 22,
+    "most": 1,
+    "style": "One sentence. Exact about the moment at work it is for (asking for the raise, saying the price, handing in notice, turning down the unpaid extra), never a general comfort. No metaphors, no poetry, no 'it is not this, it is that', no slogan built from two matching halves.",
+    "models": [
+     {
+      "post": "your mental health is more important than any KPI",
+      "likes": "15x its account's usual reach"
+     },
+     {
+      "post": "no job is worth your mental health",
+      "likes": "11x its account's usual reach"
+     },
+     {
+      "post": "If your career costs you your well-being, the price is too high.",
+      "likes": "9x its account's usual reach"
+     },
+     {
+      "post": "stay where you’re valued, leave where you’re not",
+      "likes": "4x its account's usual reach"
+     },
+     {
+      "post": "there is nothing wrong with looking for a new job when you already have one",
+      "likes": "3x its account's usual reach"
+     },
+     {
+      "post": "if an employer won't give you what you deserve, find someone who will",
+      "likes": "3x its account's usual reach"
+     },
+     {
+      "post": "If you don’t set your boundaries at work, someone else will set them for you.",
+      "likes": "3x its account's usual reach"
+     },
+     {
+      "post": "you can never be late on your own timeline",
+      "likes": "4x its account's usual reach"
+     },
+     {
+      "post": "“no.” is a complete sentence",
+      "likes": "3x its account's usual reach"
+     }
+    ],
+    "test": "Does it take the side of a person at work against overwork, bad pay, pressure or self-doubt?"
    },
    "ask the owners": {
-    "what": "One question about work, money and the people in it: the boss, the raise, the first sale, the worst job, the client from hell, what they copied from someone rich, what they would never do again. The way one person asks another over a beer, about something nearly all of them have been through, with no story in front of it.",
+    "what": "One question about work, money and the people in it: the boss, the raise, the first sale, the worst job, what they copied from someone rich, what they would never do again. The way one person asks another over a beer, about something nearly all of them have been through.",
     "from": "12-30: the niche's real posts with their numbers; the same models wrote staged scenes from rule lists and real-sounding posts from real posts",
     "words": 25,
     "most": 1,
@@ -134,12 +149,17 @@
       "likes": "15900 likes, 795 replies"
      },
      {
-      "post": "Tell me about your small business and what you love most about it.",
-      "likes": "41 likes, 102 replies"
+      "post": "why does the best proofreading happen after you hit send?",
+      "likes": "3x its account's usual reach"
+     },
+     {
+      "post": "For people who grew up poor or low-income, what's something you can do now that would shock your younger self?",
+      "likes": "4x its account's usual reach"
      }
     ],
     "why": "Each asks one thing everyone it is aimed at can answer at once from their own life, where the answers would all be different and fun to read. Nobody has to think, look anything up or own up to something shameful.",
-    "question": true
+    "question": true,
+    "style": "Its first word is what, who, when, which, how or 'People', and nothing is told before it is asked."
    }
   },
   "overused": [
@@ -570,13 +590,6 @@
     "shares": 63
    },
    {
-    "post": "Most people won’t make the big money because they can’t say no to the fast money.",
-    "likes": 908,
-    "replies": 38,
-    "reposts": 57,
-    "shares": 13
-   },
-   {
     "post": "You can tell how successful someone will be by how quickly they execute something they learn.",
     "likes": 1300,
     "replies": 56,
@@ -598,13 +611,6 @@
     "shares": 9
    },
    {
-    "post": "I love this line “I don’t take constructive criticism from people who haven’t constructed sh*t.”",
-    "likes": 1600,
-    "replies": 41,
-    "reposts": 255,
-    "shares": 43
-   },
-   {
     "post": "It’s impossible to control a man who needs nothing.",
     "likes": 2500,
     "replies": 72,
@@ -619,11 +625,11 @@
     "shares": 42
    },
    {
-    "post": "How to stay poor:\nRead books. Do nothing.",
-    "likes": 22100,
-    "replies": 163,
-    "reposts": 678,
-    "shares": 104
+    "post": "The only people who hate on you are the ones you are a threat to.",
+    "likes": 1300,
+    "replies": 43,
+    "reposts": 121,
+    "shares": 10
    },
    {
     "post": "How to stay poor:\nPrioritize looking rich over being rich.",
@@ -633,32 +639,88 @@
     "shares": 36
    },
    {
-    "post": "Build shit.\nSell shit.\nLead people.\nIf you can do one, you can make a lot of money.\nIf you can do two, you can make generational wealth.\nIf you can do all three, you can do whatever you want.",
-    "likes": 2400,
-    "replies": 63,
-    "reposts": 153,
-    "shares": 129
-   },
-   {
-    "post": "First, they make fun of you.\nThen, they say you're crazy.\nThen... they ask you how you did it.",
-    "likes": 6400,
-    "replies": 146,
-    "reposts": 574,
-    "shares": 46
-   },
-   {
-    "post": "Weak men protect their excuses.\nStrong men protect their ambitions.",
-    "likes": 2700,
-    "replies": 35,
+    "post": "If you’re broke and young remember every old billionaire would STILL trade spots with you.",
+    "likes": 8100,
+    "replies": 121,
     "reposts": 161,
-    "shares": 16
+    "shares": 14
    },
    {
-    "post": "Underrated truth… first you just do it, then you do it well.",
-    "likes": 5100,
-    "replies": 49,
-    "reposts": 406,
-    "shares": 27
+    "post": "your mental health is more important than any KPI",
+    "likes": 161,
+    "replies": 1700,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "no job is worth your mental health",
+    "likes": 260,
+    "replies": 1200,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "If your career costs you your well-being, the price is too high.",
+    "likes": 198,
+    "replies": 722,
+    "reposts": 191,
+    "shares": 0
+   },
+   {
+    "post": "stay where you’re valued, leave where you’re not",
+    "likes": 95,
+    "replies": 428,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "there is nothing wrong with looking for a new job when you already have one",
+    "likes": 133,
+    "replies": 244,
+    "reposts": 34,
+    "shares": 0
+   },
+   {
+    "post": "if an employer won't give you what you deserve, find someone who will",
+    "likes": 99,
+    "replies": 206,
+    "reposts": 35,
+    "shares": 0
+   },
+   {
+    "post": "If you don’t set your boundaries at work, someone else will set them for you.",
+    "likes": 59,
+    "replies": 237,
+    "reposts": 26,
+    "shares": 0
+   },
+   {
+    "post": "you can never be late on your own timeline",
+    "likes": 126,
+    "replies": 362,
+    "reposts": 61,
+    "shares": 0
+   },
+   {
+    "post": "“no.” is a complete sentence",
+    "likes": 190,
+    "replies": 230,
+    "reposts": 28,
+    "shares": 0
+   },
+   {
+    "post": "why does the best proofreading happen after you hit send?",
+    "likes": 166,
+    "replies": 192,
+    "reposts": 19,
+    "shares": 0
+   },
+   {
+    "post": "For people who grew up poor or low-income, what's something you can do now that would shock your younger self?",
+    "likes": 1300,
+    "replies": 1100,
+    "reposts": 50,
+    "shares": 38
    }
   ],
   "staged": [

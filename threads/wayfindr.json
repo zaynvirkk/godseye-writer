@@ -20,11 +20,12 @@
  "ideas": {
   "angles": {
    "a sign of it": {
-    "what": "One thing that shows a person is really clever, or only thinks they are, in how they treat others, argue, listen, admit things or handle being wrong. The reader recognises themselves, or someone they work with. An observation about character, never a claim about tests or science.",
+    "what": "One thing that shows a person is really clever, or only thinks they are, in how they argue, listen, admit things or handle being wrong. The reader recognises themselves, or someone they work with. An observation about character, never a claim about tests or science.",
     "why": "Each says one thing these people already feel and have not seen put so plainly, so they repost it as if they wrote it: that is me, I needed that, or I know someone like that.",
     "from": "Threads, whole histories of faceless and text-first accounts, each post against its own account's median, 2026-12-30",
-    "words": 24,
+    "words": 20,
     "most": 2,
+    "style": "Sharp enough that somebody would argue with it, never what everyone already says (how they treat waiters, the loudest voice in the room, changing your mind). No metaphors, no poetry, no 'it is not this, it is that', no slogan built from two matching halves.",
     "models": [
      {
       "post": "A sign of emotional intelligence is refusing to inflict a bad mood on others.",
@@ -32,10 +33,6 @@
      },
      {
       "post": "A mark of intelligence is the ability to disagree with yourself.",
-      "likes": "3x its account's usual reach"
-     },
-     {
-      "post": "The goal is not to be the smartest person in the room. It’s to make the room smarter.",
       "likes": "3x its account's usual reach"
      },
      {
@@ -55,54 +52,94 @@
       "likes": "3x its account's usual reach"
      },
      {
-      "post": "If you can't handle the truth, people will stop telling you the truth.",
-      "likes": "2x its account's usual reach"
+      "post": "Unspoken expectations are the death of relationships.",
+      "likes": "6x its account's usual reach"
      },
      {
-      "post": "Power doesn’t corrupt. It reveals.",
-      "likes": "3x its account's usual reach"
+      "post": "The less you've built, the more you criticize.",
+      "likes": "25x its account's usual reach"
      }
     ],
     "test": "Does it say what a way of behaving shows about a person?"
    },
-   "for the clever kid": {
-    "what": "One line to people who were the bright one as a child, about what it did to them or what they are allowed to stop doing now. It comforts or lets them off, the way a kind therapist who was one of them would.",
-    "why": "Each says one thing these people already feel and have not seen put so plainly, so they repost it as if they wrote it: that is me, I needed that, or I know someone like that.",
+   "a brain like that": {
+    "what": "One funny, fond line to people whose brain will not switch off: replaying what they said in 2016, knowing useless facts, being clever at everything but the easy things, forty tabs open, ready for an argument nobody started.",
+    "why": "It makes these people laugh at themselves with affection, so they send it to the one friend who is exactly like that. Never mean, never sad.",
     "from": "Threads, whole histories of faceless and text-first accounts, each post against its own account's median, 2026-12-30",
-    "words": 26,
+    "words": 24,
     "most": 2,
+    "style": "A whole sentence with a verb, said to a friend in one breath, never clipped notes strung together. It is funny because it is true and said straight. No puns, no poetry, no comparison to an object, no little scene: a stranger gets it at first sight. Mostly said to 'you', about you.",
+    "models": [
+     {
+      "post": "Just a reminder that\n- no one is mad at you\n- yes, you look great in that outfit\n- no, they don’t remember that weird thing you did",
+      "likes": "7x its account's usual reach"
+     },
+     {
+      "post": "Be nice to yourself - especially when you make mistakes. You’re just a little mammal doing your little mammal best on a floating rock in space. 🫶",
+      "likes": "6x its account's usual reach"
+     },
+     {
+      "post": "why does the best proofreading happen after you hit send?",
+      "likes": "3x its account's usual reach"
+     },
+     {
+      "post": "Regular reminders:\n- Unclench your jaw\n- Drink water\n- I’m not Canva",
+      "likes": "56x its account's usual reach"
+     },
+     {
+      "post": "If it all feels like a lot, it's because it IS a lot. Like, a lot a lot.\nYou're doing a great job though, and I'm really proud of you.\nThat's all. 💙",
+      "likes": "4x its account's usual reach"
+     },
+     {
+      "post": "To-do list: take a deep breath",
+      "likes": "3x its account's usual reach"
+     },
+     {
+      "post": "Whatever height you think your remote coworker is, you're wrong.",
+      "likes": "3x its account's usual reach"
+     }
+    ],
+    "test": "Is it a playful line about being tired, worried, busy-headed or human?"
+   },
+   "for the clever kid": {
+    "what": "One line to people who were the bright one as a child, about what it did to them or what they are allowed to stop doing now. It lets them off.",
+    "why": "It gives these people a permission or a push they wanted to hear, so they repost it for themselves and for somebody who needs it.",
+    "from": "Threads, whole histories of faceless and text-first accounts, each post against its own account's median, 2026-12-30",
+    "words": 22,
+    "most": 2,
+    "style": "About school, marks, praise, being quick and what came after; it never sounds like a therapist and never names a wound. No metaphors, no poetry, no 'it is not this, it is that', no slogan built from two matching halves.",
     "models": [
      {
       "post": "Kids who seem mature for their age are not emotional confidants for adults.",
       "likes": "4x its account's usual reach"
      },
      {
+      "post": "Carrying it well doesn’t make it any less heavy.",
+      "likes": "23x its account's usual reach"
+     },
+     {
+      "post": "Some years you bloom. Some years you just make it to December. Both count.",
+      "likes": "257x its account's usual reach"
+     },
+     {
       "post": "Many people are remarkably good at functioning while struggling because they have to be.",
       "likes": "4x its account's usual reach"
      },
      {
-      "post": "Having parents who offer love without you having to earn it is a gift.",
-      "likes": "4x its account's usual reach"
+      "post": "You’re not lazy for taking a break. You’re human.",
+      "likes": "10x its account's usual reach"
      },
      {
-      "post": "Adult children become assertive or confrontational in adulthood when their voice was suppressed in childhood.",
-      "likes": "4x its account's usual reach"
+      "post": "Forgive yourself more often.",
+      "likes": "51x its account's usual reach"
      },
      {
-      "post": "Resting is not a waste of time. It's an investment in well-being.",
-      "likes": "4x its account's usual reach"
-     },
-     {
-      "post": "It's a unique kind of pain when someone who saw you struggle is jealous of you winning.",
-      "likes": "4x its account's usual reach"
-     },
-     {
-      "post": "Somebody needs to know: You will miss people who weren't good for you. Missing is not a reason to go back.",
-      "likes": "6x its account's usual reach"
-     },
-     {
-      "post": "Insomnia is the mind’s revenge for all the thoughts we forgot to have in the day.",
+      "post": "it’s actually uncommon to get things right your very first try",
       "likes": "3x its account's usual reach"
+     },
+     {
+      "post": "A reminder for today and every day: you are so much more than your job title.",
+      "likes": "4x its account's usual reach"
      }
     ],
     "test": "Is it a kind or knowing thing to say about how people feel, cope or grew up?"
@@ -135,7 +172,7 @@
     "what": "One question about the reader's own mind or the clever people they have known: how they can tell someone is smart, what being good at school did to them, what they are strangely slow at, the thing they worked out alone. Everyone has an answer.",
     "from": "12-30: the niche's real posts with their numbers; the same models wrote staged scenes from rule lists and real-sounding posts from real posts",
     "words": 25,
-    "most": 2,
+    "most": 1,
     "models": [
      {
       "post": "how do you tell when someone's actually intelligent",
@@ -156,6 +193,10 @@
      {
       "post": "What's a proven fact about Earth that breaks your brain every time???",
       "likes": "14300 likes, 1500 replies"
+     },
+     {
+      "post": "What a low-key way you've learned that someone doesn't like you?",
+      "likes": "8x its account's usual reach"
      }
     ],
     "why": "Each asks one thing everyone it is aimed at can answer at once from their own life, where the answers would all be different and fun to read. Nobody has to think, look anything up or own up to something shameful.",
@@ -569,13 +610,6 @@
     "shares": 49
    },
    {
-    "post": "The goal is not to be the smartest person in the room. It’s to make the room smarter.",
-    "likes": 6000,
-    "replies": 70,
-    "reposts": 579,
-    "shares": 169
-   },
-   {
     "post": "The way you handle someone making a mistake says a lot.",
     "likes": 4200,
     "replies": 14,
@@ -604,18 +638,67 @@
     "shares": 156
    },
    {
-    "post": "If you can't handle the truth, people will stop telling you the truth.",
-    "likes": 4100,
-    "replies": 54,
-    "reposts": 412,
-    "shares": 112
+    "post": "Unspoken expectations are the death of relationships.",
+    "likes": 11000,
+    "replies": 115,
+    "reposts": 752,
+    "shares": 129
    },
    {
-    "post": "Power doesn’t corrupt. It reveals.",
-    "likes": 5100,
-    "replies": 62,
-    "reposts": 542,
-    "shares": 133
+    "post": "The less you've built, the more you criticize.",
+    "likes": 7400,
+    "replies": 150,
+    "reposts": 1600,
+    "shares": 324
+   },
+   {
+    "post": "Just a reminder that\n- no one is mad at you\n- yes, you look great in that outfit\n- no, they don’t remember that weird thing you did",
+    "likes": 171,
+    "replies": 210,
+    "reposts": 76,
+    "shares": 0
+   },
+   {
+    "post": "Be nice to yourself - especially when you make mistakes. You’re just a little mammal doing your little mammal best on a floating rock in space. 🫶",
+    "likes": 74,
+    "replies": 189,
+    "reposts": 55,
+    "shares": 0
+   },
+   {
+    "post": "why does the best proofreading happen after you hit send?",
+    "likes": 166,
+    "replies": 192,
+    "reposts": 19,
+    "shares": 0
+   },
+   {
+    "post": "Regular reminders:\n- Unclench your jaw\n- Drink water\n- I’m not Canva",
+    "likes": 1000,
+    "replies": 1500,
+    "reposts": 725,
+    "shares": 0
+   },
+   {
+    "post": "If it all feels like a lot, it's because it IS a lot. Like, a lot a lot.\nYou're doing a great job though, and I'm really proud of you.\nThat's all. 💙",
+    "likes": 127,
+    "replies": 120,
+    "reposts": 27,
+    "shares": 0
+   },
+   {
+    "post": "To-do list: take a deep breath",
+    "likes": 10,
+    "replies": 69,
+    "reposts": 5,
+    "shares": 0
+   },
+   {
+    "post": "Whatever height you think your remote coworker is, you're wrong.",
+    "likes": 221,
+    "replies": 98,
+    "reposts": 85,
+    "shares": 0
    },
    {
     "post": "Kids who seem mature for their age are not emotional confidants for adults.",
@@ -625,6 +708,20 @@
     "shares": 28
    },
    {
+    "post": "Carrying it well doesn’t make it any less heavy.",
+    "likes": 7,
+    "replies": 482,
+    "reposts": 51,
+    "shares": 0
+   },
+   {
+    "post": "Some years you bloom. Some years you just make it to December. Both count.",
+    "likes": 57,
+    "replies": 4900,
+    "reposts": 916,
+    "shares": 0
+   },
+   {
     "post": "Many people are remarkably good at functioning while struggling because they have to be.",
     "likes": 2500,
     "replies": 27,
@@ -632,46 +729,39 @@
     "shares": 41
    },
    {
-    "post": "Having parents who offer love without you having to earn it is a gift.",
-    "likes": 3000,
-    "replies": 28,
-    "reposts": 248,
-    "shares": 20
-   },
-   {
-    "post": "Adult children become assertive or confrontational in adulthood when their voice was suppressed in childhood.",
-    "likes": 3000,
-    "replies": 64,
-    "reposts": 314,
-    "shares": 51
-   },
-   {
-    "post": "Resting is not a waste of time. It's an investment in well-being.",
-    "likes": 7000,
-    "replies": 76,
-    "reposts": 640,
-    "shares": 148
-   },
-   {
-    "post": "It's a unique kind of pain when someone who saw you struggle is jealous of you winning.",
-    "likes": 2400,
-    "replies": 45,
-    "reposts": 362,
-    "shares": 120
-   },
-   {
-    "post": "Somebody needs to know: You will miss people who weren't good for you. Missing is not a reason to go back.",
-    "likes": 4100,
-    "replies": 53,
-    "reposts": 426,
-    "shares": 53
-   },
-   {
-    "post": "Insomnia is the mind’s revenge for all the thoughts we forgot to have in the day.",
-    "likes": 165,
-    "replies": 9,
-    "reposts": 39,
+    "post": "You’re not lazy for taking a break. You’re human.",
+    "likes": 247,
+    "replies": 885,
+    "reposts": 114,
     "shares": 0
+   },
+   {
+    "post": "Forgive yourself more often.",
+    "likes": 45,
+    "replies": 1100,
+    "reposts": 85,
+    "shares": 0
+   },
+   {
+    "post": "it’s actually uncommon to get things right your very first try",
+    "likes": 127,
+    "replies": 215,
+    "reposts": 15,
+    "shares": 0
+   },
+   {
+    "post": "A reminder for today and every day: you are so much more than your job title.",
+    "likes": 110,
+    "replies": 285,
+    "reposts": 84,
+    "shares": 0
+   },
+   {
+    "post": "What a low-key way you've learned that someone doesn't like you?",
+    "likes": 5900,
+    "replies": 721,
+    "reposts": 213,
+    "shares": 81
    }
   ],
   "staged": [

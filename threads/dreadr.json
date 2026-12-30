@@ -20,13 +20,13 @@
   "angles": {
    "the badge": {
     "what": "One line that a person who loves the dark side of things would wear as a name tag: what they love, what they refuse, what they are like. Horror, Halloween all year, tarot, cryptids, true crime podcasts, black clothes, bad sleep, spite, not liking people before noon. It claims the thing proudly and it is funny because they mean it.",
-    "why": "Each says one thing these people already feel and have not seen put so plainly, so they repost it as if they wrote it: that is me, I needed that, or I know someone like that.",
+    "why": "It makes these people laugh at themselves with affection, so they send it to the one friend who is exactly like that. Never mean, never sad.",
     "from": "Threads, whole histories of faceless and text-first accounts, each post against its own account's median, 2026-12-30",
-    "words": 17,
-    "most": 1,
+    "words": 14,
+    "most": 2,
     "designs": true,
     "voice": "typed as casually as the feed is, with commas where a reader needs them",
-    "style": "One whole sentence each, the way someone would say it out loud to a friend, never a run of clipped fragments. No poetry: a stranger gets it at first sight. It says what is always so, not what happened last night. Name the real thing (horror films, Halloween, the tarot deck, Mothman) instead of hinting at it. A known phrase bent to the dark side is welcome, as in the feed. Half of them name no design's words at all.",
+    "style": "It says what is always so, not what happened last night. Name the real thing (horror films, Halloween, the tarot deck, Mothman) instead of hinting at it: a stranger gets it at first sight. A known phrase bent to the dark side is welcome, as in the feed. Half of them name no design's words at all.",
     "models": [
      {
       "post": "it was never a phase",
@@ -49,23 +49,31 @@
       "likes": "11x its account's usual reach"
      },
      {
-      "post": "Love me like my demons do. 🖤 blackcraft",
-      "likes": "4x its account's usual reach"
+      "post": "it's officially the best month of the year",
+      "likes": "14x its account's usual reach"
+     },
+     {
+      "post": "He said he’d haunt me forever. It’s been three nights.🥀",
+      "likes": "12x its account's usual reach"
+     },
+     {
+      "post": "Read books. Pat dogs. Drink coffee. 📚🐾☕️",
+      "likes": "7x its account's usual reach"
      },
      {
       "post": "could really use an exorcism rn",
       "likes": "4x its account's usual reach"
      },
      {
-      "post": "Thou shall not talk to me before coffee ☕️",
+      "post": "rawr say it back xD",
+      "likes": "8x its account's usual reach"
+     },
+     {
+      "post": "Good morning to everyone except people who judge",
       "likes": "2x its account's usual reach"
      },
      {
       "post": "The exorcist is my comfort movie.",
-      "likes": "2x its account's usual reach"
-     },
-     {
-      "post": "Grace? Never heard of her.. /",
       "likes": "2x its account's usual reach"
      }
     ],
@@ -97,6 +105,18 @@
      {
       "post": "Horror fans, what was the best horror you've read this year?",
       "likes": "145 likes, 141 replies"
+     },
+     {
+      "post": "what's your favorite non-christmas movie to watch during the holidays? 🎄",
+      "likes": "10x its account's usual reach"
+     },
+     {
+      "post": "what is the weirdest double feature you’ve had in 2026?",
+      "likes": "10x its account's usual reach"
+     },
+     {
+      "post": "what is the most underseen film of 2026?",
+      "likes": "8x its account's usual reach"
      }
     ],
     "why": "Each asks one thing everyone it is aimed at can answer at once from their own life, where the answers would all be different and fun to read. Nobody has to think, look anything up or own up to something shameful.",
@@ -573,11 +593,25 @@
     "shares": 1
    },
    {
-    "post": "Love me like my demons do. 🖤 blackcraft",
-    "likes": 143,
-    "replies": 4,
-    "reposts": 18,
-    "shares": 3
+    "post": "it's officially the best month of the year",
+    "likes": 66,
+    "replies": 1500,
+    "reposts": 113,
+    "shares": 0
+   },
+   {
+    "post": "He said he’d haunt me forever. It’s been three nights.🥀",
+    "likes": 378,
+    "replies": 3,
+    "reposts": 34,
+    "shares": 24
+   },
+   {
+    "post": "Read books. Pat dogs. Drink coffee. 📚🐾☕️",
+    "likes": 225,
+    "replies": 5,
+    "reposts": 34,
+    "shares": 2
    },
    {
     "post": "could really use an exorcism rn",
@@ -587,10 +621,17 @@
     "shares": 0
    },
    {
-    "post": "Thou shall not talk to me before coffee ☕️",
-    "likes": 65,
-    "replies": 4,
-    "reposts": 7,
+    "post": "rawr say it back xD",
+    "likes": 2000,
+    "replies": 543,
+    "reposts": 364,
+    "shares": 0
+   },
+   {
+    "post": "Good morning to everyone except people who judge",
+    "likes": 14,
+    "replies": 6,
+    "reposts": 0,
     "shares": 0
    },
    {
@@ -601,10 +642,24 @@
     "shares": 0
    },
    {
-    "post": "Grace? Never heard of her.. /",
-    "likes": 61,
-    "replies": 3,
-    "reposts": 5,
+    "post": "what's your favorite non-christmas movie to watch during the holidays? 🎄",
+    "likes": 99,
+    "replies": 10,
+    "reposts": 6,
+    "shares": 0
+   },
+   {
+    "post": "what is the weirdest double feature you’ve had in 2026?",
+    "likes": 108,
+    "replies": 11,
+    "reposts": 2,
+    "shares": 0
+   },
+   {
+    "post": "what is the most underseen film of 2026?",
+    "likes": 94,
+    "replies": 1,
+    "reposts": 3,
     "shares": 0
    }
   ],

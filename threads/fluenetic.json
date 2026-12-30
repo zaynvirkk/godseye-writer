@@ -19,13 +19,55 @@
  "ideas": {
   "angles": {
    "say it anyway": {
-    "what": "One line that lets a person learning Spanish off the hook, or pushes them to open their mouth: about the accent, the mistakes, the family who switches to English, starting late, understanding everything and saying nothing. It takes their side.",
-    "why": "Each says one thing these people already feel and have not seen put so plainly, so they repost it as if they wrote it: that is me, I needed that, or I know someone like that.",
+    "what": "One line that lets a person learning Spanish off the hook, or pushes them to open their mouth: about the accent, the mistakes, starting late, going slowly, coming back after a year off. It takes their side.",
+    "why": "It gives these people a permission or a push they wanted to hear, so they repost it for themselves and for somebody who needs it.",
     "from": "Threads, whole histories of faceless and text-first accounts, each post against its own account's median, 2026-12-30",
-    "words": 20,
+    "words": 18,
     "most": 1,
-    "voice": "typed as casually as the feed is, with commas where a reader needs them",
-    "style": "One whole sentence each, said straight to the learner by a friend who went through it: a permission, a push or a truth, never a little scene of what happened. No metaphors, no poetry, no 'it is not this, it is that', no slogan built from two matching halves.",
+    "style": "One sentence, said straight to the learner by a friend who went through it, and warm: never about shame. It says Spanish, speaking or an accent, so nobody could say it about any other subject. No metaphors, no poetry, no 'it is not this, it is that', no slogan built from two matching halves.",
+    "models": [
+     {
+      "post": "you’re allowed to begin again, as many times as it takes",
+      "likes": "2x its account's usual reach"
+     },
+     {
+      "post": "If you aren’t willing to suck, you’re never going to get good.",
+      "likes": "4x its account's usual reach"
+     },
+     {
+      "post": "an expert is just a beginner who kept learning",
+      "likes": "4x its account's usual reach"
+     },
+     {
+      "post": "it’s actually uncommon to get things right your very first try",
+      "likes": "3x its account's usual reach"
+     },
+     {
+      "post": "Be nice to yourself - especially when you make mistakes. You’re just a little mammal doing your little mammal best on a floating rock in space. 🫶",
+      "likes": "6x its account's usual reach"
+     },
+     {
+      "post": "Forgive yourself more often.",
+      "likes": "51x its account's usual reach"
+     },
+     {
+      "post": "you can never be late on your own timeline",
+      "likes": "4x its account's usual reach"
+     },
+     {
+      "post": "Some years you bloom. Some years you just make it to December. Both count.",
+      "likes": "257x its account's usual reach"
+     }
+    ],
+    "test": "Does it tell someone it is fine to be slow, late or bad at something, or push them to do it anyway?"
+   },
+   "learner humour": {
+    "what": "One funny, true line about living with half a language: what a person learning Spanish can and cannot say, what they do when someone talks fast, being a different person in Spanish, the word they use for everything.",
+    "why": "It makes these people laugh at themselves with affection, so they send it to the one friend who is exactly like that. Never mean, never sad.",
+    "from": "Threads, whole histories of faceless and text-first accounts, each post against its own account's median, 2026-12-30",
+    "words": 22,
+    "most": 2,
+    "style": "A whole sentence with a verb, said to a friend in one breath, never clipped notes strung together. It is funny because it is true and said straight. No puns, no poetry, no comparison to an object, no little scene: a stranger gets it at first sight. Mostly said to 'you', about you. At least half are happy ones: the first joke understood, the waiter who answered in Spanish.",
     "models": [
      {
       "post": "Being bilingual is crazy because there's a whole side of your personality that only exists in another language.",
@@ -36,21 +78,33 @@
       "likes": "1400 likes, 223 replies"
      },
      {
-      "post": "you’re allowed to begin again, as many times as it takes",
+      "post": "Kids who sleep through the music at Latino parties grow up to be adults who don't hear their alarm in the morning 😕",
       "likes": "2x its account's usual reach"
      },
      {
-      "post": "If you aren’t willing to suck, you’re never going to get good.",
-      "likes": "4x its account's usual reach"
+      "post": "just did a full cardio session please clap",
+      "likes": "3x its account's usual reach"
+     },
+     {
+      "post": "Just a reminder that\n- no one is mad at you\n- yes, you look great in that outfit\n- no, they don’t remember that weird thing you did",
+      "likes": "7x its account's usual reach"
+     },
+     {
+      "post": "Me as a kid: *needs stitches*\nMom: Sana sana colita de rana",
+      "likes": "3x its account's usual reach"
+     },
+     {
+      "post": "Regular reminders:\n- Unclench your jaw\n- Drink water\n- I’m not Canva",
+      "likes": "56x its account's usual reach"
      }
     ],
-    "test": "Does it let someone off, cheer them on or say what it is like to be them, as a person learning or living in two languages?"
+    "test": "Is it light, playful or fond, or an observation from everyday life, rather than advice?"
    },
    "ask the learners": {
     "what": "One question about the reader's own Spanish that learners and native speakers can both answer in a few words: a favourite word, a word that fooled them, the moment it clicked, what they still avoid saying, who they are learning it for. One question, asked once, with no example answers and nothing crude.",
     "from": "12-30: the niche's real posts with their numbers; the same models wrote staged scenes from rule lists and real-sounding posts from real posts",
     "words": 25,
-    "most": 2,
+    "most": 1,
     "models": [
      {
       "post": "What's a Spanish word that sounds like a curse word but isn't?",
@@ -71,6 +125,10 @@
      {
       "post": "When did BILINGUAL start automatically meaning English and Spanish?",
       "likes": "397 likes, 501 replies"
+     },
+     {
+      "post": "How do you feel about the idea of putting family over everything?",
+      "likes": "2x its account's usual reach"
      }
     ],
     "why": "Each asks one thing everyone it is aimed at can answer at once from their own life, where the answers would all be different and fun to read. Nobody has to think, look anything up or own up to something shameful.",
@@ -540,36 +598,105 @@
     "replies": 42,
     "reposts": 75,
     "shares": 23
+   },
+   {
+    "post": "an expert is just a beginner who kept learning",
+    "likes": 94,
+    "replies": 289,
+    "reposts": 58,
+    "shares": 0
+   },
+   {
+    "post": "it’s actually uncommon to get things right your very first try",
+    "likes": 127,
+    "replies": 215,
+    "reposts": 15,
+    "shares": 0
+   },
+   {
+    "post": "Be nice to yourself - especially when you make mistakes. You’re just a little mammal doing your little mammal best on a floating rock in space. 🫶",
+    "likes": 74,
+    "replies": 189,
+    "reposts": 55,
+    "shares": 0
+   },
+   {
+    "post": "Forgive yourself more often.",
+    "likes": 45,
+    "replies": 1100,
+    "reposts": 85,
+    "shares": 0
+   },
+   {
+    "post": "you can never be late on your own timeline",
+    "likes": 126,
+    "replies": 362,
+    "reposts": 61,
+    "shares": 0
+   },
+   {
+    "post": "Some years you bloom. Some years you just make it to December. Both count.",
+    "likes": 57,
+    "replies": 4900,
+    "reposts": 916,
+    "shares": 0
+   },
+   {
+    "post": "Kids who sleep through the music at Latino parties grow up to be adults who don't hear their alarm in the morning 😕",
+    "likes": 4,
+    "replies": 36,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "just did a full cardio session please clap",
+    "likes": 32,
+    "replies": 2,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "Just a reminder that\n- no one is mad at you\n- yes, you look great in that outfit\n- no, they don’t remember that weird thing you did",
+    "likes": 171,
+    "replies": 210,
+    "reposts": 76,
+    "shares": 0
+   },
+   {
+    "post": "Me as a kid: *needs stitches*\nMom: Sana sana colita de rana",
+    "likes": 10,
+    "replies": 54,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "Regular reminders:\n- Unclench your jaw\n- Drink water\n- I’m not Canva",
+    "likes": 1000,
+    "replies": 1500,
+    "reposts": 725,
+    "shares": 0
+   },
+   {
+    "post": "How do you feel about the idea of putting family over everything?",
+    "likes": 38,
+    "replies": 16,
+    "reposts": 0,
+    "shares": 0
    }
   ],
   "staged": [
    "Kids understand your español (Spanish) right away. Adults keep offering help in English.",
-   "Someone tells you your español (Spanish) is really good and you are still deciding if it is true.",
    "Every sentence in español (Spanish) starts with a small apology for the accent.",
-   "Forty minutes after a conversation ends, every word you wanted to say in español (Spanish) arrives.",
-   "Nobody corrects your Spanish. They repeat your sentence back in the right form and wait.",
-   "Ordering lunch in Spanish is easy. Calling the doctor to move an appointment is not.",
-   "Your partner becomes a simultaneous interpreter at family dinner and stops eating.",
-   "An hour of Spanish conversation leaves you more tired than a full workday.",
    "A guest tells the host the cosa (thing) is very comfortable.\nThey meant the casa (house).\nWhat word did you mix up?",
    "Understanding a full political debate on the news.\nForgetting how to say azúcar, sugar, at the cafe.",
-   "A group speaks English until you arrive.\nThen the whole room switches to Spanish.",
-   "The Spanish word you know but are too scared to use because you'll definitely mispronounce it.\nWhich one is it?",
    "Spanish is humbling.\nOne letter turns gato (cat) into pato (duck).\nA vet tells a client the duck is purring.\nWhat word did you mix up?",
    "Band-aid.\nMexico: curita.\nSpain: tiritas.\nArgentina: curita.\nChile: curita.\nWhat is it where you are from?",
    "Popcorn.\nSpain: palomitas.\nArgentina: pochoclo.\nVenezuela: cotufas.\nColombia: crispetas.\nWhat is it where you are from?",
    "Spanish is a risk.\nOne vowel turns pila (battery) into pala (shovel).\nAn electrician tells a client the shovel is dead.\nWhat word did you swap?",
    "Spanish is a gamble.\nOne letter turns malla (mesh) into mala (bad).\nA swimmer tells the coach their bad is too tight.\nWhat word did you swap?",
    "You book a hotel in español (Spanish).\nThe confirmation arrives in English.",
-   "You understand the flight attendant.\nThen they ask ventana o pasillo (window or aisle) and you point.",
-   "You laugh three seconds late at a Spanish joke everyone else already got. What was it about?",
-   "A native speaker says vale (okay) ten times in one minute. What filler word makes you lose the thread?",
    "A native speaker says ahora (now) and arrives three hours later. What word taught you not to trust it?",
-   "The Spanish word you avoid saying because you cannot pronounce it. Which one is it?",
    "Zucchini.\nMexico: calabacita.\nSpain: calabacín.\nArgentina: zapallito.\nWhat is it where you are from?",
-   "You understand every word of a Spanish podcast. The waiter asks ¿para aquí o para llevar?, meaning here or to go, and your Spanish vanishes.",
-   "A native speaker slows down to help. Your brain forgets baño, bathroom, the one word you needed.",
-   "The first joke you understood in español (Spanish) without translating. What was the punchline?",
    "You ask for la cuenta, the check, in Spanish. They answer in English before you finish.",
    "Dreaming in español (Spanish) for the first time. What happened in the dream?",
    "Refrigerator.\nMexico: refrigerador.\nSpain: nevera.\nArgentina: heladera.\nWhat is it where you are from?",

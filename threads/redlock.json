@@ -19,12 +19,12 @@
  "ideas": {
   "angles": {
    "the push": {
-    "what": "One line that gets someone who is hesitating today off the sofa and into the gym: on a bad day, a tired day, a day they missed, a week they fell off. A friend's text, never a coach's slogan.",
-    "why": "Each says one thing these people already feel and have not seen put so plainly, so they repost it as if they wrote it: that is me, I needed that, or I know someone like that.",
+    "what": "One line that gets someone who is hesitating today off the sofa and into the gym: on a bad day, a tired day, a day they missed, a week or a year they fell off. A friend's text, never a coach's slogan.",
+    "why": "It gives these people a permission or a push they wanted to hear, so they repost it for themselves and for somebody who needs it.",
     "from": "Threads, whole histories of faceless and text-first accounts, each post against its own account's median, 2026-12-30",
-    "words": 14,
+    "words": 16,
     "most": 2,
-    "style": "Most run on as one plain sentence said to one friend, never a report of what happened followed by a verdict. No metaphors, no wordplay, no poetry, no slogan built from two matching halves.",
+    "style": "A whole sentence with a verb, said to a friend in one breath, never clipped notes strung together. It speaks to 'you' or tells them to go, and nobody could say it about any other subject. No list of what went wrong today. No metaphors, no poetry, no 'it is not this, it is that', no slogan built from two matching halves.",
     "voice": "all lowercase, the way a text to a friend looks",
     "models": [
      {
@@ -44,34 +44,35 @@
       "likes": "3x its account's usual reach"
      },
      {
-      "post": "you never regret going to the gym",
-      "likes": "2x its account's usual reach"
+      "post": "Happy? Go to the gym.\nSad? Go to the gym.\nAngry? Go to the gym.\nIn love? Go to the gym.\nLonely? Go to the gym.",
+      "likes": "4x its account's usual reach"
      },
      {
-      "post": "you’re allowed to begin again, as many times as it takes",
-      "likes": "2x its account's usual reach"
+      "post": "I regret to inform you that a lot of problems in life are solved by waking up early and working out.",
+      "likes": "11x its account's usual reach"
+     },
+     {
+      "post": "Just become a beginner again. /",
+      "likes": "9x its account's usual reach"
+     },
+     {
+      "post": "Some years you bloom. Some years you just make it to December. Both count.",
+      "likes": "257x its account's usual reach"
      },
      {
       "post": "seriously, get back in the gym",
-      "likes": "2x its account's usual reach"
-     },
-     {
-      "post": "it takes months and years, not days and weeks",
-      "likes": "3x its account's usual reach"
-     },
-     {
-      "post": "go gym and eat right. it’s that simple",
       "likes": "2x its account's usual reach"
      }
     ],
     "test": "Is it said to someone who might not train today, or who fell off, to get them going or make coming back feel fine?"
    },
-   "gym people": {
-    "what": "One line that a person who loves training would wear on a shirt: what the gym is to them, how it beats everything else, the small thing that makes their day in there. Said with love and total conviction.",
-    "why": "Each says one thing these people already feel and have not seen put so plainly, so they repost it as if they wrote it: that is me, I needed that, or I know someone like that.",
+   "gym humour": {
+    "what": "One funny line about being a person who trains too much: what they love more than people, what they would rather do, how they see the rest of life through the gym. Said dead seriously.",
+    "why": "It makes these people laugh at themselves with affection, so they send it to the one friend who is exactly like that. Never mean, never sad.",
     "from": "Threads, whole histories of faceless and text-first accounts, each post against its own account's median, 2026-12-30",
     "words": 16,
     "most": 2,
+    "style": "A whole sentence with a verb, said to a friend in one breath, never clipped notes strung together. It is funny because it is true and said straight. No puns, no poetry, no comparison to an object, no little scene: a stranger gets it at first sight.",
     "voice": "all lowercase, the way a text to a friend looks",
     "models": [
      {
@@ -79,7 +80,11 @@
       "likes": "4x its account's usual reach"
      },
      {
-      "post": "training alone is a kind of therapy",
+      "post": "gym doesn’t leave you on read",
+      "likes": "2x its account's usual reach"
+     },
+     {
+      "post": "just did a full cardio session please clap",
       "likes": "3x its account's usual reach"
      },
      {
@@ -87,37 +92,21 @@
       "likes": "3x its account's usual reach"
      },
      {
-      "post": "gym is my love language",
-      "likes": "2x its account's usual reach"
-     },
-     {
-      "post": "gym doesn’t leave you on read",
-      "likes": "2x its account's usual reach"
-     },
-     {
       "post": "when you’re locked in, a rest day is harder than going gym",
       "likes": "2x its account's usual reach"
      },
      {
-      "post": "some days you hit PRs. some days you just survive",
-      "likes": "2x its account's usual reach"
-     },
-     {
-      "post": "wish someone would look at me the way I look at an empty gym",
-      "likes": "2x its account's usual reach"
-     },
-     {
-      "post": "my love language is going gym together",
+      "post": "Good morning to everyone except people who judge",
       "likes": "2x its account's usual reach"
      }
     ],
-    "test": "Does it say how much someone loves the gym or what training means to them? Describing something that happens in a gym, or a training tip, is a no."
+    "test": "Is it a playful or deadpan line, said by or about someone who loves training or would rather be doing it?"
    },
    "ask the lifters": {
     "what": "One question about the reader's own training that every regular can answer in a few words: showing up, the exercise they dread, what got a stuck lift moving, the habit they know is silly, what other people do in their gym, the first time someone noticed. One question, asked once.",
     "from": "12-30: the niche's real posts with their numbers; the same models wrote staged scenes from rule lists and real-sounding posts from real posts",
-    "words": 25,
-    "most": 2,
+    "words": 18,
+    "most": 1,
     "models": [
      {
       "post": "People who didn't feel like it and still went to the gym today, what made you go anyway?",
@@ -138,6 +127,30 @@
      {
       "post": "What's your current gym obsession? An exercise, an outfit, literally anything.",
       "likes": "348 likes, 295 replies"
+     },
+     {
+      "post": "What’s your third song on your workout playlist?",
+      "likes": "4x its account's usual reach"
+     },
+     {
+      "post": "What do you listen to when you workout?",
+      "likes": "3x its account's usual reach"
+     },
+     {
+      "post": "What’s your least favorite workout?",
+      "likes": "3x its account's usual reach"
+     },
+     {
+      "post": "Where does your mind wander when you’re on the treadmill? 🤔 Drop a Threadmill Thought below!",
+      "likes": "3x its account's usual reach"
+     },
+     {
+      "post": "How do you motivate yourself to get into the gym when you don’t feel like it?",
+      "likes": "5x its account's usual reach"
+     },
+     {
+      "post": "Tell us your horoscope and we’ll tell you what exercise machine you’d be",
+      "likes": "4x its account's usual reach"
      }
     ],
     "why": "Each asks one thing everyone it is aimed at can answer at once from their own life, where the answers would all be different and fun to read. Nobody has to think, look anything up or own up to something shameful.",
@@ -486,18 +499,32 @@
     "shares": 22
    },
    {
-    "post": "you never regret going to the gym",
-    "likes": 2400,
-    "replies": 57,
-    "reposts": 339,
-    "shares": 19
+    "post": "Happy? Go to the gym.\nSad? Go to the gym.\nAngry? Go to the gym.\nIn love? Go to the gym.\nLonely? Go to the gym.",
+    "likes": 8600,
+    "replies": 264,
+    "reposts": 1800,
+    "shares": 0
    },
    {
-    "post": "you’re allowed to begin again, as many times as it takes",
-    "likes": 1500,
-    "replies": 27,
-    "reposts": 299,
-    "shares": 28
+    "post": "I regret to inform you that a lot of problems in life are solved by waking up early and working out.",
+    "likes": 987,
+    "replies": 25,
+    "reposts": 58,
+    "shares": 165
+   },
+   {
+    "post": "Just become a beginner again. /",
+    "likes": 1000,
+    "replies": 10,
+    "reposts": 116,
+    "shares": 24
+   },
+   {
+    "post": "Some years you bloom. Some years you just make it to December. Both count.",
+    "likes": 57,
+    "replies": 4900,
+    "reposts": 916,
+    "shares": 0
    },
    {
     "post": "seriously, get back in the gym",
@@ -507,46 +534,11 @@
     "shares": 46
    },
    {
-    "post": "it takes months and years, not days and weeks",
-    "likes": 2800,
-    "replies": 63,
-    "reposts": 463,
-    "shares": 61
-   },
-   {
-    "post": "go gym and eat right. it’s that simple",
-    "likes": 2600,
-    "replies": 53,
-    "reposts": 344,
-    "shares": 20
-   },
-   {
     "post": "every job should come with a free gym membership, I said what I said",
     "likes": 4600,
     "replies": 83,
     "reposts": 453,
     "shares": 37
-   },
-   {
-    "post": "training alone is a kind of therapy",
-    "likes": 2900,
-    "replies": 38,
-    "reposts": 612,
-    "shares": 61
-   },
-   {
-    "post": "there’s nothing better than an empty gym",
-    "likes": 2900,
-    "replies": 53,
-    "reposts": 500,
-    "shares": 30
-   },
-   {
-    "post": "gym is my love language",
-    "likes": 2100,
-    "replies": 28,
-    "reposts": 390,
-    "shares": 38
    },
    {
     "post": "gym doesn’t leave you on read",
@@ -556,6 +548,20 @@
     "shares": 42
    },
    {
+    "post": "just did a full cardio session please clap",
+    "likes": 32,
+    "replies": 2,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "there’s nothing better than an empty gym",
+    "likes": 2900,
+    "replies": 53,
+    "reposts": 500,
+    "shares": 30
+   },
+   {
     "post": "when you’re locked in, a rest day is harder than going gym",
     "likes": 2000,
     "replies": 26,
@@ -563,25 +569,53 @@
     "shares": 42
    },
    {
-    "post": "some days you hit PRs. some days you just survive",
-    "likes": 1800,
-    "replies": 28,
-    "reposts": 325,
-    "shares": 52
+    "post": "Good morning to everyone except people who judge",
+    "likes": 14,
+    "replies": 6,
+    "reposts": 0,
+    "shares": 0
    },
    {
-    "post": "wish someone would look at me the way I look at an empty gym",
-    "likes": 1900,
-    "replies": 27,
-    "reposts": 294,
-    "shares": 39
+    "post": "What’s your third song on your workout playlist?",
+    "likes": 49,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0
    },
    {
-    "post": "my love language is going gym together",
-    "likes": 1400,
+    "post": "What do you listen to when you workout?",
+    "likes": 39,
+    "replies": 1,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "What’s your least favorite workout?",
+    "likes": 29,
+    "replies": 1,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "Where does your mind wander when you’re on the treadmill? 🤔 Drop a Threadmill Thought below!",
+    "likes": 38,
+    "replies": 1,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "How do you motivate yourself to get into the gym when you don’t feel like it?",
+    "likes": 42,
     "replies": 9,
-    "reposts": 364,
-    "shares": 42
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "Tell us your horoscope and we’ll tell you what exercise machine you’d be",
+    "likes": 43,
+    "replies": 0,
+    "reposts": 0,
+    "shares": 0
    }
   ],
   "staged": [

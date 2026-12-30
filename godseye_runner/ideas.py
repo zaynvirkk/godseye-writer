@@ -83,6 +83,7 @@ PER_FEED = 12  # posts a typist returns for one format
 # niche's real posts over the trials' staged ones in 88-100% of pairs, answering without thinking 82-100%.
 LISTENERS = ["nim:nvidia/nemotron-3-ultra-550b-a55b", "nim:nvidia/nemotron-3-ultra-550b-a55b:instant"]
 HEARD = 12  # real posts and staged ones shown as examples in a listening, and as many of each hidden among the drafts
+DRAWS = 3  # sets of examples a listening may try before its drafts are cut unheard
 PER_LISTEN = 40  # drafts one listening scores
 PASSES = 2 / 3  # a format's test counts only when it passes this share of the format's own winners, hidden among the drafts
 HEARS = 0.7  # a listening counts only when it puts the hidden real posts over the hidden staged ones in this share of pairs
@@ -653,12 +654,12 @@ def listened(ask, kit: dict, cards: list[dict], seed: int, log=print, until: flo
     """Scores drafts on whether a person could have typed them (12-30: asked how well a post would do, nearly every model put the
     trials' staged posts at about 80 and real posts with thousands of likes at about 55; asked who typed it, with
     examples of both, it told them apart). Real and staged posts it was not shown hide among the drafts: a listening that
-    can't tell those apart is asked again. One format at a time: measured against the whole niche, it gave 10-40 of 100 to
+    can't tell those apart is asked again, then with other examples. One format at a time: measured against the whole niche, it gave 10-40 of 100 to
     one-liners that did ten times their account's reach, and cut every draft that sounded like them. So half of the format's
     own winners are among its examples, the other half hide, and a draft is kept when it scores nearer to those winners than to
     the staged ones (their middle scores). Returns how the hidden pairs came out; a draft nobody could score is cut."""
-    def hear(angle: str, k: int, part: list[dict]) -> tuple[float, int]:
-        rng = random.Random(f"{seed}.{angle}.{k}")
+    def hear(angle: str, k: int, part: list[dict], draw: int = 1) -> tuple[float, int]:
+        rng = random.Random(f"{seed}.{angle}.{k}.{draw}")
         won = [p["post"] for p in kit["ideas"]["angles"][angle]["models"]]
         niche = [p["post"] for p in kit["ideas"]["niche"] if reach(p) >= TOP_REACH and len(p["post"]) <= 260 and p["post"] not in won]
         won, niche = rng.sample(won, len(won)), rng.sample(niche, min(2 * HEARD, len(niche)))
@@ -683,6 +684,8 @@ def listened(ask, kit: dict, cards: list[dict], seed: int, log=print, until: flo
         try:
             _, (by,) = first(ask, LISTENERS, listen_prompt(kit, won[:w] + niche[:r], staged[:s], [p for p, _ in hidden]), parse, log, "listener", until)
         except RuntimeError as e:
+            if draw < DRAWS and time.monotonic() < until:  # 12-31: one unlucky draw of examples lost Fluenetic a whole format
+                return hear(angle, k, part, draw + 1)
             for c in part:
                 c.update({"verdict": "cut", "checks": [f"nobody could tell if it reads as typed: {str(e)[:120]}"]})
             return 0.0, 0
