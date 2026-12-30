@@ -724,10 +724,12 @@ def best(cards: list[dict], n: int, verdicts=("kept",), cap: int | None = None, 
     lower = {w for c in [*cards, *before] for w in re.findall(r"\b[a-z][a-z'-]+", text(c))} if about is not None else set()
 
     def worn(c: dict) -> bool:
-        batch = [*before, *out]
+        # a built puzzle is one by construction (series.py) and shares only its frame and letters with the others (12-30:
+        # trial 23 kept four, and the frame's "comes" and the letters' overlap showed one)
+        batch = [x for x in [*before, *out] if not x.get("built")]
         if tics(c) & set().union(*map(tics, batch)):
             return True
-        if about is None:
+        if about is None or c.get("built"):
             return False
         echoed = Counter(w for x in batch for w in distinct(x, about))
         taken = set().union(*(names(x, lower) for x in batch))
@@ -808,7 +810,7 @@ def reader_prompt(cards: list[dict], kit: dict | None = None) -> str:
 
 First sort the posts by the point they make: posts that make the same claim or the same joke, even in other words or with one detail swapped (a limp for a spasm, Monday for Friday), share one point. A point is one claim about one thing, never a topic or a shape: this account posts in set formats, so posts in the same shape about different things (two different words mixed up, two different situations given the same card, two different objects' names, two different puzzles) are different points; two posts about the same situation that say different things are two points, and a true story or fact about a different person, event, place or thing is its own point. Then, for each post, say in plain words what it means and decide:
 - "clear": you knew at once what it means, and it made you stop: a surprise, a laugh, a wince or dread.
-- "lost": you had to guess or read it twice: it leans on something someone like you wouldn't know and the post doesn't explain (a term of art from finance, law, deals or science: EBITDA, add-back, peg, pro-rata; a coined term; a show, game, book, person or situation you weren't told about); a metaphor you have to decode; or its parts don't add up once read (who does what, and why it follows).
+- "lost": you had to guess or read it twice: it leans on something someone like you wouldn't know and the post doesn't explain (a term of art from finance, law, deals or science: EBITDA, add-back, peg, pro-rata; a coined term; a show, game, book, person or situation you weren't told about); a metaphor you have to decode; a sentence that does not read as English (two clauses run together, a word missing); or its parts don't add up once read (who does what, and why it follows).
 - "flat": you got it and would scroll on: a slogan or poster line, something everyone already knows, a pun, a second half that is the first thing anyone would think of, or the point of a line this account already posted (below), in other words.
 Return only a JSON array with one object per point, every post in exactly one point, points in the order of their first post:
 {{"point": "the point in plain words", "posts": [{{"n": a post's number, "means": "what it means, in plain words", "check": "clear" or "lost" or "flat", "why": "one short sentence; empty when clear"}}]}}"""
