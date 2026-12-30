@@ -9,6 +9,9 @@ before, two gaps in turn) rebuilds what is shown, so the first answer most peopl
 own numbers, so no two are alike.
 """
 import random
+from html import escape
+
+from . import pin_pages as P
 
 LETTERS = "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
 SHOWN = (5, 8)  # the fewest and most terms a post shows
@@ -125,6 +128,18 @@ def letters(r: random.Random, n: int):
     return t, f"two series take turns: the odd places step forward {up} letters, the even places step back {down}"
 
 
+def card(kind: str, terms: list[str], look: int) -> str:
+    """The series drawn as the post's picture, each term on its own tile and the gap on the last (12-30: on Threads the
+    puzzle posts that travel are pictures under a short question, 1-2K replies each; the one series posted as words had
+    1 like)."""
+    big = {1: 168, 2: 156, 3: 124, 4: 98}.get(max(map(len, terms)), 80)
+    css = (f"main{{grid-template-columns:repeat(3,1fr);grid-auto-rows:1fr;gap:26px;padding:34px 8px 40px}}"
+           f"b{{display:grid;place-items:center;border:7px solid var(--ink);border-radius:34px;font:900 {big}px/1 Onest;letter-spacing:-.04em;"
+           f"font-variant-numeric:tabular-nums}}b:last-child{{background:var(--c);border-color:var(--c);color:#fff}}")
+    tiles = "".join(f"<b>{escape(t)}</b>" for t in [*terms, "?"])
+    return P._page("wayfindr", look, css, f"<header><h1>What comes next?</h1><p>{escape(kind)}</p></header><main>{tiles}</main>")
+
+
 def build(r: random.Random, many: int) -> list[dict]:
     """`many` posts, each a series no naive rule rebuilds, with its answer and the rule (never posted)."""
     out: list[dict] = []
@@ -142,6 +157,7 @@ def build(r: random.Random, many: int) -> list[dict]:
         line = ", ".join(map(say, shown))
         if any(line in c["observation"] for c in out):
             continue
-        out.append({"observation": f"{'Letter' if word else 'Number'} series.\n{line}, ?\nWhat comes next?",
-                    "answer": f"{say(answer)}: {rule}.", "built": True})
+        kind = f"{'Letter' if word else 'Number'} series"
+        out.append({"observation": f"{kind}.\n{line}, ?\nWhat comes next?", "answer": f"{say(answer)}: {rule}.", "built": True,
+                    "html": card(kind, [say(v) for v in shown], r.randrange(3))})
     return out

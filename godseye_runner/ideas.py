@@ -1076,7 +1076,7 @@ def make_threads(client, job: dict, log=print) -> dict:
                     lately=[*brief.get("asks", []), *brief.get("notes", [])], log=log, until=start + DRAFT_BY)
         log(f"{p['project']}: {len(got['ideas'])} drafts in {round(time.monotonic() - start)}s")
         count, about = int(brief["count"]), subject(kit)
-        posts = [{"id": c["id"], "text": text(c), "pattern": c["angle"], "writer": c["writer"], "score": c["score"], **({"picture": c["picture"]} if c.get("picture") else {})}
+        posts = [{"id": c["id"], "text": text(c), "pattern": c["angle"], "writer": c["writer"], "score": c["score"], **{k: c[k] for k in ("picture", "html") if c.get(k)}}
                  for c in vetted(ask, EDITORS, got["ideas"], count, lambda todo, k: best(todo, 2 * k), lambda ok: best(ok, count, about=about), log, kit,
                                     until=start + EDIT_BY)]
         holds = [{"id": str(c.get("id")), "why": [*c.get("checks", []), *c.get("why", [])][:3] or [f"scored {c.get('score')} under the top posts' bar"],

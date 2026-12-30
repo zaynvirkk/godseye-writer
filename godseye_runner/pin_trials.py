@@ -184,7 +184,7 @@ def make_pins(client, job: dict, log=print) -> dict:
 
 
 def upload_pin(client, job: dict) -> dict:
-    """A booked pin's page as its picture, sent to the post waiting for it."""
+    """A booked post's page as its picture, sent to the post waiting for it: a pin, or a Threads puzzle's card (series.py)."""
     from playwright.sync_api import sync_playwright
 
     with sync_playwright() as pw:
