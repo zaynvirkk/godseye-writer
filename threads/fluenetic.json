@@ -18,6 +18,34 @@
  ],
  "ideas": {
   "angles": {
+   "say it anyway": {
+    "what": "One line that lets a person learning Spanish off the hook, or pushes them to open their mouth: about the accent, the mistakes, the family who switches to English, starting late, understanding everything and saying nothing. It takes their side.",
+    "why": "Each says one thing these people already feel and have not seen put so plainly, so they repost it as if they wrote it: that is me, I needed that, or I know someone like that.",
+    "from": "Threads, whole histories of faceless and text-first accounts, each post against its own account's median, 2026-12-30",
+    "words": 20,
+    "most": 1,
+    "voice": "typed as casually as the feed is, with commas where a reader needs them",
+    "style": "One whole sentence each, said straight to the learner by a friend who went through it: a permission, a push or a truth, never a little scene of what happened. No metaphors, no poetry, no 'it is not this, it is that', no slogan built from two matching halves.",
+    "models": [
+     {
+      "post": "Being bilingual is crazy because there's a whole side of your personality that only exists in another language.",
+      "likes": "10200 likes, 180 replies"
+     },
+     {
+      "post": "Being bilingual feels like having two personalities",
+      "likes": "1400 likes, 223 replies"
+     },
+     {
+      "post": "you’re allowed to begin again, as many times as it takes",
+      "likes": "2x its account's usual reach"
+     },
+     {
+      "post": "If you aren’t willing to suck, you’re never going to get good.",
+      "likes": "4x its account's usual reach"
+     }
+    ],
+    "test": "Does it let someone off, cheer them on or say what it is like to be them, as a person learning or living in two languages?"
+   },
    "ask the learners": {
     "what": "One question about the reader's own Spanish that learners and native speakers can both answer in a few words: a favourite word, a word that fooled them, the moment it clicked, what they still avoid saying, who they are learning it for. One question, asked once, with no example answers and nothing crude.",
     "from": "12-30: the niche's real posts with their numbers; the same models wrote staged scenes from rule lists and real-sounding posts from real posts",
@@ -44,31 +72,9 @@
       "post": "When did BILINGUAL start automatically meaning English and Spanish?",
       "likes": "397 likes, 501 replies"
      }
-    ]
-   },
-   "life in two languages": {
-    "what": "One true thing about living in or learning a second language that everyone who has tried it knows and nobody warned them about: who you are in it, what goes quiet, what your brain does, the partner's family table, the phone call. Said flatly.",
-    "from": "12-30: the niche's real posts with their numbers; the same models wrote staged scenes from rule lists and real-sounding posts from real posts",
-    "words": 25,
-    "most": 2,
-    "models": [
-     {
-      "post": "Being bilingual is crazy because there's a whole side of your personality that only exists in another language.",
-      "likes": "10200 likes, 180 replies"
-     },
-     {
-      "post": "Being bilingual feels like having two personalities",
-      "likes": "1400 likes, 223 replies"
-     },
-     {
-      "post": "My boyfriend is learning Mandarin on Duolingo so he can speak to my parents. It'll be really funny when he finds out they don't speak Mandarin.",
-      "likes": "7900 likes, 240 replies"
-     },
-     {
-      "post": "Learning Spanish is understanding an entire podcast and then forgetting how to say \"fork\" at dinner.",
-      "likes": "a learner's page, 12-28"
-     }
-    ]
+    ],
+    "why": "Each asks one thing everyone it is aimed at can answer at once from their own life, where the answers would all be different and fun to read. Nobody has to think, look anything up or own up to something shameful.",
+    "test": "Is it a question, or a call for answers, that people reply to with their own experience, taste or opinion?"
    },
    "what do you call it": {
     "what": "One everyday thing that Spanish speakers have many words for, two or three of those words, and the question of which one the reader grew up with or was taught. Every word must really be used for it. No country claimed unless certain.",
@@ -88,7 +94,9 @@
       "post": "Do the Spanish mock Mexicans, Argentinians, Cubans, etc for the way they pronounce things like the English do with Americans?",
       "likes": "374 likes, 242 replies"
      }
-    ]
+    ],
+    "why": "Each asks one thing everyone it is aimed at can answer at once from their own life, where the answers would all be different and fun to read. Nobody has to think, look anything up or own up to something shameful.",
+    "test": "Is it a question, or a call for answers, that people reply to with their own experience, taste or opinion?"
    }
   },
   "overused": [
@@ -540,9 +548,31 @@
     "replies": 242,
     "reposts": 2,
     "shares": 4
+   },
+   {
+    "post": "you’re allowed to begin again, as many times as it takes",
+    "likes": 1500,
+    "replies": 27,
+    "reposts": 299,
+    "shares": 28
+   },
+   {
+    "post": "If you aren’t willing to suck, you’re never going to get good.",
+    "likes": 1300,
+    "replies": 42,
+    "reposts": 75,
+    "shares": 23
    }
   ],
   "staged": [
+   "Kids understand your español (Spanish) right away. Adults keep offering help in English.",
+   "Someone tells you your español (Spanish) is really good and you are still deciding if it is true.",
+   "Every sentence in español (Spanish) starts with a small apology for the accent.",
+   "Forty minutes after a conversation ends, every word you wanted to say in español (Spanish) arrives.",
+   "Nobody corrects your Spanish. They repeat your sentence back in the right form and wait.",
+   "Ordering lunch in Spanish is easy. Calling the doctor to move an appointment is not.",
+   "Your partner becomes a simultaneous interpreter at family dinner and stops eating.",
+   "An hour of Spanish conversation leaves you more tired than a full workday.",
    "A guest tells the host the cosa (thing) is very comfortable.\nThey meant the casa (house).\nWhat word did you mix up?",
    "Understanding a full political debate on the news.\nForgetting how to say azúcar, sugar, at the cafe.",
    "A group speaks English until you arrive.\nThen the whole room switches to Spanish.",

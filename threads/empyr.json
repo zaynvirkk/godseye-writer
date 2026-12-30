@@ -24,6 +24,95 @@
  ],
  "ideas": {
   "angles": {
+   "the hard truth": {
+    "what": "One hard truth about money, work, selling, bargaining or the people around you when you try to build something. The reader has felt it and never put it that plainly. It takes a side.",
+    "why": "Each says one thing these people already feel and have not seen put so plainly, so they repost it as if they wrote it: that is me, I needed that, or I know someone like that.",
+    "from": "Threads, whole histories of faceless and text-first accounts, each post against its own account's median, 2026-12-30",
+    "words": 28,
+    "most": 3,
+    "models": [
+     {
+      "post": "Not being able to work is worse than having to work.",
+      "likes": "5x its account's usual reach"
+     },
+     {
+      "post": "A lot of money sits on the other side of being willing to get rejected by strangers.",
+      "likes": "4x its account's usual reach"
+     },
+     {
+      "post": "The less you've built, the more you criticize.",
+      "likes": "25x its account's usual reach"
+     },
+     {
+      "post": "You underestimate the power of being funny.\nFor dating.\nFor making money.\nFor making friends.",
+      "likes": "36x its account's usual reach"
+     },
+     {
+      "post": "Most people won’t make the big money because they can’t say no to the fast money.",
+      "likes": "3x its account's usual reach"
+     },
+     {
+      "post": "You can tell how successful someone will be by how quickly they execute something they learn.",
+      "likes": "4x its account's usual reach"
+     },
+     {
+      "post": "Never wrestle with a pig. You both get dirty... but the pig likes it.\n*Favorite piece of advice from my Dad.",
+      "likes": "10x its account's usual reach"
+     },
+     {
+      "post": "No one is going to make room for you. You have to make room for yourself.",
+      "likes": "4x its account's usual reach"
+     },
+     {
+      "post": "I love this line “I don’t take constructive criticism from people who haven’t constructed sh*t.”",
+      "likes": "5x its account's usual reach"
+     },
+     {
+      "post": "It’s impossible to control a man who needs nothing.",
+      "likes": "8x its account's usual reach"
+     },
+     {
+      "post": "The sooner you accept that everything is your fault, the sooner you can do something about it.",
+      "likes": "7x its account's usual reach"
+     }
+    ],
+    "test": "Is it a verdict on how people behave around money, work or ambition, the reader included? Explaining how a contract, a payment term or a tax works is a no."
+   },
+   "how to stay broke": {
+    "what": "A two or three line list of the comfortable things that keep people broke, small or underpaid, or its opposite. Each line a few blunt words. The reader sees themselves in one of them.",
+    "why": "Each says one thing these people already feel and have not seen put so plainly, so they repost it as if they wrote it: that is me, I needed that, or I know someone like that.",
+    "from": "Threads, whole histories of faceless and text-first accounts, each post against its own account's median, 2026-12-30",
+    "words": 24,
+    "most": 5,
+    "voice": "each part on its own line",
+    "models": [
+     {
+      "post": "How to stay poor:\nRead books. Do nothing.",
+      "likes": "59x its account's usual reach"
+     },
+     {
+      "post": "How to stay poor:\nPrioritize looking rich over being rich.",
+      "likes": "12x its account's usual reach"
+     },
+     {
+      "post": "Build shit.\nSell shit.\nLead people.\nIf you can do one, you can make a lot of money.\nIf you can do two, you can make generational wealth.\nIf you can do all three, you can do whatever you want.",
+      "likes": "8x its account's usual reach"
+     },
+     {
+      "post": "First, they make fun of you.\nThen, they say you're crazy.\nThen... they ask you how you did it.",
+      "likes": "16x its account's usual reach"
+     },
+     {
+      "post": "Weak men protect their excuses.\nStrong men protect their ambitions.",
+      "likes": "8x its account's usual reach"
+     },
+     {
+      "post": "Underrated truth… first you just do it, then you do it well.",
+      "likes": "12x its account's usual reach"
+     }
+    ],
+    "test": "Is it a short run of plain lines about habits that keep people down or get them ahead?"
+   },
    "ask the owners": {
     "what": "One question to people who run a business, freelance or negotiate their pay, about what a deal, a client or a contract taught them. Everyone who has been paid late, haggled with or caught by the small print has an answer. One question, asked once, the way one owner asks another over a beer, about something nearly all of them have been through, never one rare event.",
     "from": "12-30: the niche's real posts with their numbers; the same models wrote staged scenes from rule lists and real-sounding posts from real posts",
@@ -46,51 +135,9 @@
       "post": "Tell me about your small business and what you love most about it.",
       "likes": "41 likes, 102 replies"
      }
-    ]
-   },
-   "how do you handle it": {
-    "what": "One question about how they handle a choice every owner, freelancer or negotiator keeps meeting: a discount asked for, a client to let go, a price to raise, a late payer, a quiet month, a friend who wants a deal. They answer with what they actually do. Name the choice plainly, asked once.",
-    "from": "12-30: the niche's real posts with their numbers; the same models wrote staged scenes from rule lists and real-sounding posts from real posts",
-    "words": 25,
-    "most": 2,
-    "models": [
-     {
-      "post": "As a business person, what do you do on days you have no clients and you have no sales ?",
-      "likes": "68 likes, 82 replies"
-     },
-     {
-      "post": "Tech startup founders, how did you find your founding team? Especially marketing people? Asking because building solo is a lot 😅",
-      "likes": "52 likes, 60 replies"
-     },
-     {
-      "post": "Small business owners, genuine question 👀\nWhat's the one thing you're struggling with the most right now?\n1. Getting quality leads\n2. Converting leads into customers\n3. Running profitable ads\n4. Getting consistent sales\nI'm curious to know what's actually happening behind the scenes of small busine",
-      "likes": "7 likes, 30 replies"
-     }
-    ]
-   },
-   "a take owners argue about": {
-    "what": "One plain opinion about clients, pricing, bosses, buyers or deals that people who have been there would back loudly and others would argue with. One sentence, said straight.",
-    "from": "12-30: the niche's real posts with their numbers; the same models wrote staged scenes from rule lists and real-sounding posts from real posts",
-    "words": 25,
-    "most": 1,
-    "models": [
-     {
-      "post": "Business owner to business owner, it's okay to want NOTHING but a slow private life, & a small business that pay your bills.",
-      "likes": "1900 likes, 54 replies"
-     },
-     {
-      "post": "Entrepreneurship is not for most people. If you're allergic to risk and long term effort without the payoff - don't do it.",
-      "likes": "234 likes, 26 replies"
-     },
-     {
-      "post": "If there's one thing I never dream of as a small business owner, it's a storefront. Count me OUT.",
-      "likes": "53 likes, 41 replies"
-     },
-     {
-      "post": "A modern day horror story. Company wide email from the CEO. Good news! We've been bought by a private equity company!",
-      "likes": "261 likes, 29 replies"
-     }
-    ]
+    ],
+    "why": "Each asks one thing everyone it is aimed at can answer at once from their own life, where the answers would all be different and fun to read. Nobody has to think, look anything up or own up to something shameful.",
+    "test": "Is it a question, or a call for answers, that people reply to with their own experience, taste or opinion?"
    }
   },
   "overused": [
@@ -491,9 +538,138 @@
     "replies": 0,
     "reposts": 0,
     "shares": 0
+   },
+   {
+    "post": "Not being able to work is worse than having to work.",
+    "likes": 1700,
+    "replies": 57,
+    "reposts": 67,
+    "shares": 8
+   },
+   {
+    "post": "A lot of money sits on the other side of being willing to get rejected by strangers.",
+    "likes": 1400,
+    "replies": 40,
+    "reposts": 77,
+    "shares": 30
+   },
+   {
+    "post": "The less you've built, the more you criticize.",
+    "likes": 7400,
+    "replies": 150,
+    "reposts": 1600,
+    "shares": 324
+   },
+   {
+    "post": "You underestimate the power of being funny.\nFor dating.\nFor making money.\nFor making friends.",
+    "likes": 17200,
+    "replies": 115,
+    "reposts": 505,
+    "shares": 63
+   },
+   {
+    "post": "Most people won’t make the big money because they can’t say no to the fast money.",
+    "likes": 908,
+    "replies": 38,
+    "reposts": 57,
+    "shares": 13
+   },
+   {
+    "post": "You can tell how successful someone will be by how quickly they execute something they learn.",
+    "likes": 1300,
+    "replies": 56,
+    "reposts": 61,
+    "shares": 18
+   },
+   {
+    "post": "Never wrestle with a pig. You both get dirty... but the pig likes it.\n*Favorite piece of advice from my Dad.",
+    "likes": 3600,
+    "replies": 50,
+    "reposts": 564,
+    "shares": 52
+   },
+   {
+    "post": "No one is going to make room for you. You have to make room for yourself.",
+    "likes": 1400,
+    "replies": 38,
+    "reposts": 92,
+    "shares": 9
+   },
+   {
+    "post": "I love this line “I don’t take constructive criticism from people who haven’t constructed sh*t.”",
+    "likes": 1600,
+    "replies": 41,
+    "reposts": 255,
+    "shares": 43
+   },
+   {
+    "post": "It’s impossible to control a man who needs nothing.",
+    "likes": 2500,
+    "replies": 72,
+    "reposts": 199,
+    "shares": 37
+   },
+   {
+    "post": "The sooner you accept that everything is your fault, the sooner you can do something about it.",
+    "likes": 2300,
+    "replies": 60,
+    "reposts": 205,
+    "shares": 42
+   },
+   {
+    "post": "How to stay poor:\nRead books. Do nothing.",
+    "likes": 22100,
+    "replies": 163,
+    "reposts": 678,
+    "shares": 104
+   },
+   {
+    "post": "How to stay poor:\nPrioritize looking rich over being rich.",
+    "likes": 4200,
+    "replies": 42,
+    "reposts": 209,
+    "shares": 36
+   },
+   {
+    "post": "Build shit.\nSell shit.\nLead people.\nIf you can do one, you can make a lot of money.\nIf you can do two, you can make generational wealth.\nIf you can do all three, you can do whatever you want.",
+    "likes": 2400,
+    "replies": 63,
+    "reposts": 153,
+    "shares": 129
+   },
+   {
+    "post": "First, they make fun of you.\nThen, they say you're crazy.\nThen... they ask you how you did it.",
+    "likes": 6400,
+    "replies": 146,
+    "reposts": 574,
+    "shares": 46
+   },
+   {
+    "post": "Weak men protect their excuses.\nStrong men protect their ambitions.",
+    "likes": 2700,
+    "replies": 35,
+    "reposts": 161,
+    "shares": 16
+   },
+   {
+    "post": "Underrated truth… first you just do it, then you do it well.",
+    "likes": 5100,
+    "replies": 49,
+    "reposts": 406,
+    "shares": 27
    }
   ],
   "staged": [
+   "Nobody is deciding about you in a stalled deal. They are solving a problem inside their own company, and that sets your price.",
+   "Signups are easy to count and easy to brag about. What a group signed last spring still pays today is the only honest number.",
+   "You can hire someone far smarter than you. What you cannot outsource is deciding the question, then checking their answer fits your problem.",
+   "Monthly fees buy access to you, not hours of you. The second it turns into hours, the client owns your calendar.",
+   "Gross margin on a perishable deal looks solid until you count the days between paying the grower and collecting from the buyer. The float eats the profit.",
+   "A model that balances perfectly in the spreadsheet still fails in the market because the assumptions that make it balance are the ones reality breaks first.",
+   "Exposure instead of money is a client asking you to buy a job at your own price.",
+   "Nobody pays more because they were convinced, they pay more because they ran out of alternatives.",
+   "Asking for an hour to pick your brain is the meeting where you do all the work and no money moves.",
+   "Clients call scope creep a quick question until the invoice reflects the real hours.",
    "You sign to sell the firm for $8 million.\nA material adverse change clause lets the buyer walk if the business deteriorates.\nOne major client leaves before closing.\nThe buyer walks and the sale is worth zero.",
    "The buyer agrees to pay $200 million for the company.\nA break-up fee requires the buyer to pay $10 million if they walk.\nFinancing fails and the deal dies.\nThe seller keeps $10 million and still owns the company.",
    "You sell your business for $10 million.\nSix million is an earn-out tied to profit.\nProfit misses by one deal.\nYou take $4 million.",

@@ -18,6 +18,101 @@
  ],
  "ideas": {
   "angles": {
+   "the push": {
+    "what": "One line that gets someone who is hesitating today off the sofa and into the gym: on a bad day, a tired day, a day they missed, a week they fell off. A friend's text, never a coach's slogan.",
+    "why": "Each says one thing these people already feel and have not seen put so plainly, so they repost it as if they wrote it: that is me, I needed that, or I know someone like that.",
+    "from": "Threads, whole histories of faceless and text-first accounts, each post against its own account's median, 2026-12-30",
+    "words": 14,
+    "most": 2,
+    "style": "Most run on as one plain sentence said to one friend, never a report of what happened followed by a verdict. No metaphors, no wordplay, no poetry, no slogan built from two matching halves.",
+    "voice": "all lowercase, the way a text to a friend looks",
+    "models": [
+     {
+      "post": "shit day? go gym.",
+      "likes": "9x its account's usual reach"
+     },
+     {
+      "post": "go gym. I promise it’ll help with whatever shit you’re dealing with",
+      "likes": "4x its account's usual reach"
+     },
+     {
+      "post": "don’t skip the gym today",
+      "likes": "4x its account's usual reach"
+     },
+     {
+      "post": "a short workout is better than no workout",
+      "likes": "3x its account's usual reach"
+     },
+     {
+      "post": "you never regret going to the gym",
+      "likes": "2x its account's usual reach"
+     },
+     {
+      "post": "you’re allowed to begin again, as many times as it takes",
+      "likes": "2x its account's usual reach"
+     },
+     {
+      "post": "seriously, get back in the gym",
+      "likes": "2x its account's usual reach"
+     },
+     {
+      "post": "it takes months and years, not days and weeks",
+      "likes": "3x its account's usual reach"
+     },
+     {
+      "post": "go gym and eat right. it’s that simple",
+      "likes": "2x its account's usual reach"
+     }
+    ],
+    "test": "Is it said to someone who might not train today, or who fell off, to get them going or make coming back feel fine?"
+   },
+   "gym people": {
+    "what": "One line that a person who loves training would wear on a shirt: what the gym is to them, how it beats everything else, the small thing that makes their day in there. Said with love and total conviction.",
+    "why": "Each says one thing these people already feel and have not seen put so plainly, so they repost it as if they wrote it: that is me, I needed that, or I know someone like that.",
+    "from": "Threads, whole histories of faceless and text-first accounts, each post against its own account's median, 2026-12-30",
+    "words": 16,
+    "most": 2,
+    "voice": "all lowercase, the way a text to a friend looks",
+    "models": [
+     {
+      "post": "every job should come with a free gym membership, I said what I said",
+      "likes": "4x its account's usual reach"
+     },
+     {
+      "post": "training alone is a kind of therapy",
+      "likes": "3x its account's usual reach"
+     },
+     {
+      "post": "there’s nothing better than an empty gym",
+      "likes": "3x its account's usual reach"
+     },
+     {
+      "post": "gym is my love language",
+      "likes": "2x its account's usual reach"
+     },
+     {
+      "post": "gym doesn’t leave you on read",
+      "likes": "2x its account's usual reach"
+     },
+     {
+      "post": "when you’re locked in, a rest day is harder than going gym",
+      "likes": "2x its account's usual reach"
+     },
+     {
+      "post": "some days you hit PRs. some days you just survive",
+      "likes": "2x its account's usual reach"
+     },
+     {
+      "post": "wish someone would look at me the way I look at an empty gym",
+      "likes": "2x its account's usual reach"
+     },
+     {
+      "post": "my love language is going gym together",
+      "likes": "2x its account's usual reach"
+     }
+    ],
+    "test": "Does it say how much someone loves the gym or what training means to them? Describing something that happens in a gym, or a training tip, is a no."
+   },
    "ask the lifters": {
     "what": "One question about the reader's own training that every regular can answer in a few words: showing up, the exercise they dread, what got a stuck lift moving, the habit they know is silly, what other people do in their gym, the first time someone noticed. One question, asked once.",
     "from": "12-30: the niche's real posts with their numbers; the same models wrote staged scenes from rule lists and real-sounding posts from real posts",
@@ -44,51 +139,9 @@
       "post": "What's your current gym obsession? An exercise, an outfit, literally anything.",
       "likes": "348 likes, 295 replies"
      }
-    ]
-   },
-   "caught doing it": {
-    "what": "One small thing nearly every lifter does, notices or feels and never says out loud, said flatly as a fact about lifters or about you. It is funny because it is exactly true.",
-    "from": "12-30: the niche's real posts with their numbers; the same models wrote staged scenes from rule lists and real-sounding posts from real posts",
-    "words": 25,
-    "most": 2,
-    "models": [
-     {
-      "post": "why does nobody talk about how the gym changes the way you WALK",
-      "likes": "11900 likes, 142 replies"
-     },
-     {
-      "post": "No gym crush in sight, what am I supposed to look at between sets",
-      "likes": "280 likes, 26 replies"
-     },
-     {
-      "post": "how long till leg day doesn't suck?",
-      "likes": "37 likes, 161 replies"
-     },
-     {
-      "post": "The strongest person's warm-up is somebody's PR, and both of them started with the empty bar.",
-      "likes": "this account's own, among its most viewed"
-     }
-    ]
-   },
-   "a take lifters argue about": {
-    "what": "One plain opinion about training, gyms or gym people that half of all lifters would back and the other half would argue with. Said once, straight, with no build-up. Never about anyone's body.",
-    "from": "12-30: the niche's real posts with their numbers; the same models wrote staged scenes from rule lists and real-sounding posts from real posts",
-    "words": 25,
-    "most": 2,
-    "models": [
-     {
-      "post": "I genuinely think gym bro culture is dying. Normal guys are realizing they don't need to train 6 days a week for 2 hours.",
-      "likes": "429 likes, 105 replies"
-     },
-     {
-      "post": "Men start lifting after a breakup as if their muscles were the problem.",
-      "likes": "11600 likes, 2000 replies"
-     },
-     {
-      "post": "Going to the gym is starting to feel more and more like going to a strip club.",
-      "likes": "386 replies, 58 reposts"
-     }
-    ]
+    ],
+    "why": "Each asks one thing everyone it is aimed at can answer at once from their own life, where the answers would all be different and fun to read. Nobody has to think, look anything up or own up to something shameful.",
+    "test": "Is it a question, or a call for answers, that people reply to with their own experience, taste or opinion?"
    }
   },
   "overused": [
@@ -403,9 +456,148 @@
     "replies": 0,
     "reposts": 0,
     "shares": 0
+   },
+   {
+    "post": "shit day? go gym.",
+    "likes": 8100,
+    "replies": 95,
+    "reposts": 1500,
+    "shares": 320
+   },
+   {
+    "post": "go gym. I promise it’ll help with whatever shit you’re dealing with",
+    "likes": 4100,
+    "replies": 59,
+    "reposts": 763,
+    "shares": 81
+   },
+   {
+    "post": "don’t skip the gym today",
+    "likes": 4200,
+    "replies": 95,
+    "reposts": 389,
+    "shares": 154
+   },
+   {
+    "post": "a short workout is better than no workout",
+    "likes": 2900,
+    "replies": 34,
+    "reposts": 312,
+    "shares": 22
+   },
+   {
+    "post": "you never regret going to the gym",
+    "likes": 2400,
+    "replies": 57,
+    "reposts": 339,
+    "shares": 19
+   },
+   {
+    "post": "you’re allowed to begin again, as many times as it takes",
+    "likes": 1500,
+    "replies": 27,
+    "reposts": 299,
+    "shares": 28
+   },
+   {
+    "post": "seriously, get back in the gym",
+    "likes": 2100,
+    "replies": 71,
+    "reposts": 298,
+    "shares": 46
+   },
+   {
+    "post": "it takes months and years, not days and weeks",
+    "likes": 2800,
+    "replies": 63,
+    "reposts": 463,
+    "shares": 61
+   },
+   {
+    "post": "go gym and eat right. it’s that simple",
+    "likes": 2600,
+    "replies": 53,
+    "reposts": 344,
+    "shares": 20
+   },
+   {
+    "post": "every job should come with a free gym membership, I said what I said",
+    "likes": 4600,
+    "replies": 83,
+    "reposts": 453,
+    "shares": 37
+   },
+   {
+    "post": "training alone is a kind of therapy",
+    "likes": 2900,
+    "replies": 38,
+    "reposts": 612,
+    "shares": 61
+   },
+   {
+    "post": "there’s nothing better than an empty gym",
+    "likes": 2900,
+    "replies": 53,
+    "reposts": 500,
+    "shares": 30
+   },
+   {
+    "post": "gym is my love language",
+    "likes": 2100,
+    "replies": 28,
+    "reposts": 390,
+    "shares": 38
+   },
+   {
+    "post": "gym doesn’t leave you on read",
+    "likes": 2000,
+    "replies": 42,
+    "reposts": 308,
+    "shares": 42
+   },
+   {
+    "post": "when you’re locked in, a rest day is harder than going gym",
+    "likes": 2000,
+    "replies": 26,
+    "reposts": 289,
+    "shares": 42
+   },
+   {
+    "post": "some days you hit PRs. some days you just survive",
+    "likes": 1800,
+    "replies": 28,
+    "reposts": 325,
+    "shares": 52
+   },
+   {
+    "post": "wish someone would look at me the way I look at an empty gym",
+    "likes": 1900,
+    "replies": 27,
+    "reposts": 294,
+    "shares": 39
+   },
+   {
+    "post": "my love language is going gym together",
+    "likes": 1400,
+    "replies": 9,
+    "reposts": 364,
+    "shares": 42
    }
   ],
   "staged": [
+   "You ask for a spot then get mad when they touch the bar early.",
+   "That gym scale is wrong. You still step on it every week.",
+   "You skip leg day when life gets busy but never miss arm day.",
+   "You stretch for a long time then skip the warmup sets that actually matter.",
+   "You count the plates on the next rack to see if you are stronger.",
+   "You film your set to check form but watch your face",
+   "You count rest by songs not seconds",
+   "You hit a PR on a random Tuesday and tell nobody",
+   "Your grip gives out long before your back does, on every row.",
+   "Food eaten after lifting tastes better than food eaten any other way.",
+   "Some sessions go badly and you still walk out in a better mood.",
+   "You deload when life gets hard and call it planned",
+   "Once the gym empties out, everybody finds extra reps in the last set.",
    "You spot someone your size. You both add weight after they rack it.",
    "You feel a pump in a muscle you didn't know existed. You spend the rest period searching for it in the mirror.",
    "You stare at the bar with total focus. You're actually just trying to remember if you locked the front door.",
@@ -428,8 +620,7 @@
    "You're locked in for the set. Then you notice someone is watching your form.",
    "You count the ceiling tiles between sets. You lose count and start over.",
    "You think you need a pre-workout. You just need the empty bar.",
-   "The strength is there in the mirror.\nIt is missing on the bar.\nWhat closed the gap?",
-   "You want a new program. You just haven't beaten this one yet."
+   "The strength is there in the mirror.\nIt is missing on the bar.\nWhat closed the gap?"
   ]
  },
  "lists": true

@@ -18,10 +18,63 @@
  ],
  "ideas": {
   "angles": {
+   "the badge": {
+    "what": "One line that a person who loves the dark side of things would wear as a name tag: goth, horror, witchy, sleepless, haunted, unlucky, unbothered. It claims the strange thing proudly and it is funny because they mean it.",
+    "why": "Each says one thing these people already feel and have not seen put so plainly, so they repost it as if they wrote it: that is me, I needed that, or I know someone like that.",
+    "from": "Threads, whole histories of faceless and text-first accounts, each post against its own account's median, 2026-12-30",
+    "words": 17,
+    "most": 1,
+    "designs": true,
+    "voice": "typed as casually as the feed is, with commas where a reader needs them",
+    "style": "One whole sentence each, the way someone would say it out loud to a friend, never a run of clipped fragments. No poetry: a stranger gets it at first sight. A known phrase bent to the dark side is welcome, as in the feed. Half of them name no design's words at all.",
+    "models": [
+     {
+      "post": "it was never a phase",
+      "likes": "79x its account's usual reach"
+     },
+     {
+      "post": "I need an emotional support gargoyle.",
+      "likes": "15x its account's usual reach"
+     },
+     {
+      "post": "Resting witch face.",
+      "likes": "13x its account's usual reach"
+     },
+     {
+      "post": "Horror really is the best genre.",
+      "likes": "11x its account's usual reach"
+     },
+     {
+      "post": "Let’s burn in hell together 🥀",
+      "likes": "11x its account's usual reach"
+     },
+     {
+      "post": "Love me like my demons do. 🖤 blackcraft",
+      "likes": "4x its account's usual reach"
+     },
+     {
+      "post": "could really use an exorcism rn",
+      "likes": "4x its account's usual reach"
+     },
+     {
+      "post": "Thou shall not talk to me before coffee ☕️",
+      "likes": "2x its account's usual reach"
+     },
+     {
+      "post": "The exorcist is my comfort movie.",
+      "likes": "2x its account's usual reach"
+     },
+     {
+      "post": "Grace? Never heard of her.. /",
+      "likes": "2x its account's usual reach"
+     }
+    ],
+    "test": "Does it say who the person posting it is: their taste, their mood, what they love, what they are like? Describing a scene or an event is a no."
+   },
    "ask the dark crowd": {
     "what": "One question to people who love tarot, cryptids, spooky things, true crime podcasts or a dark joke, about their own picks, beliefs and habits. The odder and more exact the question, the better the answers. It is about the thing the design is named for. One question, asked once.",
     "from": "12-30: the niche's real posts with their numbers; the same models wrote staged scenes from rule lists and real-sounding posts from real posts",
-    "words": 25,
+    "words": 16,
     "most": 2,
     "designs": true,
     "models": [
@@ -45,69 +98,9 @@
       "post": "Horror fans, what was the best horror you've read this year?",
       "likes": "145 likes, 141 replies"
      }
-    ]
-   },
-   "one of us": {
-    "what": "One habit, stance or thought that people like this have and would repost as their own: said with total confidence or caught in the act. Never a scene, never a scare. It belongs beside the design's picture, and never repeats the words printed on it.",
-    "from": "12-30: the niche's real posts with their numbers; the same models wrote staged scenes from rule lists and real-sounding posts from real posts",
-    "words": 20,
-    "most": 2,
-    "designs": true,
-    "models": [
-     {
-      "post": "spooky season is a mindset",
-      "likes": "539 likes, 53 replies"
-     },
-     {
-      "post": "If I'm listening to your true crime podcast and you say \"unalived,\" I'm turning it off. Immediately.",
-      "likes": "1600 likes, 133 replies"
-     },
-     {
-      "post": "Horror really is the best genre.",
-      "likes": "363 likes, 44 reposts, a dark clothing shop"
-     },
-     {
-      "post": "Spooky Season officially starts on September First and no I will not be taking criticisms.",
-      "likes": "94 likes, 51 replies"
-     },
-     {
-      "post": "Not a phase, Grandma…",
-      "likes": "a dark clothing shop's best line beside its tee, 9 shares"
-     }
-    ]
-   },
-   "wondering about it": {
-    "what": "One daft, oddly logical thought about a cryptid, a tarot card, a skeleton, a ghost, a raven or the moon, the kind that arrives in the shower and has to be told to someone. Gentle and funny, never scary. It is about the creature or card the design is named for.",
-    "from": "12-30: the niche's real posts with their numbers; the same models wrote staged scenes from rule lists and real-sounding posts from real posts",
-    "words": 22,
-    "most": 2,
-    "designs": [
-     "The Moon",
-     "The Tower",
-     "The Lovers",
-     "Quoth the Raven",
-     "Cryptid Society",
-     "Cryptids Don't Believe in You",
-     "Scream at the Moon",
-     "Spirit Board",
-     "Bare Bones",
-     "It's All Connected",
-     "Bad Luck Club"
     ],
-    "models": [
-     {
-      "post": "i wonder what mothman was like as caterpillarboy",
-      "likes": "6800 likes, 531 reposts, 422 shares"
-     },
-     {
-      "post": "I'm not sure sight hounds are dogs. I think they might be cryptids that have convinced us they're dogs.",
-      "likes": "676 replies, 166 reposts"
-     },
-     {
-      "post": "The collective vibe right now feels like the Tower card took Adderall.",
-      "likes": "2700 likes, 394 reposts"
-     }
-    ]
+    "why": "Each asks one thing everyone it is aimed at can answer at once from their own life, where the answers would all be different and fun to read. Nobody has to think, look anything up or own up to something shameful.",
+    "test": "Is it a question, or a call for answers, that people reply to with their own experience, taste or opinion?"
    }
   },
   "overused": [
@@ -543,9 +536,93 @@
     "replies": 8,
     "reposts": 19,
     "shares": 33
+   },
+   {
+    "post": "it was never a phase",
+    "likes": 27200,
+    "replies": 1700,
+    "reposts": 2800,
+    "shares": 0
+   },
+   {
+    "post": "I need an emotional support gargoyle.",
+    "likes": 445,
+    "replies": 29,
+    "reposts": 64,
+    "shares": 4
+   },
+   {
+    "post": "Resting witch face.",
+    "likes": 440,
+    "replies": 4,
+    "reposts": 58,
+    "shares": 1
+   },
+   {
+    "post": "Horror really is the best genre.",
+    "likes": 363,
+    "replies": 9,
+    "reposts": 44,
+    "shares": 1
+   },
+   {
+    "post": "Let’s burn in hell together 🥀",
+    "likes": 371,
+    "replies": 13,
+    "reposts": 48,
+    "shares": 1
+   },
+   {
+    "post": "Love me like my demons do. 🖤 blackcraft",
+    "likes": 143,
+    "replies": 4,
+    "reposts": 18,
+    "shares": 3
+   },
+   {
+    "post": "could really use an exorcism rn",
+    "likes": 127,
+    "replies": 3,
+    "reposts": 19,
+    "shares": 0
+   },
+   {
+    "post": "Thou shall not talk to me before coffee ☕️",
+    "likes": 65,
+    "replies": 4,
+    "reposts": 7,
+    "shares": 0
+   },
+   {
+    "post": "The exorcist is my comfort movie.",
+    "likes": 77,
+    "replies": 8,
+    "reposts": 3,
+    "shares": 0
+   },
+   {
+    "post": "Grace? Never heard of her.. /",
+    "likes": 61,
+    "replies": 3,
+    "reposts": 5,
+    "shares": 0
    }
   ],
   "staged": [
+   "That bad feeling about someone has been right every single time.",
+   "Sent at 9:04. Still rereading those four words at midnight.",
+   "Horror fans check who survives first, then call the ending obvious.",
+   "Your relationship runs entirely on screenshots and both of you are fine.",
+   "Your skeleton has better posture than you ever will.",
+   "Luck avoids you like a cat avoids water. Same energy.",
+   "Every episode gets paused for a snack and the last twenty minutes are gone.",
+   "Sick days still run the same three episodes and nothing else gets watched.",
+   "Full moon nights make the group chat either prophetic or completely unhinged.",
+   "The planchette moves fastest when someone asks about the wifi password.",
+   "Bigfoot avoids cameras because he refuses to sign a model release.",
+   "Everyone has one cryptid they would defend to a complete stranger.",
+   "Nobody reads for their own family because the cards would just confirm it.",
+   "Mothman definitely judges your late night snack choices.",
    "Treating the woods like a gated community.",
    "You howled at the moon.\nThe opossum on the trash can never stopped.",
    "Everyone stopped replying after the joke was about them.\nThe Tower.",
@@ -567,9 +644,7 @@
    "Drinking black coffee while re-reading a rude email from 2018.",
    "An invitation to a reunion with people who peaked in high school.",
    "Skeletons do not let go.",
-   "The layoff email arrives and your badge stops working is the Tower.",
-   "You apologize for the dream you had about them is the Overthinker.",
-   "You knocked on wood. The cat under the ladder already took it."
+   "The layoff email arrives and your badge stops working is the Tower."
   ]
  },
  "lists": false,

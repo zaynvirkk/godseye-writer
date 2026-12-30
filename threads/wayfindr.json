@@ -19,6 +19,94 @@
  ],
  "ideas": {
   "angles": {
+   "a sign of it": {
+    "what": "One thing that shows a person is really clever, or only thinks they are, in how they treat others, argue, listen, admit things or handle being wrong. The reader recognises themselves, or someone they work with. An observation about character, never a claim about tests or science.",
+    "why": "Each says one thing these people already feel and have not seen put so plainly, so they repost it as if they wrote it: that is me, I needed that, or I know someone like that.",
+    "from": "Threads, whole histories of faceless and text-first accounts, each post against its own account's median, 2026-12-30",
+    "words": 24,
+    "most": 2,
+    "models": [
+     {
+      "post": "A sign of emotional intelligence is refusing to inflict a bad mood on others.",
+      "likes": "12x its account's usual reach"
+     },
+     {
+      "post": "A mark of intelligence is the ability to disagree with yourself.",
+      "likes": "3x its account's usual reach"
+     },
+     {
+      "post": "The goal is not to be the smartest person in the room. It’s to make the room smarter.",
+      "likes": "3x its account's usual reach"
+     },
+     {
+      "post": "The way you handle someone making a mistake says a lot.",
+      "likes": "6x its account's usual reach"
+     },
+     {
+      "post": "People who can't handle criticism are unfit to lead.\nWeak leaders fear dissent as a threat to their power. They silence their critics to shield their egos.\nStrong leaders welcome dissent as an opportunity for growth. They silence their egos to learn from their critics.",
+      "likes": "3x its account's usual reach"
+     },
+     {
+      "post": "Personality is who you are on a typical day. Character is how you show up after a hard day.",
+      "likes": "4x its account's usual reach"
+     },
+     {
+      "post": "If you think you have to be an asshole to get ahead, you might be an asshole.",
+      "likes": "3x its account's usual reach"
+     },
+     {
+      "post": "If you can't handle the truth, people will stop telling you the truth.",
+      "likes": "2x its account's usual reach"
+     },
+     {
+      "post": "Power doesn’t corrupt. It reveals.",
+      "likes": "3x its account's usual reach"
+     }
+    ],
+    "test": "Does it say what a way of behaving shows about a person?"
+   },
+   "for the clever kid": {
+    "what": "One line to people who were the bright one as a child, about what it did to them or what they are allowed to stop doing now. It comforts or lets them off, the way a kind therapist who was one of them would.",
+    "why": "Each says one thing these people already feel and have not seen put so plainly, so they repost it as if they wrote it: that is me, I needed that, or I know someone like that.",
+    "from": "Threads, whole histories of faceless and text-first accounts, each post against its own account's median, 2026-12-30",
+    "words": 26,
+    "most": 2,
+    "models": [
+     {
+      "post": "Kids who seem mature for their age are not emotional confidants for adults.",
+      "likes": "4x its account's usual reach"
+     },
+     {
+      "post": "Many people are remarkably good at functioning while struggling because they have to be.",
+      "likes": "4x its account's usual reach"
+     },
+     {
+      "post": "Having parents who offer love without you having to earn it is a gift.",
+      "likes": "4x its account's usual reach"
+     },
+     {
+      "post": "Adult children become assertive or confrontational in adulthood when their voice was suppressed in childhood.",
+      "likes": "4x its account's usual reach"
+     },
+     {
+      "post": "Resting is not a waste of time. It's an investment in well-being.",
+      "likes": "4x its account's usual reach"
+     },
+     {
+      "post": "It's a unique kind of pain when someone who saw you struggle is jealous of you winning.",
+      "likes": "4x its account's usual reach"
+     },
+     {
+      "post": "Somebody needs to know: You will miss people who weren't good for you. Missing is not a reason to go back.",
+      "likes": "6x its account's usual reach"
+     },
+     {
+      "post": "Insomnia is the mind’s revenge for all the thoughts we forgot to have in the day.",
+      "likes": "3x its account's usual reach"
+     }
+    ],
+    "test": "Is it said to a person about their own life or feelings, taking their side?"
+   },
    "one hard puzzle": {
     "what": "One hard number or letter series of the kind an IQ test asks, built and proven in code, posted with the series drawn as its picture and the answer left for the replies.",
     "from": "research 12-27: Threads search Top in the buyer's own niche; owner 12-27: aim at the people the site sells to; 12-30: built in code (series.py) after none of the writers' 52 puzzles in trials 21 and 22 was kept; 12-30: drawn as a card, after Threads search showed the puzzles that travel are pictures (1-2K replies) and the one series posted as words had 1 like",
@@ -69,55 +157,9 @@
       "post": "What's a proven fact about Earth that breaks your brain every time???",
       "likes": "14300 likes, 1500 replies"
      }
-    ]
-   },
-   "the gifted kid, grown up": {
-    "what": "One question to people who were the quick one at school and are now adults with bills: what they never had to learn, what they still can't do, what they do now, what the label cost or gave them. Said fondly, to all of them at once, so they answer it or send it to another one.",
-    "from": "12-30: the niche's real posts with their numbers; the same models wrote staged scenes from rule lists and real-sounding posts from real posts",
-    "words": 25,
-    "most": 2,
-    "models": [
-     {
-      "post": "Where are my former gifted kids who accidentally developed a moral opposition to being beginners?",
-      "likes": "363 replies, 82 reposts"
-     },
-     {
-      "post": "The undiagnosed gifted kid to burnout stoner pipeline needs to be studied",
-      "likes": "736 replies, 1300 reposts"
-     },
-     {
-      "post": "threads is for burnt-out former gifted kids who really loved socratic seminars in school",
-      "likes": "402 likes, 53 replies"
-     },
-     {
-      "post": "I wonder how many ppl were gifted kids or academic high performers who weren't diagnosed with ADHD until adulthood?",
-      "likes": "240 likes, 123 replies"
-     }
-    ]
-   },
-   "a take on being smart": {
-    "what": "One plain opinion about intelligence, IQ tests, Mensa or school that half the readers would back and the other half argue with. One sentence, an opinion, never a study or a figure.",
-    "from": "12-30: the niche's real posts with their numbers; the same models wrote staged scenes from rule lists and real-sounding posts from real posts",
-    "words": 25,
-    "most": 1,
-    "models": [
-     {
-      "post": "I took the Mensa IQ test and scored 132. All that really gets you is an invitation to pay a fee and join groups full of aging men who radiate unchecked narcissism.",
-      "likes": "5100 likes, 831 replies"
-     },
-     {
-      "post": "I don't think most kids in gifted and talented are actually gifted. They are smart kids who do well in school.",
-      "likes": "102 likes, 48 replies"
-     },
-     {
-      "post": "You know IQ is completely unscientific right?",
-      "likes": "52 likes, 57 replies"
-     },
-     {
-      "post": "High IQ people don't always react. Sometimes they understand the entire situation and simply decide that it isn't worth their energy.",
-      "likes": "63 likes, 10 replies"
-     }
-    ]
+    ],
+    "why": "Each asks one thing everyone it is aimed at can answer at once from their own life, where the answers would all be different and fun to read. Nobody has to think, look anything up or own up to something shameful.",
+    "test": "Is it a question, or a call for answers, that people reply to with their own experience, taste or opinion?"
    }
   },
   "overused": [
@@ -511,9 +553,141 @@
     "replies": 123,
     "reposts": 11,
     "shares": 0
+   },
+   {
+    "post": "A sign of emotional intelligence is refusing to inflict a bad mood on others.",
+    "likes": 19800,
+    "replies": 185,
+    "reposts": 2600,
+    "shares": 443
+   },
+   {
+    "post": "A mark of intelligence is the ability to disagree with yourself.",
+    "likes": 5200,
+    "replies": 84,
+    "reposts": 437,
+    "shares": 49
+   },
+   {
+    "post": "The goal is not to be the smartest person in the room. It’s to make the room smarter.",
+    "likes": 6000,
+    "replies": 70,
+    "reposts": 579,
+    "shares": 169
+   },
+   {
+    "post": "The way you handle someone making a mistake says a lot.",
+    "likes": 4200,
+    "replies": 14,
+    "reposts": 518,
+    "shares": 51
+   },
+   {
+    "post": "People who can't handle criticism are unfit to lead.\nWeak leaders fear dissent as a threat to their power. They silence their critics to shield their egos.\nStrong leaders welcome dissent as an opportunity for growth. They silence their egos to learn from their critics.",
+    "likes": 6000,
+    "replies": 66,
+    "reposts": 559,
+    "shares": 214
+   },
+   {
+    "post": "Personality is who you are on a typical day. Character is how you show up after a hard day.",
+    "likes": 7300,
+    "replies": 46,
+    "reposts": 707,
+    "shares": 172
+   },
+   {
+    "post": "If you think you have to be an asshole to get ahead, you might be an asshole.",
+    "likes": 6400,
+    "replies": 80,
+    "reposts": 434,
+    "shares": 156
+   },
+   {
+    "post": "If you can't handle the truth, people will stop telling you the truth.",
+    "likes": 4100,
+    "replies": 54,
+    "reposts": 412,
+    "shares": 112
+   },
+   {
+    "post": "Power doesn’t corrupt. It reveals.",
+    "likes": 5100,
+    "replies": 62,
+    "reposts": 542,
+    "shares": 133
+   },
+   {
+    "post": "Kids who seem mature for their age are not emotional confidants for adults.",
+    "likes": 3000,
+    "replies": 45,
+    "reposts": 285,
+    "shares": 28
+   },
+   {
+    "post": "Many people are remarkably good at functioning while struggling because they have to be.",
+    "likes": 2500,
+    "replies": 27,
+    "reposts": 282,
+    "shares": 41
+   },
+   {
+    "post": "Having parents who offer love without you having to earn it is a gift.",
+    "likes": 3000,
+    "replies": 28,
+    "reposts": 248,
+    "shares": 20
+   },
+   {
+    "post": "Adult children become assertive or confrontational in adulthood when their voice was suppressed in childhood.",
+    "likes": 3000,
+    "replies": 64,
+    "reposts": 314,
+    "shares": 51
+   },
+   {
+    "post": "Resting is not a waste of time. It's an investment in well-being.",
+    "likes": 7000,
+    "replies": 76,
+    "reposts": 640,
+    "shares": 148
+   },
+   {
+    "post": "It's a unique kind of pain when someone who saw you struggle is jealous of you winning.",
+    "likes": 2400,
+    "replies": 45,
+    "reposts": 362,
+    "shares": 120
+   },
+   {
+    "post": "Somebody needs to know: You will miss people who weren't good for you. Missing is not a reason to go back.",
+    "likes": 4100,
+    "replies": 53,
+    "reposts": 426,
+    "shares": 53
+   },
+   {
+    "post": "Insomnia is the mind’s revenge for all the thoughts we forgot to have in the day.",
+    "likes": 165,
+    "replies": 9,
+    "reposts": 39,
+    "shares": 0
    }
   ],
   "staged": [
+   "The answer was always right and the working was never written. As an adult that reads like guessing.",
+   "You never learned to study because everything came easy. Now the first hard thing makes you feel broken.",
+   "You procrastinate on anything you might not ace immediately. The gifted label made your identity person who gets it right.",
+   "Being quick at math at school made everyone assume money would be easy later. It never is.",
+   "A friend's whole mess can be solved in ten minutes. Your own pile has been sitting there since March.",
+   "Some adults miss exams because a test was the last place where ability felt clear.",
+   "School gave credit for speed. Nothing much outside school has ever cared how fast you finished.",
+   "Parents who called their child gifted often stopped asking how school was really going.",
+   "Mensa membership proves you like tests, not that you're wise.",
+   "Kids who did nothing in class and still passed were usually the cleverest ones.",
+   "The hardest part of an IQ test is sitting through the questions that feel stupid.",
+   "Anyone who was good at spelling at school tends to assume everyone else reads slowly.",
+   "Enrichment meant more worksheets not harder ones. You learned to associate smart with tired.",
    "IQ scores rise globally every decade.\nA person with a 100 today would have scored much higher fifty years ago.\nTests are updated just to keep the average at 100.",
    "Your IQ of 100 at forty is not your IQ of 100 at twenty. / The number stays the same. / Modern IQ tests transform the raw score to a normal distribution with mean 100 and standard deviation 15.",
    "A person argues both sides until they find the weak one.\nWhat opinion did you drop once you tested it?",
@@ -536,8 +710,7 @@
    "Some people see a bridge between two completely unrelated fields.\nWhat's a weird parallel you've spotted that actually makes sense?",
    "Most assume the highest IQs are the most creative.\nThe link between IQ and creative achievement actually breaks at 120.",
    "A train travels at 60 mph.\nHow many miles does it travel in 60 seconds?",
-   "Most IQ tests rely on the language you grew up speaking.\nMatrix tests use only patterns and shapes.\nThey find the intelligence that vocabulary hides.",
-   "A cube's side doubles.\nHow many times larger is the volume?"
+   "Most IQ tests rely on the language you grew up speaking.\nMatrix tests use only patterns and shapes.\nThey find the intelligence that vocabulary hides."
   ]
  },
  "lists": false
