@@ -15,7 +15,8 @@
  "musts": [
   "restraint (must): dread and dark humour, not gore; nothing cruel, nothing about real crimes",
   "no real crime or victim is ever asked about or joked about (must)",
-  "podcasts, hosts and films are fine, but never a question or a joke about a true crime case (must)"
+  "never says or assumes the reader's sex, age or partner's sex (must)",
+  "never names an illness, a depression, mania, a panic attack, a diagnosis or a parent doing harm (must)"
  ],
  "ideas": {
   "angles": {
@@ -23,11 +24,12 @@
     "what": "One line that a person who loves the dark side of things would wear as a name tag: what they love, what they refuse, what they are like. Loving horror films, keeping Halloween up all year, reading tarot for every small decision, believing in Mothman more than in people, owning only black clothes, not sleeping, holding a grudge for years. It claims the thing proudly and it is funny because they mean it.",
     "why": "It makes these people laugh at themselves with affection, so they send it to the one friend who is exactly like that. Never mean, never sad.",
     "from": "Threads, whole histories of faceless and text-first accounts, each post against its own account's median, 2026-12-30",
-    "words": 14,
+    "words": 16,
     "most": 2,
+    "own": true,
     "designs": true,
     "voice": "typed as casually as the feed is, with commas where a reader needs them",
-    "style": "A whole sentence with a verb, said to a friend in one breath, never clipped notes strung together. Mostly said to 'you', about you, the way one of them teases another; the rest, like the feed, could be a name tag. Never an abstract thing doing something (spite fuels, grudges outlast). It says what is always so, not what happened last night. Name the real thing (horror films, Halloween, the tarot deck, Mothman) instead of hinting at it: a stranger gets it at first sight. A known phrase bent to the dark side is welcome, as in the feed. Half of them name no design's words at all.",
+    "style": "A whole sentence with a verb, said to a friend in one breath, never clipped notes strung together. Never an abstract thing doing something (spite fuels, grudges outlast). It says what is always so, not what happened last night. Name the real thing (horror films, Halloween, the tarot deck, Mothman) instead of hinting at it: a stranger gets it at first sight. A known phrase bent to the dark side is welcome, as in the feed. Half of them name no design's words at all.",
     "models": [
      {
       "post": "it was never a phase",
@@ -76,6 +78,18 @@
      {
       "post": "The exorcist is my comfort movie.",
       "likes": "2x its account's usual reach"
+     },
+     {
+      "post": "Love me like my demons do 🖤🥀",
+      "likes": "5x its account's usual reach"
+     },
+     {
+      "post": "my happy place is in ur nightmares",
+      "likes": "2x its account's usual reach"
+     },
+     {
+      "post": "girls don’t like boys, girls like memes and plushies",
+      "likes": "5x its account's usual reach"
      }
     ],
     "test": "Does it say who the poster or the reader is: their taste, their mood, what they love, what they are like?"
@@ -128,7 +142,13 @@
    "final girl",
    "we need to talk about",
    "jump scare culture",
-   "the real monster was"
+   "the real monster was",
+   "true crime case",
+   "true crime fact",
+   "cold case",
+   "serial killer",
+   "victim",
+   "murder case"
   ],
   "niche": [
    {
@@ -640,6 +660,27 @@
     "likes": 77,
     "replies": 8,
     "reposts": 3,
+    "shares": 0
+   },
+   {
+    "post": "Love me like my demons do 🖤🥀",
+    "likes": 155,
+    "replies": 0,
+    "reposts": 25,
+    "shares": 3
+   },
+   {
+    "post": "my happy place is in ur nightmares",
+    "likes": 1,
+    "replies": 17,
+    "reposts": 0,
+    "shares": 0
+   },
+   {
+    "post": "girls don’t like boys, girls like memes and plushies",
+    "likes": 1400,
+    "replies": 102,
+    "reposts": 349,
     "shares": 0
    },
    {
