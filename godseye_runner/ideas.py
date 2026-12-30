@@ -361,7 +361,7 @@ First plan 20 posts in this format, each with a different subject, every one fol
 {{"id": "short_snake_id", "feeling": "what the reader feels", "shared_by": "who passes it on, and why", {'"design": "the name of the design it is for", ' if designs else ''}{fields(kit, a)}}}"""
 
 
-def typed_prompt(kit: dict, angle: str, avoid: list[str], n: int, lessons: list[str], designs=(), written=(), seed: int = 0) -> str:
+def typed_prompt(kit: dict, angle: str, avoid: list[str], n: int, designs=(), written=(), seed: int = 0) -> str:
     """A pitch made of real posts. 12-30: on the same model, the rules above ("a turn in the last words", "one step further
     than the reader expects", forty more) gave "Chalk handprint on black shorts. The badge nobody asked for." and real posts
     with one plain line about what they share gave "What is the pettiest thing someone has done during your set at the gym?"."""
@@ -371,7 +371,6 @@ def typed_prompt(kit: dict, angle: str, avoid: list[str], n: int, lessons: list[
     shop = f"\nEach post goes out beside the picture of one of these designs. Pick one, then write what someone who loves that thing would post. Never describe a picture or mention clothes:\n{bullets(designs)}\n" if designs else ""
     best_ = best_in(kit, angle)[:BAR]
     mine = f"\nThis account's own of this kind that reached the most people:\n{bullets(best_)}\n" if best_ else ""
-    course = f"\nLessons to take the truth from. Never mention a course or a lesson:\n{bullets(lessons)}\n" if lessons else ""
     return f"""Real Threads posts of one kind, with how they did:
 {chr(10).join(f"- {one(x['post'])} ({x['likes']})" for x in a["models"])}
 {mine}
@@ -383,9 +382,9 @@ Who they are: {kit['audience']}
 What these share: someone typed them in ten seconds about a thing they and thousands of others really do, feel, wonder or argue about. Nothing is staged, nobody sets a scene, nobody tries to sound clever.
 
 Write {n} new posts of the first kind. {a['what']}
-{shop}{course}
+{shop}
 Each is about a different real thing in these people's lives: common, but rarely said out loud. Check it is true for most of them before you write it. For a question, check you can think of five different answers people would enjoy reading. Never open two of them the same way.
-The account is no one person, so never I, me, my, we or our; say "you" or name the group. One or two sentences, at most {longest(kit, angle)} words, in plain words, with normal capitals and punctuation. No hashtags, emoji, dashes, semicolons or links. Never ask for a follow, a share or a comment, never name a product, never mention AI.
+The account is no one person, so never I, me, my, we or our; say "you" or name the group. {'One sentence' if a.get('most') == 1 else 'One or two sentences'}, at most {longest(kit, angle)} words, in plain words, with normal capitals and punctuation. No hashtags, emoji, dashes, semicolons or links. Never ask for a follow, a share or a comment, never name a product, never mention AI.
 {bullets(kit['musts'])}
 
 Already written, so each of yours is about something else:
@@ -716,7 +715,7 @@ def ideas(kit: dict, avoid: list[str], ask, writers: list[str], lessons: list[st
         order = writers[writers.index(w):] + writers[:writers.index(w)]  # its own writer first, then whoever is free
         try:
             shop = shown_designs(kit, a, seed + k)
-            prompt = (typed_prompt(kit, a, avoid, PER_CALL, lessons_for(lessons, k) if kit["ideas"]["angles"][a].get("lessons") else [], [d["name"] for d in shop], before, seed + k) if real
+            prompt = (typed_prompt(kit, a, avoid, PER_CALL, [d["name"] for d in shop], before, seed + k) if real
                       else write_prompt(kit, a, avoid, list(lately), PER_CALL, lessons_for(lessons, k), [said(d) for d in shop], before))
             w, got = first(ask, order, prompt, drafts_in, log, until=until, own=OWN_WAIT_S)
             return [{**{k_: v for k_, v in c.items() if k_ != "design"}, "id": f"{M.lab(w)}{writers.index(w)}_{k}_{i}", "angle": a, "writer": w,
