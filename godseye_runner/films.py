@@ -67,10 +67,11 @@ def patient(ask, until: float, log=print, sleep=time.sleep):
 
 
 def copies(film: Path, folder: Path) -> tuple[bytes, bytes, int]:
-    """(the film at 720 by 1280, its first picture as a JPEG, seconds)"""
+    """(the film at its full 1080 by 1920, the size it is posted at, its first picture as a JPEG, seconds); about 20 MB at most, so
+    KEPT films fit the free database (control/src/toktrials.ts)"""
     small, still = folder / "small.mp4", folder / "still.jpg"
     run = lambda *a: subprocess.run(["ffmpeg", "-y", "-v", "error", *map(str, a)], check=True)  # noqa: E731
-    run("-i", film, "-vf", "scale=720:1280:flags=lanczos", "-c:v", "libx264", "-preset", "slow", "-crf", "25", "-maxrate", "1500k", "-bufsize", "3000k", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", small)
+    run("-i", film, "-vf", "scale=1080:1920:flags=lanczos", "-c:v", "libx264", "-preset", "slow", "-crf", "23", "-maxrate", "2500k", "-bufsize", "5000k", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", small)
     run("-ss", "1", "-i", film, "-frames:v", "1", "-vf", "scale=720:1280:flags=lanczos", "-q:v", "4", still)
     seconds = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(small)]))
     return small.read_bytes(), still.read_bytes(), round(seconds)
