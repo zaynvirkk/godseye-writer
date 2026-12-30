@@ -30,7 +30,8 @@
     "from": "Threads, whole histories of faceless and text-first accounts, each post against its own account's median, 2026-12-30",
     "words": 24,
     "most": 2,
-    "style": "A verdict on people, said whole, the way it would be said across a bar: never a little story about one client, never a report of what 'they' did, never a tip. Never cynical, never a complaint. At most one post in the twelve mentions a client, an invoice or a contract. No metaphors, no poetry, no 'it is not this, it is that', no slogan built from two matching halves.",
+    "voice": "with normal capitals, and a comma or a full stop wherever two sentences meet",
+    "style": "A whole sentence with a verb, said to a friend in one breath, never clipped notes strung together. A verdict on people, said whole, the way it would be said across a bar: never a little story about one client, never a report of what 'they' did, never a tip. Never cynical, never a complaint. Each is about a kind of person or a thing people do that anybody has met (the friend who laughs at the idea, whoever says the price without apologising, people who keep reading about it instead of asking one person to buy), never a definition ('leverage is', 'comfort is'), never a scene played out in short sentences. At most one post in the twelve mentions a client, an invoice or a contract. No metaphors, no poetry, no 'it is not this, it is that', no slogan built from two matching halves.",
     "models": [
      {
       "post": "Not being able to work is worse than having to work.",
@@ -105,7 +106,7 @@
     "from": "Threads, whole histories of faceless and text-first accounts, each post against its own account's median, 2026-12-30",
     "words": 22,
     "most": 1,
-    "style": "One sentence. Exact about the moment at work it is for (asking for the raise, saying the price, handing in notice, turning down the unpaid extra), never a general comfort. No metaphors, no poetry, no 'it is not this, it is that', no slogan built from two matching halves.",
+    "style": "One sentence. It says what they are allowed to do, do not owe or can stop feeling bad about, the way a friend says it; never an order that opens with a verb (send, refuse, charge, stop). Exact about the moment at work it is for (asking for the raise, saying the price, handing in notice, turning down the unpaid extra), never a general comfort. No metaphors, no poetry, no 'it is not this, it is that', no slogan built from two matching halves.",
     "models": [
      {
       "post": "your mental health is more important than any KPI",
@@ -189,7 +190,8 @@
    "culture fit",
    "speaks first",
    "quick sync",
-   "owning the pipes"
+   "owning the pipes",
+   "pizza party"
   ],
   "niche": [
    {

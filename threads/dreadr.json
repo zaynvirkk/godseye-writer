@@ -29,7 +29,7 @@
     "own": true,
     "designs": true,
     "voice": "typed as casually as the feed is, with commas where a reader needs them",
-    "style": "A whole sentence with a verb, said to a friend in one breath, never clipped notes strung together. Never an abstract thing doing something (spite fuels, grudges outlast). It says what is always so, not what happened last night. Name the real thing (horror films, Halloween, the tarot deck, Mothman) instead of hinting at it: a stranger gets it at first sight. A known phrase bent to the dark side is welcome, as in the feed. Half of them name no design's words at all.",
+    "style": "A whole sentence with a verb, said to a friend in one breath, never clipped notes strung together. It never explains its own joke with 'because' and never ends on an extra clause that tops it. Never an abstract thing doing something (spite fuels, grudges outlast). It says what is always so, not what happened last night. Name the real thing (horror films, Halloween, the tarot deck, Mothman) instead of hinting at it: a stranger gets it at first sight. A known phrase bent to the dark side is welcome, as in the feed. Half of them name no design's words at all.",
     "models": [
      {
       "post": "it was never a phase",
@@ -92,7 +92,7 @@
       "likes": "5x its account's usual reach"
      }
     ],
-    "test": "Does it say who the poster or the reader is: their taste, their mood, what they love, what they are like?"
+    "test": "Is it a playful, proud, fond or deadpan line about somebody's taste, mood, habits or what they love or cannot stand?"
    },
    "ask the dark crowd": {
     "what": "One question people who love horror, tarot, cryptids, true crime podcasts and spooky season would fight to answer: the film, the show, the card, the creature, the superstition, the petty grudge, what they do that worries their friends. About their taste and habits, in plain words, never about a feeling in a riddle.",
@@ -148,7 +148,12 @@
    "cold case",
    "serial killer",
    "victim",
-   "murder case"
+   "murder case",
+   "solved case",
+   "unsolved",
+   "jonestown",
+   "dahmer",
+   "bundy"
   ],
   "niche": [
    {
@@ -706,26 +711,13 @@
    }
   ],
   "staged": [
-   "That bad feeling about someone has been right every single time.",
    "Sent at 9:04. Still rereading those four words at midnight.",
-   "Horror fans check who survives first, then call the ending obvious.",
-   "Your relationship runs entirely on screenshots and both of you are fine.",
-   "Your skeleton has better posture than you ever will.",
-   "Luck avoids you like a cat avoids water. Same energy.",
-   "Every episode gets paused for a snack and the last twenty minutes are gone.",
-   "Sick days still run the same three episodes and nothing else gets watched.",
-   "Full moon nights make the group chat either prophetic or completely unhinged.",
    "The planchette moves fastest when someone asks about the wifi password.",
-   "Bigfoot avoids cameras because he refuses to sign a model release.",
-   "Everyone has one cryptid they would defend to a complete stranger.",
-   "Nobody reads for their own family because the cards would just confirm it.",
-   "Mothman definitely judges your late night snack choices.",
    "Treating the woods like a gated community.",
    "You howled at the moon.\nThe opossum on the trash can never stopped.",
    "Everyone stopped replying after the joke was about them.\nThe Tower.",
    "You called the cryptids.\nNone of them believe you exist.",
    "The sudden, terrifying silence\nwhen the episode ends",
-   "Your bones remember the insult better than you.",
    "The calendar invite has no subject and you are the only attendee is the Tower.",
    "You text goodnight and the three dots stay forever is the Moon.",
    "Deep sleep begins exactly when the forensics start.",
@@ -735,9 +727,7 @@
    "The grudge from 2014 just ordered a third cup.",
    "The Mothman left you on read and the moon is full.",
    "You left the porch light on for Bigfoot and he kept walking.",
-   "The alphabet on a board is more reliable than a living witness.",
    "You wrote the goodbye at 3 a.m. and saved it.",
-   "Believing in monsters is the only logical response to the news.",
    "Drinking black coffee while re-reading a rude email from 2018.",
    "An invitation to a reunion with people who peaked in high school.",
    "Skeletons do not let go.",

@@ -147,8 +147,12 @@ SENTENCE = re.compile(r"[.!?]+(?=\s|$)")
 FIRST_PERSON = re.compile(r"\b(i|i'm|im|i've|i'd|i'll|me|my|mine|myself|we|we're|we've|we'd|we'll|our|ours|ourselves)\b", re.I)
 # "You are not underpaid because the market is tough. You are underpaid because ...": told never to, the writers still set 9 of
 # Empyr's 72 drafts up this way (12-31), and the listener lets it by.
-FLIPS = re.compile(r"(?:\bnot|n['’]t)\b[^.\n,]{2,70}[.,\n]\s*(?:it|they|you|that|this)(?:['’](?:s|re|ve)| is| are| was| have| just)\b|, not (?:because|your|for|from)\b"
+FLIPS = re.compile(r"(?:\bnot|n['’]t) (\w+)\b[^.\n]{2,70}?[.,\n]?\s+(?:it|they|you|that|this) \1(?:s|es)?\b|"
+                   r"(?:\bnot|n['’]t)\b[^.\n,]{2,70}[.,\n]\s*(?:it|they|you|that|this)(?:['’](?:s|re|ve)| is| are| was| have| just)\b|, not (?:because|your|for|from)\b"
                    r"|\b(?:is|are|was)(?: not|n['’]t) [^.,;\n]{2,40}? (?:it's|it is|they're|they are) |, not [^.,;\n]{2,30}[.]?$", re.I)
+# "The expert charges for the outcome. The amateur bills for the effort." 12-31: 2 of about 1,900 real posts at twice their
+# account's reach were built so, and four of Empyr's kept drafts in one trial
+HALVES = re.compile(r"^(?:the|a|an) [^.\n]{8,80}[.\n]\s*(?:the|a|an) [^.\n]{8,80}\.?$|^(the \w+ who)\b.+\b\1\b", re.I)
 # A question to the reader is welcome; a request is not, nor a question that is the account talking about itself.
 REQUESTS = re.compile(r"\brecommend me\b|\bis it just me\b|\bbe honest\b|\banyone else\b|\bwho else\b|\bam i the only\b|\btell me\b|\bthoughts\?|"
                       r"\bfollow\b.{0,20}\b(?:us|this account|for more)\b|\blink in (?:the )?bio\b|\b(?:comment|drop it) below\b|\btag (?:a|your|someone)\b|\bshare this\b|\bsubscribe\b", re.I)
@@ -567,6 +571,8 @@ def problems(kit: dict, card: dict, avoid: list[str]) -> list[str]:
         out.append("says I, me or my")
     if typed(kit) and FLIPS.search(said):
         out.append("sets up what it is not to say what it is")
+    if typed(kit) and HALVES.search(said):
+        out.append("is built from two matching halves")
     if typed(kit) and ideas["angles"].get(card.get("angle"), {}).get("question") and "?" not in said:
         out.append("asks nothing")
     if ";" in said:
@@ -964,6 +970,10 @@ def overlap(a: dict, b: dict, about: set[str]) -> bool:
     return bool(x and y) and len(x & y) / min(len(x), len(y)) >= 0.5
 
 
+def opening(card: dict) -> tuple[str, ...]:
+    return tuple(re.findall(r"[a-z']+", text(card).lower())[:3])
+
+
 def best(cards: list[dict], n: int, verdicts=("kept",), cap: int | None = None, about: set[str] | None = None,
          before: list[dict] = ()) -> list[dict]:
     """The n best-scored drafts with one of `verdicts`, taking the angles in turn so a batch never leans on one, at most
@@ -982,6 +992,8 @@ def best(cards: list[dict], n: int, verdicts=("kept",), cap: int | None = None, 
         # a built puzzle is one by construction (series.py) and shares only its frame and letters with the others (12-30:
         # trial 23 kept four, and the frame's "comes" and the letters' overlap showed one)
         batch = [x for x in [*before, *out] if not x.get("built")]
+        if c.get("writer") in TYPISTS and opening(c) in map(opening, batch):  # 12-31: a third of Empyr's kept lines opened "You are allowed to"
+            return True
         if tics(c) & set().union(*map(tics, batch)) or c.get("design") and any(x.get("design") == c["design"] for x in batch):
             return True
         if about is None or c.get("built"):
