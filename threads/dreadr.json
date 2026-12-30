@@ -20,35 +20,22 @@
  ],
  "ideas": {
   "angles": {
-   "the badge": {
-    "what": "One line that a person who loves the dark side of things would wear as a name tag: what they love, what they refuse, what they are like. Loving horror films, keeping Halloween up all year, reading tarot for every small decision, believing in Mothman more than in people, owning only black clothes, not sleeping, holding a grudge for years. It claims the thing proudly and it is funny because they mean it.",
-    "why": "It makes these people laugh at themselves with affection, so they send it to the one friend who is exactly like that. Never mean, never sad.",
+   "the dark opinion": {
+    "what": "One opinion or idle thought this crowd would back at once or argue with, about the things they love: horror films and how they are made, true crime podcasts and how people host them, Halloween and when it ends, tarot, Mothman and the other cryptids, wearing black, staying up. It is about the thing (the film, the podcast, the pumpkin, Mothman), never about 'you' and what you own or do.",
+    "why": "It says out loud what these people already think or never thought to ask, so they repost it, or reply to fight it. Funny because it is meant, never mean, never sad.",
     "from": "Threads, whole histories of faceless and text-first accounts, each post against its own account's median, 2026-12-30",
-    "words": 16,
+    "words": 20,
     "most": 2,
-    "own": true,
     "designs": true,
     "voice": "typed as casually as the feed is, with commas where a reader needs them",
-    "style": "A whole sentence with a verb, said to a friend in one breath, never clipped notes strung together. It never explains its own joke with 'because' and never ends on an extra clause that tops it. Never an abstract thing doing something (spite fuels, grudges outlast). It says what is always so, not what happened last night. Name the real thing (horror films, Halloween, the tarot deck, Mothman) instead of hinting at it: a stranger gets it at first sight. A known phrase bent to the dark side is welcome, as in the feed. Half of them name no design's words at all.",
+    "style": "A whole sentence with a verb, said to a friend in one breath, never clipped notes strung together. A real preference with a reason to disagree (what horror does badly, which rule everybody breaks, what should be banned, what is underrated) or a daft question of fact taken seriously: two of the biggest posts of all said that a podcast which says 'unalived' gets turned off at once, and wondered what Mothman was like as a caterpillar. Never use those two again. Somebody else in this crowd would say the opposite. Never a tip, a how-to, a card's meaning or an explanation of how a thing works, and never the details of a killing. Most are under fourteen words. No metaphors, no poetry, no list of gothic things, nothing 'whispers' or 'haunts', and it never explains its own joke with 'because'.",
     "models": [
      {
       "post": "it was never a phase",
       "likes": "79x its account's usual reach"
      },
      {
-      "post": "I need an emotional support gargoyle.",
-      "likes": "15x its account's usual reach"
-     },
-     {
-      "post": "Resting witch face.",
-      "likes": "13x its account's usual reach"
-     },
-     {
       "post": "Horror really is the best genre.",
-      "likes": "11x its account's usual reach"
-     },
-     {
-      "post": "Let’s burn in hell together 🥀",
       "likes": "11x its account's usual reach"
      },
      {
@@ -56,43 +43,30 @@
       "likes": "14x its account's usual reach"
      },
      {
-      "post": "He said he’d haunt me forever. It’s been three nights.🥀",
-      "likes": "12x its account's usual reach"
+      "post": "girls don’t like boys, girls like memes and plushies",
+      "likes": "5x its account's usual reach"
+     },
+     {
+      "post": "Resting witch face.",
+      "likes": "13x its account's usual reach"
      },
      {
       "post": "Read books. Pat dogs. Drink coffee. 📚🐾☕️",
       "likes": "7x its account's usual reach"
      },
      {
-      "post": "could really use an exorcism rn",
-      "likes": "4x its account's usual reach"
+      "post": "If I'm listening to your true crime podcast and you say \"unalived,\" I'm turning it off. Immediately.",
+      "likes": "1600 likes, 133 replies"
      },
      {
-      "post": "rawr say it back xD",
-      "likes": "8x its account's usual reach"
+      "post": "spooky season is a mindset 👻",
+      "likes": "539 likes, 53 replies"
      },
      {
-      "post": "Good morning to everyone except people who judge",
-      "likes": "2x its account's usual reach"
-     },
-     {
-      "post": "The exorcist is my comfort movie.",
-      "likes": "2x its account's usual reach"
-     },
-     {
-      "post": "Love me like my demons do 🖤🥀",
-      "likes": "5x its account's usual reach"
-     },
-     {
-      "post": "my happy place is in ur nightmares",
-      "likes": "2x its account's usual reach"
-     },
-     {
-      "post": "girls don’t like boys, girls like memes and plushies",
-      "likes": "5x its account's usual reach"
+      "post": "i wonder what mothman was like as caterpillarboy",
+      "likes": "6800 likes, 74 replies"
      }
-    ],
-    "test": "Is it a playful, proud, fond or deadpan line about somebody's taste, mood, habits or what they love or cannot stand?"
+    ]
    },
    "ask the dark crowd": {
     "what": "One question people who love horror, tarot, cryptids, true crime podcasts and spooky season would fight to answer: the film, the show, the card, the creature, the superstition, the petty grudge, what they do that worries their friends. About their taste and habits, in plain words, never about a feeling in a riddle.",
@@ -152,6 +126,8 @@
    "solved case",
    "unsolved",
    "jonestown",
+   "bridge collapse",
+   "the bridge",
    "dahmer",
    "bundy"
   ],
@@ -591,31 +567,10 @@
     "shares": 0
    },
    {
-    "post": "I need an emotional support gargoyle.",
-    "likes": 445,
-    "replies": 29,
-    "reposts": 64,
-    "shares": 4
-   },
-   {
-    "post": "Resting witch face.",
-    "likes": 440,
-    "replies": 4,
-    "reposts": 58,
-    "shares": 1
-   },
-   {
     "post": "Horror really is the best genre.",
     "likes": 363,
     "replies": 9,
     "reposts": 44,
-    "shares": 1
-   },
-   {
-    "post": "Let’s burn in hell together 🥀",
-    "likes": 371,
-    "replies": 13,
-    "reposts": 48,
     "shares": 1
    },
    {
@@ -626,11 +581,18 @@
     "shares": 0
    },
    {
-    "post": "He said he’d haunt me forever. It’s been three nights.🥀",
-    "likes": 378,
-    "replies": 3,
-    "reposts": 34,
-    "shares": 24
+    "post": "girls don’t like boys, girls like memes and plushies",
+    "likes": 1400,
+    "replies": 102,
+    "reposts": 349,
+    "shares": 0
+   },
+   {
+    "post": "Resting witch face.",
+    "likes": 440,
+    "replies": 4,
+    "reposts": 58,
+    "shares": 1
    },
    {
     "post": "Read books. Pat dogs. Drink coffee. 📚🐾☕️",
@@ -638,55 +600,6 @@
     "replies": 5,
     "reposts": 34,
     "shares": 2
-   },
-   {
-    "post": "could really use an exorcism rn",
-    "likes": 127,
-    "replies": 3,
-    "reposts": 19,
-    "shares": 0
-   },
-   {
-    "post": "rawr say it back xD",
-    "likes": 2000,
-    "replies": 543,
-    "reposts": 364,
-    "shares": 0
-   },
-   {
-    "post": "Good morning to everyone except people who judge",
-    "likes": 14,
-    "replies": 6,
-    "reposts": 0,
-    "shares": 0
-   },
-   {
-    "post": "The exorcist is my comfort movie.",
-    "likes": 77,
-    "replies": 8,
-    "reposts": 3,
-    "shares": 0
-   },
-   {
-    "post": "Love me like my demons do 🖤🥀",
-    "likes": 155,
-    "replies": 0,
-    "reposts": 25,
-    "shares": 3
-   },
-   {
-    "post": "my happy place is in ur nightmares",
-    "likes": 1,
-    "replies": 17,
-    "reposts": 0,
-    "shares": 0
-   },
-   {
-    "post": "girls don’t like boys, girls like memes and plushies",
-    "likes": 1400,
-    "replies": 102,
-    "reposts": 349,
-    "shares": 0
    },
    {
     "post": "what's your favorite non-christmas movie to watch during the holidays? 🎄",

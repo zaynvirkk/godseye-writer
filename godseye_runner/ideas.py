@@ -913,7 +913,7 @@ def dressed(ask, kit: dict, cards: list[dict], log=print, until: float = float("
 
 
 def shirt_prompt(posts: list[str], designs: list[dict]) -> str:
-    return f"""Match each Threads post to a shirt. The post goes out beside a picture of the shirt, so the two must make sense together at first sight: both about the same thing (horror films, tarot, cryptids, podcasts, spite, bad sleep, black clothes, Halloween), or the shirt is the joke's punchline. A post that only shares a gloomy mood with a shirt gets "none".
+    return f"""Match each Threads post to a shirt. The post goes out beside a picture of the shirt, so the two must make sense together at first sight: both about the same thing (horror films, tarot, cryptids, podcasts, spite, bad sleep, black clothes, Halloween), or the shirt is the joke's punchline. A post about films or shows suits a shirt of somebody watching one, a post about Halloween or its decorations a skeleton, a post about podcasts somebody listening. A post that only shares a gloomy mood with a shirt, or a card it never mentions, gets "none".
 
 The shirts:
 {bullets([f"{d['name']}: {d['shows']}" for d in designs])}
@@ -971,7 +971,9 @@ def overlap(a: dict, b: dict, about: set[str]) -> bool:
 
 
 def opening(card: dict) -> tuple[str, ...]:
-    return tuple(re.findall(r"[a-z']+", text(card).lower())[:3])
+    """A post's first three words, or a question's first four ("What is the" opens half of them: held to three, 22 kept
+    questions filled 2 of Dreadr's 12 slots, 12-31)."""
+    return tuple(re.findall(r"[a-z']+", text(card).lower())[:4 if "?" in text(card) else 3])
 
 
 def best(cards: list[dict], n: int, verdicts=("kept",), cap: int | None = None, about: set[str] | None = None,
