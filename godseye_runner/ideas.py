@@ -756,7 +756,7 @@ def tested(ask, kit: dict, cards: list[dict], seed: int, log=print, until: float
     """Cuts the drafts that are not what their format is. 12-30: asked which posts they would send on, two strict judges
     turned down 24 of 26 real winners and passed the trials' old lines, so taste is never asked. Asked a plain question
     about what a post does (the format's `test`), the same model said yes to 58 of 70 winners and to 1 of 40 of REDLOCK's
-    old lines. The format's own winners hide among the drafts, and an answer that turns down over a third of them is asked again."""
+    old lines. The format's own winners hide among the drafts, and an answer that turns down over a third of them is asked again, and then cuts nothing."""
     rng = random.Random(seed)
 
     def judge(angle: str) -> None:
@@ -776,9 +776,8 @@ def tested(ask, kit: dict, cards: list[dict], seed: int, log=print, until: float
 
         try:
             _, (got,) = first(ask, LISTENERS, test_prompt(a["test"], [p for p, _ in posts]), parse, log, "test", until)
-        except RuntimeError as e:
-            for c in part:
-                c.update({"verdict": "cut", "checks": [f"nobody could tell if it fits its format: {str(e)[:120]}"]})
+        except RuntimeError as e:  # its answer is worth nothing, so it cuts nothing: every draft here already read as typed
+            log(f"test: {angle} went untested: {str(e)[:120]}")  # 12-31: 71 jokes of IQuest and Fluenetic were lost in one trial
             return
         for i, (_, c) in enumerate(posts, 1):
             if c is not None and not got[i]:

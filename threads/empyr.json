@@ -25,80 +25,64 @@
  "ideas": {
   "angles": {
    "the hard truth": {
-    "what": "One blunt truth about getting ahead: what makes somebody good with money, wanted, trusted or rich, what holds the rest back, what starting, selling, asking and being laughed at are really like. It is about the person reading, never about bosses, employers, pay reviews or colleagues, and it leaves them wanting to get up and do something.",
+    "what": "One dry observation about what somebody does around money, a price, a job, a sale or a promise, and what it gives away: the client who haggles before asking what is included, the friend who calls the idea cute, the one who names a price and then keeps talking, the boss who says money is tight. The reader has met that person, or is that person, and learns something about getting ahead from it.",
     "why": "Each says one thing these people already feel and have not seen put so plainly, so they repost it as if they wrote it: that is me, I needed that, or I know someone like that.",
     "from": "Threads, whole histories of faceless and text-first accounts, each post against its own account's median, 2026-12-30",
     "words": 24,
     "most": 2,
     "voice": "with normal capitals, and a comma or a full stop wherever two sentences meet",
-    "style": "A whole sentence with a verb, said to a friend in one breath, never clipped notes strung together. A verdict on people, said whole, the way it would be said across a bar: never a little story about one client, never a report of what 'they' did, never a tip. Never cynical, never a complaint. Each is about a kind of person or a thing people do that anybody has met (the friend who laughs at the idea, whoever says the price without apologising, people who keep reading about it instead of asking one person to buy), never a definition ('leverage is', 'comfort is'), never a scene played out in short sentences. At most one post in the twelve mentions a client, an invoice or a contract. No metaphors, no poetry, no 'it is not this, it is that', no slogan built from two matching halves.",
+    "style": "A whole sentence with a verb, said to a friend in one breath, never clipped notes strung together. It names one kind of person and one thing they really do (says, asks, sends, refuses), never people in general and never a word like success, effort, value, risk or reputation standing on its own. Half are about clients and customers, bosses and colleagues; the other half about people who start something, sell, save, ask or never do. It is never something anybody would print on a poster, never a tip. No metaphors, no poetry, no 'it is not this, it is that', no slogan built from two matching halves.",
     "models": [
-     {
-      "post": "Not being able to work is worse than having to work.",
-      "likes": "5x its account's usual reach"
-     },
-     {
-      "post": "A lot of money sits on the other side of being willing to get rejected by strangers.",
-      "likes": "4x its account's usual reach"
-     },
      {
       "post": "The less you've built, the more you criticize.",
       "likes": "25x its account's usual reach"
-     },
-     {
-      "post": "You underestimate the power of being funny.\nFor dating.\nFor making money.\nFor making friends.",
-      "likes": "36x its account's usual reach"
-     },
-     {
-      "post": "You can tell how successful someone will be by how quickly they execute something they learn.",
-      "likes": "4x its account's usual reach"
-     },
-     {
-      "post": "Never wrestle with a pig. You both get dirty... but the pig likes it.\n*Favorite piece of advice from my Dad.",
-      "likes": "10x its account's usual reach"
-     },
-     {
-      "post": "No one is going to make room for you. You have to make room for yourself.",
-      "likes": "4x its account's usual reach"
-     },
-     {
-      "post": "It’s impossible to control a man who needs nothing.",
-      "likes": "8x its account's usual reach"
-     },
-     {
-      "post": "The sooner you accept that everything is your fault, the sooner you can do something about it.",
-      "likes": "7x its account's usual reach"
      },
      {
       "post": "The only people who hate on you are the ones you are a threat to.",
       "likes": "4x its account's usual reach"
      },
      {
-      "post": "How to stay poor:\nPrioritize looking rich over being rich.",
-      "likes": "12x its account's usual reach"
+      "post": "You can tell how successful someone will be by how quickly they execute something they learn.",
+      "likes": "4x its account's usual reach"
      },
      {
-      "post": "If you’re broke and young remember every old billionaire would STILL trade spots with you.",
-      "likes": "17x its account's usual reach"
-     },
-     {
-      "post": "How to stay poor:\nRead books. Do nothing.",
-      "likes": "59x its account's usual reach"
+      "post": "Not being able to work is worse than having to work.",
+      "likes": "5x its account's usual reach"
      },
      {
       "post": "First, they make fun of you.\nThen, they say you're crazy.\nThen... they ask you how you did it.",
       "likes": "16x its account's usual reach"
      },
      {
-      "post": "Underrated truth… first you just do it, then you do it well.",
-      "likes": "12x its account's usual reach"
+      "post": "You underestimate the power of being funny.\nFor dating.\nFor making money.\nFor making friends.",
+      "likes": "36x its account's usual reach"
      },
      {
-      "post": "Money loves speed. The faster you move the more money you make.\nSpeed creates momentum, and momentum compounds. Poverty feeds on indecision.",
-      "likes": "15x its account's usual reach"
+      "post": "It’s impossible to control a man who needs nothing.",
+      "likes": "8x its account's usual reach"
+     },
+     {
+      "post": "If you think you have to be an asshole to get ahead, you might be an asshole.",
+      "likes": "3x its account's usual reach"
+     },
+     {
+      "post": "The way you handle someone making a mistake says a lot.",
+      "likes": "6x its account's usual reach"
+     },
+     {
+      "post": "People who can't handle criticism are unfit to lead.\nWeak leaders fear dissent as a threat to their power. They silence their critics to shield their egos.\nStrong leaders welcome dissent as an opportunity for growth. They silence their egos to learn from their critics.",
+      "likes": "3x its account's usual reach"
+     },
+     {
+      "post": "Never wrestle with a pig. You both get dirty... but the pig likes it.\n*Favorite piece of advice from my Dad.",
+      "likes": "10x its account's usual reach"
+     },
+     {
+      "post": "A lot of money sits on the other side of being willing to get rejected by strangers.",
+      "likes": "4x its account's usual reach"
      }
     ],
-    "test": "Is it a verdict on how people behave or get on around money, work or ambition? Explaining how a contract, a payment term or a tax works is a no."
+    "test": "Is it an observation or a verdict on how people behave or get on around money, work or ambition? Explaining how a contract, a payment term or a tax works is a no."
    },
    "on your side": {
     "what": "One line that takes the side of someone who is underpaid, overworked, talked down to or scared to ask, at a job or in their own small business: what they are allowed to do, refuse, ask for or stop feeling bad about.",
@@ -192,6 +176,10 @@
    "quick sync",
    "owning the pipes",
    "pizza party",
+   "the market pays",
+   "loudest person",
+   "loudest voice",
+   "everyone wants the",
    "scares you",
    "comfort zone",
    "feel ready"
@@ -583,67 +571,11 @@
     "shares": 0
    },
    {
-    "post": "Not being able to work is worse than having to work.",
-    "likes": 1700,
-    "replies": 57,
-    "reposts": 67,
-    "shares": 8
-   },
-   {
-    "post": "A lot of money sits on the other side of being willing to get rejected by strangers.",
-    "likes": 1400,
-    "replies": 40,
-    "reposts": 77,
-    "shares": 30
-   },
-   {
     "post": "The less you've built, the more you criticize.",
     "likes": 7400,
     "replies": 150,
     "reposts": 1600,
     "shares": 324
-   },
-   {
-    "post": "You underestimate the power of being funny.\nFor dating.\nFor making money.\nFor making friends.",
-    "likes": 17200,
-    "replies": 115,
-    "reposts": 505,
-    "shares": 63
-   },
-   {
-    "post": "You can tell how successful someone will be by how quickly they execute something they learn.",
-    "likes": 1300,
-    "replies": 56,
-    "reposts": 61,
-    "shares": 18
-   },
-   {
-    "post": "Never wrestle with a pig. You both get dirty... but the pig likes it.\n*Favorite piece of advice from my Dad.",
-    "likes": 3600,
-    "replies": 50,
-    "reposts": 564,
-    "shares": 52
-   },
-   {
-    "post": "No one is going to make room for you. You have to make room for yourself.",
-    "likes": 1400,
-    "replies": 38,
-    "reposts": 92,
-    "shares": 9
-   },
-   {
-    "post": "It’s impossible to control a man who needs nothing.",
-    "likes": 2500,
-    "replies": 72,
-    "reposts": 199,
-    "shares": 37
-   },
-   {
-    "post": "The sooner you accept that everything is your fault, the sooner you can do something about it.",
-    "likes": 2300,
-    "replies": 60,
-    "reposts": 205,
-    "shares": 42
    },
    {
     "post": "The only people who hate on you are the ones you are a threat to.",
@@ -653,25 +585,18 @@
     "shares": 10
    },
    {
-    "post": "How to stay poor:\nPrioritize looking rich over being rich.",
-    "likes": 4200,
-    "replies": 42,
-    "reposts": 209,
-    "shares": 36
+    "post": "You can tell how successful someone will be by how quickly they execute something they learn.",
+    "likes": 1300,
+    "replies": 56,
+    "reposts": 61,
+    "shares": 18
    },
    {
-    "post": "If you’re broke and young remember every old billionaire would STILL trade spots with you.",
-    "likes": 8100,
-    "replies": 121,
-    "reposts": 161,
-    "shares": 14
-   },
-   {
-    "post": "How to stay poor:\nRead books. Do nothing.",
-    "likes": 22100,
-    "replies": 163,
-    "reposts": 678,
-    "shares": 104
+    "post": "Not being able to work is worse than having to work.",
+    "likes": 1700,
+    "replies": 57,
+    "reposts": 67,
+    "shares": 8
    },
    {
     "post": "First, they make fun of you.\nThen, they say you're crazy.\nThen... they ask you how you did it.",
@@ -681,18 +606,53 @@
     "shares": 46
    },
    {
-    "post": "Underrated truth… first you just do it, then you do it well.",
-    "likes": 5100,
-    "replies": 49,
-    "reposts": 406,
-    "shares": 27
+    "post": "You underestimate the power of being funny.\nFor dating.\nFor making money.\nFor making friends.",
+    "likes": 17200,
+    "replies": 115,
+    "reposts": 505,
+    "shares": 63
    },
    {
-    "post": "Money loves speed. The faster you move the more money you make.\nSpeed creates momentum, and momentum compounds. Poverty feeds on indecision.",
-    "likes": 5800,
-    "replies": 91,
-    "reposts": 481,
-    "shares": 170
+    "post": "It’s impossible to control a man who needs nothing.",
+    "likes": 2500,
+    "replies": 72,
+    "reposts": 199,
+    "shares": 37
+   },
+   {
+    "post": "If you think you have to be an asshole to get ahead, you might be an asshole.",
+    "likes": 6400,
+    "replies": 80,
+    "reposts": 434,
+    "shares": 156
+   },
+   {
+    "post": "The way you handle someone making a mistake says a lot.",
+    "likes": 4200,
+    "replies": 14,
+    "reposts": 518,
+    "shares": 51
+   },
+   {
+    "post": "People who can't handle criticism are unfit to lead.\nWeak leaders fear dissent as a threat to their power. They silence their critics to shield their egos.\nStrong leaders welcome dissent as an opportunity for growth. They silence their egos to learn from their critics.",
+    "likes": 6000,
+    "replies": 66,
+    "reposts": 559,
+    "shares": 214
+   },
+   {
+    "post": "Never wrestle with a pig. You both get dirty... but the pig likes it.\n*Favorite piece of advice from my Dad.",
+    "likes": 3600,
+    "replies": 50,
+    "reposts": 564,
+    "shares": 52
+   },
+   {
+    "post": "A lot of money sits on the other side of being willing to get rejected by strangers.",
+    "likes": 1400,
+    "replies": 40,
+    "reposts": 77,
+    "shares": 30
    },
    {
     "post": "your mental health is more important than any KPI",
