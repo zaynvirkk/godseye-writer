@@ -1087,8 +1087,10 @@ def make_ideas(client, job: dict, log=print) -> dict:
         got = ideas(kit, [str(a) for a in p.get("avoid", [])], ask, WRITERS, [str(x) for x in p["lessons"]], seed=int(time.time()), log=log,
                     until=start + DRAFT_BY)
         log(f"{p['project']}: {len(got['ideas'])} drafts in {round(time.monotonic() - start)}s")
-        # the editor reads twice as many drafts as there are empty slots, so what it cuts is replaced by the next best
-        marked, about = ("kept", "unjudged", "cut"), subject(kit)
+        # the editor reads twice as many drafts as there are empty slots, so what it cuts is replaced by the next best. A trial
+        # shows only what would be booked, kept posts (unjudged while a project has no record yet; 12-30: trial 22 showed 13
+        # drafts the score had cut beside the kept ones, on a page that says what GodsEye would post by itself)
+        marked, about = ("kept", "unjudged"), subject(kit)
         shown = [c["id"] for c in vetted(ask, EDITORS, got["ideas"], SHOWN, lambda todo, k: best(todo, 2 * k, marked),
                                          lambda ok: best(ok, SHOWN, marked, PER_ANGLE, about), log, kit, until=start + EDIT_BY)]
         writes = formats(kit)
