@@ -380,7 +380,9 @@ def typed_prompt(kit: dict, angle: str, avoid: list[str], n: int, designs=(), wr
     told = [x for x in a["models"] if not FIRST_PERSON.search(x["post"])]  # shown "I need an emotional support gargoyle", 16 of Dreadr's 24 drafts said "my"
     feed = random.Random(seed).sample(told, len(told))  # another order each pitch, so no one post leads them all
     own = best_in(kit, angle)[:BAR]
-    shop = f"\nEach post goes out beside a picture of one of these shirts, known by name. Pick it first: the line is what the person who would wear it says about themselves, and it never describes the shirt:\n{bullets(designs)}\n" if designs else ""
+    # 12-31: picking the shirt first, Dreadr's writers strained for a line about it ("When did the collapse finally reveal the actual floor plan?")
+    shop = f"\nEach post goes out beside a picture of one of these shirts. Write the line first, as plainly as if there were no shirt, then name the shirt whose wearer would say it. Never describe the shirt:\n{bullets(designs)}\n" if designs else ""
+    ends = " Every one of them is only the question, with nothing in front of it, and ends in a question mark." if a.get("question") else ""
     return f"""This is a Threads account's feed. Every one of these did many times its usual numbers:
 
 {chr(10).join([*map(one, own), *(one(x['post']) for x in feed)])}
@@ -389,14 +391,14 @@ Now the same account writes only for these people: {kit['audience']}
 
 {a['what']} {a['why']}
 {shop}
-Write the next {n} posts in the feed. They sound like the same person typed them on a phone: the same length, the same bluntness, plain spoken words, whole thoughts. True for most of these people. {a.get('style', 'No metaphors, no wordplay, no poetry, no "it is not this, it is that", no slogan built from two matching halves, no advice column.')} {'Every one of them is a yes to this: ' + a['test'] + ' ' if a.get('test') else ''}Each is about something different, and no two open the same way or are built on the same sentence.
+Write the next {n} posts in the feed. They sound like the same person typed them on a phone: the same length, the same bluntness, plain spoken words, whole thoughts. True for most of these people. {a.get('style', 'No metaphors, no wordplay, no poetry, no "it is not this, it is that", no slogan built from two matching halves, no advice column.')} {'Every one of them is a yes to this: ' + a['test'] + ' ' if a.get('test') else ''}Each is about something different, and no two open the same way or are built on the same sentence.{ends}
 The account is no one person, so a post with I, me, my, we or our in it is thrown away. At most {longest(kit, angle)} words{', ' + a['voice'] if a.get('voice') else ', with normal capitals and punctuation'}. No hashtags, emoji, dashes, semicolons or links. Never ask for a follow, a share or a comment, never name a product, never mention AI.
 {bullets(kit['musts'])}
 
 Already written, so none of yours is about the same thing:
 {bullets([one(w) for w in [*written, *avoid[:40]]])}
 
-Return only a JSON array of objects: {{{'"design": "the one it goes beside", ' if designs else ''}"observation": "the post"}}"""
+Return only a JSON array of objects: {{"observation": "the post"{', "design": "the shirt it goes beside"' if designs else ''}}}"""
 
 def fields(kit: dict, a: dict | None = None) -> str:
     """The post's fields in a writer's JSON. An account that posts no lists gets no list field (12-27: handed one, the
@@ -535,6 +537,8 @@ def problems(kit: dict, card: dict, avoid: list[str]) -> list[str]:
         out.append("says I, me or my")
     if typed(kit) and FLIPS.search(said):
         out.append("sets up what it is not to say what it is")
+    if typed(kit) and ideas["angles"].get(card.get("angle"), {}).get("question") and "?" not in said:
+        out.append("asks nothing")
     if ";" in said:
         out.append("has a semicolon")
     a = ideas["angles"][card["angle"]]

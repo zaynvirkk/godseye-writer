@@ -19,14 +19,14 @@
  "ideas": {
   "angles": {
    "the badge": {
-    "what": "One line that a person who loves the dark side of things would wear as a name tag: goth, horror, witchy, sleepless, haunted, unlucky, unbothered. It claims the strange thing proudly and it is funny because they mean it.",
+    "what": "One line that a person who loves the dark side of things would wear as a name tag: what they love, what they refuse, what they are like. Horror, Halloween all year, tarot, cryptids, true crime podcasts, black clothes, bad sleep, spite, not liking people before noon. It claims the thing proudly and it is funny because they mean it.",
     "why": "Each says one thing these people already feel and have not seen put so plainly, so they repost it as if they wrote it: that is me, I needed that, or I know someone like that.",
     "from": "Threads, whole histories of faceless and text-first accounts, each post against its own account's median, 2026-12-30",
     "words": 17,
     "most": 1,
     "designs": true,
     "voice": "typed as casually as the feed is, with commas where a reader needs them",
-    "style": "One whole sentence each, the way someone would say it out loud to a friend, never a run of clipped fragments. No poetry: a stranger gets it at first sight. A known phrase bent to the dark side is welcome, as in the feed. Half of them name no design's words at all.",
+    "style": "One whole sentence each, the way someone would say it out loud to a friend, never a run of clipped fragments. No poetry: a stranger gets it at first sight. It says what is always so, not what happened last night. Name the real thing (horror films, Halloween, the tarot deck, Mothman) instead of hinting at it. A known phrase bent to the dark side is welcome, as in the feed. Half of them name no design's words at all.",
     "models": [
      {
       "post": "it was never a phase",
@@ -72,10 +72,10 @@
     "test": "Does it say who the person posting it is: their taste, their mood, what they love, what they are like? Describing a scene or an event is a no."
    },
    "ask the dark crowd": {
-    "what": "One question to people who love tarot, cryptids, spooky things, true crime podcasts or a dark joke, about their own picks, beliefs and habits. The odder and more exact the question, the better the answers. It is about the thing the design is named for. One question, asked once.",
+    "what": "One question people who love horror, tarot, cryptids, true crime podcasts and spooky season would fight to answer: the film, the show, the card, the creature, the superstition, the petty grudge, what they do that worries their friends. About their taste and habits, in plain words, never about a feeling in a riddle.",
     "from": "12-30: the niche's real posts with their numbers; the same models wrote staged scenes from rule lists and real-sounding posts from real posts",
-    "words": 16,
-    "most": 2,
+    "words": 18,
+    "most": 1,
     "designs": true,
     "models": [
      {
@@ -99,7 +99,8 @@
       "likes": "145 likes, 141 replies"
      }
     ],
-    "why": "Each asks one thing everyone it is aimed at can answer at once from their own life, where the answers would all be different and fun to read. Nobody has to think, look anything up or own up to something shameful."
+    "why": "Each asks one thing everyone it is aimed at can answer at once from their own life, where the answers would all be different and fun to read. Nobody has to think, look anything up or own up to something shameful.",
+    "question": true
    }
   },
   "overused": [
