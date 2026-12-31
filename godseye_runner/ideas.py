@@ -150,6 +150,9 @@ FLIPS = re.compile(r"(?:\bnot|n['’]t) (\w+)\b[^.\n]{2,70}?[.,\n]?\s+(?:it|they
                    r"|\b(?:is|are|was)(?: not|n['’]t) [^.,;\n]{2,40}? (?:it's|it is|they're|they are) |, not [^.,;\n]{2,30}[.]?$", re.I)
 # "The expert charges for the outcome. The amateur bills for the effort." 12-31: 2 of about 1,900 real posts at twice their
 # account's reach were built so, and four of Empyr's kept drafts in one trial
+# "Colleague who volunteers for everything gets promoted": three of Empyr's four came back like headlines (12-31)
+HEADLINE = re.compile(r"^(?!(?:the|an?|every|any|each|no|that|this|your|one|(?:some|any|every|no)(?:one|body)|those)\b)"
+                      r"(?:[a-z]+ )?[a-z]*[a-rt-z] who [a-z]+s\b", re.I)
 HALVES = re.compile(r"^(?:the|a|an) [^.\n]{8,80}[.\n]\s*(?:the|a|an) [^.\n]{8,80}\.?$|^(the \w+ who)\b.+\b\1\b", re.I)
 # A question to the reader is welcome; a request is not, nor a question that is the account talking about itself.
 REQUESTS = re.compile(r"\brecommend me\b|\bis it just me\b|\bbe honest\b|\banyone else\b|\bwho else\b|\bam i the only\b|\btell me\b|\bthoughts\?|"
@@ -569,6 +572,8 @@ def problems(kit: dict, card: dict, avoid: list[str]) -> list[str]:
         out.append("says I, me or my")
     if typed(kit) and FLIPS.search(said):
         out.append("sets up what it is not to say what it is")
+    if typed(kit) and HEADLINE.search(said):
+        out.append("drops its article like a headline")
     if typed(kit) and HALVES.search(said):
         out.append("is built from two matching halves")
     if typed(kit) and ideas["angles"].get(card.get("angle"), {}).get("question") and "?" not in said:
@@ -926,6 +931,11 @@ def opening(card: dict) -> tuple[str, ...]:
     return tuple(re.findall(r"[a-z']+", text(card).lower())[:4 if "?" in text(card) else 3])
 
 
+def way(card: dict) -> str:
+    """How a built puzzle works, without its numbers: "times 3, add 7" and "times 3, add 6" are one puzzle to a reader (12-31)."""
+    return re.sub(r"[-\d²³]+", "", card.get("answer", "").split(":", 1)[-1])
+
+
 def best(cards: list[dict], n: int, verdicts=("kept",), cap: int | None = None, about: set[str] | None = None,
          before: list[dict] = ()) -> list[dict]:
     """The n best-scored drafts with one of `verdicts`, taking the angles in turn so a batch never leans on one, at most
@@ -945,6 +955,8 @@ def best(cards: list[dict], n: int, verdicts=("kept",), cap: int | None = None, 
         # trial 23 kept four, and the frame's "comes" and the letters' overlap showed one)
         batch = [x for x in [*before, *out] if not x.get("built")]
         if c.get("writer") in TYPISTS and opening(c) in map(opening, batch):  # 12-31: a third of Empyr's kept lines opened "You are allowed to"
+            return True
+        if c.get("built") and way(c) in [way(x) for x in [*before, *out] if x.get("built")]:
             return True
         if tics(c) & set().union(*map(tics, batch)) or c.get("design") and any(x.get("design") == c["design"] for x in batch):
             return True
