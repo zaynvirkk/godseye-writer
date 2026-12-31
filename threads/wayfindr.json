@@ -27,7 +27,7 @@
     "from": "Threads, whole histories of faceless and text-first accounts, each post against its own account's median, 2026-12-30",
     "words": 20,
     "most": 2,
-    "style": "A whole sentence with a verb, said to a friend in one breath, never clipped notes strung together. It says who it is about (people who, someone who, the colleague who, anyone who), never a bare 'they', and it is a dry observation, never advice on how to listen or argue and never 'if you do this you are that'. Sharp enough that somebody would argue with it, never what everyone already says (how they treat waiters, the loudest voice in the room, changing your mind). No metaphors, no poetry, no 'it is not this, it is that', no slogan built from two matching halves.",
+    "style": "A whole sentence with a verb, said to a friend in one breath, never clipped notes strung together. It says who it is about (people who, someone who, the colleague who, anyone who), never a bare 'they', and then says what it gives away, with its own verb (the colleague who admits a mistake only when it is a lesson has not admitted it), never only a description of somebody. It is a dry observation, never advice on how to listen or argue and never 'if you do this you are that'. Sharp enough that somebody would argue with it, never what everyone already says (how they treat waiters, the loudest voice in the room, changing your mind). No metaphors, no poetry, no 'it is not this, it is that', no slogan built from two matching halves.",
     "models": [
      {
       "post": "A sign of emotional intelligence is refusing to inflict a bad mood on others.",
@@ -62,7 +62,7 @@
       "likes": "25x its account's usual reach"
      }
     ],
-    "test": "Does it say what a way of behaving shows about a person?"
+    "job": "Does it say what a way of behaving shows about a person?"
    },
    "a brain like that": {
     "what": "One funny, fond line to people whose brain will not switch off: replaying what they said in 2016, knowing useless facts, being clever at everything but the easy things, forty tabs open, ready for an argument nobody started.",
@@ -101,7 +101,7 @@
       "likes": "3x its account's usual reach"
      }
     ],
-    "test": "Is it a playful line about being tired, worried, busy-headed or human?"
+    "job": "Is it a playful line about being tired, worried, busy-headed or human?"
    },
    "for the clever kid": {
     "what": "One wry, fond line from somebody who was the bright one at school, about what it left them with as a grown-up: never having learned to study, hating to be bad at anything, being told they had potential, still wanting the gold star. Something small and real they do or remember, that every former clever kid does too. They smile at it, they are not hurt by it.",
@@ -145,7 +145,7 @@
       "likes": "4x its account's usual reach"
      }
     ],
-    "test": "Is it a kind, knowing or wry thing to say about how people feel, cope or grew up?"
+    "job": "Is it a kind, knowing or wry thing to say about how people feel, cope or grew up?"
    },
    "one hard puzzle": {
     "what": "One hard number or letter series of the kind an IQ test asks, built and proven in code, posted with the series drawn as its picture and the answer left for the replies.",

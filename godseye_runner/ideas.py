@@ -18,15 +18,14 @@ someone to the gym, let a learner off the hook), with the posts that did it at m
 2. Check: code cuts what breaks a rule (length, sentences, a semicolon, I/me/we, a request, links, repeats, banned words).
 3. Listen (listened): a model shown real and staged posts scores how surely a person typed each draft, held to its own
    format's winners, with others of both hidden among them to prove it can tell.
-4. Test (tested): one plain question asks whether a draft does its format's job, the winners hidden among them again.
-5. Dress (dressed): in a shop's format each kept post gets the design whose wearer would say it, its picture going out
+4. Dress (dressed): in a shop's format each kept post gets the design whose wearer would say it, its picture going out
    beside it; a post no design fits is cut.
 
 Stellr's lists, live and liked by the owner, are pitched from their format's rules (write_prompt), scored by a ridge model on
 embeddings of the top posts and the flops (taste), and the near misses punched up and scored again.
 
 Then for every account:
-6. Edit: the finalists are read by two fact-checkers and twice by one of the site's buyers, who sorts them by point and says
+5. Edit: the finalists are read by two fact-checkers and twice by one of the site's buyers, who sorts them by point and says
    what each means, and every named fact is proved on Wikipedia; a false, unconfirmed or unproved claim, a post the reader
    had to guess at and a post both readers say makes an earlier one's point are cut. A worn turn of phrase appears once a
    batch, and no format fills more than PER_ANGLE of a trial.
@@ -89,7 +88,6 @@ LISTENERS = ["nim:nvidia/nemotron-3-ultra-550b-a55b", "nim:nvidia/nemotron-3-ult
 HEARD = 12  # real posts and staged ones shown as examples in a listening, and as many of each hidden among the drafts
 DRAWS = 3  # sets of examples a listening may try before its drafts are cut unheard
 PER_LISTEN = 40  # drafts one listening scores
-PASSES = 2 / 3  # a format's test counts only when it passes this share of the format's own winners, hidden among the drafts
 HEARS = 0.7  # a listening counts only when it puts the hidden real posts over the hidden staged ones in this share of pairs
 # The editor's readings go to the strongest reader first (12-23: with Nemotron reading, muddled lines, unexplained
 # jargon and two posts about Shannon's unicycle passed; given the account's bar, Gemma caught most of Claude's C's).
@@ -423,7 +421,7 @@ Now the same account writes only for these people: {kit['audience']}
 
 {a['what']} {a['why']}
 
-Write the next {n} posts in the feed. They sound like the same person typed them on a phone: the same length, the same bluntness, plain spoken words, whole thoughts. True for most of these people. {a.get('style', 'No metaphors, no wordplay, no poetry, no "it is not this, it is that", no slogan built from two matching halves, no advice column.')} {'Every one of them is a yes to this: ' + a['test'] + ' ' if a.get('test') else ''}Each is about something different, and no two open the same way or are built on the same sentence.
+Write the next {n} posts in the feed. They sound like the same person typed them on a phone: the same length, the same bluntness, plain spoken words, whole thoughts. True for most of these people. {a.get('style', 'No metaphors, no wordplay, no poetry, no "it is not this, it is that", no slogan built from two matching halves, no advice column.')} {'Every one of them is a yes to this: ' + a['job'] + ' ' if a.get('job') else ''}Each is about something different, and no two open the same way or are built on the same sentence.
 {OWN if a.get('own') else 'The account is no one person, so a post with I, me, my, we or our in it is thrown away. '}{ONE_TO_THREE.get(a.get('most'), '')}At most {longest(kit, angle)} words{', ' + a['voice'] if a.get('voice') else ', with normal capitals and punctuation'}. No hashtags, emoji, dashes, semicolons or links. Never ask for a follow, a share or a comment, never name a product, never mention AI.
 {bullets(kit['musts'])}
 
@@ -742,52 +740,6 @@ def listened(ask, kit: dict, cards: list[dict], seed: int, log=print, until: flo
     return {"agree": won, "of": of} if of else None
 
 
-def test_prompt(question: str, posts: list[str]) -> str:
-    return f"""For each Threads post, answer one question with yes or no. Answer only the question; whether the post is good does not matter.
-
-{question}
-
-{chr(10).join(f"{i}. {one(p)}" for i, p in enumerate(posts, 1))}
-
-Return only a JSON array, one object per post in order: [{{"n": 1, "say": "yes"}}]"""
-
-
-def tested(ask, kit: dict, cards: list[dict], seed: int, log=print, until: float = float("inf")) -> None:
-    """Cuts the drafts that are not what their format is. 12-30: asked which posts they would send on, two strict judges
-    turned down 24 of 26 real winners and passed the trials' old lines, so taste is never asked. Asked a plain question
-    about what a post does (the format's `test`), the same model said yes to 58 of 70 winners and to 1 of 40 of REDLOCK's
-    old lines. The format's own winners hide among the drafts, and an answer that turns down over a third of them is asked again, and then cuts nothing."""
-    rng = random.Random(seed)
-
-    def judge(angle: str) -> None:
-        a, part = kit["ideas"]["angles"][angle], [c for c in cards if c["angle"] == angle]
-        posts = [*((x["post"], None) for x in a["models"]), *((text(c), c) for c in part)]
-        rng_ = random.Random(rng.random())
-        rng_.shuffle(posts)
-
-        def parse(answer: str) -> list[dict]:
-            got = {int(x["n"]): x["say"].strip().lower() == "yes" for x in drafts_in(answer, "say") if str(x.get("n", "")).isdigit()}
-            if set(got) != set(range(1, len(posts) + 1)):
-                raise ValueError("the test did not answer for every post")
-            won = [got[i] for i, (_, c) in enumerate(posts, 1) if c is None]
-            if sum(won) < PASSES * len(won):
-                raise ValueError(f"the test passed {sum(won)} of {len(won)} posts that did well")
-            return [got]
-
-        try:
-            _, (got,) = first(ask, LISTENERS, test_prompt(a["test"], [p for p, _ in posts]), parse, log, "test", until)
-        except RuntimeError as e:  # its answer is worth nothing, so it cuts nothing: every draft here already read as typed
-            log(f"test: {angle} went untested: {str(e)[:120]}")  # 12-31: 71 jokes of IQuest and Fluenetic were lost in one trial
-            return
-        for i, (_, c) in enumerate(posts, 1):
-            if c is not None and not got[i]:
-                c.update({"verdict": "cut", "checks": [f"not what its format is: {a['test'][:120]}"]})
-
-    angles = list(dict.fromkeys(c["angle"] for c in cards if kit["ideas"]["angles"][c["angle"]].get("test")))  # a question has none: whether it is one needs no judge
-    with ThreadPoolExecutor(max(1, len(angles))) as ex:
-        list(ex.map(judge, angles))
-
-
 def checked(kit: dict, drafted: list[dict], avoid: list[str], seen: list[str], rewrites: tuple[str, ...] = ()) -> list[dict]:
     """Each draft's rule breaks, a repeat of anything posted, made or already passed among them. A punch-up never repeats
     the near miss it rewrites (`rewrites`, in order: its line), which was cut and never goes out (12-29: 24 of 48 punch-ups
@@ -854,7 +806,6 @@ def ideas(kit: dict, avoid: list[str], ask, writers: list[str], lessons: list[st
                 c.update({"verdict": "kept", "score": 0.0})
         pitched = [c for c in judging if not c.get("built")]
         told = listened(ask, kit, pitched, seed, log, until)
-        tested(ask, kit, [c for c in pitched if c["verdict"] == "kept"], seed, log, until)
         dressed(ask, kit, cards, log, until)
         return {"ideas": in_order(), "calibration": told}
     scored(ask, model, [c for c in cards if c["verdict"] == "judging"])
