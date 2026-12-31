@@ -152,7 +152,7 @@ FLIPS = re.compile(r"(?:\bnot|n['’]t) (\w+)\b[^.\n]{2,70}?[.,\n]?\s+(?:it|they
 # account's reach were built so, and four of Empyr's kept drafts in one trial
 # "Colleague who volunteers for everything gets promoted": three of Empyr's four came back like headlines (12-31)
 HEADLINE = re.compile(r"^(?!(?:the|an?|every|any|each|no|that|this|your|one|(?:some|any|every|no)(?:one|body)|those)\b)"
-                      r"(?:[a-z]+ )?[a-z]*[a-rt-z] who [a-z]+s\b", re.I)
+                      r"(?:[a-z]+ )?[a-z]*(?:[a-rt-z]|ss) who [a-z]+s\b", re.I)
 HALVES = re.compile(r"^(?:the|a|an) [^.\n]{8,80}[.\n]\s*(?:the|a|an) [^.\n]{8,80}\.?$|^(the \w+ who)\b.+\b\1\b", re.I)
 # A question to the reader is welcome; a request is not, nor a question that is the account talking about itself.
 REQUESTS = re.compile(r"\brecommend me\b|\bis it just me\b|\bbe honest\b|\banyone else\b|\bwho else\b|\bam i the only\b|\btell me\b|\bthoughts\?|"
