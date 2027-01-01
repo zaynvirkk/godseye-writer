@@ -86,7 +86,7 @@ ONE_TO_THREE = {1: "One sentence each, never two. ", 2: "One sentence, or two at
 # niche's real posts over the trials' staged ones in 88-100% of pairs, answering without thinking 82-100%.
 LISTENERS = ["nim:nvidia/nemotron-3-ultra-550b-a55b", "nim:nvidia/nemotron-3-ultra-550b-a55b:instant"]
 HEARD = 12  # real posts and staged ones shown as examples in a listening, and as many of each hidden among the drafts
-DRAWS = 3  # sets of examples a listening may try before its drafts are cut unheard
+DRAWS = 3  # listenings a draft gets, each with other examples: its middle score counts
 PER_LISTEN = 40  # drafts one listening scores
 HEARS = 0.7  # a listening counts only when it puts the hidden real posts over the hidden staged ones in this share of pairs
 # The editor's readings go to the strongest reader first (12-23: with Nemotron reading, muddled lines, unexplained
@@ -690,11 +690,14 @@ def listened(ask, kit: dict, cards: list[dict], seed: int, log=print, until: flo
     """Scores drafts on whether a person could have typed them (12-30: asked how well a post would do, nearly every model put the
     trials' staged posts at about 80 and real posts with thousands of likes at about 55; asked who typed it, with
     examples of both, it told them apart). Real and staged posts it was not shown hide among the drafts: a listening that
-    can't tell those apart is asked again, then with other examples. One format at a time: measured against the whole niche, it gave 10-40 of 100 to
+    can't tell those apart is asked again, and then doesn't count. One format at a time: measured against the whole niche, it gave 10-40 of 100 to
     one-liners that did ten times their account's reach, and cut every draft that sounded like them. So half of the format's
     own winners are among its examples, the other half hide, and a draft is kept when it scores nearer to those winners than to
-    the staged ones (their middle scores), or over the winners' lowest quarter. Returns how the hidden pairs came out; a draft nobody could score is cut."""
-    def hear(angle: str, k: int, part: list[dict], draw: int = 1) -> tuple[float, int]:
+    the staged ones (their middle scores), or over the winners' lowest quarter. Every draft is heard DRAWS times with other
+    examples and its middle score counts: one listening in eight turned down a whole format that the others kept (trial 37, heard
+    again: 33 of IQuest's posts got 0, 31, 33 and 33 through). Returns how the hidden pairs came out; a draft nobody could
+    score is cut."""
+    def hear(angle: str, k: int, part: list[dict], draw: int) -> tuple[list[tuple[float, float]], float, int]:
         rng = random.Random(f"{seed}.{angle}.{k}.{draw}")
         a = kit["ideas"]["angles"][angle]
         won = [(to_you(p["post"]) if a.get("own") else "") or p["post"] for p in a["models"]]  # judged as its drafts are: turned to the reader
@@ -721,27 +724,30 @@ def listened(ask, kit: dict, cards: list[dict], seed: int, log=print, until: flo
         try:
             _, (by,) = first(ask, LISTENERS, listen_prompt(kit, won[:w] + niche[:r], staged[:s], [p for p, _ in hidden]), parse, log, "listener", until)
         except RuntimeError as e:
-            if draw < DRAWS and time.monotonic() < until:  # 12-31: one unlucky draw of examples lost Fluenetic a whole format
-                return hear(angle, k, part, draw + 1)
-            for c in part:
-                c.update({"verdict": "cut", "checks": [f"nobody could tell if it reads as typed: {str(e)[:120]}"]})
-            return 0.0, 0
+            log(f"listener: {angle} went unheard: {str(e)[:120]}")
+            return [], 0.0, 0
         # 12-31: with the winners at 100 the middle fell at 83, over a third of the winners themselves, and "You make eye
         # contact with every crow just in case" was cut at 80: a draft above the winners' lowest quarter and the staged is kept
         middle = float(np.median(by["staged"]))
         bar_ = min((float(np.median(by["won"])) + middle) / 2, max(float(np.quantile(by["won"], 0.25)), middle))
-        for i, c in enumerate(part):
-            score = by[i][0] - bar_
-            c.update({"score": round(score / 100, 3), "verdict": "kept" if score >= 0 else "cut"})
-            if score < 0:
-                c["checks"] = [f"reads as staged: {by[i][0]:.0f} of 100, the bar is {bar_:.0f}"]
-        return pairs(by["won"] + by["niche"], by["staged"])
+        return [(by[i][0] - bar_, by[i][0]) for i in range(len(part))], *pairs(by["won"] + by["niche"], by["staged"])
 
     of_angle = {a: [c for c in cards if c["angle"] == a] for a in dict.fromkeys(c["angle"] for c in cards)}
     parts = [(a, k, cs[k:k + PER_LISTEN]) for a, cs in of_angle.items() for k in range(0, len(cs), PER_LISTEN)]
-    with ThreadPoolExecutor(max(1, len(parts))) as ex:
-        told = list(ex.map(lambda p: hear(*p), parts))
-    won, of = sum(w for w, _ in told), sum(n for _, n in told)
+    jobs = [(*p, d) for p in parts for d in range(1, DRAWS + 1)]
+    with ThreadPoolExecutor(max(1, len(jobs))) as ex:
+        told = list(ex.map(lambda p: hear(*p), jobs))
+    for n, (_, _, part) in enumerate(parts):
+        heard = [marks for marks, _, _ in told[n * DRAWS:(n + 1) * DRAWS] if marks]
+        for i, c in enumerate(part):
+            if not heard:
+                c.update({"verdict": "cut", "checks": ["nobody could tell if it reads as typed"]})
+                continue
+            over = float(np.median([marks[i][0] for marks in heard]))
+            c.update({"score": round(over / 100, 3), "verdict": "kept" if over >= 0 else "cut"})
+            if over < 0:
+                c["checks"] = [f"reads as staged: {-over:.0f} under the bar, the middle of {len(heard)} listenings"]
+    won, of = sum(w for _, w, _ in told), sum(n for _, _, n in told)
     return {"agree": won, "of": of} if of else None
 
 
